@@ -14,13 +14,15 @@ namespace phenolab {
 // Forward declarations
 struct Mesh;
 class Camera;
+class GenomeEditor;
 
 struct RenderParams {
-    int windowWidth = 1024;
+    int windowWidth = 1280;
     int windowHeight = 768;
     std::string windowTitle = "PhenoLab Viewer";
     bool enableWireframe = false;
     bool enableLighting = true;
+    bool enableUI = true;
 };
 
 class GLRenderer {
@@ -43,11 +45,15 @@ public:
     // Accesseurs
     Camera* getCamera() { return camera_.get(); }
     GLFWwindow* getWindow() { return window_; }
+    GenomeEditor* getEditor() { return editor_.get(); }
 
 private:
     void setupCallbacks();
+    void setupImGui();
+    void shutdownImGui();
     void processInput();
     void render();
+    void renderUI();
     void compileShaders();
     void setupMeshBuffers(const Mesh& mesh);
     
@@ -61,6 +67,7 @@ private:
     GLFWwindow* window_;
     RenderParams params_;
     std::unique_ptr<Camera> camera_;
+    std::unique_ptr<GenomeEditor> editor_;
     
     // OpenGL objects
     unsigned int shaderProgram_;
@@ -80,6 +87,8 @@ private:
     double lastMouseY_;
     bool mouseLeftPressed_;
     bool mouseRightPressed_;
+    bool wantCaptureKeyboard_;
+    bool wantCaptureMouse_;
 };
 
 } // namespace phenolab

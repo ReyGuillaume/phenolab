@@ -61,10 +61,13 @@ int main(int argc, char* argv[]) {
         Mesh mesh = exporter.generateMesh(phenotype);
         std::cout << "Mesh generated: " << mesh.vertices.size() / 3 << " vertices" << std::endl;
         
-        // Initialiser le renderer
+        // Initialiser le renderer avec UI
         GLRenderer renderer;
         RenderParams params;
-        params.windowTitle = "PhenoLab - Laminaria";
+        params.windowTitle = "PhenoLab - Interactive Editor";
+        params.windowWidth = 1600;
+        params.windowHeight = 900;
+        params.enableUI = true;
         
         if (!renderer.initialize(params)) {
             std::cerr << "Failed to initialize renderer" << std::endl;
@@ -77,7 +80,10 @@ int main(int argc, char* argv[]) {
             return 1;
         }
         
-        std::cout << "\n=== Controls ===" << std::endl;
+        std::cout << "\n=== Interactive Mode ===" << std::endl;
+        std::cout << "  Edit genome in the UI panel" << std::endl;
+        std::cout << "  Click 'Generate Phenotype' to update" << std::endl;
+        std::cout << "\n=== 3D Controls ===" << std::endl;
         std::cout << "  Left mouse: Rotate camera" << std::endl;
         std::cout << "  Right mouse: Pan camera" << std::endl;
         std::cout << "  Scroll: Zoom" << std::endl;

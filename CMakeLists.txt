@@ -34,6 +34,36 @@ if(NOT APPLE)
     endif()
 endif()
 
+# ImGui
+include(FetchContent)
+FetchContent_Declare(
+    imgui
+    GIT_REPOSITORY https://github.com/ocornut/imgui.git
+    GIT_TAG docking
+)
+FetchContent_MakeAvailable(imgui)
+
+# Créer une bibliothèque ImGui avec les backends
+add_library(imgui STATIC
+    ${imgui_SOURCE_DIR}/imgui.cpp
+    ${imgui_SOURCE_DIR}/imgui_demo.cpp
+    ${imgui_SOURCE_DIR}/imgui_draw.cpp
+    ${imgui_SOURCE_DIR}/imgui_tables.cpp
+    ${imgui_SOURCE_DIR}/imgui_widgets.cpp
+    ${imgui_SOURCE_DIR}/backends/imgui_impl_glfw.cpp
+    ${imgui_SOURCE_DIR}/backends/imgui_impl_opengl3.cpp
+)
+
+target_include_directories(imgui PUBLIC
+    ${imgui_SOURCE_DIR}
+    ${imgui_SOURCE_DIR}/backends
+)
+
+target_link_libraries(imgui PUBLIC
+    glfw
+    OpenGL::GL
+)
+
 # Google Test
 if(BUILD_TESTS)
     include(FetchContent)
@@ -67,6 +97,7 @@ add_library(phenolab-core STATIC
     src/renderer/MeshExporter.cpp
     src/renderer/GLRenderer.cpp
     src/renderer/Camera.cpp
+    src/renderer/GenomeEditor.cpp
     src/utils/JsonParser.cpp
     src/utils/GenomeFactory.cpp
 )
@@ -75,10 +106,11 @@ target_include_directories(phenolab-core PUBLIC
     ${CMAKE_SOURCE_DIR}/src
 )
 
-# Lier OpenGL et GLFW à phenolab-core
+# Lier OpenGL, GLFW et ImGui à phenolab-core
 target_link_libraries(phenolab-core PUBLIC
     OpenGL::GL
     glfw
+    imgui
 )
 
 # GLEW sur Linux/Windows

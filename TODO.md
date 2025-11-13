@@ -143,11 +143,18 @@ Objectif : UI deux panneaux (génome ↔ 3D view). Minimal : CLI + fenêtre Open
 - ✅ 116 tests unitaires passent (100%)
 
 ### 4.2 UI éditeur de génome
-- [ ] UI simple (panneau texte/JSON + bouton Générer)
-- [ ] Lier l'entrée au pipeline `Developer` → affichage
+- [x] UI simple (panneau texte/JSON + bouton Générer)
+- [x] Lier l'entrée au pipeline `Developer` → affichage
 
 **Tests Phase 4.2 :**
-- Test interaction : modif génome + cliquer Générer → nouveau mesh produit et rechargé dans le viewer (smoke test)
+- ✅ Test interaction : modif génome + cliquer Générer → nouveau mesh produit et rechargé dans le viewer (smoke test)
+- ✅ Interface ImGui intégrée dans GLRenderer
+- ✅ Éditeur de génome avec validation JSON en temps réel
+- ✅ Boutons presets (Laminaria, Jellyfish)
+- ✅ Sélection de developer (Simple/L-System)
+- ✅ Contrôles : seed, résolution mesh, auto-régénération
+- ✅ Statistiques en temps réel (nodes, vertices, triangles)
+- ✅ Fenêtre d'aide et documentation intégrée
 
 ---
 

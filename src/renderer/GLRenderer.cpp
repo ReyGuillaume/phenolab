@@ -1,7 +1,13 @@
-// GLRenderer.cpp - Phase 4.1: OpenGL renderer implementation
+// GLRenderer.cpp - Phase 4.2: OpenGL renderer with ImGui
 #include "renderer/GLRenderer.h"
 #include "renderer/Camera.h"
+#include "renderer/GenomeEditor.h"
 #include "renderer/MeshExporter.h"
+
+// ImGui
+#include <imgui.h>
+#include <imgui_impl_glfw.h>
+#include <imgui_impl_opengl3.h>
 
 // Includes OpenGL/GLFW
 #ifdef __APPLE__
@@ -87,6 +93,7 @@ namespace {
 GLRenderer::GLRenderer()
     : window_(nullptr)
     , camera_(std::make_unique<Camera>())
+    , editor_(nullptr)
     , shaderProgram_(0)
     , VAO_(0)
     , VBO_(0)
@@ -99,7 +106,9 @@ GLRenderer::GLRenderer()
     , lastMouseX_(0.0)
     , lastMouseY_(0.0)
     , mouseLeftPressed_(false)
-    , mouseRightPressed_(false) {
+    , mouseRightPressed_(false)
+    , wantCaptureKeyboard_(false)
+    , wantCaptureMouse_(false) {
 }
 
 GLRenderer::~GLRenderer() {
@@ -155,6 +164,18 @@ bool GLRenderer::initialize(const RenderParams& params) {
     // Configurer les callbacks
     setupCallbacks();
     
+    // Initialiser ImGui si demandé
+    if (params_.enableUI) {
+        setupImGui();
+        editor_ = std::make_unique<GenomeEditor>();
+        editor_->initialize();
+        
+        // Callback pour régénérer le mesh
+        editor_->setOnGenerate([this](const Mesh& mesh) {
+            this->loadMesh(mesh);
+        });
+    }
+    
     std::cout << "OpenGL Renderer initialized" << std::endl;
     std::cout << "  Vendor: " << glGetString(GL_VENDOR) << std::endl;
     std::cout << "  Renderer: " << glGetString(GL_RENDERER) << std::endl;
@@ -164,6 +185,10 @@ bool GLRenderer::initialize(const RenderParams& params) {
 }
 
 void GLRenderer::shutdown() {
+    if (params_.enableUI) {
+        shutdownImGui();
+    }
+    
     if (VAO_) glDeleteVertexArrays(1, &VAO_);
     if (VBO_) glDeleteBuffers(1, &VBO_);
     if (EBO_) glDeleteBuffers(1, &EBO_);
@@ -295,12 +320,42 @@ void GLRenderer::setupCallbacks() {
     glfwSetKeyCallback(window_, keyCallback);
 }
 
+void GLRenderer::setupImGui() {
+    IMGUI_CHECKVERSION();
+    ImGui::CreateContext();
+    ImGuiIO& io = ImGui::GetIO();
+    io.ConfigFlags |= ImGuiConfigFlags_NavEnableKeyboard;
+    
+    // Style
+    ImGui::StyleColorsDark();
+    
+    // Backends
+    const char* glsl_version = "#version 330";
+    ImGui_ImplGlfw_InitForOpenGL(window_, true);
+    ImGui_ImplOpenGL3_Init(glsl_version);
+}
+
+void GLRenderer::shutdownImGui() {
+    ImGui_ImplOpenGL3_Shutdown();
+    ImGui_ImplGlfw_Shutdown();
+    ImGui::DestroyContext();
+}
+
 void GLRenderer::renderLoop() {
     while (!glfwWindowShouldClose(window_)) {
+        // Poll events avant ImGui
+        glfwPollEvents();
+        
+        // Update ImGui capture state
+        if (params_.enableUI) {
+            ImGuiIO& io = ImGui::GetIO();
+            wantCaptureKeyboard_ = io.WantCaptureKeyboard;
+            wantCaptureMouse_ = io.WantCaptureMouse;
+        }
+        
         processInput();
         render();
         glfwSwapBuffers(window_);
-        glfwPollEvents();
     }
 }
 
@@ -326,9 +381,9 @@ void GLRenderer::processInput() {
 void GLRenderer::render() {
     glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
     
-    if (!meshLoaded_ || !shaderProgram_) return;
-    
-    glUseProgram(shaderProgram_);
+    // Render 3D scene
+    if (meshLoaded_ && shaderProgram_) {
+        glUseProgram(shaderProgram_);
     
     // Matrices
     float model[16];
@@ -360,10 +415,29 @@ void GLRenderer::render() {
     glUniform3f(glGetUniformLocation(shaderProgram_, "lightPos"), 10.0f, 10.0f, 10.0f);
     glUniform1i(glGetUniformLocation(shaderProgram_, "enableLighting"), params_.enableLighting);
     
-    // Dessiner le mesh
-    glBindVertexArray(VAO_);
-    glDrawElements(GL_TRIANGLES, static_cast<GLsizei>(indexCount_), GL_UNSIGNED_INT, 0);
-    glBindVertexArray(0);
+        // Dessiner le mesh
+        glBindVertexArray(VAO_);
+        glDrawElements(GL_TRIANGLES, static_cast<GLsizei>(indexCount_), GL_UNSIGNED_INT, 0);
+        glBindVertexArray(0);
+    }
+    
+    // Render UI
+    if (params_.enableUI) {
+        renderUI();
+    }
+}
+
+void GLRenderer::renderUI() {
+    ImGui_ImplOpenGL3_NewFrame();
+    ImGui_ImplGlfw_NewFrame();
+    ImGui::NewFrame();
+    
+    if (editor_) {
+        editor_->render();
+    }
+    
+    ImGui::Render();
+    ImGui_ImplOpenGL3_RenderDrawData(ImGui::GetDrawData());
 }
 
 // Callbacks statiques
@@ -373,6 +447,9 @@ void GLRenderer::framebufferSizeCallback(GLFWwindow* window, int width, int heig
 
 void GLRenderer::mouseButtonCallback(GLFWwindow* window, int button, int action, int mods) {
     GLRenderer* renderer = static_cast<GLRenderer*>(glfwGetWindowUserPointer(window));
+    
+    // Si ImGui capture la souris, ne pas gérer pour la caméra
+    if (renderer->wantCaptureMouse_) return;
     
     if (button == GLFW_MOUSE_BUTTON_LEFT) {
         renderer->mouseLeftPressed_ = (action == GLFW_PRESS);
@@ -386,6 +463,9 @@ void GLRenderer::mouseButtonCallback(GLFWwindow* window, int button, int action,
 
 void GLRenderer::cursorPosCallback(GLFWwindow* window, double xpos, double ypos) {
     GLRenderer* renderer = static_cast<GLRenderer*>(glfwGetWindowUserPointer(window));
+    
+    // Si ImGui capture la souris, ne pas gérer pour la caméra
+    if (renderer->wantCaptureMouse_) return;
     
     if (renderer->firstMouse_) {
         renderer->lastMouseX_ = xpos;
@@ -415,6 +495,10 @@ void GLRenderer::cursorPosCallback(GLFWwindow* window, double xpos, double ypos)
 
 void GLRenderer::scrollCallback(GLFWwindow* window, double xoffset, double yoffset) {
     GLRenderer* renderer = static_cast<GLRenderer*>(glfwGetWindowUserPointer(window));
+    
+    // Si ImGui capture la souris, ne pas gérer pour la caméra
+    if (renderer->wantCaptureMouse_) return;
+    
     renderer->camera_->zoom(static_cast<float>(yoffset));
 }
 
@@ -422,6 +506,9 @@ void GLRenderer::keyCallback(GLFWwindow* window, int key, int scancode, int acti
     if (action != GLFW_PRESS) return;
     
     GLRenderer* renderer = static_cast<GLRenderer*>(glfwGetWindowUserPointer(window));
+    
+    // Si ImGui capture le clavier, ne pas traiter les touches
+    if (renderer->wantCaptureKeyboard_) return;
     
     if (key == GLFW_KEY_L) {
         renderer->params_.enableLighting = !renderer->params_.enableLighting;
