@@ -1,12 +1,22 @@
 cmake_minimum_required(VERSION 3.15)
 
-# Placeholder for tests - will be implemented in Phase 0.2
-# For now, just a minimal test structure
-
-add_executable(phenolab-test-stub
-    core/test_stub.cpp
+# Test executable with Google Test
+add_executable(phenolab-tests
+    core/test_genome.cpp
+    core/test_phenotype.cpp
+    utils/test_build.cpp
 )
 
-target_link_libraries(phenolab-test-stub PRIVATE phenolab-core)
+target_link_libraries(phenolab-tests PRIVATE
+    phenolab-core
+    GTest::gtest_main
+)
 
-add_test(NAME stub_test COMMAND phenolab-test-stub)
+target_include_directories(phenolab-tests PRIVATE
+    ${CMAKE_SOURCE_DIR}/include
+    ${CMAKE_SOURCE_DIR}/src
+)
+
+# Discover tests
+include(GoogleTest)
+gtest_discover_tests(phenolab-tests)

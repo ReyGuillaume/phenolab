@@ -21,13 +21,13 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ Test dossier : tous les dossiers listés existent
 
 ### 0.2 Framework de tests et CI
-- [ ] Intégrer Google Test (ou Catch2)
-- [ ] Ajouter cible `tests` et exemples de tests
-- [ ] Pipeline CI minimal (GitHub Actions) pour compilation + tests
+- [x] Intégrer Google Test (ou Catch2)
+- [x] Ajouter cible `tests` et exemples de tests
+- [x] Pipeline CI minimal (GitHub Actions) pour compilation + tests
 
 **Tests Phase 0.2 :**
-- Test runner : exécuter `ctest` ou l'exécutable de tests avec succès (même si tests vides)
-- Test CI : workflow GitHub Actions qui lance la compilation et les tests (défini mais non obligatoire pour local)
+- ✅ Test runner : exécuter `ctest` ou l'exécutable de tests avec succès (7 tests passent)
+- ✅ Test CI : workflow GitHub Actions qui lance la compilation et les tests (`.github/workflows/ci.yml` créé)
 
 ---
 
