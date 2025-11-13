@@ -1,0 +1,42 @@
+cmake_minimum_required(VERSION 3.15)
+project(PhenoLab VERSION 0.1.0 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Options
+option(BUILD_TESTS "Build tests" ON)
+
+# Include directories
+include_directories(${CMAKE_SOURCE_DIR}/include)
+include_directories(${CMAKE_SOURCE_DIR}/src)
+
+# Library: phenolab-core
+add_library(phenolab-core STATIC
+    src/core/Genome.cpp
+    src/core/Phenotype.cpp
+    src/biology/Gene.cpp
+    src/biology/GeneBlock.cpp
+    src/developer/Developer.cpp
+    src/developer/SimpleDeveloper.cpp
+    src/renderer/Renderer.cpp
+    src/utils/JsonParser.cpp
+)
+
+target_include_directories(phenolab-core PUBLIC
+    ${CMAKE_SOURCE_DIR}/include
+    ${CMAKE_SOURCE_DIR}/src
+)
+
+# Executable: phenolab-app
+add_executable(phenolab-app
+    src/main.cpp
+)
+
+target_link_libraries(phenolab-app PRIVATE phenolab-core)
+
+# Tests
+if(BUILD_TESTS)
+    enable_testing()
+    add_subdirectory(tests)
+endif()

@@ -1,0 +1,16 @@
+# Instructions Copilot
+- Ne pas générer de fichier doc.
+- Laisser README.md et TODO.md inchangés
+- Chaque phase de code doit être testée par les tests unitaires ou d'intégration spécifiés dans la phase correspondante de la todo liste.
+- Chaque fonctionnalité correspond à une tâche listée dans les fichiers `TODO.md`.  
+- Une fois la tâche accomplie :
+  - Ajouter ou mettre à jour les tests correspondants.  
+  - **Cocher la case** de la tâche dans le fichier `TODO.md`.  
+- Ne pas réorganiser ni supprimer les tâches existantes sans instruction explicite.
+- Préserver la lisibilité du code et des commentaires.  
+- Garder un format cohérent entre les fichiers (indentation, nommage, structure).  
+- Éviter les modifications inutiles dans le code ou les fichiers de configuration.
+- Privilégier des fichiers courts et ciblés pour chaque fonctionnalité.
+- Pour chaque tâche, Copilot ne doit **générer que le code explicitement demandé** dans la phase de développement correspondante.
+- Poser des questions si une tâche n'est pas claire avant de générer du code.
+- Lors des testes ui, si je dois effectuer une action spécifique (comme cliquer sur une créature) écrit l'instruction en très gros avec un emoji spécifique pour que je sache ce qu'il y a a faire.
