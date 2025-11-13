@@ -7,6 +7,33 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 # Options
 option(BUILD_TESTS "Build tests" ON)
 
+# Find OpenGL and GLFW
+find_package(OpenGL REQUIRED)
+
+# GLFW via pkg-config ou system
+find_package(glfw3 QUIET)
+if(NOT glfw3_FOUND)
+    # Fallback: essayer de télécharger GLFW
+    include(FetchContent)
+    FetchContent_Declare(
+        glfw
+        GIT_REPOSITORY https://github.com/glfw/glfw.git
+        GIT_TAG 3.3.8
+    )
+    set(GLFW_BUILD_DOCS OFF CACHE BOOL "" FORCE)
+    set(GLFW_BUILD_TESTS OFF CACHE BOOL "" FORCE)
+    set(GLFW_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
+    FetchContent_MakeAvailable(glfw)
+endif()
+
+# GLEW pour Linux/Windows (pas nécessaire sur macOS)
+if(NOT APPLE)
+    find_package(GLEW QUIET)
+    if(NOT GLEW_FOUND)
+        message(WARNING "GLEW not found. On Linux, install libglew-dev")
+    endif()
+endif()
+
 # Google Test
 if(BUILD_TESTS)
     include(FetchContent)
@@ -38,6 +65,8 @@ add_library(phenolab-core STATIC
     src/developer/LSystemDeveloper.cpp
     src/renderer/Renderer.cpp
     src/renderer/MeshExporter.cpp
+    src/renderer/GLRenderer.cpp
+    src/renderer/Camera.cpp
     src/utils/JsonParser.cpp
     src/utils/GenomeFactory.cpp
 )
@@ -45,6 +74,17 @@ add_library(phenolab-core STATIC
 target_include_directories(phenolab-core PUBLIC
     ${CMAKE_SOURCE_DIR}/src
 )
+
+# Lier OpenGL et GLFW à phenolab-core
+target_link_libraries(phenolab-core PUBLIC
+    OpenGL::GL
+    glfw
+)
+
+# GLEW sur Linux/Windows
+if(NOT APPLE AND GLEW_FOUND)
+    target_link_libraries(phenolab-core PUBLIC GLEW::GLEW)
+endif()
 
 # Executable: phenolab-app
 add_executable(phenolab-app

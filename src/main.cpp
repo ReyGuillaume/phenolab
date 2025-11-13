@@ -1,11 +1,16 @@
-// main.cpp - Entry point with genome test (Phase 1.1)
+// main.cpp - Entry point with genome test and renderer (Phase 4.1)
 #include <iostream>
+#include <random>
 #include "utils/GenomeFactory.h"
+#include "developer/SimpleDeveloper.h"
+#include "developer/LSystemDeveloper.h"
+#include "renderer/MeshExporter.h"
+#include "renderer/GLRenderer.h"
 
 int main(int argc, char* argv[]) {
     using namespace phenolab;
     
-    std::cout << "=== PhenoLab v0.1.0 - Phase 1.2 ===" << std::endl;
+    std::cout << "=== PhenoLab v0.1.0 - Phase 4.1 ===" << std::endl;
     
     if (argc > 1 && std::string(argv[1]) == "--test-genome") {
         std::cout << "\n--- Testing Laminaria Genome (Factory) ---" << std::endl;
@@ -39,8 +44,55 @@ int main(int argc, char* argv[]) {
             std::cout << "Genes count: " << fromText.genes.size() << std::endl;
             std::cout << "Mutation rate: " << fromText.mutationRate << std::endl;
         }
+    } else if (argc > 1 && std::string(argv[1]) == "--render") {
+        std::cout << "\n--- Rendering Laminaria Phenotype ---" << std::endl;
+        
+        // Créer un génome
+        Genome genome = GenomeFactory::createLaminariaGenome();
+        
+        // Développer le phénotype
+        std::mt19937 rng(42);
+        LSystemDeveloper developer;
+        Phenotype phenotype = developer.develop(genome, rng);
+        std::cout << "Phenotype generated: " << phenotype.nodes.size() << " nodes" << std::endl;
+        
+        // Générer le mesh
+        MeshExporter exporter;
+        Mesh mesh = exporter.generateMesh(phenotype);
+        std::cout << "Mesh generated: " << mesh.vertices.size() / 3 << " vertices" << std::endl;
+        
+        // Initialiser le renderer
+        GLRenderer renderer;
+        RenderParams params;
+        params.windowTitle = "PhenoLab - Laminaria";
+        
+        if (!renderer.initialize(params)) {
+            std::cerr << "Failed to initialize renderer" << std::endl;
+            return 1;
+        }
+        
+        // Charger le mesh
+        if (!renderer.loadMesh(mesh)) {
+            std::cerr << "Failed to load mesh" << std::endl;
+            return 1;
+        }
+        
+        std::cout << "\n=== Controls ===" << std::endl;
+        std::cout << "  Left mouse: Rotate camera" << std::endl;
+        std::cout << "  Right mouse: Pan camera" << std::endl;
+        std::cout << "  Scroll: Zoom" << std::endl;
+        std::cout << "  R: Reset camera" << std::endl;
+        std::cout << "  L: Toggle lighting" << std::endl;
+        std::cout << "  W: Toggle wireframe" << std::endl;
+        std::cout << "  ESC: Exit" << std::endl;
+        
+        // Boucle de rendu
+        renderer.renderLoop();
+        
     } else {
-        std::cout << "Usage: phenolab-app --test-genome" << std::endl;
+        std::cout << "Usage: phenolab-app [--test-genome | --render]" << std::endl;
+        std::cout << "  --test-genome: Test genome serialization/deserialization" << std::endl;
+        std::cout << "  --render: Render a 3D phenotype in OpenGL window" << std::endl;
     }
     
     return 0;

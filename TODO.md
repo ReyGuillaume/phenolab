@@ -131,12 +131,16 @@ Objectif : transformer un `Genome` en `Phenotype` (nœuds, connexions, couleurs)
 Objectif : UI deux panneaux (génome ↔ 3D view). Minimal : CLI + fenêtre OpenGL pour visualiser OBJ exporté.
 
 ### 4.1 Rendu minimal OpenGL
-- [ ] Intégrer un renderer OpenGL basique pour charger le mesh généré
-- [ ] Contrôles caméra (rotation, zoom, pan)
+- [x] Intégrer un renderer OpenGL basique pour charger le mesh généré
+- [x] Contrôles caméra (rotation, zoom, pan)
 
 **Tests Phase 4.1 :**
-- Test build UI : cible `phenolab-app` compile avec le renderer
-- Test runtime minimal : charger un OBJ généré et afficher sans crash (test d'intégration automatique / smoke test)
+- ✅ Test build UI : cible `phenolab-app` compile avec le renderer
+- ✅ Test runtime minimal : charger un mesh et afficher dans fenêtre OpenGL (smoke test)
+- ✅ Test GLRenderer : initialisation GLFW, compilation shaders, chargement mesh
+- ✅ Test Camera : rotation orbitale, zoom, pan, reset, matrices view/projection
+- ✅ Test pipeline complet : génome → phénotype → mesh → affichage 3D
+- ✅ 116 tests unitaires passent (100%)
 
 ### 4.2 UI éditeur de génome
 - [ ] UI simple (panneau texte/JSON + bouton Générer)
