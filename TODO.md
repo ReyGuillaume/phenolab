@@ -114,11 +114,15 @@ Objectif : transformer un `Genome` en `Phenotype` (nœuds, connexions, couleurs)
 - ✅ 90 tests unitaires passent (100%)
 
 ### 3.2 Mutations progressives & contrôle de l'amplitude
-- [ ] Exposer politiques de mutation (local, bloc, global)
-- [ ] Tests de stabilité générationnelle (mesure statistique)
+- [x] Exposer politiques de mutation (local, bloc, global)
+- [x] Tests de stabilité générationnelle (mesure statistique)
 
 **Tests Phase 3.2 :**
-- Test statique : appliquer N mutations successives → mesurer variance et vérifier cohérence avec paramètres
+- ✅ Test statique : appliquer N mutations successives → mesurer variance et vérifier cohérence avec paramètres
+- ✅ Test politiques : local (indépendant), bloc (coordonné), global (amplitude commune)
+- ✅ Test adaptatif : amplitude décroît progressivement (decay factor)
+- ✅ Test stabilité : distance génomique et mesure de variance générationnelle
+- ✅ 106 tests unitaires passent (100%)
 
 ---
 
