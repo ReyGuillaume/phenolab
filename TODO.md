@@ -74,13 +74,14 @@ Objectif : formaliser `Genome`, `Gene`, `GeneBlock` en C++ et fournir parsing/se
 Objectif : transformer un `Genome` en `Phenotype` (nœuds, connexions, couleurs). Architecture pluggable : interface `Developer`.
 
 ### 2.1 API de phenotypage
-- [ ] Définir `Phenotype`, `PhenotypeNode`, `PhenotypeConnection` (conserver signatures de `GENOME.md`)
-- [ ] Interface `Developer` abstraite
-- [ ] Implémentation d'un `SimpleDeveloper` procédural (basé sur règles simples : arbre + paramétrage par gènes)
+- [x] Définir `Phenotype`, `PhenotypeNode`, `PhenotypeConnection` (conserver signatures de `GENOME.md`)
+- [x] Interface `Developer` abstraite
+- [x] Implémentation d'un `SimpleDeveloper` procédural (basé sur règles simples : arbre + paramétrage par gènes)
 
 **Tests Phase 2.1 :**
-- Test develop : `SimpleDeveloper::develop` produit un `Phenotype` valide (noeuds > 0, connexions cohérentes)
-- Test invariants : positions des nodes finies, couleurs dans [0,1], scales positives
+- ✅ Test develop : `SimpleDeveloper::develop` produit un `Phenotype` valide (noeuds > 0, connexions cohérentes)
+- ✅ Test invariants : positions des nodes finies, couleurs dans [0,1], scales positives
+- ✅ 53 tests unitaires passent (100%)
 
 ### 2.2 Algorithme L-systemes / graphes simples
 - [ ] Implémenter un developer alternatif (par ex. L-system ou croissance par subdiv)
