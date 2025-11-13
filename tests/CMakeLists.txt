@@ -4,7 +4,10 @@ cmake_minimum_required(VERSION 3.15)
 add_executable(phenolab-tests
     core/test_genome.cpp
     core/test_phenotype.cpp
+    biology/test_gene.cpp
+    biology/test_geneblock.cpp
     utils/test_build.cpp
+    utils/test_genome_factory.cpp
 )
 
 target_link_libraries(phenolab-tests PRIVATE
@@ -13,7 +16,6 @@ target_link_libraries(phenolab-tests PRIVATE
 )
 
 target_include_directories(phenolab-tests PRIVATE
-    ${CMAKE_SOURCE_DIR}/include
     ${CMAKE_SOURCE_DIR}/src
 )
 

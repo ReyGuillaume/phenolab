@@ -1,0 +1,99 @@
+{
+  "name": "Laminaria",
+  "description": "Génome d'une algue laminaire - croissance verticale forte, symétrie élevée, couleur verte",
+  "mutationRate": 0.02,
+  "mutationAmplitude": 0.1,
+  "genes": {
+    "growth_bias": {
+      "value": 0.8,
+      "mutability": 0.05,
+      "frequency": 0.02,
+      "minValue": 0.0,
+      "maxValue": 1.0
+    },
+    "branching_intensity": {
+      "value": 0.1,
+      "mutability": 0.03,
+      "frequency": 0.02,
+      "minValue": 0.0,
+      "maxValue": 1.0
+    },
+    "branching_angle_mean": {
+      "value": 0.2,
+      "mutability": 0.05,
+      "frequency": 0.01,
+      "minValue": 0.0,
+      "maxValue": 1.0
+    },
+    "curvature_bias": {
+      "value": 0.1,
+      "mutability": 0.05,
+      "frequency": 0.01,
+      "minValue": 0.0,
+      "maxValue": 1.0
+    },
+    "symmetry_factor": {
+      "value": 0.9,
+      "mutability": 0.05,
+      "frequency": 0.01,
+      "minValue": 0.0,
+      "maxValue": 1.0
+    },
+    "anisotropy_factor": {
+      "value": 0.7,
+      "mutability": 0.05,
+      "frequency": 0.01,
+      "minValue": 0.0,
+      "maxValue": 1.0
+    },
+    "base_size": {
+      "value": 0.15,
+      "mutability": 0.02,
+      "frequency": 0.01,
+      "minValue": 0.05,
+      "maxValue": 0.3
+    },
+    "length_width_ratio": {
+      "value": 5.0,
+      "mutability": 0.2,
+      "frequency": 0.01,
+      "minValue": 1.0,
+      "maxValue": 10.0
+    },
+    "tapering": {
+      "value": 0.4,
+      "mutability": 0.05,
+      "frequency": 0.01,
+      "minValue": 0.0,
+      "maxValue": 1.0
+    },
+    "pigment_red": {
+      "value": 0.2,
+      "mutability": 0.02,
+      "frequency": 0.01,
+      "minValue": 0.0,
+      "maxValue": 1.0
+    },
+    "pigment_green": {
+      "value": 0.8,
+      "mutability": 0.02,
+      "frequency": 0.01,
+      "minValue": 0.0,
+      "maxValue": 1.0
+    },
+    "pigment_blue": {
+      "value": 0.2,
+      "mutability": 0.02,
+      "frequency": 0.01,
+      "minValue": 0.0,
+      "maxValue": 1.0
+    },
+    "elasticity": {
+      "value": 0.6,
+      "mutability": 0.05,
+      "frequency": 0.01,
+      "minValue": 0.0,
+      "maxValue": 1.0
+    }
+  }
+}

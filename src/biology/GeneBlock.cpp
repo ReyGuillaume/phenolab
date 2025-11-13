@@ -1,8 +1,20 @@
-// GeneBlock.cpp - Placeholder implementation for Phase 0.1
+// GeneBlock.cpp - Implementation Phase 1.1
 #include "biology/GeneBlock.h"
 
 namespace phenolab {
 
-// Placeholder for gene block-related implementations
+void GeneBlock::mutate(std::mt19937 &rng) {
+    std::normal_distribution<float> noise(0.0f, block_mutability);
+    
+    for (auto* gene : genes) {
+        if (gene) {
+            std::bernoulli_distribution shouldMutate(gene->frequency);
+            if (shouldMutate(rng)) {
+                gene->value += noise(rng);
+                gene->value = std::clamp(gene->value, gene->minValue, gene->maxValue);
+            }
+        }
+    }
+}
 
 } // namespace phenolab

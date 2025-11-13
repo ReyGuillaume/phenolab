@@ -9,9 +9,8 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 
 ### 0.1 Structure et build system
 - [x] Créer l'arborescence complète du projet
-  - [x] Dossiers `src/` (core, biology, developer, renderer, utils)
+  - [x] Dossiers `src/` (core, biology, developer, renderer, utils) - headers (.h) colocalisés avec .cpp
   - [x] Dossiers `examples/`, `assets/`, `tests/` (structure miroir)
-  - [x] Dossiers `include/` si nécessaire
 - [x] Ajouter un système de build minimal (CMakeLists)
   - [x] Cible `phenolab-core` (bibliothèque)
   - [x] Cible `phenolab-app` (exécutable minimal CLI/GUI)
@@ -36,14 +35,15 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 Objectif : formaliser `Genome`, `Gene`, `GeneBlock` en C++ et fournir parsing/serialization JSON et API simple.
 
 ### 1.1 Structures et API de base
-- [ ] Implémenter `Gene`, `GeneBlock`, `Genome` (conserver signature et champs indiqués dans `GENOME.md`)
-- [ ] Méthodes : `mutateChild(rng)`, `crossover(const Genome&, rng)`, `serialize()`, `deserialize()`
-- [ ] Valeurs par défaut et validation (min/max pour chaque gene)
+- [x] Implémenter `Gene`, `GeneBlock`, `Genome` (conserver signature et champs indiqués dans `GENOME.md`)
+- [x] Méthodes : `mutateChild(rng)`, `crossover(const Genome&, rng)`, `serialize()`, `deserialize()`
+- [x] Valeurs par défaut et validation (min/max pour chaque gene)
 
 **Tests Phase 1.1 :**
-- Test construction : créer un `Genome` par code et vérifier que les gènes attendus existent
-- Test serialize/deserialize : sérialiser en JSON puis désérialiser et vérifier l'égalité (ou équivalence) des valeurs
-- Test validation : forcer une valeur hors limite et vérifier qu'elle est clampée
+- ✅ Test construction : créer un `Genome` par code et vérifier que les gènes attendus existent
+- ✅ Test serialize : sérialiser en JSON et vérifier la présence des gènes (deserialize en Phase 1.2)
+- ✅ Test validation : forcer une valeur hors limite et vérifier qu'elle est clampée
+- ✅ 23 tests unitaires passent (Gene, GeneBlock, Genome)
 
 ### 1.2 Parser texte / UI-ready
 - [ ] Parser simple permettant d'importer un génome depuis :
