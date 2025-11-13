@@ -29,6 +29,7 @@ include_directories(${CMAKE_SOURCE_DIR}/src)
 add_library(phenolab-core STATIC
     src/core/Genome.cpp
     src/core/Phenotype.cpp
+    src/core/ReproductionStrategy.cpp
     src/biology/Gene.cpp
     src/biology/GeneBlock.cpp
     src/developer/Developer.cpp

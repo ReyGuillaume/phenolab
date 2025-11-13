@@ -5,6 +5,7 @@ add_executable(phenolab-tests
     core/test_genome.cpp
     core/test_genome_deserialize.cpp
     core/test_phenotype.cpp
+    core/test_reproduction_strategy.cpp
     biology/test_gene.cpp
     biology/test_geneblock.cpp
     developer/test_simple_developer.cpp

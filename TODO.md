@@ -105,12 +105,13 @@ Objectif : transformer un `Genome` en `Phenotype` (nœuds, connexions, couleurs)
 ## Phase 3 : Développement évolutif et mutations (Developer avancé)
 
 ### 3.1 Reproduction et crossover
-- [ ] Implémenter stratégies de crossover (uniform, bloc-wise)
-- [ ] Pipeline reproduction : parentA + parentB → enfant (crossover + mutateChild)
+- [x] Implémenter stratégies de crossover (uniform, bloc-wise)
+- [x] Pipeline reproduction : parentA + parentB → enfant (crossover + mutateChild)
 
 **Tests Phase 3.1 :**
-- Test crossover uniforme : avec seed fixe, vérifier composante des gènes hérités
-- Test pipeline : enfant respecte contraintes min/max et différences attendues par rapport aux parents
+- ✅ Test crossover uniforme : avec seed fixe, vérifier composante des gènes hérités
+- ✅ Test pipeline : enfant respecte contraintes min/max et différences attendues par rapport aux parents
+- ✅ 90 tests unitaires passent (100%)
 
 ### 3.2 Mutations progressives & contrôle de l'amplitude
 - [ ] Exposer politiques de mutation (local, bloc, global)
