@@ -46,23 +46,26 @@ Objectif : formaliser `Genome`, `Gene`, `GeneBlock` en C++ et fournir parsing/se
 - ✅ 23 tests unitaires passent (Gene, GeneBlock, Genome)
 
 ### 1.2 Parser texte / UI-ready
-- [ ] Parser simple permettant d'importer un génome depuis :
-  - JSON
-  - format texte simple (key=value par ligne)
-- [ ] Messages d'erreur clairs pour valeurs manquantes ou types incorrects
+- [x] Parser simple permettant d'importer un génome depuis :
+  - [x] JSON (via JsonParser et Genome::deserialize)
+  - [x] format texte simple (key=value par ligne via Genome::deserializeText)
+- [x] Messages d'erreur clairs pour valeurs manquantes ou types incorrects (retour bool)
 
 **Tests Phase 1.2 :**
-- Test parser JSON : charger exemple `examples/Laminaria.json` → correspond aux valeurs du GENOME.md
-- Test parser texte : charger un texte d'exemple et vérifier valeurs
-- Test erreurs : parser détecte type incorrect et renvoie code d'erreur contrôlable
+- ✅ Test parser JSON : charger exemple `examples/Laminaria.json` → correspond aux valeurs du GENOME.md
+- ✅ Test parser texte : charger un texte d'exemple et vérifier valeurs (avec commentaires)
+- ✅ Test erreurs : parser détecte type incorrect et renvoie false
+- ✅ Test round-trip : serialize puis deserialize
+- ✅ 45 tests unitaires passent (100%)
 
 ### 1.3 Mutations et blocs corrélés
-- [ ] Implémenter `GeneBlock::mutate` et intégration dans `Genome::mutateChild`
-- [ ] Exposer paramètres globaux : `mutationRate`, `mutationAmplitude`
+- [x] Implémenter `GeneBlock::mutate` et intégration dans `Genome::mutateChild`
+- [x] Exposer paramètres globaux : `mutationRate`, `mutationAmplitude`
 
 **Tests Phase 1.3 :**
-- Test mutation déterministe : avec rng fixé, mutation produit valeurs attendues (seed controllée)
-- Test bloc : vérifier que la distribution des mutations respecte `block_mutability` vs `gene.mutability`
+- ✅ Test mutation déterministe : avec rng fixé, mutation produit valeurs attendues (seed controllée)
+- ✅ Test bloc : vérifier que la distribution des mutations respecte `block_mutability` vs `gene.mutability`
+- ✅ Déjà implémenté et testé en Phase 1.1
 
 ---
 

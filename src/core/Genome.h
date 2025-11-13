@@ -54,6 +54,13 @@ public:
     bool deserialize(const std::string &jsonStr);
 
     /**
+     * @brief Désérialise un génome depuis un format texte simple (key=value par ligne)
+     * @param textStr Texte avec format key=value
+     * @return true si succès, false sinon
+     */
+    bool deserializeText(const std::string &textStr);
+
+    /**
      * @brief Valide que tous les gènes sont dans leurs limites
      */
     void validate();

@@ -3,11 +3,13 @@ cmake_minimum_required(VERSION 3.15)
 # Test executable with Google Test
 add_executable(phenolab-tests
     core/test_genome.cpp
+    core/test_genome_deserialize.cpp
     core/test_phenotype.cpp
     biology/test_gene.cpp
     biology/test_geneblock.cpp
     utils/test_build.cpp
     utils/test_genome_factory.cpp
+    utils/test_json_parser.cpp
 )
 
 target_link_libraries(phenolab-tests PRIVATE
