@@ -33,6 +33,7 @@ add_library(phenolab-core STATIC
     src/biology/GeneBlock.cpp
     src/developer/Developer.cpp
     src/developer/SimpleDeveloper.cpp
+    src/developer/LSystemDeveloper.cpp
     src/renderer/Renderer.cpp
     src/utils/JsonParser.cpp
     src/utils/GenomeFactory.cpp

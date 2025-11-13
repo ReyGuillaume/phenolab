@@ -84,12 +84,13 @@ Objectif : transformer un `Genome` en `Phenotype` (nœuds, connexions, couleurs)
 - ✅ 53 tests unitaires passent (100%)
 
 ### 2.2 Algorithme L-systemes / graphes simples
-- [ ] Implémenter un developer alternatif (par ex. L-system ou croissance par subdiv)
-- [ ] Supporter paramètres du génome (branching, tapering, symmetry, etc.)
+- [x] Implémenter un developer alternatif (par ex. L-system ou croissance par subdiv)
+- [x] Supporter paramètres du génome (branching, tapering, symmetry, etc.)
 
 **Tests Phase 2.2 :**
-- Test comparaison : deux genomes identiques → phenotypes similaires (distance métrique basique)
-- Test sensibilité : modifier petit gène → variation locale, pas altération totale (stabilité générationnelle)
+- ✅ Test comparaison : deux genomes identiques → phenotypes similaires (distance métrique basique)
+- ✅ Test sensibilité : modifier petit gène → variation locale, pas altération totale (stabilité générationnelle)
+- ✅ 64 tests unitaires passent (100%)
 
 ### 2.3 Export mesh minimal
 - [ ] Générer un mesh triangulaire simplifié à partir du `Phenotype` (vertices, normals, indices)
