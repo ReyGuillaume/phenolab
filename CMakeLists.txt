@@ -35,6 +35,7 @@ add_library(phenolab-core STATIC
     src/developer/SimpleDeveloper.cpp
     src/developer/LSystemDeveloper.cpp
     src/renderer/Renderer.cpp
+    src/renderer/MeshExporter.cpp
     src/utils/JsonParser.cpp
     src/utils/GenomeFactory.cpp
 )

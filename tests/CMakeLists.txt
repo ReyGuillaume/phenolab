@@ -9,6 +9,7 @@ add_executable(phenolab-tests
     biology/test_geneblock.cpp
     developer/test_simple_developer.cpp
     developer/test_lsystem_developer.cpp
+    renderer/test_mesh_exporter.cpp
     utils/test_build.cpp
     utils/test_genome_factory.cpp
     utils/test_json_parser.cpp

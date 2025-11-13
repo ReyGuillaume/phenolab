@@ -93,11 +93,12 @@ Objectif : transformer un `Genome` en `Phenotype` (nœuds, connexions, couleurs)
 - ✅ 64 tests unitaires passent (100%)
 
 ### 2.3 Export mesh minimal
-- [ ] Générer un mesh triangulaire simplifié à partir du `Phenotype` (vertices, normals, indices)
-- [ ] Exporter au format OBJ pour visualisation externe
+- [x] Générer un mesh triangulaire simplifié à partir du `Phenotype` (vertices, normals, indices)
+- [x] Exporter au format OBJ pour visualisation externe
 
 **Tests Phase 2.3 :**
-- Test OBJ export : le fichier OBJ est valide et peut être importé par un viewer (vérifier entêtes et compte de sommets/indices)
+- ✅ Test OBJ export : le fichier OBJ est valide et peut être importé par un viewer (vérifier entêtes et compte de sommets/indices)
+- ✅ 77 tests unitaires passent (100%)
 
 ---
 
