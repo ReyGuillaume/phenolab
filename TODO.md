@@ -195,20 +195,21 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 
 ## **Phase 4 – Développement du phénotype**
 
-### 4.1 Classe de base pour géométrie procédurale
-* [ ] Classe `Phenotype` contenant la géométrie générée
-  * [ ] Vectors : vertices (Vec3), normals (Vec3), indices (uint32)
-  * [ ] Méthode `clear()` pour réinitialisation
-  * [ ] Méthode `addMesh(vertices, normals, indices)` pour fusion
-* [ ] Classe `Developer` abstraite avec méthode `develop(Genome) → Phenotype`
-  * [ ] `SimpleDeveloper` : implémentation basique cylindres + plans
-* [ ] Structures auxiliaires
-  * [ ] `SpineSegment` : représente segment entre deux nodes avec transform
-  * [ ] `AppendixMesh` : mesh d'un attachment avec position locale
+### 4.1 Classe de base pour géométrie procédurale ✅
+* [x] Classe `Phenotype` contenant la géométrie générée
+  * [x] Vectors : vertices (Vec3), normals (Vec3), indices (uint32)
+  * [x] Méthode `clear()` pour réinitialisation
+  * [x] Méthode `addMesh(vertices, normals, indices)` pour fusion
+* [x] Classe `Developer` abstraite avec méthode `develop(Genome) → Phenotype`
+  * [x] `SimpleDeveloper` : implémentation basique cylindres + plans
+* [x] Structures auxiliaires
+  * [x] `SpineSegment` : représente segment entre deux nodes avec transform
+  * [x] `AppendixMesh` : mesh d'un attachment avec position locale
 
-**Tests Phase 4.1 :**
-- Test Phenotype : ajouter vertices/indices → count correct
-- Test Developer : develop(genome minimal) → phenotype non vide
+**Tests Phase 4.1 :** ✅
+- ✅ Test Phenotype : 5 tests (construction, addMesh, fusion multiple, clear, accessors)
+- ✅ Test SimpleDeveloper : 8 tests (develop minimal/single/multiple, attachment, empty, etc.)
+- ✅ Test structures auxiliaires : 2 tests (SpineSegment, AppendixMesh) - 15 tests total
 
 ### 4.2 Génération géométrie des Spines
 * [ ] Fonction `generateSpineGeometry(Spine) → mesh`

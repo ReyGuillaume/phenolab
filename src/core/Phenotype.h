@@ -1,14 +1,75 @@
-#ifndef PHENOLAB_PHENOTYPE_H
-#define PHENOLAB_PHENOTYPE_H
+/**
+ * @file Phenotype.h
+ * @brief Classe contenant la géométrie procédurale générée (Phase 4.1)
+ */
 
-namespace phenolab {
+#pragma once
 
+#include "core/GenomeTypes.h"
+#include <vector>
+#include <cstdint>
+
+namespace PhenoLab {
+
+/**
+ * @brief Représente la géométrie 3D d'une créature générée
+ * 
+ * Contient tous les vertices, normales, couleurs et indices
+ * nécessaires pour le rendu OpenGL.
+ */
 class Phenotype {
 public:
-    Phenotype();
-    // Full implementation in Phase 2
+    Phenotype() = default;
+    
+    /**
+     * @brief Ajoute un mesh au phénotype
+     * @param vertices Positions des vertices
+     * @param normals Normales des vertices
+     * @param colors Couleurs des vertices
+     * @param indices Indices des triangles (relatifs au mesh ajouté)
+     */
+    void addMesh(const std::vector<Vec3>& vertices,
+                 const std::vector<Vec3>& normals,
+                 const std::vector<Color>& colors,
+                 const std::vector<uint32_t>& indices);
+    
+    /**
+     * @brief Vide complètement le phénotype
+     */
+    void clear();
+    
+    /**
+     * @brief Retourne le nombre de vertices
+     */
+    size_t vertexCount() const { return vertices_.size(); }
+    
+    /**
+     * @brief Retourne le nombre de triangles
+     */
+    size_t triangleCount() const { return indices_.size() / 3; }
+    
+    /**
+     * @brief Retourne le nombre d'indices
+     */
+    size_t indexCount() const { return indices_.size(); }
+    
+    // Accesseurs en lecture seule
+    const std::vector<Vec3>& vertices() const { return vertices_; }
+    const std::vector<Vec3>& normals() const { return normals_; }
+    const std::vector<Color>& colors() const { return colors_; }
+    const std::vector<uint32_t>& indices() const { return indices_; }
+    
+    // Accesseurs en écriture (pour modifications directes si nécessaire)
+    std::vector<Vec3>& vertices() { return vertices_; }
+    std::vector<Vec3>& normals() { return normals_; }
+    std::vector<Color>& colors() { return colors_; }
+    std::vector<uint32_t>& indices() { return indices_; }
+
+private:
+    std::vector<Vec3> vertices_;      ///< Positions des vertices
+    std::vector<Vec3> normals_;       ///< Normales des vertices
+    std::vector<Color> colors_;       ///< Couleurs RGB des vertices
+    std::vector<uint32_t> indices_;   ///< Indices des triangles
 };
 
-} // namespace phenolab
-
-#endif // PHENOLAB_PHENOTYPE_H
+} // namespace PhenoLab

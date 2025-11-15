@@ -85,12 +85,7 @@ add_library(phenolab-core STATIC
     src/core/Genome.cpp
     src/core/GenomeParser.cpp
     src/core/GenomeValidator.cpp
-    src/biology/Gene.cpp
-    src/biology/GeneBlock.cpp
-    src/developer/Developer.cpp
     src/developer/SimpleDeveloper.cpp
-    src/renderer/Renderer.cpp
-    src/utils/JsonParser.cpp
     src/ui/EditorPanel.cpp
     src/ui/Viewport3D.cpp
 )
