@@ -2,12 +2,13 @@
 #include <gtest/gtest.h>
 #include "../../src/core/Genome.h"
 
-using namespace phenolab;
+using namespace PhenoLab;
 
 // Test de construction basique
 TEST(GenomeTest, Construction) {
     Genome genome;
-    EXPECT_NO_THROW(genome);
+    // Genome is now a struct, constructor is implicit
+    EXPECT_TRUE(genome.meta.id.empty());
 }
 
 // Test placeholder pour la Phase 1

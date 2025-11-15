@@ -97,27 +97,27 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 
 ## **Phase 3 – Système génomique**
 
-### 3.1 Structures de données du Genome V7 - fichier GENOME.md
-* [ ] Implémenter types de base (`Vec3`, `Color`)
-  * [ ] Opérateurs mathématiques : addition, soustraction, produit scalaire, normalisation
-  * [ ] Serialization/deserialization JSON avec nlohmann::json
-* [ ] Implémenter structures évolutives
-  * [ ] `Meta` : id, generation, lineage
-  * [ ] `Evolution` : heritability, mutationOperators, recombination
-  * [ ] `GlobalGradients` : AP, DV, LR avec mutationRate/Magnitude
-* [ ] Implémenter structures morphologiques
-  * [ ] `Organizer` : position, radius, intensity, falloff, persistence
-  * [ ] `SpineNode` : pos, radius
-  * [ ] `Spine` : id, nodes[], growthRules, physicalConstraints, appearance, evoMeta
-  * [ ] `Attachment` : id, type, parentNode, orientation, size, constraints, appearance, evoMeta
-* [ ] Implémenter structures de cohérence
-  * [ ] `CorrelatedBlock` : membres liés avec mutationCoupling
-  * [ ] `MultiScale` : macro/meso/micro
+### 3.1 Structures de données du Genome V7 - fichier GENOME.md ✅
+* [x] Implémenter types de base (`Vec3`, `Color`)
+  * [x] Opérateurs mathématiques : addition, soustraction, produit scalaire, normalisation
+  * [x] Serialization/deserialization JSON avec nlohmann::json
+* [x] Implémenter structures évolutives
+  * [x] `Meta` : id, generation, lineage
+  * [x] `Evolution` : heritability, mutationOperators, recombination
+  * [x] `GlobalGradients` : AP, DV, LR avec mutationRate/Magnitude
+* [x] Implémenter structures morphologiques
+  * [x] `Organizer` : position, radius, intensity, falloff, persistence
+  * [x] `SpineNode` : pos, radius
+  * [x] `Spine` : id, nodes[], growthRules, physicalConstraints, appearance, evoMeta
+  * [x] `Attachment` : id, type, parentNode, orientation, size, constraints, appearance, evoMeta
+* [x] Implémenter structures de cohérence
+  * [x] `CorrelatedBlock` : membres liés avec mutationCoupling
+  * [x] `MultiScale` : macro/meso/micro
 
-**Tests Phase 3.1 :**
-- Test structures : instancier chaque struct, vérifier valeurs par défaut
-- Test Vec3 : opérations math (addition, dot product, normalization)
-- Test serialization : struct → JSON → struct préserve valeurs
+**Tests Phase 3.1 :** ✅
+- ✅ Test structures : instancier chaque struct, vérifier valeurs par défaut
+- ✅ Test Vec3 : opérations math (addition, dot product, normalization)
+- ✅ Test serialization : struct → JSON → struct préserve valeurs (23 tests)
 
 ### 3.2 Parsing JSON → Genome - fichier GENOME.md
 * [ ] Classe `GenomeParser` avec méthode `parseFromJSON(json_string)`
