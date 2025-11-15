@@ -1,5 +1,6 @@
 // JsonParser.cpp - Placeholder implementation for Phase 0.1
-#include "utils/JsonParser.h"
+#include <iostream>
+#include "JsonParser.h"
 
 namespace phenolab {
 

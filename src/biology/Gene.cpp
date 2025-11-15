@@ -1,5 +1,6 @@
 // Gene.cpp - Placeholder implementation for Phase 0.1
-#include "biology/Gene.h"
+#include <iostream>
+#include "Gene.h"
 
 namespace phenolab {
 

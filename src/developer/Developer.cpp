@@ -1,5 +1,6 @@
 // Developer.cpp - Placeholder implementation for Phase 0.1
-#include "developer/Developer.h"
+#include <iostream>
+#include "Developer.h"
 
 namespace phenolab {
 

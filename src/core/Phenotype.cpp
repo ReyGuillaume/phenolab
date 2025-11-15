@@ -1,5 +1,5 @@
 // Phenotype.cpp - Placeholder implementation for Phase 0.1
-#include "core/Phenotype.h"
+#include "Phenotype.h"
 
 namespace phenolab {
 

@@ -1,289 +1,221 @@
-# Réflexions sur la structure du génome
+# **Genome V7 – Système Générique et Évolutif (Détaillé)**
 
-## Principes et réflexions
+```json
+{
+  "meta": {
+    "id": "ind-0001",
+    "generation": 0,
+    "lineage": ["root-0001"]
+  },
 
-1. **Gènes abstraits et neutres**
+  "evolution": {
+    "heritability": {
+      "parameterWeight": 0.95,
+      "structuralMutationProb": 0.08,
+      "crossoverProb": 0.7,
+      "asexualProb": 0.1,
+      "elitismRate": 0.05
+    },
+    "mutationOperators": {
+      "numericPerturb": { "type": "gaussian", "sigmaFactor": 1.0 },
+      "vectorPerturb": { "type": "gaussian", "sigmaFactor": 0.8 },
+      "swapProb": 0.02,
+      "duplicateProb": 0.01,
+      "deleteProb": 0.01,
+      "typeMutateProb": 0.02
+    },
+    "recombination": { "method": "twoPoint", "mixingRate": 0.5 }
+  },
 
-   * Aucun lien biologique : tous les gènes représentent des paramètres génériques de morphologie, de couleur, de taille, de flexibilité, etc.
-   * Ex. : `growth_bias`, `branching_intensity`, `length_width_ratio`.
+  "globalGradients": {
+    "AP": { "value": 0.5, "mutationRate": 0.02, "mutationMagnitude": 0.05 },
+    "DV": { "value": 0.5, "mutationRate": 0.02, "mutationMagnitude": 0.05 },
+    "LR": { "value": 0.5, "mutationRate": 0.02, "mutationMagnitude": 0.05 }
+  },
 
-2. **Phénotype entièrement dérivé**
-
-   * La structure 3D est représentée comme un **graphe de nœuds et connexions**, avec position, rotation, échelle, couleur, rigidité.
-   * Les concepts biologiques comme “racine” ou “tentacule” ne sont pas codés dans le génome ; ils émergent par organisation du phénotype.
-
-3. **Cohérence générationnelle**
-
-   * Les enfants doivent **ressembler aux parents**.
-   * Les gènes sont regroupés en **blocs corrélés** représentant des zones ou propriétés globales.
-   * Les mutations sont appliquées **graduellement**, avec amplitude modulée par bloc et par type de gène.
-
-4. **Mutations différenciées**
-
-   * Gènes structurels globaux : faible mutabilité → conservation de la forme générale.
-   * Gènes de détails locaux : mutabilité plus élevée → variations fines et esthétiques.
-
-5. **Extensible et flexible**
-
-   * La structure permet de créer des “développeurs” (classe `Developer`) qui traduisent le génome en phénotype selon différentes règles procédurales (L-système, graphes, champs morphogénétiques, etc.).
-
----
-
-## Structures C++ améliorées
-
-```cpp
-#pragma once
-#include <vector>
-#include <string>
-#include <unordered_map>
-#include <glm/glm.hpp>
-#include <glm/gtc/quaternion.hpp>
-#include <random>
-#include <algorithm>
-
-// -----------------------------
-// 1. Gène abstrait
-// -----------------------------
-struct Gene {
-    float value = 0.0f;       // Valeur du gène
-    float mutability = 0.05f; // Amplitude locale de mutation
-    float frequency = 0.01f;  // Probabilité de mutation par génération
-    float minValue = 0.0f;
-    float maxValue = 1.0f;
-
-    void mutate(std::mt19937 &rng) {
-        std::normal_distribution<float> noise(0.0f, mutability);
-        if (std::bernoulli_distribution(frequency)(rng)) {
-            value += noise(rng);
-            value = std::clamp(value, minValue, maxValue);
-        }
+  "organizers": [
+    {
+      "id": "org-anterior",
+      "position": [0,0,-0.5],
+      "radius": 0.3,
+      "intensity": 0.8,
+      "falloff": 0.5,
+      "persistence": 0.9
+    },
+    {
+      "id": "org-posterior",
+      "position": [0,0,0.5],
+      "radius": 0.25,
+      "intensity": 0.7,
+      "falloff": 0.5,
+      "persistence": 0.9
     }
-};
+  ],
 
-// -----------------------------
-// 2. Bloc de gènes corrélés
-// -----------------------------
-struct GeneBlock {
-    std::vector<Gene*> genes;   // Pointeurs vers les gènes du bloc
-    float block_mutability = 0.05f; // Amplitude de mutation globale
-
-    void mutate(std::mt19937 &rng) {
-        std::normal_distribution<float> noise(0.0f, block_mutability);
-        for (auto g : genes) {
-            if (std::bernoulli_distribution(g->frequency)(rng)) {
-                g->value += noise(rng);
-                g->value = std::clamp(g->value, g->minValue, g->maxValue);
-            }
-        }
+  "spines": [
+    {
+      "id": "spine-main",
+      "nodes": [
+        { "pos":[0,0,-0.5], "radius":0.3 },
+        { "pos":[0,0,0], "radius":0.35 },
+        { "pos":[0,0,0.5], "radius":0.25 }
+      ],
+      "growthRules": {
+        "elongationRate": 0.8,
+        "radiusShrinkRate": 0.7,
+        "curvatureSensitivity": 0.5,
+        "neighborInfluence": 0.3,
+        "branchingProbability": 0.5,
+        "branchingAngleRange": [10,90],
+        "radialRepetition": true
+      },
+      "physicalConstraints": {
+        "rigidity":0.5,
+        "elasticity":0.6,
+        "maxBendAngle":45,
+        "maxCompression":0.7,
+        "breakThreshold":0.9
+      },
+      "appearance": {
+        "color":[0.5,0.7,0.3],
+        "roughness":0.2,
+        "metallic":0.0,
+        "colorVariation":0.15
+      },
+      "evoMeta": {
+        "mutationRate":0.02,
+        "mutationMagnitude":0.05,
+        "structuralMutable": true,
+        "persistence":0.9
+      }
     }
-};
+  ],
 
-// -----------------------------
-// 3. Génome complet
-// -----------------------------
-struct Genome {
-    std::unordered_map<std::string, Gene> genes;    // Table des gènes neutres
-    std::vector<GeneBlock> geneBlocks;             // Blocs corrélés pour mutations graduelles
-
-    float mutationRate = 0.02f;                    // Facteur global
-    float mutationAmplitude = 0.1f;
-
-    // Mutation globale pour l'enfant
-    void mutateChild(std::mt19937 &rng) {
-        for (auto &block : geneBlocks)
-            block.mutate(rng);
+  "attachments": [
+    {
+      "id": "limb-front-left",
+      "type": "planar",
+      "parentNode": 1,
+      "orientation": [1,0,0],
+      "size": [0.2,0.05],
+      "physicalConstraints": {
+        "rigidity":0.6,
+        "elasticity":0.5,
+        "maxBendAngle":30,
+        "breakThreshold":0.85
+      },
+      "appearance": {
+        "color":[0.6,0.4,0.3],
+        "roughness":0.25,
+        "metallic":0.0
+      },
+      "evoMeta": {
+        "mutationRate":0.03,
+        "mutationMagnitude":0.05,
+        "structuralMutable":true,
+        "persistence":0.85
+      }
     }
+  ],
 
-    // Recombinaison avec un autre génome
-    Genome crossover(const Genome &other, std::mt19937 &rng) const {
-        Genome child = *this;
-        std::bernoulli_distribution chooseOther(0.5);
-        for (auto &g : child.genes) {
-            if (other.genes.count(g.first) && chooseOther(rng))
-                g.second.value = other.genes.at(g.first).value;
-        }
-        return child;
+  "correlatedBlocks": [
+    {
+      "id":0,
+      "members":["spine-main","organizers[0]","organizers[1]","attachments[0]"],
+      "mutationCoupling":0.3,
+      "persistence":0.85
     }
-};
+  ],
 
-// -----------------------------
-// 4. Phénotype abstrait
-// -----------------------------
-struct PhenotypeNode {
-    glm::vec3 position = {0,0,0};
-    glm::vec3 scale    = {1,1,1};
-    glm::quat rotation = {1,0,0,0};
-    glm::vec3 color    = {0.5f, 0.8f, 0.5f};
-    float density      = 1.0f;
-    float rigidity     = 0.5f;
-};
-
-struct PhenotypeConnection {
-    int from = 0;
-    int to = 0;
-    float weight = 1.0f;
-    glm::vec3 orientationBias = {0,1,0};
-};
-
-struct Phenotype {
-    std::vector<PhenotypeNode> nodes;
-    std::vector<PhenotypeConnection> connections;
-};
-
-// -----------------------------
-// 5. Interface développeur
-// -----------------------------
-class Developer {
-public:
-    virtual Phenotype develop(const Genome &genome, std::mt19937 &rng) const = 0;
-};
+  "multiScale": {
+    "macro":["spine-main"],
+    "meso":["attachments[0]"],
+    "micro":[]
+  }
+}
 ```
 
 ---
 
-### ✅ Points clés de cette version
+## **Détails conceptuels**
 
-1. **Blocs corrélés** (`GeneBlock`) → mutations graduelles et cohérentes.
-2. **Séparation gènes / phénotype** → aucune spécialisation biologique.
-3. **Mutation contrôlée** → conservation de la morphologie globale tout en laissant place à l’évolution.
-4. **Extensible** → différents algorithmes de développement peuvent générer le phénotype à partir du génome.
+### **1. Spines**
 
-## Exemples
+* Constituent le **squelette ou tronc principal**.
+* Chaque **node** définit :
 
-### Génome type - algue laminaire
+  * Position et rayon
+  * Propriétés physiques locales (rigidité, flexibilité, seuil de casse)
+  * Couleur, rugosité et variations naturelles
+* **GrowthRules** contrôlent :
 
-```cpp
-Genome createLaminariaGenome() {
-    Genome g;
+  * Élancement, rétrécissement, courbure
+  * Probabilité et angle de branching
+  * Influence locale des nodes voisins
+  * Répétition radiale pour appendices multiples
 
-    // --- Gènes fondamentaux ---
-    g.genes["growth_bias"]          = {0.8f, 0.05f, 0.02f, 0.0f, 1.0f};
-    g.genes["branching_intensity"]  = {0.1f, 0.03f, 0.02f, 0.0f, 1.0f};
-    g.genes["branching_angle_mean"] = {0.2f, 0.05f, 0.01f, 0.0f, 1.0f};
-    g.genes["curvature_bias"]       = {0.1f, 0.05f, 0.01f, 0.0f, 1.0f};
-    g.genes["symmetry_factor"]      = {0.9f, 0.05f, 0.01f, 0.0f, 1.0f};
-    g.genes["anisotropy_factor"]    = {0.7f, 0.05f, 0.01f, 0.0f, 1.0f};
+### **2. Attachments**
 
-    g.genes["base_size"]            = {0.15f, 0.02f, 0.01f, 0.05f, 0.3f};
-    g.genes["length_width_ratio"]   = {5.0f, 0.2f, 0.01f, 1.0f, 10.0f};
-    g.genes["tapering"]             = {0.4f, 0.05f, 0.01f, 0.0f, 1.0f};
-    g.genes["curvature_local"]      = {0.05f, 0.02f, 0.01f, 0.0f, 0.5f};
-    g.genes["roughness"]            = {0.1f, 0.03f, 0.01f, 0.0f, 0.5f};
-    g.genes["connectivity_strength"] = {0.8f, 0.05f, 0.01f, 0.0f, 1.0f};
+* Appendices simples : planaires ou cylindriques.
+* Chaque appendice a :
 
-    g.genes["pigment_red"]          = {0.2f, 0.02f, 0.01f, 0.0f, 1.0f};
-    g.genes["pigment_green"]        = {0.8f, 0.02f, 0.01f, 0.0f, 1.0f};
-    g.genes["pigment_blue"]         = {0.2f, 0.02f, 0.01f, 0.0f, 1.0f};
-    g.genes["opacity"]              = {1.0f, 0.01f, 0.01f, 0.5f, 1.0f};
-    g.genes["specularity"]          = {0.1f, 0.02f, 0.01f, 0.0f, 1.0f};
-    g.genes["texture_scale"]        = {0.3f, 0.05f, 0.01f, 0.0f, 1.0f};
-    g.genes["luminescence_factor"]  = {0.0f, 0.01f, 0.01f, 0.0f, 1.0f};
+  * **ParentNode** → origine sur le spine
+  * Orientation et taille
+  * Contraintes physiques (limite de pli, seuil de rupture)
+  * Apparence (couleur, rugosité)
+* Peut évoluer via mutation ou duplication.
 
-    g.genes["elasticity"]           = {0.6f, 0.05f, 0.01f, 0.0f, 1.0f};
-    g.genes["growth_rate"]          = {0.08f, 0.02f, 0.01f, 0.01f, 1.0f};
-    g.genes["energy_efficiency"]    = {0.7f, 0.05f, 0.01f, 0.0f, 1.0f};
-    g.genes["recovery_factor"]      = {0.5f, 0.05f, 0.01f, 0.0f, 1.0f};
+### **3. Organizers**
 
-    // --- Définition des blocs corrélés ---
-    // Bloc 1 : forme globale (axe principal + symétrie)
-    GeneBlock block1;
-    block1.block_mutability = 0.02f; // mutations très douces pour conserver la forme
-    block1.genes = { &g.genes["growth_bias"], &g.genes["symmetry_factor"], &g.genes["anisotropy_factor"] };
-    g.geneBlocks.push_back(block1);
+* Points d’influence globale sur la morphogenèse.
+* Contrôlent rayon, orientation, branching des spines et appendices.
+* Persistence permet cohérence inter-générationnelle.
 
-    // Bloc 2 : branching et ondulations
-    GeneBlock block2;
-    block2.block_mutability = 0.03f;
-    block2.genes = { &g.genes["branching_intensity"], &g.genes["branching_angle_mean"], &g.genes["curvature_bias"] };
-    g.geneBlocks.push_back(block2);
+### **4. PhysicalConstraints**
 
-    // Bloc 3 : dimensions locales
-    GeneBlock block3;
-    block3.block_mutability = 0.05f;
-    block3.genes = { &g.genes["base_size"], &g.genes["length_width_ratio"], &g.genes["tapering"], &g.genes["curvature_local"] };
-    g.geneBlocks.push_back(block3);
+* Limites locales par node/appendice :
 
-    // Bloc 4 : matériaux et couleurs
-    GeneBlock block4;
-    block4.block_mutability = 0.08f;
-    block4.genes = { &g.genes["pigment_red"], &g.genes["pigment_green"], &g.genes["pigment_blue"], &g.genes["opacity"], &g.genes["specularity"], &g.genes["texture_scale"] };
-    g.geneBlocks.push_back(block4);
+  * rigidité, élasticité
+  * maxBendAngle → limite de pliabilité
+  * breakThreshold → seuil de casse
+* Permet **simulation réaliste de posture et mouvements**.
 
-    // Bloc 5 : dynamique et flexibilité
-    GeneBlock block5;
-    block5.block_mutability = 0.05f;
-    block5.genes = { &g.genes["elasticity"], &g.genes["growth_rate"], &g.genes["energy_efficiency"], &g.genes["recovery_factor"] };
-    g.geneBlocks.push_back(block5);
+### **5. Appearance**
 
-    return g;
-}
-```
+* Couleur, rugosité, métallisation, variation naturelle.
+* Chaque node/appendice peut avoir sa propre apparence.
 
-### Génome type - méduse commune
+### **6. Evolution et Mutation**
 
-```cpp
-Genome createJellyfishGenome() {
-    Genome g;
+* Mutation paramétrique ou structurelle :
 
-    // --- Gènes fondamentaux ---
-    g.genes["growth_bias"]          = {0.7f, 0.05f, 0.02f, 0.0f, 1.0f};  // expansion radiale et verticale
-    g.genes["branching_intensity"]  = {0.4f, 0.05f, 0.02f, 0.0f, 1.0f};  // extensions souples
-    g.genes["branching_angle_mean"] = {0.8f, 0.1f, 0.02f, 0.0f, 1.0f};   // branches horizontales/fluide
-    g.genes["curvature_bias"]       = {0.3f, 0.05f, 0.02f, 0.0f, 1.0f};  // légère ondulation globale
-    g.genes["symmetry_factor"]      = {0.95f, 0.05f, 0.01f, 0.0f, 1.0f}; // très symétrique
-    g.genes["anisotropy_factor"]    = {0.4f, 0.05f, 0.01f, 0.0f, 1.0f};  // expansion plus horizontale
+  * Modifie node, appendices, spine, growthRules
+* Duplication, suppression, swap ou type mutation
+* Blocs corrélés assurent cohérence morphologique et physique
 
-    g.genes["base_size"]            = {0.08f, 0.02f, 0.01f, 0.02f, 0.2f};
-    g.genes["length_width_ratio"]   = {1.5f, 0.1f, 0.01f, 0.5f, 5.0f};
-    g.genes["tapering"]             = {0.5f, 0.05f, 0.01f, 0.0f, 1.0f};
-    g.genes["curvature_local"]      = {0.2f, 0.05f, 0.01f, 0.0f, 1.0f};
-    g.genes["roughness"]            = {0.05f, 0.02f, 0.01f, 0.0f, 0.3f};
-    g.genes["connectivity_strength"] = {0.6f, 0.05f, 0.01f, 0.0f, 1.0f};
+### **7. MultiScale**
 
-    g.genes["pigment_red"]          = {0.4f, 0.02f, 0.01f, 0.0f, 1.0f};
-    g.genes["pigment_green"]        = {0.6f, 0.02f, 0.01f, 0.0f, 1.0f};
-    g.genes["pigment_blue"]         = {0.9f, 0.02f, 0.01f, 0.0f, 1.0f};  // bleu clair translucide
-    g.genes["opacity"]              = {0.4f, 0.02f, 0.01f, 0.1f, 1.0f};  // semi-transparente
-    g.genes["specularity"]          = {0.3f, 0.02f, 0.01f, 0.0f, 1.0f};
-    g.genes["texture_scale"]        = {0.2f, 0.05f, 0.01f, 0.0f, 1.0f};
-    g.genes["luminescence_factor"]  = {0.1f, 0.02f, 0.01f, 0.0f, 1.0f};
+* Macro → corps principal (spines)
+* Meso → appendices planaires
+* Micro → inutilisé pour simplification (optionnel pour détails fins)
 
-    g.genes["elasticity"]           = {0.9f, 0.05f, 0.01f, 0.0f, 1.0f};
-    g.genes["growth_rate"]          = {0.05f, 0.02f, 0.01f, 0.01f, 1.0f};
-    g.genes["energy_efficiency"]    = {0.7f, 0.05f, 0.01f, 0.0f, 1.0f};
-    g.genes["recovery_factor"]      = {0.8f, 0.05f, 0.01f, 0.0f, 1.0f};
+---
 
-    // --- Définition des blocs corrélés ---
-    // Bloc 1 : forme globale (cloche et symétrie)
-    GeneBlock block1;
-    block1.block_mutability = 0.02f; 
-    block1.genes = { &g.genes["growth_bias"], &g.genes["symmetry_factor"], &g.genes["anisotropy_factor"] };
-    g.geneBlocks.push_back(block1);
+## **Pourquoi ce système peut générer toutes vos formes**
 
-    // Bloc 2 : extensions/tentacules abstraits
-    GeneBlock block2;
-    block2.block_mutability = 0.03f;
-    block2.genes = { &g.genes["branching_intensity"], &g.genes["branching_angle_mean"], &g.genes["curvature_bias"] };
-    g.geneBlocks.push_back(block2);
+1. **Volumes simples** : planaires ou cylindriques → suffisent pour algues, poissons, lapins, oiseaux.
+2. **Branching et Spine nodes** : permettent corps fusiforme, membres, nageoires, feuilles.
+3. **Contraintes physiques locales** : chaque appendice ou spine respecte ses limites → réalisme mécanique.
+4. **Appearance** : couleur et texture locales pour diversité visuelle.
+5. **Évolutivité et corrélation** : mutations locales + blocs corrélés → formes émergentes cohérentes.
 
-    // Bloc 3 : dimensions locales
-    GeneBlock block3;
-    block3.block_mutability = 0.05f;
-    block3.genes = { &g.genes["base_size"], &g.genes["length_width_ratio"], &g.genes["tapering"], &g.genes["curvature_local"] };
-    g.geneBlocks.push_back(block3);
+---
 
-    // Bloc 4 : matériaux et couleurs
-    GeneBlock block4;
-    block4.block_mutability = 0.08f;
-    block4.genes = { &g.genes["pigment_red"], &g.genes["pigment_green"], &g.genes["pigment_blue"], &g.genes["opacity"], &g.genes["specularity"], &g.genes["texture_scale"] };
-    g.geneBlocks.push_back(block4);
+💡 **Conclusion**
 
-    // Bloc 5 : dynamique et flexibilité
-    GeneBlock block5;
-    block5.block_mutability = 0.05f;
-    block5.genes = { &g.genes["elasticity"], &g.genes["growth_rate"], &g.genes["energy_efficiency"], &g.genes["recovery_factor"] };
-    g.geneBlocks.push_back(block5);
+Avec ce modèle, vous pouvez :
 
-    return g;
-}
-```
+* Simuler **évolution émergente** à partir d’un génome primitif.
+* Faire apparaître **algues, méduses, poissons, lapins, oiseaux**.
+* Garantir **cohérence physique et apparence**.
+* Limiter la simulation à des **surfaces planes** pour performance.

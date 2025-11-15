@@ -1,6 +1,6 @@
 // test_genome.cpp - Google Test pour Genome (Phase 0.2)
 #include <gtest/gtest.h>
-#include "core/Genome.h"
+#include "../../src/core/Genome.h"
 
 using namespace phenolab;
 

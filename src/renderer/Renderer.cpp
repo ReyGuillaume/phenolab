@@ -1,5 +1,6 @@
 // Renderer.cpp - Placeholder implementation for Phase 0.1
-#include "renderer/Renderer.h"
+#include <iostream>
+#include "Renderer.h"
 
 namespace phenolab {
 

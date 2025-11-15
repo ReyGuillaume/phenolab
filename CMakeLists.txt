@@ -23,7 +23,6 @@ if(BUILD_TESTS)
 endif()
 
 # Include directories
-include_directories(${CMAKE_SOURCE_DIR}/include)
 include_directories(${CMAKE_SOURCE_DIR}/src)
 
 # Library: phenolab-core
@@ -39,7 +38,6 @@ add_library(phenolab-core STATIC
 )
 
 target_include_directories(phenolab-core PUBLIC
-    ${CMAKE_SOURCE_DIR}/include
     ${CMAKE_SOURCE_DIR}/src
 )
 

@@ -1,5 +1,6 @@
 // SimpleDeveloper.cpp - Placeholder implementation for Phase 0.1
-#include "developer/SimpleDeveloper.h"
+#include <iostream>
+#include "SimpleDeveloper.h"
 
 namespace phenolab {
 
