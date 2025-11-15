@@ -5,6 +5,7 @@ add_executable(phenolab-tests
     core/test_genome.cpp
     core/test_phenotype.cpp
     core/test_genome_structures.cpp
+    core/test_genome_parser.cpp
     utils/test_build.cpp
     ui/test_window.cpp
     ui/test_editor_panel.cpp

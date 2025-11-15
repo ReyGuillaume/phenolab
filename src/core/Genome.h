@@ -33,7 +33,15 @@ struct Meta {
     std::vector<std::string> lineage;
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Meta, id, generation, lineage)
+inline void to_json(json& j, const Meta& m) {
+    j = json{{"id", m.id}, {"generation", m.generation}, {"lineage", m.lineage}};
+}
+
+inline void from_json(const json& j, Meta& m) {
+    m.id = j.value("id", "");
+    m.generation = j.value("generation", 0);
+    m.lineage = j.value("lineage", std::vector<std::string>{});
+}
 
 /**
  * @brief Paramètres d'héritabilité
@@ -46,8 +54,18 @@ struct Heritability {
     double elitismRate = 0.0;
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Heritability, parameterWeight, structuralMutationProb, 
-                                   crossoverProb, asexualProb, elitismRate)
+inline void to_json(json& j, const Heritability& h) {
+    j = json{{"parameterWeight", h.parameterWeight}, {"structuralMutationProb", h.structuralMutationProb},
+             {"crossoverProb", h.crossoverProb}, {"asexualProb", h.asexualProb}, {"elitismRate", h.elitismRate}};
+}
+
+inline void from_json(const json& j, Heritability& h) {
+    h.parameterWeight = j.value("parameterWeight", 1.0);
+    h.structuralMutationProb = j.value("structuralMutationProb", 0.0);
+    h.crossoverProb = j.value("crossoverProb", 0.0);
+    h.asexualProb = j.value("asexualProb", 0.0);
+    h.elitismRate = j.value("elitismRate", 0.0);
+}
 
 /**
  * @brief Perturbation numérique (gaussian, uniform, etc.)
@@ -57,7 +75,14 @@ struct NumericPerturb {
     double sigmaFactor = 1.0;
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(NumericPerturb, type, sigmaFactor)
+inline void to_json(json& j, const NumericPerturb& n) {
+    j = json{{"type", n.type}, {"sigmaFactor", n.sigmaFactor}};
+}
+
+inline void from_json(const json& j, NumericPerturb& n) {
+    n.type = j.value("type", std::string("gaussian"));
+    n.sigmaFactor = j.value("sigmaFactor", 1.0);
+}
 
 /**
  * @brief Opérateurs de mutation
@@ -71,8 +96,20 @@ struct MutationOperators {
     double typeMutateProb = 0.0;
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(MutationOperators, numericPerturb, vectorPerturb, 
-                                   swapProb, duplicateProb, deleteProb, typeMutateProb)
+inline void to_json(json& j, const MutationOperators& m) {
+    j = json{{"numericPerturb", m.numericPerturb}, {"vectorPerturb", m.vectorPerturb},
+             {"swapProb", m.swapProb}, {"duplicateProb", m.duplicateProb},
+             {"deleteProb", m.deleteProb}, {"typeMutateProb", m.typeMutateProb}};
+}
+
+inline void from_json(const json& j, MutationOperators& m) {
+    if (j.contains("numericPerturb")) m.numericPerturb = j["numericPerturb"].get<NumericPerturb>();
+    if (j.contains("vectorPerturb")) m.vectorPerturb = j["vectorPerturb"].get<NumericPerturb>();
+    m.swapProb = j.value("swapProb", 0.0);
+    m.duplicateProb = j.value("duplicateProb", 0.0);
+    m.deleteProb = j.value("deleteProb", 0.0);
+    m.typeMutateProb = j.value("typeMutateProb", 0.0);
+}
 
 /**
  * @brief Paramètres de recombinaison génétique
@@ -82,7 +119,14 @@ struct Recombination {
     double mixingRate = 0.5;
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Recombination, method, mixingRate)
+inline void to_json(json& j, const Recombination& r) {
+    j = json{{"method", r.method}, {"mixingRate", r.mixingRate}};
+}
+
+inline void from_json(const json& j, Recombination& r) {
+    r.method = j.value("method", std::string("twoPoint"));
+    r.mixingRate = j.value("mixingRate", 0.5);
+}
 
 /**
  * @brief Configuration évolutive complète
@@ -93,7 +137,16 @@ struct Evolution {
     Recombination recombination;
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Evolution, heritability, mutationOperators, recombination)
+inline void to_json(json& j, const Evolution& e) {
+    j = json{{"heritability", e.heritability}, {"mutationOperators", e.mutationOperators},
+             {"recombination", e.recombination}};
+}
+
+inline void from_json(const json& j, Evolution& e) {
+    if (j.contains("heritability")) e.heritability = j["heritability"].get<Heritability>();
+    if (j.contains("mutationOperators")) e.mutationOperators = j["mutationOperators"].get<MutationOperators>();
+    if (j.contains("recombination")) e.recombination = j["recombination"].get<Recombination>();
+}
 
 /**
  * @brief Paramètre de gradient avec mutation
@@ -104,7 +157,15 @@ struct GradientParam {
     double mutationMagnitude = 0.0;
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(GradientParam, value, mutationRate, mutationMagnitude)
+inline void to_json(json& j, const GradientParam& g) {
+    j = json{{"value", g.value}, {"mutationRate", g.mutationRate}, {"mutationMagnitude", g.mutationMagnitude}};
+}
+
+inline void from_json(const json& j, GradientParam& g) {
+    g.value = j.value("value", 0.5);
+    g.mutationRate = j.value("mutationRate", 0.0);
+    g.mutationMagnitude = j.value("mutationMagnitude", 0.0);
+}
 
 /**
  * @brief Gradients globaux (AP: Antéro-Postérieur, DV: Dorso-Ventral, LR: Gauche-Droite)
@@ -115,7 +176,15 @@ struct GlobalGradients {
     GradientParam LR;  // Left-Right
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(GlobalGradients, AP, DV, LR)
+inline void to_json(json& j, const GlobalGradients& g) {
+    j = json{{"AP", g.AP}, {"DV", g.DV}, {"LR", g.LR}};
+}
+
+inline void from_json(const json& j, GlobalGradients& g) {
+    if (j.contains("AP")) g.AP = j["AP"].get<GradientParam>();
+    if (j.contains("DV")) g.DV = j["DV"].get<GradientParam>();
+    if (j.contains("LR")) g.LR = j["LR"].get<GradientParam>();
+}
 
 // ========================================
 // STRUCTURES MORPHOLOGIQUES
@@ -133,7 +202,19 @@ struct Organizer {
     double persistence = 1.0;
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Organizer, id, position, radius, intensity, falloff, persistence)
+inline void to_json(json& j, const Organizer& o) {
+    j = json{{"id", o.id}, {"position", o.position}, {"radius", o.radius},
+             {"intensity", o.intensity}, {"falloff", o.falloff}, {"persistence", o.persistence}};
+}
+
+inline void from_json(const json& j, Organizer& o) {
+    o.id = j.value("id", std::string(""));
+    if (j.contains("position")) o.position = j["position"].get<Vec3>();
+    o.radius = j.value("radius", 0.1);
+    o.intensity = j.value("intensity", 1.0);
+    o.falloff = j.value("falloff", 1.0);
+    o.persistence = j.value("persistence", 1.0);
+}
 
 /**
  * @brief Node d'un spine (position + rayon)
@@ -148,8 +229,8 @@ inline void to_json(json& j, const SpineNode& n) {
 }
 
 inline void from_json(const json& j, SpineNode& n) {
-    if (j.contains("pos")) n.pos = j.at("pos").get<Vec3>();
-    if (j.contains("radius")) n.radius = j.at("radius").get<double>();
+    if (j.contains("pos")) n.pos = j["pos"].get<Vec3>();
+    n.radius = j.value("radius", 0.0);
 }
 
 /**
@@ -165,9 +246,22 @@ struct GrowthRules {
     bool radialRepetition = false;
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(GrowthRules, elongationRate, radiusShrinkRate, 
-                                   curvatureSensitivity, neighborInfluence, 
-                                   branchingProbability, branchingAngleRange, radialRepetition)
+inline void to_json(json& j, const GrowthRules& g) {
+    j = json{{"elongationRate", g.elongationRate}, {"radiusShrinkRate", g.radiusShrinkRate},
+             {"curvatureSensitivity", g.curvatureSensitivity}, {"neighborInfluence", g.neighborInfluence},
+             {"branchingProbability", g.branchingProbability}, {"branchingAngleRange", g.branchingAngleRange},
+             {"radialRepetition", g.radialRepetition}};
+}
+
+inline void from_json(const json& j, GrowthRules& g) {
+    g.elongationRate = j.value("elongationRate", 1.0);
+    g.radiusShrinkRate = j.value("radiusShrinkRate", 1.0);
+    g.curvatureSensitivity = j.value("curvatureSensitivity", 0.0);
+    g.neighborInfluence = j.value("neighborInfluence", 0.0);
+    g.branchingProbability = j.value("branchingProbability", 0.0);
+    g.branchingAngleRange = j.value("branchingAngleRange", std::array<double, 2>{0.0, 0.0});
+    g.radialRepetition = j.value("radialRepetition", false);
+}
 
 /**
  * @brief Contraintes physiques (rigidité, flexibilité, limites)
@@ -180,8 +274,18 @@ struct PhysicalConstraints {
     double breakThreshold = 1.0;
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(PhysicalConstraints, rigidity, elasticity, 
-                                   maxBendAngle, maxCompression, breakThreshold)
+inline void to_json(json& j, const PhysicalConstraints& p) {
+    j = json{{"rigidity", p.rigidity}, {"elasticity", p.elasticity}, {"maxBendAngle", p.maxBendAngle},
+             {"maxCompression", p.maxCompression}, {"breakThreshold", p.breakThreshold}};
+}
+
+inline void from_json(const json& j, PhysicalConstraints& p) {
+    p.rigidity = j.value("rigidity", 0.5);
+    p.elasticity = j.value("elasticity", 0.5);
+    p.maxBendAngle = j.value("maxBendAngle", 180.0);
+    p.maxCompression = j.value("maxCompression", 1.0);
+    p.breakThreshold = j.value("breakThreshold", 1.0);
+}
 
 /**
  * @brief Apparence visuelle (couleur, matériau)
@@ -193,7 +297,16 @@ struct Appearance {
     double colorVariation = 0.0;  // variation proportionnelle
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Appearance, color, roughness, metallic, colorVariation)
+inline void to_json(json& j, const Appearance& a) {
+    j = json{{"color", a.color}, {"roughness", a.roughness}, {"metallic", a.metallic}, {"colorVariation", a.colorVariation}};
+}
+
+inline void from_json(const json& j, Appearance& a) {
+    if (j.contains("color")) a.color = j["color"].get<Color>();
+    a.roughness = j.value("roughness", 0.5);
+    a.metallic = j.value("metallic", 0.0);
+    a.colorVariation = j.value("colorVariation", 0.0);
+}
 
 /**
  * @brief Métadonnées évolutives (taux de mutation, persistence)
@@ -205,8 +318,17 @@ struct EvoMeta {
     double persistence = 1.0;
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(EvoMeta, mutationRate, mutationMagnitude, 
-                                   structuralMutable, persistence)
+inline void to_json(json& j, const EvoMeta& e) {
+    j = json{{"mutationRate", e.mutationRate}, {"mutationMagnitude", e.mutationMagnitude},
+             {"structuralMutable", e.structuralMutable}, {"persistence", e.persistence}};
+}
+
+inline void from_json(const json& j, EvoMeta& e) {
+    e.mutationRate = j.value("mutationRate", 0.01);
+    e.mutationMagnitude = j.value("mutationMagnitude", 0.01);
+    e.structuralMutable = j.value("structuralMutable", true);
+    e.persistence = j.value("persistence", 1.0);
+}
 
 /**
  * @brief Spine : structure squelettique principale
@@ -232,12 +354,12 @@ inline void to_json(json& j, const Spine& s) {
 }
 
 inline void from_json(const json& j, Spine& s) {
-    if (j.contains("id")) s.id = j.at("id").get<std::string>();
-    if (j.contains("nodes")) s.nodes = j.at("nodes").get<std::vector<SpineNode>>();
-    if (j.contains("growthRules")) s.growthRules = j.at("growthRules").get<GrowthRules>();
-    if (j.contains("physicalConstraints")) s.physicalConstraints = j.at("physicalConstraints").get<PhysicalConstraints>();
-    if (j.contains("appearance")) s.appearance = j.at("appearance").get<Appearance>();
-    if (j.contains("evoMeta")) s.evoMeta = j.at("evoMeta").get<EvoMeta>();
+    s.id = j.value("id", std::string(""));
+    if (j.contains("nodes")) s.nodes = j["nodes"].get<std::vector<SpineNode>>();
+    if (j.contains("growthRules")) s.growthRules = j["growthRules"].get<GrowthRules>();
+    if (j.contains("physicalConstraints")) s.physicalConstraints = j["physicalConstraints"].get<PhysicalConstraints>();
+    if (j.contains("appearance")) s.appearance = j["appearance"].get<Appearance>();
+    if (j.contains("evoMeta")) s.evoMeta = j["evoMeta"].get<EvoMeta>();
 }
 
 /**
@@ -254,8 +376,22 @@ struct Attachment {
     EvoMeta evoMeta;
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Attachment, id, type, parentNode, orientation, size,
-                                   physicalConstraints, appearance, evoMeta)
+inline void to_json(json& j, const Attachment& a) {
+    j = json{{"id", a.id}, {"type", a.type}, {"parentNode", a.parentNode}, {"orientation", a.orientation},
+             {"size", a.size}, {"physicalConstraints", a.physicalConstraints},
+             {"appearance", a.appearance}, {"evoMeta", a.evoMeta}};
+}
+
+inline void from_json(const json& j, Attachment& a) {
+    a.id = j.value("id", std::string(""));
+    a.type = j.value("type", std::string("planar"));
+    a.parentNode = j.value("parentNode", -1);
+    if (j.contains("orientation")) a.orientation = j["orientation"].get<Vec3>();
+    a.size = j.value("size", std::array<double, 2>{0.1, 0.1});
+    if (j.contains("physicalConstraints")) a.physicalConstraints = j["physicalConstraints"].get<PhysicalConstraints>();
+    if (j.contains("appearance")) a.appearance = j["appearance"].get<Appearance>();
+    if (j.contains("evoMeta")) a.evoMeta = j["evoMeta"].get<EvoMeta>();
+}
 
 // ========================================
 // STRUCTURES DE COHÉRENCE
@@ -271,7 +407,16 @@ struct CorrelatedBlock {
     double persistence = 1.0;
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(CorrelatedBlock, id, members, mutationCoupling, persistence)
+inline void to_json(json& j, const CorrelatedBlock& c) {
+    j = json{{"id", c.id}, {"members", c.members}, {"mutationCoupling", c.mutationCoupling}, {"persistence", c.persistence}};
+}
+
+inline void from_json(const json& j, CorrelatedBlock& c) {
+    c.id = j.value("id", 0);
+    c.members = j.value("members", std::vector<std::string>{});
+    c.mutationCoupling = j.value("mutationCoupling", 0.0);
+    c.persistence = j.value("persistence", 1.0);
+}
 
 /**
  * @brief Organisation multi-échelle (macro, meso, micro)
@@ -282,7 +427,15 @@ struct MultiScale {
     std::vector<std::string> micro;
 };
 
-NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(MultiScale, macro, meso, micro)
+inline void to_json(json& j, const MultiScale& m) {
+    j = json{{"macro", m.macro}, {"meso", m.meso}, {"micro", m.micro}};
+}
+
+inline void from_json(const json& j, MultiScale& m) {
+    m.macro = j.value("macro", std::vector<std::string>{});
+    m.meso = j.value("meso", std::vector<std::string>{});
+    m.micro = j.value("micro", std::vector<std::string>{});
+}
 
 // ========================================
 // GENOME COMPLET
@@ -316,14 +469,14 @@ inline void to_json(json& j, const Genome& g) {
 }
 
 inline void from_json(const json& j, Genome& g) {
-    if (j.contains("meta")) g.meta = j.at("meta").get<Meta>();
-    if (j.contains("evolution")) g.evolution = j.at("evolution").get<Evolution>();
-    if (j.contains("globalGradients")) g.globalGradients = j.at("globalGradients").get<GlobalGradients>();
-    if (j.contains("organizers")) g.organizers = j.at("organizers").get<std::vector<Organizer>>();
-    if (j.contains("spines")) g.spines = j.at("spines").get<std::vector<Spine>>();
-    if (j.contains("attachments")) g.attachments = j.at("attachments").get<std::vector<Attachment>>();
-    if (j.contains("correlatedBlocks")) g.correlatedBlocks = j.at("correlatedBlocks").get<std::vector<CorrelatedBlock>>();
-    if (j.contains("multiScale")) g.multiScale = j.at("multiScale").get<MultiScale>();
+    if (j.contains("meta")) g.meta = j["meta"].get<Meta>();
+    if (j.contains("evolution")) g.evolution = j["evolution"].get<Evolution>();
+    if (j.contains("globalGradients")) g.globalGradients = j["globalGradients"].get<GlobalGradients>();
+    if (j.contains("organizers")) g.organizers = j["organizers"].get<std::vector<Organizer>>();
+    if (j.contains("spines")) g.spines = j["spines"].get<std::vector<Spine>>();
+    if (j.contains("attachments")) g.attachments = j["attachments"].get<std::vector<Attachment>>();
+    if (j.contains("correlatedBlocks")) g.correlatedBlocks = j["correlatedBlocks"].get<std::vector<CorrelatedBlock>>();
+    if (j.contains("multiScale")) g.multiScale = j["multiScale"].get<MultiScale>();
 }
 
 } // namespace PhenoLab

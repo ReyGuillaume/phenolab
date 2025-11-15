@@ -119,27 +119,27 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ Test Vec3 : opérations math (addition, dot product, normalization)
 - ✅ Test serialization : struct → JSON → struct préserve valeurs (23 tests)
 
-### 3.2 Parsing JSON → Genome - fichier GENOME.md
-* [ ] Classe `GenomeParser` avec méthode `parseFromJSON(json_string)`
-  * [ ] Parser meta, evolution, globalGradients
-  * [ ] Parser liste organizers (vector)
-  * [ ] Parser liste spines (nodes, rules, constraints, appearance)
-  * [ ] Parser liste attachments
-  * [ ] Parser correlatedBlocks et multiScale
-* [ ] Validation stricte avec messages d'erreur détaillés
-  * [ ] Vérifier champs obligatoires présents
-  * [ ] Vérifier types (nombre, string, array)
-  * [ ] Vérifier valeurs dans range valide (ex: prob ∈ [0,1], radius > 0)
-  * [ ] Retourner liste d'erreurs avec ligne/champ problématique
-* [ ] Gestion des valeurs par défaut
-  * [ ] Si champ optionnel absent, utiliser valeur par défaut
-  * [ ] Logger warnings pour champs manquants non-critiques
+### 3.2 Parsing JSON → Genome - fichier GENOME.md ✅
+* [x] Classe `GenomeParser` avec méthode `parseFromJSON(json_string)`
+  * [x] Parser meta, evolution, globalGradients
+  * [x] Parser liste organizers (vector)
+  * [x] Parser liste spines (nodes, rules, constraints, appearance)
+  * [x] Parser liste attachments
+  * [x] Parser correlatedBlocks et multiScale
+* [x] Validation stricte avec messages d'erreur détaillés
+  * [x] Vérifier champs obligatoires présents
+  * [x] Vérifier types (nombre, string, array)
+  * [x] Vérifier valeurs dans range valide (ex: prob ∈ [0,1], radius > 0)
+  * [x] Retourner liste d'erreurs avec ligne/champ problématique
+* [x] Gestion des valeurs par défaut
+  * [x] Si champ optionnel absent, utiliser valeur par défaut
+  * [x] Logger warnings pour champs manquants non-critiques
 
-**Tests Phase 3.2 :**
-- Test parsing valide : JSON complet → Genome correct, tous champs peuplés
-- Test parsing invalide : JSON incomplet → liste d'erreurs précises
-- Test valeurs limites : radius=0, prob=1.5 → erreurs détectées
-- Test par défaut : JSON minimal → valeurs par défaut appliquées
+**Tests Phase 3.2 :** ✅
+- ✅ Test parsing valide : JSON complet → Genome correct, tous champs peuplés
+- ✅ Test parsing invalide : JSON incomplet → liste d'erreurs précises
+- ✅ Test valeurs limites : radius=0, prob=1.5 → erreurs détectées
+- ✅ Test par défaut : JSON minimal → valeurs par défaut appliquées (23 tests)
 
 ### 3.3 Validation de cohérence du Genome - fichier GENOME.md
 * [ ] Classe `GenomeValidator`
