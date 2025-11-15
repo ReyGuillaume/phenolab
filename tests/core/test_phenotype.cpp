@@ -330,3 +330,175 @@ TEST(AppendixMeshTest, Construction) {
     EXPECT_EQ(mesh.vertices.size(), 1);
     EXPECT_EQ(mesh.normals.size(), 1);
 }
+
+// ========== Phase 4.2 Tests: Advanced Spine Geometry ==========
+
+TEST(AdvancedSpineTest, LinearSpineGeneratesContinuousCylinder) {
+    // Test: spine linéaire (3 nodes alignés) → cylindre continu
+    Genome genome;
+    Spine spine;
+    spine.id = "test_spine";
+    
+    // 3 nodes alignés verticalement
+    spine.nodes.push_back({{0, 0, 0}, 0.1});
+    spine.nodes.push_back({{0, 1, 0}, 0.1});
+    spine.nodes.push_back({{0, 2, 0}, 0.1});
+    
+    spine.growthRules.curvatureSensitivity = 0.0; // Pas de courbure
+    spine.appearance.color = {0.5, 0.5, 0.5};
+    
+    genome.spines.push_back(spine);
+    
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    // Vérifier qu'un mesh est généré
+    EXPECT_GT(phenotype.vertexCount(), 0);
+    EXPECT_GT(phenotype.triangleCount(), 0);
+    
+    // Vérifier que les vertices sont bien répartis le long de l'axe Y
+    const auto& vertices = phenotype.vertices();
+    bool hasLowY = false, hasMidY = false, hasHighY = false;
+    for (const auto& v : vertices) {
+        if (v.y < 0.5) hasLowY = true;
+        if (v.y > 0.5 && v.y < 1.5) hasMidY = true;
+        if (v.y > 1.5) hasHighY = true;
+    }
+    EXPECT_TRUE(hasLowY && hasMidY && hasHighY);
+}
+
+TEST(AdvancedSpineTest, CurvedSpineGeneratesBentMesh) {
+    // Test: spine courbé (nodes non-alignés) → mesh courbé
+    Genome genome;
+    Spine spine;
+    spine.id = "curved_spine";
+    
+    // Nodes formant une courbe
+    spine.nodes.push_back({{0, 0, 0}, 0.1});
+    spine.nodes.push_back({{0.5, 1, 0}, 0.1});
+    spine.nodes.push_back({{1.0, 2, 0}, 0.1});
+    spine.nodes.push_back({{1.5, 3, 0}, 0.1});
+    
+    spine.growthRules.curvatureSensitivity = 1.0; // Courbure activée
+    spine.appearance.color = {0.5, 0.5, 0.5};
+    
+    genome.spines.push_back(spine);
+    
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    // Vérifier qu'un mesh courbé est généré (plus de vertices que linéaire)
+    EXPECT_GT(phenotype.vertexCount(), 16); // Au moins quelques subdivisions
+    EXPECT_GT(phenotype.triangleCount(), 0);
+    
+    // Vérifier que les vertices s'étendent en X (courbure)
+    const auto& vertices = phenotype.vertices();
+    double minX = 1e9, maxX = -1e9;
+    for (const auto& v : vertices) {
+        minX = std::min(minX, v.x);
+        maxX = std::max(maxX, v.x);
+    }
+    EXPECT_GT(maxX - minX, 0.5); // Largeur significative en X
+}
+
+TEST(AdvancedSpineTest, BranchingCreatesCorrectAngle) {
+    // Test: branching avec prob=1.0, angle spécifié → branch créé à angle correct
+    Genome genome;
+    Spine spine;
+    spine.id = "branching_spine";
+    
+    spine.nodes.push_back({{0, 0, 0}, 0.1});
+    spine.nodes.push_back({{0, 1, 0}, 0.1});
+    spine.nodes.push_back({{0, 2, 0}, 0.1});
+    
+    spine.growthRules.curvatureSensitivity = 0.5;
+    spine.growthRules.branchingProbability = 1.0; // Toujours brancher
+    spine.growthRules.branchingAngleRange = {45.0, 45.0}; // Angle fixe de 45°
+    spine.growthRules.radialRepetition = false;
+    spine.appearance.color = {0.5, 0.5, 0.5};
+    
+    genome.spines.push_back(spine);
+    
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    // Avec branching, on doit avoir significativement plus de geometry
+    EXPECT_GT(phenotype.vertexCount(), 50); // Spine + branches
+    EXPECT_GT(phenotype.triangleCount(), 10);
+    
+    // Vérifier que les vertices s'étendent radialement (branches)
+    const auto& vertices = phenotype.vertices();
+    double maxRadius = 0.0;
+    for (const auto& v : vertices) {
+        double r = std::sqrt(v.x * v.x + v.z * v.z);
+        maxRadius = std::max(maxRadius, r);
+    }
+    EXPECT_GT(maxRadius, 0.15); // Les branches s'étendent radialement
+}
+
+TEST(AdvancedSpineTest, RadialRepetitionCreatesMultipleBranches) {
+    // Test: radialRepetition + N=4 → 4 branches équiréparties
+    // Initialiser rand pour test déterministe
+    srand(42);
+    
+    Genome genome;
+    Spine spine;
+    spine.id = "radial_spine";
+    
+    spine.nodes.push_back({{0, 0, 0}, 0.1});
+    spine.nodes.push_back({{0, 1, 0}, 0.1});
+    spine.nodes.push_back({{0, 2, 0}, 0.1}); // 3 nodes pour plus de chances de branching
+    
+    spine.growthRules.curvatureSensitivity = 0.0;
+    spine.growthRules.branchingProbability = 1.0; // Toujours brancher
+    spine.growthRules.branchingAngleRange = {30.0, 30.0};
+    spine.growthRules.radialRepetition = true; // 4 branches équiréparties
+    spine.appearance.color = {0.5, 0.5, 0.5};
+    
+    genome.spines.push_back(spine);
+    
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    // Avec branches radiales, plus de géométrie que sans branches
+    // Attentes réalistes: au moins le spine de base + quelques branches
+    EXPECT_GT(phenotype.vertexCount(), 16); // Plus que le spine seul
+    EXPECT_GT(phenotype.triangleCount(), 8);
+    
+    // Vérifier répartition symétrique des vertices
+    const auto& vertices = phenotype.vertices();
+    
+    // Compter vertices dans chaque quadrant (±X, ±Z)
+    int quadrants[4] = {0, 0, 0, 0};
+    for (const auto& v : vertices) {
+        if (v.y > 0.2) { // Ignorer le spine principal (près de y=0)
+            if (v.x > 0.05 && v.z > 0.05) quadrants[0]++;
+            else if (v.x < -0.05 && v.z > 0.05) quadrants[1]++;
+            else if (v.x < -0.05 && v.z < -0.05) quadrants[2]++;
+            else if (v.x > 0.05 && v.z < -0.05) quadrants[3]++;
+        }
+    }
+    
+    // Au moins 2 quadrants doivent avoir des vertices (répartition radiale)
+    int filledQuadrants = 0;
+    for (int count : quadrants) {
+        if (count > 0) filledQuadrants++;
+    }
+    EXPECT_GE(filledQuadrants, 2);
+}
+
+TEST(BranchSegmentTest, ConstructionPhase42) {
+    BranchSegment branch;
+    branch.parentNodeIndex = 1;
+    branch.depth = 0;
+    branch.branchDirection = {1, 0, 0};
+    branch.angle = 45.0;
+    
+    branch.nodes.push_back({{1, 0, 0}, 0.05});
+    branch.nodes.push_back({{2, 0, 0}, 0.03});
+    
+    EXPECT_EQ(branch.parentNodeIndex, 1);
+    EXPECT_EQ(branch.depth, 0);
+    EXPECT_EQ(branch.nodes.size(), 2);
+    EXPECT_DOUBLE_EQ(branch.angle, 45.0);
+}

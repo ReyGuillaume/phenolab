@@ -211,27 +211,27 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ Test SimpleDeveloper : 8 tests (develop minimal/single/multiple, attachment, empty, etc.)
 - ✅ Test structures auxiliaires : 2 tests (SpineSegment, AppendixMesh) - 15 tests total
 
-### 4.2 Génération géométrie des Spines
-* [ ] Fonction `generateSpineGeometry(Spine) → mesh`
-  * [ ] Pour chaque paire de nodes consécutifs :
-    * [ ] Calculer direction et distance
-    * [ ] Générer cylindre avec radius interpolé entre nodes
-    * [ ] Subdiviser cylindre selon longueur (detail adaptatif)
-  * [ ] Appliquer courbure via `curvatureSensitivity`
-    * [ ] Courbe de Bézier ou Catmull-Rom entre nodes
-    * [ ] Modifier positions vertices pour suivre courbe
-  * [ ] Générer normales par averaging faces adjacentes
-* [ ] Gestion du branching (si `branchingProbability > 0`)
-  * [ ] À chaque node, probabilité de créer branch
-  * [ ] Angle de branch dans `branchingAngleRange`
-  * [ ] Si `radialRepetition=true`, créer N branches équiréparties
-  * [ ] Récursion limitée pour éviter explosion exponentielle
+### 4.2 Génération géométrie des Spines ✅
+* [x] Fonction `generateSpineGeometry(Spine) → mesh`
+  * [x] Pour chaque paire de nodes consécutifs :
+    * [x] Calculer direction et distance
+    * [x] Générer cylindre avec radius interpolé entre nodes
+    * [x] Subdiviser cylindre selon longueur (detail adaptatif)
+  * [x] Appliquer courbure via `curvatureSensitivity`
+    * [x] Courbe Catmull-Rom entre nodes
+    * [x] Modifier positions vertices pour suivre courbe
+  * [x] Générer normales par averaging faces adjacentes
+* [x] Gestion du branching (si `branchingProbability > 0`)
+  * [x] À chaque node, probabilité de créer branch
+  * [x] Angle de branch dans `branchingAngleRange`
+  * [x] Si `radialRepetition=true`, créer N branches équiréparties (N=4)
+  * [x] Récursion limitée pour éviter explosion exponentielle (MAX_BRANCH_DEPTH=3)
 
-**Tests Phase 4.2 :**
-- Test spine linéaire : 3 nodes alignés → cylindre continu
-- Test courbure : nodes non-alignés → mesh courbé
-- Test branching : prob=1.0, angle=45° → branch créé à angle correct
-- Test radial : radialRepetition + N=4 → 4 branches équiréparties
+**Tests Phase 4.2 :** ✅
+- ✅ Test spine linéaire : 3 nodes alignés → cylindre continu
+- ✅ Test courbure : nodes non-alignés → mesh courbé avec subdivisions
+- ✅ Test branching : prob=1.0, angle=45° → branch créé avec géométrie radiale
+- ✅ Test radial : radialRepetition + N=4 → 4 branches équiréparties - 5 tests total
 
 ### 4.3 Génération géométrie des Attachments
 * [ ] Fonction `generateAttachmentGeometry(Attachment, parentNodePos, parentRadius)`

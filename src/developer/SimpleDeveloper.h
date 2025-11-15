@@ -38,6 +38,17 @@ struct AppendixMesh {
 };
 
 /**
+ * @brief Représente une branche dans la hiérarchie de spine (Phase 4.2)
+ */
+struct BranchSegment {
+    int parentNodeIndex = -1;  ///< Index du node parent dans le spine principal
+    int depth = 0;             ///< Profondeur dans l'arbre de branches
+    Vec3 branchDirection;      ///< Direction de la branche
+    double angle = 0.0;        ///< Angle par rapport au spine parent
+    std::vector<SpineNode> nodes;  ///< Nodes de cette branche
+};
+
+/**
  * @brief Implémentation basique : génère cylindres pour spines et plans pour attachments
  */
 class SimpleDeveloper : public Developer {
@@ -67,6 +78,62 @@ private:
      * @return Phenotype contenant le plan
      */
     Phenotype generatePlane(const Attachment& attachment, const Vec3& parentPos);
+    
+    // ========== Phase 4.2 : Advanced Spine Geometry ==========
+    
+    /**
+     * @brief Génère géométrie avancée pour un spine avec courbure et branching
+     * @param spine Le spine à générer
+     * @return Phenotype contenant la géométrie complète du spine
+     */
+    Phenotype generateSpineGeometry(const Spine& spine);
+    
+    /**
+     * @brief Interpole une position sur une courbe de Catmull-Rom
+     * @param p0 Point de contrôle avant
+     * @param p1 Point de début du segment
+     * @param p2 Point de fin du segment
+     * @param p3 Point de contrôle après
+     * @param t Paramètre d'interpolation [0,1]
+     * @return Position interpolée sur la courbe
+     */
+    Vec3 catmullRomInterpolate(const Vec3& p0, const Vec3& p1, const Vec3& p2, const Vec3& p3, double t) const;
+    
+    /**
+     * @brief Génère des branches pour un node selon GrowthRules
+     * @param spine Le spine parent
+     * @param nodeIndex Index du node parent
+     * @param depth Profondeur actuelle de récursion
+     * @return Liste des branches générées
+     */
+    std::vector<BranchSegment> generateBranches(const Spine& spine, int nodeIndex, int depth);
+    
+    /**
+     * @brief Génère un cylindre courbé le long d'une courbe
+     * @param points Points de la courbe interpolée
+     * @param radii Rayons aux points correspondants
+     * @param radialSegments Nombre de segments radiaux
+     * @param color Couleur du cylindre
+     * @return Phenotype contenant le cylindre courbé
+     */
+    Phenotype generateCurvedCylinder(const std::vector<Vec3>& points, 
+                                     const std::vector<double>& radii,
+                                     int radialSegments, 
+                                     const Color& color);
+    
+    /**
+     * @brief Calcule des normales par averaging des faces adjacentes
+     * @param vertices Liste des vertices
+     * @param indices Liste des indices de triangles
+     * @return Liste des normales calculées
+     */
+    std::vector<Vec3> calculateSmoothNormals(const std::vector<Vec3>& vertices, 
+                                              const std::vector<uint32_t>& indices) const;
+    
+    // Paramètres de génération
+    static constexpr int MAX_BRANCH_DEPTH = 3;  ///< Limite de profondeur de récursion
+    static constexpr int MIN_SUBDIVISION = 4;   ///< Nombre minimum de subdivisions par segment
+    static constexpr int MAX_SUBDIVISION = 32;  ///< Nombre maximum de subdivisions
 };
 
 } // namespace PhenoLab

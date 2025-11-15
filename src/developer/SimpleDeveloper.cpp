@@ -1,10 +1,11 @@
 /**
  * @file SimpleDeveloper.cpp
- * @brief Implémentation du SimpleDeveloper (Phase 4.1)
+ * @brief Implémentation du SimpleDeveloper (Phases 4.1 & 4.2)
  */
 
 #include "SimpleDeveloper.h"
 #include <cmath>
+#include <cstdlib>
 
 #ifndef M_PI
 #define M_PI 3.14159265358979323846
@@ -15,36 +16,18 @@ namespace PhenoLab {
 Phenotype SimpleDeveloper::develop(const Genome& genome) {
     Phenotype phenotype;
     
-    // Générer géométrie pour chaque spine
+    // Générer géométrie pour chaque spine (Phase 4.2: utilise generateSpineGeometry pour support avancé)
     for (const auto& spine : genome.spines) {
         if (spine.nodes.size() < 2) {
             continue; // Besoin d'au moins 2 nodes pour un segment
         }
         
-        // Générer segments entre nodes consécutifs
-        for (size_t i = 0; i < spine.nodes.size() - 1; ++i) {
-            const auto& node1 = spine.nodes[i];
-            const auto& node2 = spine.nodes[i + 1];
-            
-            SpineSegment segment;
-            segment.startPos = node1.pos;
-            segment.endPos = node2.pos;
-            segment.startRadius = node1.radius;
-            segment.endRadius = node2.radius;
-            
-            Vec3 diff = node2.pos - node1.pos;
-            segment.length = diff.length();
-            segment.direction = diff.normalized();
-            
-            // Générer cylindre pour ce segment
-            Phenotype cylinderMesh = generateCylinder(segment);
-            
-            // Fusionner avec phénotype principal
-            phenotype.addMesh(cylinderMesh.vertices(),
-                            cylinderMesh.normals(),
-                            cylinderMesh.colors(),
-                            cylinderMesh.indices());
-        }
+        // Utiliser la méthode avancée qui supporte courbure et branching
+        Phenotype spineMesh = generateSpineGeometry(spine);
+        phenotype.addMesh(spineMesh.vertices(),
+                         spineMesh.normals(),
+                         spineMesh.colors(),
+                         spineMesh.indices());
     }
     
     // Générer géométrie pour chaque attachment
@@ -206,6 +189,320 @@ Phenotype SimpleDeveloper::generatePlane(const Attachment& attachment, const Vec
     
     mesh.addMesh(vertices, normals, colors, indices);
     return mesh;
+}
+
+// ========== Phase 4.2 : Advanced Spine Geometry Implementation ==========
+
+Phenotype SimpleDeveloper::generateSpineGeometry(const Spine& spine) {
+    Phenotype phenotype;
+    
+    if (spine.nodes.size() < 2) {
+        return phenotype; // Besoin d'au moins 2 nodes
+    }
+    
+    const double curvatureSensitivity = spine.growthRules.curvatureSensitivity;
+    const Color spineColor = spine.appearance.color;
+    
+    // Si pas de courbure, utiliser méthode simple (cylindres droits)
+    if (curvatureSensitivity < 0.01) {
+        for (size_t i = 0; i < spine.nodes.size() - 1; ++i) {
+            SpineSegment segment;
+            segment.startPos = spine.nodes[i].pos;
+            segment.endPos = spine.nodes[i + 1].pos;
+            segment.startRadius = spine.nodes[i].radius;
+            segment.endRadius = spine.nodes[i + 1].radius;
+            
+            Vec3 diff = segment.endPos - segment.startPos;
+            segment.length = diff.length();
+            segment.direction = diff.normalized();
+            
+            Phenotype cylinderMesh = generateCylinder(segment);
+            phenotype.addMesh(cylinderMesh.vertices(),
+                            cylinderMesh.normals(),
+                            cylinderMesh.colors(),
+                            cylinderMesh.indices());
+        }
+        return phenotype;
+    }
+    
+    // Génération avec courbure via Catmull-Rom
+    std::vector<Vec3> curvePoints;
+    std::vector<double> curveRadii;
+    
+    // Pour chaque paire de nodes consécutifs
+    for (size_t i = 0; i < spine.nodes.size() - 1; ++i) {
+        // Points de contrôle pour Catmull-Rom
+        Vec3 p0 = (i == 0) ? spine.nodes[i].pos : spine.nodes[i - 1].pos;
+        Vec3 p1 = spine.nodes[i].pos;
+        Vec3 p2 = spine.nodes[i + 1].pos;
+        Vec3 p3 = (i + 2 < spine.nodes.size()) ? spine.nodes[i + 2].pos : spine.nodes[i + 1].pos;
+        
+        double r1 = spine.nodes[i].radius;
+        double r2 = spine.nodes[i + 1].radius;
+        
+        // Subdivision adaptative basée sur longueur du segment
+        double segmentLength = (p2 - p1).length();
+        int subdivisions = std::max(MIN_SUBDIVISION, 
+                                   std::min(MAX_SUBDIVISION, 
+                                          static_cast<int>(segmentLength * 10 * curvatureSensitivity)));
+        
+        // Interpoler le long de la courbe
+        for (int j = 0; j < subdivisions; ++j) {
+            double t = static_cast<double>(j) / subdivisions;
+            Vec3 point = catmullRomInterpolate(p0, p1, p2, p3, t);
+            double radius = r1 + (r2 - r1) * t;
+            
+            curvePoints.push_back(point);
+            curveRadii.push_back(radius);
+        }
+    }
+    
+    // Ajouter le dernier point
+    curvePoints.push_back(spine.nodes.back().pos);
+    curveRadii.push_back(spine.nodes.back().radius);
+    
+    // Générer cylindre courbé
+    Phenotype curvedMesh = generateCurvedCylinder(curvePoints, curveRadii, 8, spineColor);
+    phenotype.addMesh(curvedMesh.vertices(),
+                     curvedMesh.normals(),
+                     curvedMesh.colors(),
+                     curvedMesh.indices());
+    
+    // Générer branches si nécessaire
+    if (spine.growthRules.branchingProbability > 0.0) {
+        for (size_t i = 0; i < spine.nodes.size(); ++i) {
+            std::vector<BranchSegment> branches = generateBranches(spine, i, 0);
+            
+            for (const auto& branch : branches) {
+                if (branch.nodes.size() >= 2) {
+                    // Générer géométrie pour cette branche
+                    std::vector<Vec3> branchPoints;
+                    std::vector<double> branchRadii;
+                    
+                    for (const auto& node : branch.nodes) {
+                        branchPoints.push_back(node.pos);
+                        branchRadii.push_back(node.radius);
+                    }
+                    
+                    Phenotype branchMesh = generateCurvedCylinder(branchPoints, branchRadii, 6, spineColor);
+                    phenotype.addMesh(branchMesh.vertices(),
+                                    branchMesh.normals(),
+                                    branchMesh.colors(),
+                                    branchMesh.indices());
+                }
+            }
+        }
+    }
+    
+    return phenotype;
+}
+
+Vec3 SimpleDeveloper::catmullRomInterpolate(const Vec3& p0, const Vec3& p1, 
+                                            const Vec3& p2, const Vec3& p3, 
+                                            double t) const {
+    double t2 = t * t;
+    double t3 = t2 * t;
+    
+    // Formule de Catmull-Rom avec tension = 0.5
+    Vec3 result = 0.5 * (
+        (2.0 * p1) +
+        (-p0 + p2) * t +
+        (2.0 * p0 - 5.0 * p1 + 4.0 * p2 - p3) * t2 +
+        (-p0 + 3.0 * p1 - 3.0 * p2 + p3) * t3
+    );
+    
+    return result;
+}
+
+std::vector<BranchSegment> SimpleDeveloper::generateBranches(const Spine& spine, 
+                                                             int nodeIndex, 
+                                                             int depth) {
+    std::vector<BranchSegment> branches;
+    
+    // Limite de profondeur de récursion
+    if (depth >= MAX_BRANCH_DEPTH) {
+        return branches;
+    }
+    
+    // Vérifier la probabilité de branching
+    const double branchProb = spine.growthRules.branchingProbability;
+    double randomValue = static_cast<double>(rand()) / RAND_MAX;
+    if (branchProb <= 0.0 || randomValue > branchProb) {
+        return branches;
+    }
+    
+    // Nombre de branches à créer
+    int numBranches = 1;
+    if (spine.growthRules.radialRepetition) {
+        numBranches = 4; // 4 branches équiréparties par défaut
+    }
+    
+    const Vec3& parentPos = spine.nodes[nodeIndex].pos;
+    const double parentRadius = spine.nodes[nodeIndex].radius;
+    
+    // Direction du spine au node actuel
+    Vec3 spineDirection = {0, 1, 0};
+    if (nodeIndex + 1 < static_cast<int>(spine.nodes.size())) {
+        spineDirection = (spine.nodes[nodeIndex + 1].pos - parentPos).normalized();
+    } else if (nodeIndex > 0) {
+        spineDirection = (parentPos - spine.nodes[nodeIndex - 1].pos).normalized();
+    }
+    
+    // Range d'angle de branching
+    double minAngle = spine.growthRules.branchingAngleRange[0] * M_PI / 180.0;
+    double maxAngle = spine.growthRules.branchingAngleRange[1] * M_PI / 180.0;
+    double branchAngle = minAngle + (maxAngle - minAngle) * (static_cast<double>(rand()) / RAND_MAX);
+    
+    // Créer les branches
+    for (int i = 0; i < numBranches; ++i) {
+        BranchSegment branch;
+        branch.parentNodeIndex = nodeIndex;
+        branch.depth = depth;
+        branch.angle = branchAngle;
+        
+        // Angle azimutal pour répartition radiale
+        double azimuth = (2.0 * M_PI * i) / numBranches;
+        
+        // Construire une base orthonormale
+        Vec3 up = {0, 0, 1};
+        if (std::abs(spineDirection.dot(up)) > 0.99) {
+            up = {1, 0, 0};
+        }
+        Vec3 right = spineDirection.cross(up).normalized();
+        Vec3 forward = spineDirection.cross(right).normalized();
+        
+        // Direction de la branche avec angle polaire et azimutal
+        Vec3 radialDir = right * std::cos(azimuth) + forward * std::sin(azimuth);
+        branch.branchDirection = (spineDirection * std::cos(branchAngle) + 
+                                 radialDir * std::sin(branchAngle)).normalized();
+        
+        // Créer nodes pour la branche (version simplifiée: 2-3 nodes)
+        double branchLength = 0.3 + 0.2 * (static_cast<double>(rand()) / RAND_MAX);
+        double branchRadiusFactor = 0.6 + 0.2 * (static_cast<double>(rand()) / RAND_MAX);
+        
+        SpineNode node1;
+        node1.pos = parentPos + branch.branchDirection * (branchLength * 0.5);
+        node1.radius = parentRadius * branchRadiusFactor;
+        
+        SpineNode node2;
+        node2.pos = parentPos + branch.branchDirection * branchLength;
+        node2.radius = parentRadius * branchRadiusFactor * 0.7;
+        
+        branch.nodes.push_back(node1);
+        branch.nodes.push_back(node2);
+        
+        branches.push_back(branch);
+    }
+    
+    return branches;
+}
+
+Phenotype SimpleDeveloper::generateCurvedCylinder(const std::vector<Vec3>& points,
+                                                  const std::vector<double>& radii,
+                                                  int radialSegments,
+                                                  const Color& color) {
+    Phenotype mesh;
+    
+    if (points.size() < 2 || points.size() != radii.size()) {
+        return mesh;
+    }
+    
+    std::vector<Vec3> vertices;
+    std::vector<Vec3> normals;
+    std::vector<Color> colors;
+    std::vector<uint32_t> indices;
+    
+    // Générer les cercles à chaque point de la courbe
+    for (size_t i = 0; i < points.size(); ++i) {
+        const Vec3& center = points[i];
+        double radius = radii[i];
+        
+        // Calculer direction locale
+        Vec3 tangent;
+        if (i < points.size() - 1) {
+            tangent = (points[i + 1] - center).normalized();
+        } else {
+            tangent = (center - points[i - 1]).normalized();
+        }
+        
+        // Construire base orthonormale
+        Vec3 up = {0, 1, 0};
+        if (std::abs(tangent.dot(up)) > 0.99) {
+            up = {1, 0, 0};
+        }
+        Vec3 right = tangent.cross(up).normalized();
+        Vec3 forward = tangent.cross(right).normalized();
+        
+        // Générer cercle
+        for (int j = 0; j < radialSegments; ++j) {
+            double angle = (2.0 * M_PI * j) / radialSegments;
+            Vec3 radialDir = right * std::cos(angle) + forward * std::sin(angle);
+            
+            Vec3 vertex = center + radialDir * radius;
+            vertices.push_back(vertex);
+            normals.push_back(radialDir); // Normal radiale
+            colors.push_back(color);
+        }
+    }
+    
+    // Générer indices pour quads entre cercles consécutifs
+    for (size_t i = 0; i < points.size() - 1; ++i) {
+        for (int j = 0; j < radialSegments; ++j) {
+            int next = (j + 1) % radialSegments;
+            
+            uint32_t i0 = i * radialSegments + j;
+            uint32_t i1 = i * radialSegments + next;
+            uint32_t i2 = (i + 1) * radialSegments + next;
+            uint32_t i3 = (i + 1) * radialSegments + j;
+            
+            // Triangle 1
+            indices.push_back(i0);
+            indices.push_back(i1);
+            indices.push_back(i2);
+            
+            // Triangle 2
+            indices.push_back(i0);
+            indices.push_back(i2);
+            indices.push_back(i3);
+        }
+    }
+    
+    // Calculer normales lissées
+    std::vector<Vec3> smoothNormals = calculateSmoothNormals(vertices, indices);
+    
+    mesh.addMesh(vertices, smoothNormals, colors, indices);
+    return mesh;
+}
+
+std::vector<Vec3> SimpleDeveloper::calculateSmoothNormals(const std::vector<Vec3>& vertices,
+                                                          const std::vector<uint32_t>& indices) const {
+    std::vector<Vec3> normals(vertices.size(), Vec3{0, 0, 0});
+    
+    // Accumuler normales des faces adjacentes
+    for (size_t i = 0; i < indices.size(); i += 3) {
+        uint32_t i0 = indices[i];
+        uint32_t i1 = indices[i + 1];
+        uint32_t i2 = indices[i + 2];
+        
+        Vec3 v0 = vertices[i0];
+        Vec3 v1 = vertices[i1];
+        Vec3 v2 = vertices[i2];
+        
+        Vec3 edge1 = v1 - v0;
+        Vec3 edge2 = v2 - v0;
+        Vec3 faceNormal = edge1.cross(edge2);
+        
+        normals[i0] += faceNormal;
+        normals[i1] += faceNormal;
+        normals[i2] += faceNormal;
+    }
+    
+    // Normaliser
+    for (auto& normal : normals) {
+        normal = normal.normalized();
+    }
+    
+    return normals;
 }
 
 } // namespace PhenoLab
