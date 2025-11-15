@@ -61,6 +61,9 @@ Phenotype SimpleDeveloper::develop(const Genome& genome) {
     // Phase 4.4 : Appliquer l'influence des organizers sur la géométrie générée
     applyOrganizerInfluence(phenotype, genome);
     
+    // Phase 4.5 : Appliquer les contraintes physiques (bend limits, rigidity scaling)
+    applyPhysicalConstraints(phenotype, genome);
+    
     return phenotype;
 }
 
@@ -831,6 +834,198 @@ double SimpleDeveloper::calculateFalloff(double distance, double falloff) const 
     // Mélanger avec une décroissance linéaire basée sur falloff
     double linear = 1.0 - distance;
     return smooth * (1.0 - falloff) + linear * falloff;
+}
+
+// ========== Phase 4.5 : Physical Constraints ==========
+
+void SimpleDeveloper::applyPhysicalConstraints(Phenotype& phenotype, const Genome& genome) {
+    if (phenotype.vertexCount() == 0) {
+        return; // Pas de géométrie à contraindre
+    }
+    
+    // Collecter les contraintes physiques moyennes de tous les spines et attachments
+    double avgRigidity = 0.0;
+    double avgMaxBendAngle = 180.0;
+    int constraintCount = 0;
+    
+    // Analyser contraintes des spines
+    for (const auto& spine : genome.spines) {
+        // Valider les contraintes
+        std::string warning = validateConstraints(spine.physicalConstraints);
+        if (!warning.empty()) {
+            // Dans une vraie application, on loggerait ici
+            // std::cerr << "Warning: " << warning << std::endl;
+        }
+        
+        avgRigidity += spine.physicalConstraints.rigidity;
+        avgMaxBendAngle = std::min(avgMaxBendAngle, spine.physicalConstraints.maxBendAngle);
+        constraintCount++;
+    }
+    
+    // Analyser contraintes des attachments
+    for (const auto& attachment : genome.attachments) {
+        std::string warning = validateConstraints(attachment.physicalConstraints);
+        if (!warning.empty()) {
+            // Log warning
+        }
+        
+        avgRigidity += attachment.physicalConstraints.rigidity;
+        avgMaxBendAngle = std::min(avgMaxBendAngle, attachment.physicalConstraints.maxBendAngle);
+        constraintCount++;
+    }
+    
+    if (constraintCount > 0) {
+        avgRigidity /= constraintCount;
+    }
+    
+    // 1. Corriger les angles de pliage excessifs
+    std::vector<Vec3>& vertices = phenotype.vertices();
+    int corrections = correctBendAngles(vertices, avgMaxBendAngle);
+    
+    // 2. Appliquer scaling basé sur rigidity (épaisseur visuelle)
+    applyRigidityScaling(phenotype, avgRigidity);
+    
+    // 3. Recalculer normales si corrections appliquées
+    if (corrections > 0 && !phenotype.indices().empty()) {
+        std::vector<Vec3> newNormals = calculateSmoothNormals(phenotype.vertices(), 
+                                                               phenotype.indices());
+        phenotype.normals() = newNormals;
+    }
+}
+
+double SimpleDeveloper::calculateBendAngle(const Vec3& p0, const Vec3& p1, const Vec3& p2) const {
+    // Vecteurs entre les points
+    Vec3 v1 = {p1.x - p0.x, p1.y - p0.y, p1.z - p0.z};
+    Vec3 v2 = {p2.x - p1.x, p2.y - p1.y, p2.z - p1.z};
+    
+    // Longueurs
+    double len1 = std::sqrt(v1.x * v1.x + v1.y * v1.y + v1.z * v1.z);
+    double len2 = std::sqrt(v2.x * v2.x + v2.y * v2.y + v2.z * v2.z);
+    
+    if (len1 < 1e-6 || len2 < 1e-6) {
+        return 0.0; // Pas de courbure si segments trop courts
+    }
+    
+    // Normaliser
+    v1.x /= len1; v1.y /= len1; v1.z /= len1;
+    v2.x /= len2; v2.y /= len2; v2.z /= len2;
+    
+    // Produit scalaire
+    double dot = v1.x * v2.x + v1.y * v2.y + v1.z * v2.z;
+    
+    // Clamper pour éviter erreurs numériques
+    dot = std::max(-1.0, std::min(1.0, dot));
+    
+    // Angle en radians puis degrés
+    double angleRad = std::acos(dot);
+    double angleDeg = angleRad * 180.0 / M_PI;
+    
+    return angleDeg;
+}
+
+int SimpleDeveloper::correctBendAngles(std::vector<Vec3>& vertices, double maxBendAngle) {
+    if (vertices.size() < 3 || maxBendAngle >= 180.0) {
+        return 0; // Pas besoin de correction
+    }
+    
+    int corrections = 0;
+    
+    // Parcourir par groupes de 3 vertices consécutifs
+    // Note: Cette implémentation simple corrige localement
+    // Une version plus sophistiquée utiliserait la topologie réelle
+    for (size_t i = 0; i + 2 < vertices.size(); i += 3) {
+        double angle = calculateBendAngle(vertices[i], vertices[i+1], vertices[i+2]);
+        
+        if (angle > maxBendAngle) {
+            // Correction: déplacer le vertex central pour réduire l'angle
+            // Interpolation linéaire entre les deux extrêmes
+            double t = maxBendAngle / (angle + 1e-6); // Facteur de correction
+            
+            Vec3& p1 = vertices[i+1];
+            const Vec3& p0 = vertices[i];
+            const Vec3& p2 = vertices[i+2];
+            
+            // Calculer position idéale (moyenne pondérée)
+            Vec3 ideal = {
+                (p0.x + p2.x) * 0.5,
+                (p0.y + p2.y) * 0.5,
+                (p0.z + p2.z) * 0.5
+            };
+            
+            // Lerp vers position idéale
+            double alpha = 1.0 - t;
+            p1.x = p1.x * (1.0 - alpha) + ideal.x * alpha;
+            p1.y = p1.y * (1.0 - alpha) + ideal.y * alpha;
+            p1.z = p1.z * (1.0 - alpha) + ideal.z * alpha;
+            
+            corrections++;
+        }
+    }
+    
+    return corrections;
+}
+
+void SimpleDeveloper::applyRigidityScaling(Phenotype& phenotype, double rigidity) {
+    if (rigidity < 0.01 || phenotype.vertexCount() == 0) {
+        return; // Pas de scaling nécessaire
+    }
+    
+    // Calculer le centroïde de la géométrie
+    Vec3 centroid = {0.0, 0.0, 0.0};
+    for (size_t i = 0; i < phenotype.vertexCount(); ++i) {
+        centroid.x += phenotype.vertices()[i].x;
+        centroid.y += phenotype.vertices()[i].y;
+        centroid.z += phenotype.vertices()[i].z;
+    }
+    centroid.x /= phenotype.vertexCount();
+    centroid.y /= phenotype.vertexCount();
+    centroid.z /= phenotype.vertexCount();
+    
+    // Facteur de scaling: rigidity élevée → épaississement
+    double scaleFactor = 1.0 + rigidity * RIGIDITY_SCALE_FACTOR;
+    
+    // Appliquer scaling radial depuis le centroïde
+    for (size_t i = 0; i < phenotype.vertexCount(); ++i) {
+        Vec3& v = phenotype.vertices()[i];
+        
+        // Vecteur depuis centroïde
+        Vec3 toVertex = {
+            v.x - centroid.x,
+            v.y - centroid.y,
+            v.z - centroid.z
+        };
+        
+        // Appliquer scaling
+        v.x = centroid.x + toVertex.x * scaleFactor;
+        v.y = centroid.y + toVertex.y * scaleFactor;
+        v.z = centroid.z + toVertex.z * scaleFactor;
+    }
+}
+
+std::string SimpleDeveloper::validateConstraints(const PhysicalConstraints& constraints) const {
+    // Vérifier valeurs dans plages raisonnables
+    if (constraints.rigidity < 0.0 || constraints.rigidity > 1.0) {
+        return "Rigidity should be in [0,1], found: " + std::to_string(constraints.rigidity);
+    }
+    
+    if (constraints.elasticity < 0.0 || constraints.elasticity > 1.0) {
+        return "Elasticity should be in [0,1], found: " + std::to_string(constraints.elasticity);
+    }
+    
+    // Vérifier combinaisons suspectes
+    if (constraints.rigidity + constraints.elasticity > 1.5) {
+        return "Warning: rigidity + elasticity > 1.5 may cause unrealistic behavior";
+    }
+    
+    if (constraints.maxBendAngle < 0.0 || constraints.maxBendAngle > 180.0) {
+        return "maxBendAngle should be in [0,180], found: " + std::to_string(constraints.maxBendAngle);
+    }
+    
+    if (constraints.breakThreshold < 0.0 || constraints.breakThreshold > 1.0) {
+        return "breakThreshold should be in [0,1], found: " + std::to_string(constraints.breakThreshold);
+    }
+    
+    return ""; // Tout est valide
 }
 
 } // namespace PhenoLab

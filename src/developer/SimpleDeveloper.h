@@ -203,12 +203,58 @@ private:
      */
     double calculateFalloff(double distance, double falloff) const;
     
+    // ========== Phase 4.5 : Physical Constraints ==========
+    
+    /**
+     * @brief Applique les contraintes physiques sur le phénotype
+     * @param phenotype Le phénotype à contraindre (modifié in-place)
+     * @param genome Le genome contenant les contraintes physiques
+     * 
+     * Valide et corrige la géométrie selon rigidity, elasticity, maxBendAngle.
+     * Ajuste l'épaisseur visuelle selon rigidity. Détecte configurations impossibles.
+     */
+    void applyPhysicalConstraints(Phenotype& phenotype, const Genome& genome);
+    
+    /**
+     * @brief Calcule l'angle de courbure entre trois points consécutifs
+     * @param p0 Point précédent
+     * @param p1 Point central
+     * @param p2 Point suivant
+     * @return Angle en degrés [0, 180]
+     */
+    double calculateBendAngle(const Vec3& p0, const Vec3& p1, const Vec3& p2) const;
+    
+    /**
+     * @brief Ajuste les vertices pour respecter maxBendAngle
+     * @param vertices Liste des vertices à corriger
+     * @param maxBendAngle Angle maximal de pliage en degrés
+     * @return Nombre de corrections appliquées
+     */
+    int correctBendAngles(std::vector<Vec3>& vertices, double maxBendAngle);
+    
+    /**
+     * @brief Applique un scaling radial basé sur rigidity (visual thickness)
+     * @param phenotype Le phénotype à modifier
+     * @param rigidity Facteur de rigidité [0,1]
+     * 
+     * Plus rigidity est élevée, plus les vertices sont écartés du centre (épaississement)
+     */
+    void applyRigidityScaling(Phenotype& phenotype, double rigidity);
+    
+    /**
+     * @brief Vérifie la validité des contraintes physiques
+     * @param constraints Les contraintes à valider
+     * @return Message d'avertissement si configuration suspecte, chaîne vide sinon
+     */
+    std::string validateConstraints(const PhysicalConstraints& constraints) const;
+    
     // Paramètres de génération
     static constexpr int MAX_BRANCH_DEPTH = 3;  ///< Limite de profondeur de récursion
     static constexpr int MIN_SUBDIVISION = 4;   ///< Nombre minimum de subdivisions par segment
     static constexpr int MAX_SUBDIVISION = 32;  ///< Nombre maximum de subdivisions
     static constexpr int PLANAR_SUBDIVISIONS = 2;  ///< Subdivisions pour attachments planaires
     static constexpr double MAX_ORGANIZER_INFLUENCE = 2.0;  ///< Influence maximale cumulée (clamp)
+    static constexpr double RIGIDITY_SCALE_FACTOR = 0.2;  ///< Facteur de scaling pour rigidity visuelle
 };
 
 } // namespace PhenoLab

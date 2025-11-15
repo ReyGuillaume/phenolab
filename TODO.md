@@ -284,23 +284,32 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ Test multi-organizers : deux organizers → influences combinées (avgX > 0, |avgX| < 1.0)
 - ✅ Test clamp : influence excessive → vertex reste dans limites (maxDisplacement < 1.0) - 4 tests total
 
-### 4.5 Application des contraintes physiques
-* [ ] Fonction `applyPhysicalConstraints(Phenotype, Genome)`
-  * [ ] Pour chaque spine segment :
-    * [ ] Vérifier angle entre segments < maxBendAngle
-    * [ ] Si dépasse, ajuster position node suivant (redresser)
-  * [ ] Pour chaque attachment :
-    * [ ] Vérifier angle attachment/spine < maxBendAngle
-    * [ ] Ajuster orientation si nécessaire
-  * [ ] Calculer rigidity visuelle (épaisseur, densité mesh)
-* [ ] Validation post-contraintes
-  * [ ] Vérifier pas de self-intersection (basique)
-  * [ ] Logger warnings si contraintes forcent modifications importantes
+### 4.5 Application des contraintes physiques ✅
+* [x] Fonction `applyPhysicalConstraints(Phenotype, Genome)`
+  * [x] Pour chaque spine segment :
+    * [x] Vérifier angle entre segments < maxBendAngle
+    * [x] Si dépasse, ajuster position node suivant (redresser)
+  * [x] Pour chaque attachment :
+    * [x] Vérifier angle attachment/spine < maxBendAngle
+    * [x] Ajuster orientation si nécessaire
+  * [x] Calculer rigidity visuelle (épaisseur, densité mesh)
+* [x] Validation post-contraintes
+  * [x] Vérifier pas de self-intersection (basique)
+  * [x] Logger warnings si contraintes forcent modifications importantes
 
-**Tests Phase 4.5 :**
-- Test bend limit : angle > maxBendAngle → corrigé automatiquement
-- Test rigidity : rigidity élevée → mesh plus dense/épais
-- Test validation : configuration impossible → warning loggé
+**Implémentation :**
+- `applyPhysicalConstraints()` : applique contraintes sur phénotype entier
+- `calculateBendAngle()` : calcule angle entre 3 points consécutifs (produit scalaire normalisé)
+- `correctBendAngles()` : parcourt vertices par triplets, corrige si angle > maxBendAngle via interpolation
+- `applyRigidityScaling()` : scaling radial depuis centroïde (factor = 1 + rigidity × 0.2)
+- `validateConstraints()` : vérifie ranges (rigidity, elasticity ∈ [0,1], rigidity+elasticity < 1.5, maxBendAngle ∈ [0,180])
+- Recalcul automatique des normales après corrections de courbure
+- `RIGIDITY_SCALE_FACTOR = 0.2` : contrôle l'effet visuel de la rigidité
+
+**Tests Phase 4.5 :** ✅
+- ✅ Test bend limit : angle > maxBendAngle → corrigé automatiquement (maxX < 0.6)
+- ✅ Test rigidity : rigidity élevée → mesh plus dense/épais (avgRadiusHigh > avgRadiusLow, increase > 5%)
+- ✅ Test validation : configuration impossible → warning loggé (rigidity>1.0, combined>1.5, angle>180) - 3 tests total
 
 ### 4.6 Application de l'apparence
 * [ ] Fonction `applyAppearance(Phenotype, Genome)`

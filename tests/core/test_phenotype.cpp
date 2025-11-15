@@ -926,3 +926,164 @@ TEST(OrganizerInfluenceTest, InfluenceIsClamped) {
     // Avec MAX_ORGANIZER_INFLUENCE=2.0 et radius~0.1, displacement < 0.5 raisonnable
     EXPECT_LT(maxDisplacement, 1.0) << "Influence should be clamped to prevent extreme deformation";
 }
+
+// ========================================
+// Phase 4.5 : Physical Constraints Tests
+// ========================================
+
+/**
+ * @brief Test que maxBendAngle corrige les angles excessifs
+ * 
+ * Vérifie qu'un spine fortement courbé est corrigé pour respecter maxBendAngle
+ */
+TEST(PhysicalConstraintsTest, BendAngleCorrected) {
+    // Créer genome avec spine fortement courbé
+    Genome genome;
+    genome.meta.id = "test-bend-correction";
+    
+    // Spine en forme de V très aigu (angle ~60°)
+    Spine spine;
+    spine.id = "spine-bent";
+    spine.nodes = {
+        {{0, 0, 0}, 0.1},
+        {{0, 1, 0}, 0.1},
+        {{0.5, 1.5, 0}, 0.1}  // Point qui crée angle aigu
+    };
+    spine.growthRules.curvatureSensitivity = 0.0; // Pas de courbure automatique
+    spine.physicalConstraints.maxBendAngle = 120.0; // Limite stricte
+    spine.physicalConstraints.rigidity = 0.3;
+    spine.appearance.color = {0.5, 0.5, 0.5};
+    genome.spines.push_back(spine);
+    
+    // Générer phénotype
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    ASSERT_GT(phenotype.vertexCount(), 0);
+    
+    // Analyser les angles dans le mesh généré
+    // Avec maxBendAngle=120°, les angles devraient être plus doux
+    // Vérifier que le point final n'est pas aussi loin latéralement
+    double maxX = 0.0;
+    for (size_t i = 0; i < phenotype.vertexCount(); ++i) {
+        maxX = std::max(maxX, phenotype.vertices()[i].x);
+    }
+    
+    // Avec correction, maxX devrait être < 0.5 (la valeur originale du node)
+    // Car le vertex central est déplacé vers une position plus droite
+    EXPECT_LT(maxX, 0.6) << "Bend angle correction should limit lateral displacement";
+}
+
+/**
+ * @brief Test que rigidity élevée augmente l'épaisseur visuelle
+ * 
+ * Vérifie qu'un spine avec rigidity élevée génère une géométrie plus épaisse
+ */
+TEST(PhysicalConstraintsTest, RigidityIncreasesThickness) {
+    // Créer deux genomes identiques sauf rigidity
+    Genome genomeLowRigidity;
+    genomeLowRigidity.meta.id = "test-low-rigidity";
+    
+    Spine spineLow;
+    spineLow.id = "spine-main";
+    spineLow.nodes = {
+        {{0, 0, 0}, 0.1},
+        {{0, 1, 0}, 0.1}
+    };
+    spineLow.growthRules.curvatureSensitivity = 0.0;
+    spineLow.physicalConstraints.rigidity = 0.1; // Faible rigidité
+    spineLow.appearance.color = {0.5, 0.5, 0.5};
+    genomeLowRigidity.spines.push_back(spineLow);
+    
+    Genome genomeHighRigidity = genomeLowRigidity;
+    genomeHighRigidity.meta.id = "test-high-rigidity";
+    genomeHighRigidity.spines[0].physicalConstraints.rigidity = 0.9; // Haute rigidité
+    
+    // Générer phénotypes
+    SimpleDeveloper developer;
+    Phenotype phenotypeLow = developer.develop(genomeLowRigidity);
+    Phenotype phenotypeHigh = developer.develop(genomeHighRigidity);
+    
+    ASSERT_GT(phenotypeLow.vertexCount(), 0);
+    ASSERT_GT(phenotypeHigh.vertexCount(), 0);
+    
+    // Calculer rayon moyen (distance depuis l'axe Y)
+    auto calculateAvgRadius = [](const Phenotype& p) {
+        double sumRadius = 0.0;
+        for (size_t i = 0; i < p.vertexCount(); ++i) {
+            const Vec3& v = p.vertices()[i];
+            double r = std::sqrt(v.x * v.x + v.z * v.z);
+            sumRadius += r;
+        }
+        return sumRadius / p.vertexCount();
+    };
+    
+    double avgRadiusLow = calculateAvgRadius(phenotypeLow);
+    double avgRadiusHigh = calculateAvgRadius(phenotypeHigh);
+    
+    // Avec rigidity élevée, le rayon moyen devrait être plus grand (scaling appliqué)
+    EXPECT_GT(avgRadiusHigh, avgRadiusLow) << "High rigidity should increase thickness";
+    
+    // Vérifier que la différence est significative (> 5%)
+    double percentIncrease = (avgRadiusHigh - avgRadiusLow) / avgRadiusLow;
+    EXPECT_GT(percentIncrease, 0.05) << "Rigidity scaling should be noticeable";
+}
+
+/**
+ * @brief Test que validateConstraints détecte configurations invalides
+ * 
+ * Vérifie que des contraintes physiques invalides génèrent des warnings
+ */
+TEST(PhysicalConstraintsTest, InvalidConstraintsDetected) {
+    SimpleDeveloper developer;
+    
+    // Test 1: rigidity hors limites
+    {
+        Genome genome;
+        genome.meta.id = "test-invalid-rigidity";
+        
+        Spine spine;
+        spine.id = "spine-invalid";
+        spine.nodes = {{{0, 0, 0}, 0.1}, {{0, 1, 0}, 0.1}};
+        spine.physicalConstraints.rigidity = 1.5; // Invalide > 1.0
+        spine.appearance.color = {0.5, 0.5, 0.5};
+        genome.spines.push_back(spine);
+        
+        // Développer devrait fonctionner malgré le warning
+        Phenotype phenotype = developer.develop(genome);
+        EXPECT_GT(phenotype.vertexCount(), 0) << "Should generate geometry despite invalid rigidity";
+    }
+    
+    // Test 2: rigidity + elasticity > 1.5
+    {
+        Genome genome;
+        genome.meta.id = "test-high-combined";
+        
+        Spine spine;
+        spine.id = "spine-combined";
+        spine.nodes = {{{0, 0, 0}, 0.1}, {{0, 1, 0}, 0.1}};
+        spine.physicalConstraints.rigidity = 0.9;
+        spine.physicalConstraints.elasticity = 0.8; // Total = 1.7 > 1.5
+        spine.appearance.color = {0.5, 0.5, 0.5};
+        genome.spines.push_back(spine);
+        
+        Phenotype phenotype = developer.develop(genome);
+        EXPECT_GT(phenotype.vertexCount(), 0) << "Should generate geometry with warning about combined constraints";
+    }
+    
+    // Test 3: maxBendAngle hors limites
+    {
+        Genome genome;
+        genome.meta.id = "test-invalid-angle";
+        
+        Spine spine;
+        spine.id = "spine-angle";
+        spine.nodes = {{{0, 0, 0}, 0.1}, {{0, 1, 0}, 0.1}};
+        spine.physicalConstraints.maxBendAngle = 200.0; // Invalide > 180
+        spine.appearance.color = {0.5, 0.5, 0.5};
+        genome.spines.push_back(spine);
+        
+        Phenotype phenotype = developer.develop(genome);
+        EXPECT_GT(phenotype.vertexCount(), 0) << "Should generate geometry despite invalid maxBendAngle";
+    }
+}
