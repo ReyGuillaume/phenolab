@@ -403,31 +403,42 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - Test déduplication : vertices dupliqués → supprimés, indices ajustés
 - Test validation : indices invalides → erreur détectée
 
-### 5.3 Shaders de base (Phong Lighting)
-* [ ] Vertex Shader (`assets/shaders/basic.vert`)
-  * [ ] Input : position, normal, color, material
-  * [ ] Uniforms : MVP matrices (Model, View, Projection)
-  * [ ] Output : position world, normal world, color, material (vers fragment)
-  * [ ] Transformer position et normal en world space
-* [ ] Fragment Shader (`assets/shaders/basic.frag`)
-  * [ ] Input : position world, normal world, color, material
-  * [ ] Uniforms : lightPos, lightColor, cameraPos
-  * [ ] Calcul Phong :
-    * [ ] Ambient : color × 0.1
-    * [ ] Diffuse : max(dot(normal, lightDir), 0) × lightColor × color
-    * [ ] Specular : pow(max(dot(reflect, viewDir), 0), shininess) × lightColor
-    * [ ] Shininess calculé depuis roughness : shininess = (1 - roughness) × 128
-  * [ ] Metallic : interpoler entre diffuse et reflective
-  * [ ] Output : couleur finale (vec4 RGBA)
-* [ ] Classe `Shader` pour charger et compiler
-  * [ ] Méthode `loadFromFile(vert, frag)`
-  * [ ] Méthode `use()` / `setUniform(name, value)`
-  * [ ] Gestion erreurs compilation avec logs détaillés
+### 5.3 Shaders de base (Phong Lighting) ✅
+* [x] Vertex Shader (`assets/shaders/basic.vert`)
+  * [x] Input : position, normal, color, material
+  * [x] Uniforms : MVP matrices (Model, View, Projection)
+  * [x] Output : position world, normal world, color, material (vers fragment)
+  * [x] Transformer position et normal en world space
+* [x] Fragment Shader (`assets/shaders/basic.frag`)
+  * [x] Input : position world, normal world, color, material
+  * [x] Uniforms : lightPos, lightColor, cameraPos
+  * [x] Calcul Phong :
+    * [x] Ambient : color × ambientStrength
+    * [x] Diffuse : max(dot(normal, -lightDir), 0) × lightColor × color
+    * [x] Specular : pow(max(dot(normal, halfDir), 0), shininess) × lightColor (Blinn-Phong)
+    * [x] Shininess calculé depuis roughness : mix(128, 4, roughness)
+  * [x] Metallic : modulation specular (0.3 non-metal, 1.0 metal)
+  * [x] Output : couleur finale (vec4 RGBA)
+* [x] Classe `Shader` pour charger et compiler
+  * [x] Méthode `loadFromFile(vert, frag)` et `loadFromSource()`
+  * [x] Méthode `use()` / `unuse()`
+  * [x] Setters uniforms : setInt, setFloat, setVec3, setMat3, setMat4
+  * [x] Move semantics (non-copyable, movable)
+  * [x] Gestion erreurs compilation avec logs détaillés
 
-**Tests Phase 5.3 :**
-- Test compilation : shaders compilent sans erreur
-- Test uniforms : setUniform("lightPos", vec3) → valeur passée correctement
-- Test rendu : dessiner triangle → couleur Phong visible
+**Implémentation :**
+- `basic.vert` : transforme vertices en world/clip space, normal matrix pour scaling non-uniforme
+- `basic.frag` : Blinn-Phong (halfDir au lieu de reflect), roughness → shininess, metallic modifie specular
+- `Shader` : compilation/linking avec erreurs détaillées, getUniformLocation avec cache, cleanup RAII
+
+**Tests Phase 5.3 :** ✅
+- ✅ Test compilation : shader simple compile sans erreur (CompilationFromSource)
+- ✅ Test syntaxe invalide : erreur détectée avec log (CompilationFailureInvalidSyntax)
+- ✅ Test uniforms : setMat4/setVec3/setFloat/setInt fonctionnent (UniformSetters)
+- ✅ Test fichiers : load basic.vert/frag depuis assets/ (LoadFromFile)
+- ✅ Test Phong uniforms : tous uniforms Phong passés sans erreur (PhongShaderUniforms)
+- ✅ Test move semantics : constructeur/assignation move (MoveSemantics)
+- ✅ Test rendu : triangle dessiné avec Phong lighting, pas d'erreur OpenGL (RenderWithPhongLighting) - 7 tests total
 
 ### 5.4 Instancing pour performances (optionnel)
 * [ ] Détection des meshes répétitifs

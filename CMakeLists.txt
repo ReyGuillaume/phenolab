@@ -88,6 +88,7 @@ add_library(phenolab-core STATIC
     src/developer/SimpleDeveloper.cpp
     src/renderer/GLMesh.cpp
     src/renderer/MeshBuilder.cpp
+    src/renderer/Shader.cpp
     src/ui/EditorPanel.cpp
     src/ui/Viewport3D.cpp
 )
