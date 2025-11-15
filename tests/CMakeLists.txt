@@ -7,6 +7,7 @@ add_executable(phenolab-tests
     utils/test_build.cpp
     ui/test_window.cpp
     ui/test_editor_panel.cpp
+    ui/test_viewport3d.cpp
 )
 
 target_link_libraries(phenolab-tests PRIVATE
@@ -14,6 +15,7 @@ target_link_libraries(phenolab-tests PRIVATE
     glfw
     imgui
     GTest::gtest_main
+    ${OPENGL_LIBRARIES}
 )
 
 target_include_directories(phenolab-tests PRIVATE

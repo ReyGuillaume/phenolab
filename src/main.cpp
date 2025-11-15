@@ -1,4 +1,4 @@
-// main.cpp - Phase 2.2: Panel gauche - Éditeur JSON
+// main.cpp - Phase 2.3: Panel droit - Viewport 3D OpenGL
 #include <iostream>
 
 // Silencer les avertissements de dépréciation OpenGL sur macOS
@@ -10,6 +10,7 @@
 #include <imgui_impl_opengl3.h>
 
 #include "ui/EditorPanel.h"
+#include "ui/Viewport3D.h"
 
 // Callback pour gérer les erreurs GLFW
 static void glfw_error_callback(int error, const char* description) {
@@ -28,14 +29,11 @@ int main(int argc, char* argv[]) {
         return -1;
     }
 
-    // Configuration du contexte OpenGL 3.3 Core Profile
-    glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 3);
-    glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 3);
-    glfwWindowHint(GLFW_OPENGL_PROFILE, GLFW_OPENGL_CORE_PROFILE);
-    
-    #ifdef __APPLE__
-    glfwWindowHint(GLFW_OPENGL_FORWARD_COMPAT, GL_TRUE);
-    #endif
+    // Configuration du contexte OpenGL 2.1 (mode Compatibility pour glBegin/glEnd)
+    // Note: OpenGL Core Profile 3.3+ ne supporte pas le mode immédiat utilisé dans Viewport3D
+    glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 2);
+    glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 1);
+    // Ne pas spécifier de profil pour avoir le Compatibility Profile par défaut
 
     // Créer la fenêtre GLFW
     const int window_width = 1280;
@@ -63,7 +61,8 @@ int main(int argc, char* argv[]) {
     ImGui::StyleColorsDark();
 
     // Initialiser les backends ImGui
-    const char* glsl_version = "#version 330";
+    // GLSL 120 pour OpenGL 2.1 (Compatibility Profile)
+    const char* glsl_version = "#version 120";
     ImGui_ImplGlfw_InitForOpenGL(window, true);
     ImGui_ImplOpenGL3_Init(glsl_version);
 
@@ -72,6 +71,9 @@ int main(int argc, char* argv[]) {
 
     // Créer le panel d'édition JSON
     PhenoLab::EditorPanel editorPanel;
+    
+    // Créer le viewport 3D
+    PhenoLab::Viewport3D viewport3D;
     
     // Définir le callback de génération
     editorPanel.setGenerateCallback([](const std::string& jsonContent) {
@@ -114,13 +116,19 @@ int main(int argc, char* argv[]) {
         // Colonne gauche: Panel d'édition JSON
         editorPanel.render();
         
-        // Colonne droite: Viewport 3D (pour l'instant, juste un placeholder)
+        // Colonne droite: Viewport 3D
         ImGui::NextColumn();
-        ImGui::BeginChild("Viewport3D", ImVec2(0, 0), true);
+        ImGui::BeginChild("Viewport3DPanel", ImVec2(0, 0), true);
+        
+        // En-tête du viewport
         ImGui::Text("Viewport 3D");
+        ImGui::SameLine();
+        ImGui::Text("| %.1f FPS", io.Framerate);
         ImGui::Separator();
-        ImGui::Text("Le viewport 3D sera implémenté dans la phase 2.3");
-        ImGui::Text("Application: %.1f FPS", io.Framerate);
+        
+        // Rendu du viewport 3D
+        viewport3D.render();
+        
         ImGui::EndChild();
         
         ImGui::Columns(1);

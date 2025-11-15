@@ -62,20 +62,20 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ Test génération : JSON valide → callback déclenché avec succès
 
 ### 2.3 Panel droit - Viewport 3D OpenGL
-* [ ] Créer classe `Viewport3D`
-  * [ ] Widget `ImGui::BeginChild` avec flags pour capturer input souris
-  * [ ] Framebuffer offscreen pour rendu 3D isolé
-  * [ ] Texture attachée au framebuffer pour affichage dans ImGui
-* [ ] Gestion du redimensionnement
-  * [ ] Resize framebuffer quand panel change de taille
-  * [ ] Ajuster aspect ratio caméra dynamiquement
-* [ ] Clear color et grid de référence (optionnel)
-  * [ ] Dessiner grille au sol pour repères spatiaux
+* [x] Créer classe `Viewport3D`
+  * [x] Widget `ImGui::BeginChild` avec flags pour capturer input souris
+  * [x] Framebuffer offscreen pour rendu 3D isolé
+  * [x] Texture attachée au framebuffer pour affichage dans ImGui
+* [x] Gestion du redimensionnement
+  * [x] Resize framebuffer quand panel change de taille
+  * [x] Ajuster aspect ratio caméra dynamiquement
+* [x] Clear color et grid de référence (optionnel)
+  * [x] Dessiner grille au sol pour repères spatiaux
 
 **Tests Phase 2.3 :**
-- Test viewport : panel 3D affiche sans corruption visuelle
-- Test resize : redimensionner fenêtre → viewport s'adapte correctement
-- Test isolation : dessiner forme simple (cube/sphère) dans viewport
+- ✅ Test viewport : panel 3D affiche sans corruption visuelle
+- ✅ Test resize : redimensionner fenêtre → viewport s'adapte correctement
+- ✅ Test isolation : dessiner forme simple (cube/sphère) dans viewport
 
 ### 2.4 Layout et ergonomie
 * [ ] Layout horizontal splitté (ImGui Docking ou colonnes)

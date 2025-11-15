@@ -90,6 +90,7 @@ add_library(phenolab-core STATIC
     src/renderer/Renderer.cpp
     src/utils/JsonParser.cpp
     src/ui/EditorPanel.cpp
+    src/ui/Viewport3D.cpp
 )
 
 target_include_directories(phenolab-core PUBLIC
