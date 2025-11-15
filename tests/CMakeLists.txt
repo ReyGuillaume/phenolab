@@ -9,6 +9,7 @@ add_executable(phenolab-tests
     core/test_genome_validator.cpp
     core/test_genome_export.cpp
     renderer/test_glmesh.cpp
+    renderer/test_meshbuilder.cpp
     utils/test_build.cpp
     ui/test_window.cpp
     ui/test_editor_panel.cpp

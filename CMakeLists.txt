@@ -87,6 +87,7 @@ add_library(phenolab-core STATIC
     src/core/GenomeValidator.cpp
     src/developer/SimpleDeveloper.cpp
     src/renderer/GLMesh.cpp
+    src/renderer/MeshBuilder.cpp
     src/ui/EditorPanel.cpp
     src/ui/Viewport3D.cpp
 )
