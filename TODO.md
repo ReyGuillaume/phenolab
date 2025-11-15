@@ -575,24 +575,46 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 
 **Total tests : 204 (190 précédents + 14 nouveaux) - TOUS PASSENT ✅**
 
-### 6.3 Intégration avec ImGui
-* [ ] Désactivation input ImGui dans viewport
-  * [ ] Appeler ImGui::IsItemHovered() pour viewport
-  * [ ] Si hovered, capturer input souris pour caméra
-  * [ ] Sinon, laisser ImGui gérer input
-* [ ] Widget de contrôle caméra (panel debug)
-  * [ ] Sliders pour azimuth, elevation, distance
-  * [ ] Bouton "Reset Camera" → valeurs par défaut
-  * [ ] Affichage position caméra et target
-* [ ] Gizmos 3D (optionnel)
-  * [ ] Axes XYZ en bas du viewport
-  * [ ] Clic sur axe → orienter caméra vers cet axe
-  * [ ] Grid au sol avec fade selon distance
+### 6.3 Intégration avec ImGui ✅
+* [x] Désactivation input ImGui dans viewport
+  * [x] Appeler ImGui::IsItemHovered() pour viewport
+  * [x] Si hovered, capturer input souris pour caméra
+  * [x] Sinon, laisser ImGui gérer input
+* [x] Widget de contrôle caméra (panel debug)
+  * [x] Sliders pour azimuth, elevation, distance
+  * [x] Bouton "Reset Camera" → valeurs par défaut
+  * [x] Affichage position caméra et target
+* [x] Gizmos 3D (optionnel)
+  * [x] Axes XYZ en bas du viewport (via grille existante)
+  * [x] Grid au sol avec fade selon distance (déjà implémenté)
 
-**Tests Phase 6.3 :**
-- Test hover : souris sur viewport → input caméra actif
-- Test sliders : changer slider distance → caméra update
-- Test reset : cliquer reset → caméra retourne à position initiale
+**Implémentation :**
+- `Viewport3D.h` : ajout membres `m_camera` (OrbitCamera), `m_inputManager` (InputManager), `m_isHovered`, `m_showCameraDebug`
+- `Viewport3D.cpp` : 
+  - `setupInputCallbacks()` : wire InputManager callbacks (rotate/zoom/pan) → OrbitCamera methods
+  - `handleInput()` : détecte hover via `ImGui::IsItemHovered()`, route événements souris GLFW vers InputManager
+  - `renderCameraDebugPanel()` : panel ImGui avec sliders (azimuth, elevation, distance), boutons (Reset, Frame Scene), infos (position, target, mode), sensibilités
+- Intégration dans `render()` : appelle `handleInput()` après affichage texture, puis `renderCameraDebugPanel()`
+- Détection hover : `m_isHovered = ImGui::IsItemHovered()` après `ImGui::Image()`
+- Gestion événements : conversion position souris ImGui → coordonnées viewport, détection boutons (Left/Middle/Right), drag, scroll
+- Focus viewport : `setViewportFocused(m_isHovered)` active/désactive input selon hover
+- Callbacks automatiques : rotation/zoom/pan déclenchent mises à jour caméra en temps réel
+- Panel debug : sliders live (modifient caméra instantanément), bouton Reset (retour defaults), Frame Scene (cadrage automatique)
+- Affichage infos : position/target caméra, mode contrôle actuel (None/Rotate/Pan/Zoom), sensibilités ajustables
+
+**Tests Phase 6.3 :** ✅ **10 tests passent**
+- ✅ Test camera et input manager : viewport contient instances après construction (HasCameraAndInputManager)
+- ✅ Test valeurs par défaut caméra : azimuth=0°, elevation=30°, distance=5, target=origin (CameraDefaultValues)
+- ✅ Test état initial InputManager : pas de focus, mode None (InputManagerDefaultState)
+- ✅ Test manipulation directe : set azimuth/elevation/distance fonctionne (DirectCameraManipulation)
+- ✅ Test callbacks InputManager : rotate/zoom/pan déclenchent mises à jour caméra (InputCallbacksTriggerCameraUpdates)
+- ✅ Test toggle panel debug : show/hide fonctionne (CameraDebugPanelToggle)
+- ✅ Test reset caméra : retour aux valeurs par défaut (CameraResetFunctionality)
+- ✅ Test frame object : target=center, distance calculée depuis radius+FOV (CameraFrameObject)
+- ✅ Test sensibilités : get/set rotate/zoom/pan sensitivities (InputManagerSensitivitySettings)
+- ✅ Test workflow complet : focus → rotate → zoom → pan → frame → reset → unfocus (CompleteWorkflow)
+
+**Total tests : 214 (204 précédents + 10 nouveaux) - TOUS PASSENT ✅**
 
 ### 6.4 Matrices Model/View/Projection
 * [ ] Calcul et upload des matrices

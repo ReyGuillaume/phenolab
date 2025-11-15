@@ -12,6 +12,13 @@
 #endif
 
 #include <glm/glm.hpp>
+#include <memory>
+
+// Forward declarations
+namespace phenolab {
+    class OrbitCamera;
+    class InputManager;
+}
 
 namespace PhenoLab {
 
@@ -20,6 +27,7 @@ namespace PhenoLab {
  * 
  * Utilise un framebuffer OpenGL pour le rendu hors écran,
  * puis affiche la texture résultante dans un widget ImGui.
+ * Intègre InputManager et OrbitCamera pour les contrôles interactifs.
  */
 class Viewport3D {
 public:
@@ -51,6 +59,32 @@ public:
      */
     void setShowGrid(bool show) { m_showGrid = show; }
 
+    /**
+     * @brief Obtenir la caméra orbitale
+     */
+    phenolab::OrbitCamera* getCamera() { return m_camera.get(); }
+
+    /**
+     * @brief Obtenir le gestionnaire d'input
+     */
+    phenolab::InputManager* getInputManager() { return m_inputManager.get(); }
+
+    /**
+     * @brief Activer/désactiver le panneau de debug caméra
+     */
+    void setShowCameraDebug(bool show) { m_showCameraDebug = show; }
+
+    /**
+     * @brief Vérifier si le panneau de debug est affiché
+     */
+    bool isShowingCameraDebug() const { return m_showCameraDebug; }
+
+    /**
+     * @brief Traiter les événements d'input GLFW
+     * @param window Fenêtre GLFW
+     */
+    void handleInput(GLFWwindow* window);
+
 private:
     /**
      * @brief Créer ou recréer le framebuffer
@@ -72,6 +106,16 @@ private:
      */
     void drawTestCube();
 
+    /**
+     * @brief Afficher le panneau de debug de la caméra
+     */
+    void renderCameraDebugPanel();
+
+    /**
+     * @brief Configurer les callbacks InputManager → OrbitCamera
+     */
+    void setupInputCallbacks();
+
     // Dimensions du viewport
     int m_width;
     int m_height;
@@ -87,6 +131,15 @@ private:
     // Options d'affichage
     bool m_showGrid;
     bool m_showTestCube;
+    bool m_showCameraDebug;
+
+    // Camera et input
+    std::unique_ptr<phenolab::OrbitCamera> m_camera;
+    std::unique_ptr<phenolab::InputManager> m_inputManager;
+
+    // État de l'input
+    bool m_isHovered;
+    glm::vec2 m_lastMousePos;
 };
 
 } // namespace PhenoLab

@@ -1,4 +1,6 @@
 #include "Viewport3D.h"
+#include "renderer/OrbitCamera.h"
+#include "renderer/InputManager.h"
 #include <imgui.h>
 #include <iostream>
 #include <cmath>
@@ -17,8 +19,14 @@ Viewport3D::Viewport3D()
     , m_clearColor(0.2f, 0.25f, 0.3f, 1.0f)
     , m_showGrid(true)
     , m_showTestCube(true)
+    , m_showCameraDebug(true)
+    , m_camera(std::make_unique<phenolab::OrbitCamera>())
+    , m_inputManager(std::make_unique<phenolab::InputManager>())
+    , m_isHovered(false)
+    , m_lastMousePos(0.0f, 0.0f)
 {
     createFramebuffer(m_width, m_height);
+    setupInputCallbacks();
     std::cout << "Viewport3D créé (" << m_width << "x" << m_height << ")" << std::endl;
 }
 
@@ -79,8 +87,14 @@ void Viewport3D::render() {
                      ImVec2((float)m_width, (float)m_height),
                      ImVec2(0, 1), ImVec2(1, 0));
         
+        // Gérer l'input après l'affichage pour détecter le hover
+        handleInput(nullptr);
+        
         ImGui::EndChild();
     }
+
+    // Afficher le panneau de debug de la caméra
+    renderCameraDebugPanel();
 }
 
 void Viewport3D::setClearColor(float r, float g, float b, float a) {
@@ -248,6 +262,163 @@ void Viewport3D::drawTestCube() {
     glEnd();
 
     glPopMatrix();
+}
+
+void Viewport3D::setupInputCallbacks() {
+    // Configure les callbacks pour connecter InputManager à OrbitCamera
+    
+    // Rotation: mise à jour de l'azimuth et elevation
+    m_inputManager->setRotateCallback([this](double deltaAzimuth, double deltaElevation) {
+        m_camera->rotate(deltaAzimuth, deltaElevation);
+    });
+
+    // Zoom: mise à jour de la distance
+    m_inputManager->setZoomCallback([this](double delta) {
+        m_camera->zoom(delta);
+    });
+
+    // Pan: déplacement de la cible
+    m_inputManager->setPanCallback([this](double deltaX, double deltaY) {
+        m_camera->pan(deltaX, deltaY);
+    });
+}
+
+void Viewport3D::handleInput(GLFWwindow* window) {
+    // Détecter si le viewport est survolé
+    m_isHovered = ImGui::IsItemHovered();
+    m_inputManager->setViewportFocused(m_isHovered);
+
+    // Traiter les événements souris si le viewport est survolé
+    if (m_isHovered) {
+        // Position de la souris
+        ImVec2 mousePos = ImGui::GetMousePos();
+        ImVec2 windowPos = ImGui::GetWindowPos();
+        ImVec2 cursorPos = ImGui::GetCursorPos();
+        
+        // Position relative au viewport
+        double x = mousePos.x - windowPos.x - cursorPos.x;
+        double y = mousePos.y - windowPos.y - cursorPos.y;
+
+        // Boutons souris
+        if (ImGui::IsMouseClicked(ImGuiMouseButton_Left)) {
+            bool shift = ImGui::GetIO().KeyShift;
+            m_inputManager->onMouseButtonDown(phenolab::InputManager::MouseButton::Left, x, y, shift);
+        }
+        if (ImGui::IsMouseClicked(ImGuiMouseButton_Middle)) {
+            m_inputManager->onMouseButtonDown(phenolab::InputManager::MouseButton::Middle, x, y, false);
+        }
+        if (ImGui::IsMouseClicked(ImGuiMouseButton_Right)) {
+            m_inputManager->onMouseButtonDown(phenolab::InputManager::MouseButton::Right, x, y, false);
+        }
+
+        // Release
+        if (ImGui::IsMouseReleased(ImGuiMouseButton_Left)) {
+            m_inputManager->onMouseButtonUp(phenolab::InputManager::MouseButton::Left);
+        }
+        if (ImGui::IsMouseReleased(ImGuiMouseButton_Middle)) {
+            m_inputManager->onMouseButtonUp(phenolab::InputManager::MouseButton::Middle);
+        }
+        if (ImGui::IsMouseReleased(ImGuiMouseButton_Right)) {
+            m_inputManager->onMouseButtonUp(phenolab::InputManager::MouseButton::Right);
+        }
+
+        // Mouvement
+        if (ImGui::IsMouseDragging(ImGuiMouseButton_Left, 0.0f) || 
+            ImGui::IsMouseDragging(ImGuiMouseButton_Middle, 0.0f)) {
+            m_inputManager->onMouseMove(x, y);
+        }
+
+        // Scroll
+        float wheelY = ImGui::GetIO().MouseWheel;
+        if (wheelY != 0.0f) {
+            m_inputManager->onMouseScroll(wheelY);
+        }
+
+        m_lastMousePos = glm::vec2(x, y);
+    }
+}
+
+void Viewport3D::renderCameraDebugPanel() {
+    if (!m_showCameraDebug) {
+        return;
+    }
+
+    ImGui::Begin("Camera Debug", &m_showCameraDebug);
+
+    // Sliders pour les paramètres de la caméra
+    float azimuth = static_cast<float>(m_camera->getAzimuth());
+    float elevation = static_cast<float>(m_camera->getElevation());
+    float distance = static_cast<float>(m_camera->getDistance());
+
+    if (ImGui::SliderFloat("Azimuth", &azimuth, 0.0f, 360.0f, "%.1f°")) {
+        m_camera->setAzimuth(azimuth);
+    }
+
+    if (ImGui::SliderFloat("Elevation", &elevation, -89.0f, 89.0f, "%.1f°")) {
+        m_camera->setElevation(elevation);
+    }
+
+    if (ImGui::SliderFloat("Distance", &distance, 0.1f, 50.0f, "%.2f", ImGuiSliderFlags_Logarithmic)) {
+        m_camera->setDistance(distance);
+    }
+
+    ImGui::Separator();
+
+    // Affichage de la position et target
+    glm::vec3 pos = m_camera->getPosition();
+    glm::vec3 target = m_camera->getTarget();
+
+    ImGui::Text("Position: (%.2f, %.2f, %.2f)", pos.x, pos.y, pos.z);
+    ImGui::Text("Target:   (%.2f, %.2f, %.2f)", target.x, target.y, target.z);
+
+    ImGui::Separator();
+
+    // Bouton Reset
+    if (ImGui::Button("Reset Camera")) {
+        m_camera->reset();
+    }
+
+    ImGui::SameLine();
+
+    // Bouton Frame Scene
+    if (ImGui::Button("Frame Scene")) {
+        // Cadrer sur une sphère de rayon 5 au centre
+        m_camera->frameObject(glm::vec3(0.0f, 0.0f, 0.0f), 5.0f);
+    }
+
+    ImGui::Separator();
+
+    // Informations sur l'input
+    ImGui::Text("Viewport Hovered: %s", m_isHovered ? "Yes" : "No");
+    
+    const char* modeStr = "None";
+    auto mode = m_inputManager->getControlMode();
+    if (mode == phenolab::InputManager::ControlMode::Rotate) modeStr = "Rotate";
+    else if (mode == phenolab::InputManager::ControlMode::Pan) modeStr = "Pan";
+    else if (mode == phenolab::InputManager::ControlMode::Zoom) modeStr = "Zoom";
+    
+    ImGui::Text("Control Mode: %s", modeStr);
+
+    ImGui::Separator();
+
+    // Sensibilités
+    float rotateSens = static_cast<float>(m_inputManager->getRotateSensitivity());
+    float zoomSens = static_cast<float>(m_inputManager->getZoomSensitivity());
+    float panSens = static_cast<float>(m_inputManager->getPanSensitivity());
+
+    if (ImGui::SliderFloat("Rotate Sensitivity", &rotateSens, 0.1f, 2.0f, "%.2f")) {
+        m_inputManager->setRotateSensitivity(rotateSens);
+    }
+
+    if (ImGui::SliderFloat("Zoom Sensitivity", &zoomSens, 0.01f, 0.5f, "%.3f")) {
+        m_inputManager->setZoomSensitivity(zoomSens);
+    }
+
+    if (ImGui::SliderFloat("Pan Sensitivity", &panSens, 0.0001f, 0.01f, "%.4f", ImGuiSliderFlags_Logarithmic)) {
+        m_inputManager->setPanSensitivity(panSens);
+    }
+
+    ImGui::End();
 }
 
 } // namespace PhenoLab

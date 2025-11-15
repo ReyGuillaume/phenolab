@@ -13,6 +13,7 @@ add_executable(phenolab-tests
     renderer/test_shader.cpp
     renderer/test_orbitcamera.cpp
     renderer/test_inputmanager.cpp
+    renderer/test_camera_imgui_integration.cpp
     utils/test_build.cpp
     ui/test_window.cpp
     ui/test_editor_panel.cpp
