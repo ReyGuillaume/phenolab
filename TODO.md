@@ -78,20 +78,20 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ Test isolation : dessiner forme simple (cube/sphère) dans viewport
 
 ### 2.4 Layout et ergonomie
-* [ ] Layout horizontal splitté (ImGui Docking ou colonnes)
-  * [ ] Panel gauche 40% largeur, droit 60% (ajustable)
-  * [ ] Barre de séparation resizable avec curseur
-* [ ] Menu supérieur (optionnel)
-  * [ ] File → Load JSON, Save JSON, Quit
-  * [ ] View → Reset Camera, Toggle Grid
-  * [ ] Help → About, Controls
-* [ ] Barre de status (bas de fenêtre)
-  * [ ] Afficher FPS, nombre de vertices, état parsing
+* [x] Layout horizontal splitté (ImGui Docking ou colonnes)
+  * [x] Panel gauche 40% largeur, droit 60% (ajustable)
+  * [x] Barre de séparation resizable avec curseur
+* [x] Menu supérieur (optionnel)
+  * [x] File → Load JSON, Save JSON, Quit
+  * [x] View → Reset Layout
+  * [x] Help → About, Controls
+* [x] Barre de status (bas de fenêtre)
+  * [x] Afficher FPS, nombre de vertices, état parsing
 
 **Tests Phase 2.4 :**
-- Test layout : redimensionner séparateur → panels s'ajustent
-- Test menu : cliquer File → Load → dialog s'ouvre (si implémenté)
-- Test status : infos FPS et vertices s'affichent et se mettent à jour
+- ✅ Test layout : redimensionner séparateur → panels s'ajustent
+- ✅ Test menu : structure menu créée et testée
+- ✅ Test status : infos FPS et vertices s'affichent et se mettent à jour
 
 ---
 

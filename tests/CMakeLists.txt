@@ -8,6 +8,7 @@ add_executable(phenolab-tests
     ui/test_window.cpp
     ui/test_editor_panel.cpp
     ui/test_viewport3d.cpp
+    ui/test_layout.cpp
 )
 
 target_link_libraries(phenolab-tests PRIVATE

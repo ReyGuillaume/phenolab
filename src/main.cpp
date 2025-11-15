@@ -83,6 +83,16 @@ int main(int argc, char* argv[]) {
         return true;
     });
 
+    // Variables pour le layout
+    float leftPanelWidth = 0.4f; // 40% par défaut
+    bool showAboutWindow = false;
+    bool showControlsWindow = false;
+    
+    // Variables pour la barre de status
+    int vertexCount = 0;
+    int triangleCount = 0;
+    std::string parsingStatus = "Prêt";
+
     // Boucle de rendu principale
     std::cout << "Démarrage de la boucle de rendu..." << std::endl;
     
@@ -95,35 +105,84 @@ int main(int argc, char* argv[]) {
         ImGui_ImplGlfw_NewFrame();
         ImGui::NewFrame();
 
-        // Layout en deux colonnes
+        // Fenêtre principale plein écran
         ImGui::SetNextWindowPos(ImVec2(0, 0));
         ImGui::SetNextWindowSize(ImGui::GetIO().DisplaySize);
         ImGui::Begin("PhenoLab", nullptr, 
+                     ImGuiWindowFlags_MenuBar |
                      ImGuiWindowFlags_NoTitleBar | 
                      ImGuiWindowFlags_NoResize | 
                      ImGuiWindowFlags_NoMove | 
                      ImGuiWindowFlags_NoCollapse |
                      ImGuiWindowFlags_NoBringToFrontOnFocus);
         
-        // Diviser en deux colonnes: 40% gauche (éditeur), 60% droite (viewport)
-        ImGui::Columns(2, "main_columns", true);
-        static bool first_time = true;
-        if (first_time) {
-            ImGui::SetColumnWidth(0, ImGui::GetWindowWidth() * 0.4f);
-            first_time = false;
+        // === MENU SUPERIEUR ===
+        if (ImGui::BeginMenuBar()) {
+            if (ImGui::BeginMenu("File")) {
+                if (ImGui::MenuItem("Load JSON...", "Ctrl+O")) {
+                    std::cout << "Load JSON (à implémenter)" << std::endl;
+                    // TODO: Ouvrir dialogue de fichier
+                }
+                if (ImGui::MenuItem("Save JSON...", "Ctrl+S")) {
+                    std::cout << "Save JSON (à implémenter)" << std::endl;
+                    // TODO: Sauvegarder le JSON actuel
+                }
+                ImGui::Separator();
+                if (ImGui::MenuItem("Quit", "Alt+F4")) {
+                    glfwSetWindowShouldClose(window, true);
+                }
+                ImGui::EndMenu();
+            }
+            if (ImGui::BeginMenu("View")) {
+                if (ImGui::MenuItem("Reset Layout")) {
+                    leftPanelWidth = 0.4f;
+                }
+                ImGui::EndMenu();
+            }
+            if (ImGui::BeginMenu("Help")) {
+                if (ImGui::MenuItem("About")) {
+                    showAboutWindow = true;
+                }
+                if (ImGui::MenuItem("Controls")) {
+                    showControlsWindow = true;
+                }
+                ImGui::EndMenu();
+            }
+            ImGui::EndMenuBar();
         }
         
-        // Colonne gauche: Panel d'édition JSON
-        editorPanel.render();
+        // === LAYOUT AVEC SPLITTER ===
+        const float windowWidth = ImGui::GetContentRegionAvail().x;
+        const float windowHeight = ImGui::GetContentRegionAvail().y - 25; // Réserver 25px pour status bar
+        const float splitterWidth = 4.0f;
         
-        // Colonne droite: Viewport 3D
-        ImGui::NextColumn();
-        ImGui::BeginChild("Viewport3DPanel", ImVec2(0, 0), true);
+        // Panel gauche (Éditeur JSON)
+        ImGui::BeginChild("LeftPanel", ImVec2(windowWidth * leftPanelWidth - splitterWidth * 0.5f, windowHeight), true);
+        editorPanel.render();
+        ImGui::EndChild();
+        
+        // Splitter vertical redimensionnable
+        ImGui::SameLine();
+        ImGui::Button("##splitter", ImVec2(splitterWidth, windowHeight));
+        if (ImGui::IsItemActive()) {
+            float delta = ImGui::GetIO().MouseDelta.x / windowWidth;
+            leftPanelWidth += delta;
+            // Contraintes: 20% à 80%
+            if (leftPanelWidth < 0.2f) leftPanelWidth = 0.2f;
+            if (leftPanelWidth > 0.8f) leftPanelWidth = 0.8f;
+        }
+        if (ImGui::IsItemHovered()) {
+            ImGui::SetMouseCursor(ImGuiMouseCursor_ResizeEW);
+        }
+        
+        // Panel droit (Viewport 3D)
+        ImGui::SameLine();
+        ImGui::BeginChild("RightPanel", ImVec2(0, windowHeight), true);
         
         // En-tête du viewport
         ImGui::Text("Viewport 3D");
-        ImGui::SameLine();
-        ImGui::Text("| %.1f FPS", io.Framerate);
+        ImGui::SameLine(ImGui::GetContentRegionAvail().x - 80);
+        ImGui::Text("%.1f FPS", ImGui::GetIO().Framerate);
         ImGui::Separator();
         
         // Rendu du viewport 3D
@@ -131,8 +190,41 @@ int main(int argc, char* argv[]) {
         
         ImGui::EndChild();
         
-        ImGui::Columns(1);
+        // === BARRE DE STATUS ===
+        ImGui::Separator();
+        ImGui::Text("Status: %s", parsingStatus.c_str());
+        ImGui::SameLine(ImGui::GetWindowWidth() * 0.4f);
+        ImGui::Text("Vertices: %d | Triangles: %d", vertexCount, triangleCount);
+        ImGui::SameLine(ImGui::GetWindowWidth() * 0.8f);
+        ImGui::Text("%.1f FPS", ImGui::GetIO().Framerate);
+        
         ImGui::End();
+        
+        // === FENETRES ABOUT ET CONTROLS ===
+        if (showAboutWindow) {
+            ImGui::Begin("About PhenoLab", &showAboutWindow, ImGuiWindowFlags_AlwaysAutoResize);
+            ImGui::Text("PhenoLab v0.1.0");
+            ImGui::Separator();
+            ImGui::Text("Éditeur de génomes et générateur de créatures 3D");
+            ImGui::Text("Développé avec C++, OpenGL, ImGui et GLFW");
+            ImGui::Spacing();
+            ImGui::Text("© 2025 PhenoLab Project");
+            ImGui::End();
+        }
+        
+        if (showControlsWindow) {
+            ImGui::Begin("Controls", &showControlsWindow, ImGuiWindowFlags_AlwaysAutoResize);
+            ImGui::Text("=== Viewport 3D ===");
+            ImGui::BulletText("Rotation: Clic gauche + Drag");
+            ImGui::BulletText("Zoom: Molette de la souris");
+            ImGui::BulletText("Pan: Clic milieu + Drag ou Shift + Clic gauche");
+            ImGui::Spacing();
+            ImGui::Text("=== Éditeur JSON ===");
+            ImGui::BulletText("Ctrl+Enter: Générer créature");
+            ImGui::BulletText("Ctrl+O: Charger JSON");
+            ImGui::BulletText("Ctrl+S: Sauvegarder JSON");
+            ImGui::End();
+        }
 
         // Rendu
         ImGui::Render();
