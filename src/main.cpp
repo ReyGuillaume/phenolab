@@ -18,7 +18,7 @@
 #include "core/GenomeParser.h"
 #include "core/GenomeValidator.h"
 #include "developer/SimpleDeveloper.h"
-// #include "renderer/MeshBuilder.h"  // TODO: Phase 5.2
+#include "renderer/MeshBuilder.h"
 
 // Callback pour gérer les erreurs GLFW
 static void glfw_error_callback(int error, const char* description) {
@@ -193,9 +193,13 @@ int main(int argc, char* argv[]) {
             // Phase 4: Build GLMesh
             parsingStatus = "Building mesh...";
             std::cout << "Phase 4: Building OpenGL mesh..." << std::endl;
-            // TODO: Phase 5.2 - MeshBuilder
-            // phenolab::MeshBuilder meshBuilder;
-            // auto glMesh = meshBuilder.buildFromPhenotype(phenotype);
+            
+            auto meshStartTime = std::chrono::high_resolution_clock::now();
+            phenolab::GLMesh glMesh = phenolab::MeshBuilder::buildFromPhenotype(phenotype);
+            auto meshEndTime = std::chrono::high_resolution_clock::now();
+            auto meshDuration = std::chrono::duration_cast<std::chrono::milliseconds>(meshEndTime - meshStartTime);
+            
+            std::cout << "  ✓ Mesh built (" << meshDuration.count() << " ms)" << std::endl;
             
             // Phase 5: Update viewport with mesh
             parsingStatus = "Updating viewport...";

@@ -22,6 +22,7 @@ add_executable(phenolab-tests
     ui/test_editor_generation.cpp
     ui/test_editor_parsing.cpp
     ui/test_phenotype_generation.cpp
+    ui/test_mesh_conversion.cpp
     ui/test_viewport3d.cpp
     ui/test_layout.cpp
 )
@@ -41,4 +42,6 @@ target_include_directories(phenolab-tests PRIVATE
 
 # Discover tests
 include(GoogleTest)
-gtest_discover_tests(phenolab-tests)
+gtest_discover_tests(phenolab-tests
+    PROPERTIES TIMEOUT 10  # Timeout de 10 secondes par test
+)
