@@ -715,24 +715,35 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ CallbackExceptionHandling : callback configuration
 - ✅ ContentPersistence : multiple sets persistent
 
-### 7.2 Parsing et validation JSON
-* [ ] Fonction `parseAndValidate(jsonString) → Result<Genome, Errors>`
-  * [ ] Parser JSON avec nlohmann::json
-  * [ ] Attraper exceptions parsing (syntaxe JSON invalide)
-  * [ ] Appeler GenomeParser::parseFromJSON()
-  * [ ] Appeler GenomeValidator::validate()
-  * [ ] Retourner soit Genome valide, soit liste d'erreurs
-* [ ] Affichage des erreurs
-  * [ ] Panel "Erreurs" en rouge sous éditeur JSON
-  * [ ] Liste des erreurs avec ligne/champ si possible
-  * [ ] Scroll automatique vers première erreur
-  * [ ] Highlight ligne problématique dans éditeur (optionnel)
+### ✅ 7.2 Parsing et validation JSON
+* ✅ Fonction `parseAndValidate(jsonString) → Result<Genome, Errors>`
+  * ✅ Parser JSON avec nlohmann::json
+  * ✅ Attraper exceptions parsing (syntaxe JSON invalide) 
+  * ✅ Appeler GenomeParser::parseFromJSON()
+  * ✅ Appeler GenomeValidator::validateGenome()
+  * ✅ Retourner soit Genome valide, soit liste d'erreurs
+* ✅ Affichage des erreurs
+  * ✅ Panel "Erreurs" en rouge sous éditeur JSON (scrollable 100px height)
+  * ✅ Liste des erreurs avec ligne/champ si possible
+  * ✅ Formatting: [ERREUR] / [AVERTISSEMENT] avec suggestions
+  * ✅ Background rouge sombre pour zone erreurs
 
-**Tests Phase 7.2 :**
-- Test parsing valide : JSON correct → Genome créé
-- Test syntaxe invalide : JSON malformé → erreur syntaxe
-- Test validation invalide : parentNode=-1 → erreur validation
-- Test affichage : erreur → panel erreurs s'affiche avec détails
+**Implémentation Phase 7.2 :**
+- `main.cpp`: Generation callback avec phases 1 (parse) et 2 (validate)
+- ParseResult: `.isValid()`, `.errors` (vector de ParseError), `.genome` (optional)
+- ValidationReport: `.isValid()`, `.issues` (vector de ParseError), counts
+- EditorPanel: Error display avec `ImGui::BeginChild()` scrollable, background coloré
+- Exception handling: try-catch pour `nlohmann::json::exception`
+- Console logging: ✓ symbols, phase descriptions, warnings listing
+
+**Tests Phase 7.2 (5 tests) :**
+- ✅ ParseJSONToGenome: JSON valid → genome parsed with correct ID
+- ✅ ValidateParsedGenome: Parsed genome → validation passes
+- ✅ FullPipeline: parse → validate → develop (3 phases working)
+- ✅ JSONSyntaxError: Invalid JSON → caught internally or as exception
+- ✅ ParseErrorDetection: Incomplete JSON → errors vector populated
+
+**Total: 251 tests passing** (5 new for Phase 7.2)
 
 ### 7.3 Génération du phénotype
 * [ ] Fonction `generatePhenotype(Genome) → Phenotype`

@@ -89,10 +89,18 @@ void EditorPanel::render() {
         clearError();
     }
     
-    // Affichage des erreurs
+    // Affichage des erreurs avec zone scrollable
     if (m_hasError) {
-        ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(1.0f, 0.3f, 0.3f, 1.0f));
-        ImGui::TextWrapped("Erreur: %s", m_errorMessage.c_str());
+        ImGui::PushStyleColor(ImGuiCol_ChildBg, ImVec4(0.3f, 0.1f, 0.1f, 0.3f)); // Fond rouge sombre
+        
+        // Zone scrollable pour erreurs multiples
+        if (ImGui::BeginChild("ErrorPanel", ImVec2(0, 100), true, ImGuiWindowFlags_HorizontalScrollbar)) {
+            ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(1.0f, 0.4f, 0.4f, 1.0f)); // Texte rouge clair
+            ImGui::TextWrapped("%s", m_errorMessage.c_str());
+            ImGui::PopStyleColor();
+        }
+        ImGui::EndChild();
+        
         ImGui::PopStyleColor();
         ImGui::Separator();
     }

@@ -13,11 +13,11 @@
 #include "ui/EditorPanel.h"
 #include "ui/Viewport3D.h"
 
-// TODO: Uncomment when implementing full pipeline
-// #include "core/GenomeParser.h"
-// #include "core/GenomeValidator.h"
-// #include "developer/SimpleDeveloper.h"
-// #include "renderer/MeshBuilder.h"
+// Pipeline includes
+#include "core/GenomeParser.h"
+#include "core/GenomeValidator.h"
+#include "developer/SimpleDeveloper.h"
+// #include "renderer/MeshBuilder.h"  // TODO: Phase 5.2
 
 // Callback pour gérer les erreurs GLFW
 static void glfw_error_callback(int error, const char* description) {
@@ -89,58 +89,134 @@ int main(int argc, char* argv[]) {
     std::string lastGenerationError;
     
     // Définir le callback de génération
-    editorPanel.setGenerateCallback([&viewport3D, &vertexCount, &triangleCount, &parsingStatus, &lastGenerationError](const std::string& jsonContent) {
+    editorPanel.setGenerateCallback([&editorPanel, &viewport3D, &vertexCount, &triangleCount, &parsingStatus, &lastGenerationError](const std::string& jsonContent) {
         std::cout << "=== Génération de créature demandée ===" << std::endl;
         std::cout << "JSON reçu (" << jsonContent.size() << " caractères)" << std::endl;
         
         try {
             // Phase 1: Parse JSON → Genome
             parsingStatus = "Parsing JSON...";
-            // TODO: Uncomment when Phase 5.2 is implemented
-            // phenolab::GenomeParser parser;
-            // phenolab::Genome genome = parser.parseFromJSON(jsonContent);
+            std::cout << "Phase 1: Parsing JSON..." << std::endl;
+            
+            PhenoLab::ParseResult parseResult = PhenoLab::GenomeParser::parseFromJSON(jsonContent);
+            
+            if (!parseResult.isValid()) {
+                // Build error message from parse errors
+                std::string errorMsg = "Erreurs de parsing JSON:\n";
+                for (const auto& error : parseResult.errors) {
+                    errorMsg += "  [" + error.field + "] " + error.message;
+                    if (!error.suggestion.empty()) {
+                        errorMsg += " (Suggestion: " + error.suggestion + ")";
+                    }
+                    errorMsg += "\n";
+                }
+                lastGenerationError = errorMsg;
+                parsingStatus = "Erreur de parsing";
+                editorPanel.setError(errorMsg);
+                std::cerr << errorMsg << std::endl;
+                return false;
+            }
+            
+            PhenoLab::Genome genome = parseResult.genome.value();
+            std::cout << "  ✓ Genome parsé avec succès (id: " << genome.meta.id << ")" << std::endl;
             
             // Phase 2: Validate Genome
             parsingStatus = "Validating genome...";
-            // TODO: Uncomment when Phase 5.2 is implemented
-            // phenolab::GenomeValidator validator;
-            // auto validationResult = validator.validate(genome);
-            // if (!validationResult.isValid()) {
-            //     lastGenerationError = validationResult.getErrorMessage();
-            //     parsingStatus = "Validation failed";
-            //     return false;
-            // }
+            std::cout << "Phase 2: Validating genome..." << std::endl;
+            
+            PhenoLab::ValidationReport validation = PhenoLab::GenomeValidator::validateGenome(genome);
+            
+            if (!validation.isValid()) {
+                // Build error message from validation issues
+                std::string errorMsg = "Erreurs de validation du génome:\n";
+                
+                // Show errors first
+                for (const auto& issue : validation.issues) {
+                    if (issue.level == PhenoLab::ErrorLevel::ERROR) {
+                        errorMsg += "  [ERREUR] [" + issue.field + "] " + issue.message;
+                        if (!issue.suggestion.empty()) {
+                            errorMsg += " (Suggestion: " + issue.suggestion + ")";
+                        }
+                        errorMsg += "\n";
+                    }
+                }
+                
+                // Show warnings
+                for (const auto& issue : validation.issues) {
+                    if (issue.level == PhenoLab::ErrorLevel::WARNING) {
+                        errorMsg += "  [AVERTISSEMENT] [" + issue.field + "] " + issue.message;
+                        if (!issue.suggestion.empty()) {
+                            errorMsg += " (Suggestion: " + issue.suggestion + ")";
+                        }
+                        errorMsg += "\n";
+                    }
+                }
+                
+                lastGenerationError = errorMsg;
+                parsingStatus = "Erreur de validation";
+                editorPanel.setError(errorMsg);
+                std::cerr << errorMsg << std::endl;
+                return false;
+            }
+            
+            std::cout << "  ✓ Genome validé avec succès" << std::endl;
+            
+            // Show warnings if any
+            bool hasWarnings = false;
+            for (const auto& issue : validation.issues) {
+                if (issue.level == PhenoLab::ErrorLevel::WARNING) {
+                    if (!hasWarnings) {
+                        std::cout << "  ⚠ Avertissements:" << std::endl;
+                        hasWarnings = true;
+                    }
+                    std::cout << "    - [" << issue.field << "] " << issue.message << std::endl;
+                }
+            }
             
             // Phase 3: Develop Phenotype
             parsingStatus = "Developing phenotype...";
-            // TODO: Uncomment when Phase 5.2 is implemented
-            // phenolab::SimpleDeveloper developer;
-            // phenolab::Phenotype phenotype = developer.develop(genome);
+            std::cout << "Phase 3: Developing phenotype..." << std::endl;
+            
+            PhenoLab::SimpleDeveloper developer;
+            PhenoLab::Phenotype phenotype = developer.develop(genome);
+            
+            std::cout << "  ✓ Phenotype généré: " << phenotype.vertexCount() 
+                      << " vertices, " << phenotype.triangleCount() << " triangles" << std::endl;
             
             // Phase 4: Build GLMesh
             parsingStatus = "Building mesh...";
-            // TODO: Uncomment when Phase 5.2 is implemented
+            std::cout << "Phase 4: Building OpenGL mesh..." << std::endl;
+            // TODO: Phase 5.2 - MeshBuilder
             // phenolab::MeshBuilder meshBuilder;
             // auto glMesh = meshBuilder.buildFromPhenotype(phenotype);
             
             // Phase 5: Update viewport with mesh
             parsingStatus = "Updating viewport...";
+            std::cout << "Phase 5: Updating viewport..." << std::endl;
             // TODO: Add method to Viewport3D to accept generated mesh
             // viewport3D.setGeneratedMesh(std::move(glMesh));
             
             // Update stats
-            // vertexCount = phenotype.getVertices().size();
-            // triangleCount = phenotype.getIndices().size() / 3;
+            vertexCount = phenotype.vertexCount();
+            triangleCount = phenotype.triangleCount();
             
-            parsingStatus = "Génération réussie!";
+            parsingStatus = "Génération réussie! (" + std::to_string(vertexCount) + " vertices)";
             std::cout << "=== Génération terminée avec succès ===" << std::endl;
             
-            // For now, just placeholder success
             return true;
             
+        } catch (const nlohmann::json::exception& e) {
+            // JSON parsing exception (syntax error)
+            lastGenerationError = std::string("Erreur de syntaxe JSON: ") + e.what();
+            parsingStatus = "Erreur de syntaxe JSON";
+            editorPanel.setError(lastGenerationError);
+            std::cerr << "JSON syntax error: " << e.what() << std::endl;
+            return false;
         } catch (const std::exception& e) {
+            // Other exceptions
             lastGenerationError = std::string("Exception: ") + e.what();
             parsingStatus = "Erreur: " + lastGenerationError;
+            editorPanel.setError(lastGenerationError);
             std::cerr << "Erreur lors de la génération: " << e.what() << std::endl;
             return false;
         }
