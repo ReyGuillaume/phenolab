@@ -92,6 +92,82 @@ PhenoLab/
 
 ---
 
+## Pipeline
+
+```
+                          ┌───────────────────────────────────────────┐
+                          │                 Interface                 │
+                          │     (éditeur JSON + bouton Générer)       │
+                          └───────────────────────────────────────────┘
+                                            │
+                                            ▼
+                          ┌───────────────────────────────────────────┐
+                          │       Lecture / Parsing du Génome         │
+                          │    (JSON → Structures C++ internes)       │
+                          └───────────────────────────────────────────┘
+                                            │
+                     ┌──────────────────────┼──────────────────────────────┐
+                     │                      │                              │
+                     ▼                      ▼                              ▼
+   ┌──────────────────────────┐   ┌──────────────────────────┐   ┌──────────────────────────┐
+   │  Paramètres d’Évolution  │   │     Organisateurs        │   │     Gradients Globaux    │
+   │  mutation / crossover    │   │    influence morpho      │   │ AP / DV / LR             │
+   └──────────────────────────┘   └──────────────────────────┘   └──────────────────────────┘
+                     │                      │                              │
+                     └──────────────┬───────┴──────────────┬───────────────┘
+                                    ▼                      ▼
+                      ┌────────────────────────────────────────────┐
+                      │        Développeur (Developer.cpp)         │
+                      │   Transforme le génome → phénotype brut    │
+                      └────────────────────────────────────────────┘
+                                    │
+              ┌─────────────────────┼───────────────────────────┐
+              │                     │                           │
+              ▼                     ▼                           ▼
+ ┌───────────────────────┐ ┌─────────────────────────┐ ┌───────────────────────────┐
+ │  Spine Builder        │ │  Attachment Builder     │ │   Influence des           │
+ │ - interpolation nodes │ │ - géométrie planaire    │ │   organisateurs           │
+ │ - radius, curvature   │ │ - orientation / parent  │ │ - orientation / branching │
+ │ - règles de croissance│ │ - contraintes locales   │ │ - modulation du radius    │
+ └───────────────────────┘ └─────────────────────────┘ └───────────────────────────┘
+              │                     │                           │
+              └──────────────┬──────┴──────────────┬────────────┘
+                             ▼                     ▼
+               ┌────────────────────────────────────────────────┐
+               │       Phénotype Structuré (Phenotype.h)        │
+               │  - spines extrudés                             │
+               │  - appendices générés                          │
+               │  - contraintes physiques appliquées            │
+               │  - couleurs et matériaux définis               │
+               └────────────────────────────────────────────────┘
+                             │
+                             ▼
+               ┌────────────────────────────────────────────────┐
+               │       Générateur de Géométrie (Mesh Builder)   │
+               │  - triangulation                               │
+               │  - normals                                     │
+               │  - buffers GPU (VBO / VAO / EBO)               │
+               │  - optimisation mesh                           │
+               └────────────────────────────────────────────────┘
+                             │
+                             ▼
+               ┌────────────────────────────────────────────────┐
+               │               Renderer OpenGL                  │
+               │ - shaders (Phong/Blinn-Phong)                  │
+               │ - matrices modèle/vue/projection               │
+               │ - gestion lumière                              │
+               │ - viewport 3D interactif                       │
+               └────────────────────────────────────────────────┘
+                             │
+                             ▼
+                  ┌───────────────────────────────────┐
+                  │    Visualisation 3D Temps Réel    │
+                  │ rotation · zoom · translation     │
+                  │ couleur / texture / structure     │
+                  └───────────────────────────────────┘
+
+```
+
 PhenoLab est un outil **expérimental et modulable**, pensé pour explorer la **relation entre génome abstrait et morphologie 3D**.
 
 ## Contributeurs

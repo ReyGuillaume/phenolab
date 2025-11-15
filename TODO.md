@@ -3,11 +3,10 @@
 Ce fichier contient la roadmap détaillée du projet PhenoLab, découpée en phases numérotées.
 Chaque phase indique les tâches attendues et une spécification de tests unitaires / d'intégration à implémenter pour valider la fonctionnalité.
 
----
 
-## Phase 0 : Configuration initiale et infastructure
+## Phase 1 : Configuration initiale et infastructure
 
-### 0.1 Structure et build system
+### 1.1 Structure et build system
 - [x] Créer l'arborescence complète du projet
   - [x] Dossiers `src/` (core, biology, developer, renderer, utils)
   - [x] Dossiers `examples/`, `assets/`, `tests/` (structure miroir)
@@ -16,109 +15,1163 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
   - [x] Cible `phenolab-core` (bibliothèque)
   - [x] Cible `phenolab-app` (exécutable minimal CLI/GUI)
 
-**Tests Phase 0.1 :**
+**Tests Phase 1.1 :**
 - ✅ Test compilation : le projet configure et compile en Debug sans erreurs (cible minimale : `phenolab-core`)
 - ✅ Test dossier : tous les dossiers listés existent
 
-### 0.2 Framework de tests et CI
+### 1.2 Framework de tests et CI
 - [x] Intégrer Google Test (ou Catch2)
 - [x] Ajouter cible `tests` et exemples de tests
 - [x] Pipeline CI minimal (GitHub Actions) pour compilation + tests
 
-**Tests Phase 0.2 :**
+**Tests Phase 1.2 :**
 - ✅ Test runner : exécuter `ctest` ou l'exécutable de tests avec succès (7 tests passent)
 - ✅ Test CI : workflow GitHub Actions qui lance la compilation et les tests (`.github/workflows/ci.yml` créé)
 
+Voici une **checklist actionable au format Markdown**, organisée étape par étape, pour construire PhenoLab avec l’interface et le rendu OpenGL que vous décrivez :
+
 ---
 
-## Phase 1 : Génome et Modélisation
+## **Phase 2 – Interface en deux panneaux**
 
-### 1.1 Définition des structures du génome
-- [ ] Implémenter les structures de base du génome V7
-  - [ ] Gradients globaux (AP, DV, LR)
-  - [ ] Organizers avec position, rayon, intensité, falloff, persistance
-  - [ ] Fields (macro, meso) avec params spécifiques (tube, lobe, noise)
-  - [ ] Blocs corrélés et hiérarchie multi-échelle
-- [ ] Ajouter mécanismes de mutation et héritage
-  - [ ] Mutation numérique (perturbations)
-  - [ ] Mutation structurelle (swap, duplication, suppression)
-  - [ ] Recombinaison/crossover
+### 2.1 Initialisation de l'environnement graphique
+* [ ] Configurer GLFW pour fenêtre principale
+  * [ ] Créer contexte OpenGL 3.3+ (core profile)
+  * [ ] Configurer callbacks clavier/souris
+  * [ ] Initialiser gestion des événements (polling)
+* [ ] Intégrer Dear ImGui
+  * [ ] Initialiser ImGui avec backend GLFW + OpenGL3
+  * [ ] Configurer style et fonts
+  * [ ] Créer boucle de rendu principale (clear → ImGui → swap buffers)
 
-**Tests Phase 1.1 :**
-- [ ] Vérifier qu’un génome peut être créé, lu et modifié
-- [ ] Vérifier que les mutations appliquent correctement les changements aux champs
+**Tests Phase 2.1 :**
+- Test fenêtre : application lance une fenêtre sans crash, affiche fond uni
+- Test ImGui : fenêtre de debug ImGui (demo window) s'affiche correctement
 
-### 1.2 Générateur de morphologie
-- [ ] Créer moteur de conversion génome → modèle 3D
-  - [ ] Interpréter les gradients pour positionner et dimensionner les volumes
-  - [ ] Appliquer influence des organizers et champs
-  - [ ] Appliquer hiérarchie multi-échelle (macro → meso)
-- [ ] Implémenter surfaces et appendices simplifiés (planaires, cylindriques)
-- [ ] Intégrer physique simplifiée pour rigidité et élasticité des appendices
+### 2.2 Panel gauche - Éditeur JSON
+* [ ] Créer classe `EditorPanel`
+  * [ ] Widget `ImGui::InputTextMultiline` avec scroll
+  * [ ] Buffer texte redimensionnable (min 10KB)
+  * [ ] Syntax highlighting basique (optionnel, coloration manuelle)
+* [ ] Bouton "Générer" / "Parse Genome"
+  * [ ] Validation JSON basique avant parsing
+  * [ ] Affichage messages d'erreur en rouge si parsing échoue
+  * [ ] Callback vers système de génération phénotype
+* [ ] Bouton "Charger exemple" / "Reset"
+  * [ ] Charger template JSON valide depuis `assets/examples/`
 
-**Tests Phase 1.2 :**
-- [ ] Générer un modèle 3D simple à partir d’un génome primitif
-- [ ] Vérifier que les volumes respectent les gradients et organizers
-- [ ] Vérifier que la physique basique ne produit pas de collisions instables
+**Tests Phase 2.2 :**
+- Test édition : écrire et modifier JSON dans le panel sans perte
+- Test validation : JSON invalide → message d'erreur s'affiche
+- Test génération : JSON valide → callback déclenché avec succès
 
-## Phase 2 : Interface Utilisateur
+### 2.3 Panel droit - Viewport 3D OpenGL
+* [ ] Créer classe `Viewport3D`
+  * [ ] Widget `ImGui::BeginChild` avec flags pour capturer input souris
+  * [ ] Framebuffer offscreen pour rendu 3D isolé
+  * [ ] Texture attachée au framebuffer pour affichage dans ImGui
+* [ ] Gestion du redimensionnement
+  * [ ] Resize framebuffer quand panel change de taille
+  * [ ] Ajuster aspect ratio caméra dynamiquement
+* [ ] Clear color et grid de référence (optionnel)
+  * [ ] Dessiner grille au sol pour repères spatiaux
 
-### 2.1 GUI et interactions
-- [ ] Créer fenêtre principale avec bibliothèque GUI (Qt, ImGui ou équivalent)
-- [ ] Ajouter champ texte pour entrer/modifier le génome JSON
-- [ ] Ajouter bouton “Générer” pour lancer la génération de la créature
-- [ ] Ajouter boutons/menus pour sauvegarder et charger des génomes
+**Tests Phase 2.3 :**
+- Test viewport : panel 3D affiche sans corruption visuelle
+- Test resize : redimensionner fenêtre → viewport s'adapte correctement
+- Test isolation : dessiner forme simple (cube/sphère) dans viewport
 
-### 2.2 Vue 3D
-- [ ] Intégrer moteur de rendu 3D (OpenGL, Vulkan, ou moteur existant)
-- [ ] Afficher modèle 3D généré dans la fenêtre
-- [ ] Ajouter contrôles caméra (rotation, zoom, pan)
-- [ ] Ajouter support de rendu des volumes planaires et cylindriques
-- [ ] Optionnel : coloration selon champs de pigmentation du génome
+### 2.4 Layout et ergonomie
+* [ ] Layout horizontal splitté (ImGui Docking ou colonnes)
+  * [ ] Panel gauche 40% largeur, droit 60% (ajustable)
+  * [ ] Barre de séparation resizable avec curseur
+* [ ] Menu supérieur (optionnel)
+  * [ ] File → Load JSON, Save JSON, Quit
+  * [ ] View → Reset Camera, Toggle Grid
+  * [ ] Help → About, Controls
+* [ ] Barre de status (bas de fenêtre)
+  * [ ] Afficher FPS, nombre de vertices, état parsing
 
-**Tests Phase 2 :**
-- [ ] Vérifier que le modèle se met à jour lors du clic sur “Générer”
-- [ ] Vérifier navigation caméra et interaction fluide
-- [ ] Vérifier que le champ texte lit correctement le JSON du génome
+**Tests Phase 2.4 :**
+- Test layout : redimensionner séparateur → panels s'ajustent
+- Test menu : cliquer File → Load → dialog s'ouvre (si implémenté)
+- Test status : infos FPS et vertices s'affichent et se mettent à jour
 
-## Phase 3 : Mutations et évolution
+---
 
-### 3.1 Application des mutations
-- [ ] Implémenter interface pour appliquer mutations aléatoires ou contrôlées
-- [ ] Afficher changements en temps réel dans la vue 3D
-- [ ] Implémenter historique / undo des mutations
+## **Phase 3 – Système génomique**
 
-### 3.2 Reproduction et héritage
-- [ ] Permettre combinaison de deux génomes pour créer un descendant
-- [ ] Appliquer crossover et persistance selon paramètres de la V7
-- [ ] Ajouter indicateurs de variation morphologique
+### 3.1 Structures de données du Genome V7 - fichier GENOME.md
+* [ ] Implémenter types de base (`Vec3`, `Color`)
+  * [ ] Opérateurs mathématiques : addition, soustraction, produit scalaire, normalisation
+  * [ ] Serialization/deserialization JSON avec nlohmann::json
+* [ ] Implémenter structures évolutives
+  * [ ] `Meta` : id, generation, lineage
+  * [ ] `Evolution` : heritability, mutationOperators, recombination
+  * [ ] `GlobalGradients` : AP, DV, LR avec mutationRate/Magnitude
+* [ ] Implémenter structures morphologiques
+  * [ ] `Organizer` : position, radius, intensity, falloff, persistence
+  * [ ] `SpineNode` : pos, radius
+  * [ ] `Spine` : id, nodes[], growthRules, physicalConstraints, appearance, evoMeta
+  * [ ] `Attachment` : id, type, parentNode, orientation, size, constraints, appearance, evoMeta
+* [ ] Implémenter structures de cohérence
+  * [ ] `CorrelatedBlock` : membres liés avec mutationCoupling
+  * [ ] `MultiScale` : macro/meso/micro
 
-**Tests Phase 3 :**
-- [ ] Vérifier que mutation et recombinaison modifient correctement le modèle
-- [ ] Vérifier cohérence des blocs corrélés après mutation
+**Tests Phase 3.1 :**
+- Test structures : instancier chaque struct, vérifier valeurs par défaut
+- Test Vec3 : opérations math (addition, dot product, normalization)
+- Test serialization : struct → JSON → struct préserve valeurs
 
-## Phase 4 : Sauvegarde et export
+### 3.2 Parsing JSON → Genome - fichier GENOME.md
+* [ ] Classe `GenomeParser` avec méthode `parseFromJSON(json_string)`
+  * [ ] Parser meta, evolution, globalGradients
+  * [ ] Parser liste organizers (vector)
+  * [ ] Parser liste spines (nodes, rules, constraints, appearance)
+  * [ ] Parser liste attachments
+  * [ ] Parser correlatedBlocks et multiScale
+* [ ] Validation stricte avec messages d'erreur détaillés
+  * [ ] Vérifier champs obligatoires présents
+  * [ ] Vérifier types (nombre, string, array)
+  * [ ] Vérifier valeurs dans range valide (ex: prob ∈ [0,1], radius > 0)
+  * [ ] Retourner liste d'erreurs avec ligne/champ problématique
+* [ ] Gestion des valeurs par défaut
+  * [ ] Si champ optionnel absent, utiliser valeur par défaut
+  * [ ] Logger warnings pour champs manquants non-critiques
 
-### 4.1 Gestion des fichiers
-- [ ] Implémenter sauvegarde du génome complet en JSON
-- [ ] Implémenter export du modèle 3D (format OBJ/PLY simplifié)
-- [ ] Ajouter interface pour charger des génomes existants
+**Tests Phase 3.2 :**
+- Test parsing valide : JSON complet → Genome correct, tous champs peuplés
+- Test parsing invalide : JSON incomplet → liste d'erreurs précises
+- Test valeurs limites : radius=0, prob=1.5 → erreurs détectées
+- Test par défaut : JSON minimal → valeurs par défaut appliquées
 
-**Tests Phase 4 :**
-- [ ] Vérifier que les fichiers exportés peuvent être réimportés et régénèrent le même modèle
-- [ ] Vérifier l’intégrité du JSON du génome
+### 3.3 Validation de cohérence du Genome - fichier GENOME.md
+* [ ] Classe `GenomeValidator`
+  * [ ] Valider cohérence spines : nodes en ordre croissant, radius positifs
+  * [ ] Valider attachments : parentNode existe, orientation normalisée
+  * [ ] Valider organizers : positions dans range raisonnable
+  * [ ] Valider correlatedBlocks : membres existent (spine-main, organizers[0]...)
+  * [ ] Vérifier contraintes physiques cohérentes (rigidity+elasticity < 1.5)
+* [ ] Retourner rapport de validation
+  * [ ] Niveau : ERROR, WARNING, INFO
+  * [ ] Message : description problème + suggestion de fix
 
-## Phase 5 : Optimisations et extensions
+**Tests Phase 3.3 :**
+- Test cohérence : parentNode invalide → ERROR détecté
+- Test physique : rigidity=2.0 → WARNING suggérant valeur < 1.0
+- Test references : correlatedBlock référence spine inexistant → ERROR
 
-### 5.1 Performance
-- [ ] Optimiser génération des volumes et rendu 3D
-- [ ] Implémenter culling, LOD ou simplification pour grandes créatures
+### 3.4 Génération et export de Genome
+* [ ] Méthode `Genome::toJSON()` pour sérialisation
+  * [ ] Export complet avec tous champs
+  * [ ] Pretty print avec indentation
+* [ ] Fonction `createDefaultGenome()` pour template de base
+  * [ ] Spine simple (3 nodes linéaires)
+  * [ ] 2 organizers (anterior/posterior)
+  * [ ] 1-2 attachments basiques
+* [ ] Sauvegarde fichier
+  * [ ] `saveToFile(filename)` écrit JSON sur disque
+  * [ ] Gestion erreurs I/O avec messages clairs
 
-### 5.2 Extensions futures
-- [ ] Ajouter niveaux de détail supplémentaires si nécessaire
-- [ ] Ajouter interaction physique plus réaliste (contraintes articulaires locales)
-- [ ] Ajouter coloration et texture plus avancée
+**Tests Phase 3.4 :**
+- Test export : Genome → JSON → parsing → valeurs identiques
+- Test default : createDefaultGenome() → JSON valide
+- Test fichier : save puis load → données préservées
 
-**Tests Phase 5 :**
-- [ ] Vérifier fluidité de génération et rendu pour différents génomes
-- [ ] Vérifier stabilité et absence de crash lors de mutations complexes
+### 3.5 Système de mutation (optionnel, pour évolution)
+* [ ] Classe `GenomeMutator`
+  * [ ] Mutation paramétrique : perturber valeurs numériques (gaussian)
+  * [ ] Mutation structurelle : dupliquer/supprimer node/attachment
+  * [ ] Mutation swap : échanger deux elements
+  * [ ] Respecter mutationRate et mutationMagnitude de chaque élément
+* [ ] Appliquer contraintes post-mutation
+  * [ ] Re-valider genome après mutation
+  * [ ] Clamp valeurs dans ranges valides
+  * [ ] Rejeter mutation si génère genome invalide
+
+**Tests Phase 3.5 :**
+- Test mutation paramétrique : perturber radius → valeur changée mais valide
+- Test mutation structurelle : dupliquer node → spine.nodes.size() augmente
+- Test validation post-mutation : mutation invalide → rejetée, genome inchangé
+
+---
+
+## **Phase 4 – Développement du phénotype**
+
+### 4.1 Classe de base pour géométrie procédurale
+* [ ] Classe `Phenotype` contenant la géométrie générée
+  * [ ] Vectors : vertices (Vec3), normals (Vec3), indices (uint32)
+  * [ ] Méthode `clear()` pour réinitialisation
+  * [ ] Méthode `addMesh(vertices, normals, indices)` pour fusion
+* [ ] Classe `Developer` abstraite avec méthode `develop(Genome) → Phenotype`
+  * [ ] `SimpleDeveloper` : implémentation basique cylindres + plans
+* [ ] Structures auxiliaires
+  * [ ] `SpineSegment` : représente segment entre deux nodes avec transform
+  * [ ] `AppendixMesh` : mesh d'un attachment avec position locale
+
+**Tests Phase 4.1 :**
+- Test Phenotype : ajouter vertices/indices → count correct
+- Test Developer : develop(genome minimal) → phenotype non vide
+
+### 4.2 Génération géométrie des Spines
+* [ ] Fonction `generateSpineGeometry(Spine) → mesh`
+  * [ ] Pour chaque paire de nodes consécutifs :
+    * [ ] Calculer direction et distance
+    * [ ] Générer cylindre avec radius interpolé entre nodes
+    * [ ] Subdiviser cylindre selon longueur (detail adaptatif)
+  * [ ] Appliquer courbure via `curvatureSensitivity`
+    * [ ] Courbe de Bézier ou Catmull-Rom entre nodes
+    * [ ] Modifier positions vertices pour suivre courbe
+  * [ ] Générer normales par averaging faces adjacentes
+* [ ] Gestion du branching (si `branchingProbability > 0`)
+  * [ ] À chaque node, probabilité de créer branch
+  * [ ] Angle de branch dans `branchingAngleRange`
+  * [ ] Si `radialRepetition=true`, créer N branches équiréparties
+  * [ ] Récursion limitée pour éviter explosion exponentielle
+
+**Tests Phase 4.2 :**
+- Test spine linéaire : 3 nodes alignés → cylindre continu
+- Test courbure : nodes non-alignés → mesh courbé
+- Test branching : prob=1.0, angle=45° → branch créé à angle correct
+- Test radial : radialRepetition + N=4 → 4 branches équiréparties
+
+### 4.3 Génération géométrie des Attachments
+* [ ] Fonction `generateAttachmentGeometry(Attachment, parentNodePos, parentRadius)`
+  * [ ] Type "planar" :
+    * [ ] Générer quad/polygone orienté selon `orientation`
+    * [ ] Taille selon `size[0]` (longueur) x `size[1]` (largeur)
+    * [ ] Position attachée au parentNode avec offset = parentRadius
+    * [ ] Subdiviser si size grande (pour déformation physique future)
+  * [ ] Type "cylindrical" :
+    * [ ] Générer cylindre allongé dans direction `orientation`
+    * [ ] Diamètre = `size[0]`, longueur = `size[1]`
+    * [ ] Caps (bouts) optionnels
+  * [ ] Calculer normales appropriées (face normale pour planar, radiales pour cylindre)
+* [ ] Attachement au parentNode
+  * [ ] Trouver position 3D du parentNode dans spine
+  * [ ] Appliquer offset radial + orientation
+  * [ ] Transformer mesh local → monde
+
+**Tests Phase 4.3 :**
+- Test planar : attachment planar → quad avec bonnes dimensions
+- Test cylindrical : attachment cylindrical → cylindre bien orienté
+- Test attachement : parentNode=1 → position cohérente avec spine node 1
+- Test orientation : orientation=[1,0,0] → appendice pointe vers X+
+
+### 4.4 Influence des Organizers
+* [ ] Fonction `applyOrganizerInfluence(Phenotype, Genome)`
+  * [ ] Pour chaque vertex du phenotype :
+    * [ ] Calculer distance à chaque organizer
+    * [ ] Si distance < organizer.radius : appliquer influence
+    * [ ] Influence = intensity × exp(-distance² / falloff²)
+    * [ ] Modifier radius local (scaling radial du vertex)
+    * [ ] Modifier orientation locale (biais vers organizer)
+  * [ ] Influence multi-organizers : somme pondérée ou max
+* [ ] Application progressive
+  * [ ] Stocker influences par vertex pour debug
+  * [ ] Clamp influence totale pour éviter déformations extrêmes
+
+**Tests Phase 4.4 :**
+- Test organizer proche : vertices proches → radius augmenté
+- Test organizer loin : vertices éloignés → pas d'influence
+- Test multi-organizers : deux organizers → influences combinées
+- Test clamp : influence excessive → vertex reste dans limites
+
+### 4.5 Application des contraintes physiques
+* [ ] Fonction `applyPhysicalConstraints(Phenotype, Genome)`
+  * [ ] Pour chaque spine segment :
+    * [ ] Vérifier angle entre segments < maxBendAngle
+    * [ ] Si dépasse, ajuster position node suivant (redresser)
+  * [ ] Pour chaque attachment :
+    * [ ] Vérifier angle attachment/spine < maxBendAngle
+    * [ ] Ajuster orientation si nécessaire
+  * [ ] Calculer rigidity visuelle (épaisseur, densité mesh)
+* [ ] Validation post-contraintes
+  * [ ] Vérifier pas de self-intersection (basique)
+  * [ ] Logger warnings si contraintes forcent modifications importantes
+
+**Tests Phase 4.5 :**
+- Test bend limit : angle > maxBendAngle → corrigé automatiquement
+- Test rigidity : rigidity élevée → mesh plus dense/épais
+- Test validation : configuration impossible → warning loggé
+
+### 4.6 Application de l'apparence
+* [ ] Fonction `applyAppearance(Phenotype, Genome)`
+  * [ ] Pour chaque spine/attachment :
+    * [ ] Stocker couleur de base (RGB)
+    * [ ] Appliquer colorVariation aléatoire par vertex (±variation%)
+    * [ ] Stocker roughness, metallic comme attributs vertex (pour shaders)
+  * [ ] Générer texture coordinates (UVs) si textures futures
+* [ ] Variation procédurale
+  * [ ] Noise Perlin/Simplex pour variation naturelle
+  * [ ] Gradient spatial pour effets dégradés
+* [ ] Export attributs pour shaders
+  * [ ] Vecteur de couleurs par vertex
+  * [ ] Vecteur de propriétés matériau (roughness, metallic)
+
+**Tests Phase 4.6 :**
+- Test couleur : color=[1,0,0] → vertices rouges
+- Test variation : colorVariation=0.2 → couleurs varient de ±20%
+- Test roughness : roughness=0.5 → attribut stocké correctement
+- Test export : attributs couleur/matériau présents pour chaque vertex
+
+---
+
+## **Phase 5 – Mesh & buffers OpenGL**
+
+### 5.1 Classe de gestion des buffers OpenGL
+* [ ] Classe `GLMesh` encapsulant VAO/VBO/EBO
+  * [ ] Constructeur prenant vertices, normals, colors, indices
+  * [ ] Méthode `upload()` : créer et remplir buffers OpenGL
+  * [ ] Méthode `bind()` / `unbind()`
+  * [ ] Méthode `draw()` : glDrawElements avec bon index count
+  * [ ] Destructeur : cleanup buffers (glDeleteBuffers)
+* [ ] Layout des vertex attributes
+  * [ ] Attribute 0 : position (vec3)
+  * [ ] Attribute 1 : normal (vec3)
+  * [ ] Attribute 2 : color (vec3)
+  * [ ] Attribute 3 : material (vec2 : roughness, metallic)
+  * [ ] Stride et offsets calculés automatiquement
+
+**Tests Phase 5.1 :**
+- Test upload : GLMesh(vertices, normals...) → buffers GL créés sans erreur
+- Test draw : appeler draw() → glDrawElements exécuté (spy/mock GL calls)
+- Test cleanup : détruire GLMesh → buffers libérés (pas de leak)
+
+### 5.2 Conversion Phenotype → GLMesh
+* [ ] Classe `MeshBuilder`
+  * [ ] Méthode `buildFromPhenotype(Phenotype) → GLMesh`
+  * [ ] Interleaver les données (pos, normal, color, material) en un buffer unique
+  * [ ] Calculer bounding box pour culling futur
+* [ ] Optimisation topologie
+  * [ ] Dédupliquer vertices identiques (même pos/normal/color)
+  * [ ] Réindexer indices pour minimiser cache misses
+  * [ ] Fusionner meshes proches si bénéfique (optionnel)
+* [ ] Validation mesh
+  * [ ] Vérifier indices dans bounds
+  * [ ] Vérifier normals normalisées
+  * [ ] Logger stats : nb vertices, triangles, size buffers
+
+**Tests Phase 5.2 :**
+- Test conversion : Phenotype → GLMesh → counts cohérents
+- Test déduplication : vertices dupliqués → supprimés, indices ajustés
+- Test validation : indices invalides → erreur détectée
+
+### 5.3 Shaders de base (Phong Lighting)
+* [ ] Vertex Shader (`assets/shaders/basic.vert`)
+  * [ ] Input : position, normal, color, material
+  * [ ] Uniforms : MVP matrices (Model, View, Projection)
+  * [ ] Output : position world, normal world, color, material (vers fragment)
+  * [ ] Transformer position et normal en world space
+* [ ] Fragment Shader (`assets/shaders/basic.frag`)
+  * [ ] Input : position world, normal world, color, material
+  * [ ] Uniforms : lightPos, lightColor, cameraPos
+  * [ ] Calcul Phong :
+    * [ ] Ambient : color × 0.1
+    * [ ] Diffuse : max(dot(normal, lightDir), 0) × lightColor × color
+    * [ ] Specular : pow(max(dot(reflect, viewDir), 0), shininess) × lightColor
+    * [ ] Shininess calculé depuis roughness : shininess = (1 - roughness) × 128
+  * [ ] Metallic : interpoler entre diffuse et reflective
+  * [ ] Output : couleur finale (vec4 RGBA)
+* [ ] Classe `Shader` pour charger et compiler
+  * [ ] Méthode `loadFromFile(vert, frag)`
+  * [ ] Méthode `use()` / `setUniform(name, value)`
+  * [ ] Gestion erreurs compilation avec logs détaillés
+
+**Tests Phase 5.3 :**
+- Test compilation : shaders compilent sans erreur
+- Test uniforms : setUniform("lightPos", vec3) → valeur passée correctement
+- Test rendu : dessiner triangle → couleur Phong visible
+
+### 5.4 Instancing pour performances (optionnel)
+* [ ] Détection des meshes répétitifs
+  * [ ] Identifier attachments identiques (même type, size, appearance)
+  * [ ] Grouper par signature (hash de géométrie)
+* [ ] Instance buffer
+  * [ ] VBO additionnel pour matrices Model par instance
+  * [ ] Attribute divisor = 1 pour per-instance data
+  * [ ] glDrawElementsInstanced au lieu de glDrawElements
+* [ ] Gestion dynamique
+  * [ ] Update instance buffer si génome change
+  * [ ] Limite max instances pour éviter explosion mémoire
+
+**Tests Phase 5.4 :**
+- Test instancing : 100 attachments identiques → 1 mesh + 100 instances
+- Test perf : mesurer FPS avec/sans instancing (doit être meilleur)
+- Test update : changer genome → instance buffer mis à jour
+
+### 5.5 Shaders avancés (optionnel)
+* [ ] Normal mapping (si textures)
+  * [ ] Tangent/bitangent calculation
+  * [ ] Normal map sampling dans fragment shader
+* [ ] Shadow mapping
+  * [ ] Render pass pour depth map
+  * [ ] Shadow test dans fragment shader
+* [ ] Ambient Occlusion (SSAO)
+  * [ ] Screen-space pass post-processing
+  * [ ] Kernel sampling + noise texture
+* [ ] Tone mapping et gamma correction
+  * [ ] HDR framebuffer
+  * [ ] Tone mapping (Reinhard, ACES)
+  * [ ] Gamma correction 2.2
+
+**Tests Phase 5.5 :**
+- Test normal map : appliquer normal map → détails fins visibles
+- Test shadows : objet projette ombre sur sol
+- Test AO : coins sombres, surfaces exposées claires
+- Test tone mapping : pas de clipping, transitions douces
+
+---
+
+## **Phase 6 – Camera et interaction**
+
+### 6.1 Classe Camera orbitale
+* [ ] Classe `OrbitCamera`
+  * [ ] Paramètres : target (center), distance, azimuth (yaw), elevation (pitch)
+  * [ ] Méthode `getViewMatrix()` : calcul lookAt depuis params
+  * [ ] Méthode `getProjectionMatrix(aspect, fov, near, far)`
+  * [ ] Contraintes : elevation ∈ [-89°, 89°], distance > 0.1
+* [ ] Calcul position caméra
+  * [ ] Coordonnées sphériques → cartésiennes
+  * [ ] Position = target + (cos(elev)×cos(azim), sin(elev), cos(elev)×sin(azim)) × distance
+  * [ ] Up vector fixe (0,1,0) ou calculé pour éviter gimbal lock
+* [ ] Smooth interpolation (optionnel)
+  * [ ] Lerp/Slerp pour transitions douces lors de changements
+  * [ ] Damping pour inertie naturelle
+
+**Tests Phase 6.1 :**
+- Test matrices : getViewMatrix() × getProjectionMatrix() → MVP valide
+- Test orbite : varier azimuth → caméra tourne autour target
+- Test contraintes : elevation=95° → clampé à 89°
+
+### 6.2 Input souris pour contrôles caméra
+* [ ] Rotation (clic gauche + drag)
+  * [ ] Capturer delta souris (dx, dy) pendant drag
+  * [ ] azimuth += dx × sensibilité
+  * [ ] elevation += dy × sensibilité
+  * [ ] Wrap azimuth dans [0, 360°]
+  * [ ] Clamp elevation
+* [ ] Zoom (scroll molette)
+  * [ ] Capturer scroll offset (yoffset)
+  * [ ] distance *= (1 - yoffset × zoomSpeed)
+  * [ ] Clamp distance ∈ [minDist, maxDist]
+* [ ] Pan (clic milieu ou shift+clic gauche)
+  * [ ] Calculer direction right/up de la caméra
+  * [ ] target += (right × dx + up × dy) × panSpeed
+* [ ] Gestion focus viewport
+  * [ ] Input actif uniquement si souris dans viewport 3D
+  * [ ] Curseur change selon mode (rotate, pan, zoom)
+
+**Tests Phase 6.2 :**
+- Test rotation : drag souris → azimuth/elevation mis à jour
+- Test zoom : scroll → distance change
+- Test pan : shift+drag → target déplacé
+- Test focus : souris hors viewport → pas d'input
+
+### 6.3 Intégration avec ImGui
+* [ ] Désactivation input ImGui dans viewport
+  * [ ] Appeler ImGui::IsItemHovered() pour viewport
+  * [ ] Si hovered, capturer input souris pour caméra
+  * [ ] Sinon, laisser ImGui gérer input
+* [ ] Widget de contrôle caméra (panel debug)
+  * [ ] Sliders pour azimuth, elevation, distance
+  * [ ] Bouton "Reset Camera" → valeurs par défaut
+  * [ ] Affichage position caméra et target
+* [ ] Gizmos 3D (optionnel)
+  * [ ] Axes XYZ en bas du viewport
+  * [ ] Clic sur axe → orienter caméra vers cet axe
+  * [ ] Grid au sol avec fade selon distance
+
+**Tests Phase 6.3 :**
+- Test hover : souris sur viewport → input caméra actif
+- Test sliders : changer slider distance → caméra update
+- Test reset : cliquer reset → caméra retourne à position initiale
+
+### 6.4 Matrices Model/View/Projection
+* [ ] Calcul et upload des matrices
+  * [ ] Model matrix : identité ou transformations objet (rotation, scale)
+  * [ ] View matrix : depuis OrbitCamera.getViewMatrix()
+  * [ ] Projection matrix : depuis OrbitCamera.getProjectionMatrix(aspect)
+  * [ ] MVP = Projection × View × Model
+* [ ] Uniforms shader
+  * [ ] Passer MVP en uniform mat4 au vertex shader
+  * [ ] Passer Model et View séparément pour lighting dans world space
+  * [ ] Update uniforms chaque frame si caméra bouge
+* [ ] Frustum culling (optionnel)
+  * [ ] Calculer frustum planes depuis MVP
+  * [ ] Test bounding box objet vs frustum
+  * [ ] Skip draw si objet hors frustum
+
+**Tests Phase 6.4 :**
+- Test MVP : matrices calculées correctement (déterminant non nul)
+- Test upload : uniforms reçus par shader sans erreur
+- Test culling : objet hors frustum → pas dessiné
+
+### 6.5 Interaction avancée (picking)
+* [ ] Ray casting depuis souris
+  * [ ] Calculer ray monde depuis position souris 2D
+  * [ ] Inverse MVP pour transformer NDC → monde
+* [ ] Test intersection ray-mesh
+  * [ ] BVH ou octree pour accélérer (si beaucoup de triangles)
+  * [ ] Test ray-triangle pour triangles proches
+  * [ ] Retourner triangle le plus proche (min t)
+* [ ] Highlight objet survolé
+  * [ ] Changer couleur/outline si mouse over
+  * [ ] Afficher infos objet (spine id, attachment id) dans UI
+* [ ] Sélection objet
+  * [ ] Clic → sélectionner objet
+  * [ ] Panel "Inspector" affichant propriétés sélectionnées
+  * [ ] Édition live de paramètres (optionnel)
+
+**Tests Phase 6.5 :**
+- Test ray cast : clic souris → ray calculé correct
+- Test intersection : clic sur mesh → hit détecté
+- Test highlight : survol objet → couleur change
+- Test sélection : clic → infos affichées dans inspector
+
+---
+
+## **Phase 7 – Pipeline complet de génération**
+
+### 7.1 Bouton "Générer" et callback
+* [ ] Bouton UI dans panel gauche
+  * [ ] ImGui::Button("Générer Créature") avec style visible
+  * [ ] Shortcut clavier : Ctrl+Enter pour générer
+  * [ ] État désactivé si JSON vide ou en cours de génération
+* [ ] Callback au clic
+  * [ ] Récupérer texte du InputTextMultiline (buffer)
+  * [ ] Afficher spinner/progress pendant génération
+  * [ ] Lancer génération en thread séparé (optionnel pour réactivité)
+  * [ ] À la fin : update viewport ou afficher erreurs
+
+**Tests Phase 7.1 :**
+- Test bouton : clic → callback déclenché
+- Test shortcut : Ctrl+Enter → callback déclenché
+- Test état : JSON vide → bouton grisé
+
+### 7.2 Parsing et validation JSON
+* [ ] Fonction `parseAndValidate(jsonString) → Result<Genome, Errors>`
+  * [ ] Parser JSON avec nlohmann::json
+  * [ ] Attraper exceptions parsing (syntaxe JSON invalide)
+  * [ ] Appeler GenomeParser::parseFromJSON()
+  * [ ] Appeler GenomeValidator::validate()
+  * [ ] Retourner soit Genome valide, soit liste d'erreurs
+* [ ] Affichage des erreurs
+  * [ ] Panel "Erreurs" en rouge sous éditeur JSON
+  * [ ] Liste des erreurs avec ligne/champ si possible
+  * [ ] Scroll automatique vers première erreur
+  * [ ] Highlight ligne problématique dans éditeur (optionnel)
+
+**Tests Phase 7.2 :**
+- Test parsing valide : JSON correct → Genome créé
+- Test syntaxe invalide : JSON malformé → erreur syntaxe
+- Test validation invalide : parentNode=-1 → erreur validation
+- Test affichage : erreur → panel erreurs s'affiche avec détails
+
+### 7.3 Génération du phénotype
+* [ ] Fonction `generatePhenotype(Genome) → Phenotype`
+  * [ ] Instancier Developer (SimpleDeveloper)
+  * [ ] Appeler developer.develop(genome)
+  * [ ] Logger temps de génération
+  * [ ] Retourner Phenotype avec stats (nb vertices, triangles)
+* [ ] Gestion des erreurs de génération
+  * [ ] Attraper exceptions (division par zéro, dépassement buffer...)
+  * [ ] Fallback : afficher message + garder ancien phenotype
+  * [ ] Logger stack trace pour debug
+* [ ] Optimisation incrémentale (optionnel)
+  * [ ] Détection changements mineurs dans genome (diff)
+  * [ ] Régénérer seulement parties modifiées
+  * [ ] Réutiliser meshes inchangés
+
+**Tests Phase 7.3 :**
+- Test génération : Genome valide → Phenotype non vide
+- Test perf : mesurer temps génération (doit être < 1s pour genome simple)
+- Test erreur : Genome pathologique → exception attrapée, message affiché
+
+### 7.4 Conversion en mesh OpenGL
+* [ ] Fonction `uploadPhenotypeToGL(Phenotype) → GLMesh`
+  * [ ] Appeler MeshBuilder::buildFromPhenotype()
+  * [ ] Upload buffers vers GPU
+  * [ ] Libérer ancien GLMesh si existe
+  * [ ] Retourner nouveau GLMesh prêt à draw
+* [ ] Gestion mémoire
+  * [ ] Delete ancien VAO/VBO/EBO avant créer nouveau
+  * [ ] Logger utilisation mémoire GPU (estimée)
+  * [ ] Warning si mesh très large (> 1M triangles)
+
+**Tests Phase 7.4 :**
+- Test upload : Phenotype → GLMesh → buffers GL alloués
+- Test remplacement : générer deux fois → ancien mesh libéré
+- Test warning : phenotype énorme → warning loggé
+
+### 7.5 Rafraîchissement du viewport 3D
+* [ ] Update de la scène
+  * [ ] Remplacer GLMesh actuel par nouveau
+  * [ ] Recalculer bounding box pour recentrer caméra
+  * [ ] Reset caméra si option "Auto-frame" activée
+  * [ ] Rafraîchir viewport ImGui (redraw)
+* [ ] Feedback utilisateur
+  * [ ] Message "Génération réussie : X vertices, Y triangles"
+  * [ ] Afficher temps de génération
+  * [ ] Animation transition (fade in) pour nouveau mesh (optionnel)
+* [ ] Historique (optionnel)
+  * [ ] Sauvegarder dernier N genomes/phenotypes
+  * [ ] Boutons "Précédent" / "Suivant" pour naviguer
+  * [ ] Compare mode : afficher deux créatures côte à côte
+
+**Tests Phase 7.5 :**
+- Test refresh : après génération → viewport affiche nouveau mesh
+- Test message : succès → message affiché avec stats
+- Test auto-frame : grande créature → caméra ajustée pour tout voir
+
+### 7.6 Workflow bout en bout
+* [ ] Test intégration complet
+  * [ ] Charger exemple JSON depuis fichier
+  * [ ] Cliquer "Générer"
+  * [ ] Vérifier phénotype affiché correspond au genome
+  * [ ] Modifier JSON (changer radius d'un node)
+  * [ ] Régénérer → observer changement dans viewport
+* [ ] Performance end-to-end
+  * [ ] Mesurer temps total : parsing + génération + upload
+  * [ ] Objectif : < 2s pour genome moyen (5 spines, 10 attachments)
+  * [ ] Profiling si trop lent (identifier bottleneck)
+
+**Tests Phase 7.6 :**
+- Test E2E : JSON → clic → viewport 3D, temps < 2s
+- Test cohérence : radius=0.5 dans JSON → mesh correspond visuellement
+- Test modification : éditer JSON → régénérer → changement visible
+
+---
+
+## **Phase 8 – Tests & validation**
+
+### 8.1 Tests unitaires des composants
+* [ ] Tests parsing
+  * [ ] `test_genome_parsing_valid` : JSON complet → tous champs peuplés
+  * [ ] `test_genome_parsing_missing_fields` : champs manquants → erreurs ou defaults
+  * [ ] `test_genome_parsing_invalid_types` : types incorrects → erreurs
+  * [ ] `test_genome_parsing_edge_cases` : valeurs limites (0, négatifs, très grands)
+* [ ] Tests validation
+  * [ ] `test_validation_coherence` : parentNode invalide, radius négatif → erreurs
+  * [ ] `test_validation_references` : correlatedBlock références invalides → erreurs
+  * [ ] `test_validation_physical` : contraintes incohérentes → warnings
+* [ ] Tests génération géométrie
+  * [ ] `test_spine_linear` : spine 3 nodes alignés → cylindre droit
+  * [ ] `test_spine_curved` : nodes non-alignés → mesh courbé
+  * [ ] `test_attachment_planar` : type planar → quad correct
+  * [ ] `test_attachment_cylindrical` : type cylindrical → cylindre correct
+  * [ ] `test_organizer_influence` : organizer proche → vertices modifiés
+* [ ] Tests OpenGL
+  * [ ] `test_mesh_upload` : Phenotype → GLMesh → buffers créés
+  * [ ] `test_shader_compilation` : shaders compilent sans erreur
+  * [ ] `test_draw_call` : draw() ne crash pas
+
+**Tests Phase 8.1 :**
+- Exécuter suite de tests unitaires : tous passent (100% success rate)
+- Coverage > 80% sur code core (parsing, génération géométrie)
+
+### 8.2 Tests d'intégration
+* [ ] Test pipeline complet
+  * [ ] `test_e2e_simple_organism` : JSON minimal → créature affichée
+  * [ ] `test_e2e_complex_organism` : JSON complet (10 spines, 20 attachments) → généré
+  * [ ] `test_e2e_invalid_json` : JSON invalide → erreur affichée, pas de crash
+* [ ] Test interaction UI
+  * [ ] `test_ui_editor_edit` : éditer JSON → modifications sauvegardées
+  * [ ] `test_ui_generate_button` : clic bouton → génération déclenchée
+  * [ ] `test_ui_camera_controls` : drag souris → caméra bouge
+  * [ ] `test_ui_error_display` : erreur parsing → panel erreur s'affiche
+* [ ] Test performances
+  * [ ] `test_perf_small_genome` : genome 3 spines, 5 attachments, temps < 500ms
+  * [ ] `test_perf_large_genome` : genome 20 spines, 100 attachments, temps < 5s
+  * [ ] `test_perf_memory` : générer 10 créatures successives, pas de leak mémoire
+
+**Tests Phase 8.2 :**
+- Tests intégration : tous scénarios passent
+- Tests perf : temps dans objectifs, pas de leak détecté (Valgrind/ASAN)
+
+### 8.3 Validation visuelle
+* [ ] Galerie d'exemples de référence
+  * [ ] Créer 10 genomes de référence (algue, poisson, oiseau, etc.)
+  * [ ] Générer et capturer screenshots
+  * [ ] Comparer screenshots avec références (régression visuelle)
+* [ ] Propriétés visuelles attendues
+  * [ ] Spine linéaire → cylindre droit, pas de kinks
+  * [ ] Attachment planar → plan sans déformation aberrante
+  * [ ] Couleurs → correspondent au JSON (RGB correct)
+  * [ ] Organizers → influence visible sur rayon/forme
+* [ ] Tests interactifs
+  * [ ] Tester manuellement rotation caméra → pas de flickering
+  * [ ] Tester zoom extrême → pas de z-fighting, clipping OK
+  * [ ] Tester modification JSON live → update fluide
+
+**Tests Phase 8.3 :**
+- Screenshots références matchent génération actuelle (diff pixel < 5%)
+- Tests manuels : checklist propriétés visuelles validée
+
+### 8.4 Validation cohérence physique
+* [ ] Contraintes géométriques
+  * [ ] Radius nodes > 0 → vérifié dans mesh (pas de radius négatif/nul)
+  * [ ] Branching angles → mesurer angle réel entre branches, dans range attendu
+  * [ ] MaxBendAngle → mesurer angle segments, < maxBendAngle
+* [ ] Attachments
+  * [ ] ParentNode existe → attachment bien positionné
+  * [ ] Orientation normalisée → vecteur orientation de longueur 1
+  * [ ] Size cohérente → dimensions mesh correspondent à size JSON
+* [ ] Organizers
+  * [ ] Influence calculée correctement → tester distances, falloff
+  * [ ] Multi-organizers → influences s'additionnent sans overflow
+
+**Tests Phase 8.4 :**
+- `test_physical_radius_positive` : tous radius mesh > 0
+- `test_physical_branching_angles` : angles mesurés dans branchingAngleRange
+- `test_physical_max_bend` : aucun angle segment > maxBendAngle
+- `test_attachment_position` : distance attachment-parentNode correcte
+
+### 8.5 Tests de mutation et évolution (si implémenté)
+* [ ] Mutation paramétrique
+  * [ ] `test_mutation_radius` : muter radius → valeur change mais reste > 0
+  * [ ] `test_mutation_color` : muter color → RGB changent, dans [0,1]
+  * [ ] `test_mutation_constraints` : après mutation, contraintes respectées
+* [ ] Mutation structurelle
+  * [ ] `test_mutation_duplicate_node` : dupliquer node → spine.nodes +1
+  * [ ] `test_mutation_delete_attachment` : supprimer attachment → attachments.size -1
+  * [ ] `test_mutation_swap` : échanger deux elements → ordre inversé
+* [ ] Validation post-mutation
+  * [ ] `test_mutation_validation` : après mutation, genome reste valide
+  * [ ] `test_mutation_reject_invalid` : mutation invalide → rejetée, genome inchangé
+* [ ] Reproduction
+  * [ ] `test_crossover` : deux genomes parents → enfant avec gènes mixés
+  * [ ] `test_asexual` : cloner genome → identique sauf mutations
+
+**Tests Phase 8.5 :**
+- Tests mutation : toutes opérations préservent validité du genome
+- Tests reproduction : enfants générés sont valides et viables
+
+### 8.6 Documentation des tests
+* [ ] Rapport de tests
+  * [ ] Générer rapport HTML avec résultats (Google Test XML → HTML)
+  * [ ] Inclure coverage report (gcov/lcov)
+  * [ ] Screenshots exemples réussis/échoués
+* [ ] Guide de test pour contributeurs
+  * [ ] Comment lancer tests : `make test` ou `ctest`
+  * [ ] Comment ajouter nouveau test
+  * [ ] Conventions de nommage tests
+* [ ] CI/CD validation
+  * [ ] Tests automatiques sur chaque commit (GitHub Actions)
+  * [ ] Bloquer merge si tests échouent
+  * [ ] Badge "tests passing" dans README
+
+**Tests Phase 8.6 :**
+- Rapport de test généré et accessible
+- CI pipeline fonctionne, runs tests automatiquement
+
+---
+
+## **Phase 9 – Optimisations et performance**
+
+### 9.1 Profiling et identification des bottlenecks
+* [ ] Outils de profiling
+  * [ ] Intégrer Tracy Profiler ou Chrome Tracing
+  * [ ] Instrumenter fonctions critiques : parsing, génération mesh, upload GL
+  * [ ] Mesurer temps CPU par fonction
+  * [ ] Mesurer allocations mémoire
+* [ ] Identifier bottlenecks
+  * [ ] Parser JSON : si lent, considérer parser plus rapide (simdjson)
+  * [ ] Génération géométrie : si lent, paralléliser ou optimiser algo
+  * [ ] Upload GL : si lent, réduire taille buffers ou utiliser persistent mapping
+* [ ] Métriques de référence
+  * [ ] Établir baseline : temps pour genome de référence
+  * [ ] Objectif : réduire temps total de 50% après optimisations
+
+**Tests Phase 9.1 :**
+- Profiling activé : traces générées sans crash
+- Bottlenecks identifiés : top 3 fonctions les plus lentes listées
+
+### 9.2 Multithreading pour génération
+* [ ] Parallélisation parsing JSON (optionnel)
+  * [ ] Parser sections indépendantes en parallèle (spines, attachments, organizers)
+  * [ ] Utiliser thread pool (std::async, TBB)
+  * [ ] Joindre résultats après parsing
+* [ ] Parallélisation génération géométrie
+  * [ ] Générer spines en parallèle (chaque spine indépendant)
+  * [ ] Générer attachments en parallèle
+  * [ ] Synchroniser accès au Phenotype final (mutex ou thread-local puis merge)
+  * [ ] Attention : organizer influence nécessite sync (ou post-process)
+* [ ] Gestion du thread pool
+  * [ ] Pool persistant pour éviter création/destruction répétée
+  * [ ] Nombre threads = std::thread::hardware_concurrency()
+  * [ ] Tasks granulaires pour bon load balancing
+
+**Tests Phase 9.2 :**
+- Test multithread : genome complexe → temps génération réduit (speedup > 1.5x)
+- Test concurrence : pas de race conditions (ThreadSanitizer)
+- Test résultat : génération parallèle ≡ séquentielle (déterminisme)
+
+### 9.3 Réutilisation et instancing
+* [ ] Cache de meshes
+  * [ ] Hash géométrie attachment (type, size, appearance) → mesh
+  * [ ] Si attachment identique déjà généré, réutiliser mesh
+  * [ ] Stocker dans map : hash → GLMesh
+  * [ ] Limiter taille cache (LRU eviction si > 100 entries)
+* [ ] Instancing avancé
+  * [ ] Grouper tous attachments identiques
+  * [ ] Instance buffer avec matrices Model par instance
+  * [ ] glDrawElementsInstanced pour dessiner en un seul call
+  * [ ] Update instance buffer seulement si positions changent
+* [ ] Batch rendering
+  * [ ] Trier meshes par shader, texture, material
+  * [ ] Minimiser changements de state OpenGL
+  * [ ] Utiliser UBO (Uniform Buffer Objects) pour uniforms partagés
+
+**Tests Phase 9.3 :**
+- Test cache : générer 2x même créature → temps 2ème génération << 1ère
+- Test instancing : 1000 attachments identiques → FPS reste > 60
+- Test batch : mesurer draw calls (doit diminuer avec batching)
+
+### 9.4 Minimisation des allocations
+* [ ] Memory pools
+  * [ ] Pool pour vertices/indices (pré-allouer buffers réutilisables)
+  * [ ] Pool pour objets temporaires (Vec3, transformations)
+  * [ ] Réinitialiser pools au lieu de delete/new
+* [ ] Optimisations conteneurs
+  * [ ] std::vector::reserve() avant boucles d'insertion
+  * [ ] Utiliser emplace_back au lieu de push_back
+  * [ ] Move semantics pour éviter copies (std::move)
+* [ ] Small string optimization
+  * [ ] IDs courts (< 16 chars) pour éviter heap allocation
+  * [ ] String interning pour IDs répétés (pointer vers string unique)
+
+**Tests Phase 9.4 :**
+- Test allocations : profiler mémoire, compter allocs (doit diminuer)
+- Test perf : mesurer temps avec/sans pools (doit être plus rapide)
+- Test mémoire : générer N créatures, vérifier usage mémoire stable (pas de leak)
+
+### 9.5 Optimisations GPU et shaders
+* [ ] Simplification shaders
+  * [ ] Remplacer calculs complexes par lookup tables (LUT)
+  * [ ] Pré-calculer constantes sur CPU (ex: shininess)
+  * [ ] Éviter branches (if/else) dans fragment shader si possible
+* [ ] Uniform Buffer Objects (UBO)
+  * [ ] Grouper uniforms fréquents (MVP, light) dans UBO
+  * [ ] Update UBO une fois, utilisé par tous shaders
+  * [ ] Réduire overhead setUniform
+* [ ] Frustum culling
+  * [ ] Tester bounding boxes vs frustum avant draw
+  * [ ] Skip meshes hors champ
+  * [ ] Utiliser octree/BVH pour accélérer tests si beaucoup d'objets
+* [ ] Level of Detail (LOD)
+  * [ ] Générer versions simplifiées du mesh (moins de triangles)
+  * [ ] Utiliser LOD bas si objet loin de caméra
+  * [ ] Transitions douces entre LODs
+
+**Tests Phase 9.5 :**
+- Test shaders : profiler GPU, temps fragment shader doit diminuer
+- Test UBO : mesurer overhead uniforms (doit être moindre avec UBO)
+- Test culling : caméra loin → FPS augmente (objets hors frustum pas dessinés)
+- Test LOD : zoomer/dézoomer → LOD switch visible, FPS meilleur
+
+### 9.6 Optimisations I/O et parsing
+* [ ] Fast JSON parsing
+  * [ ] Remplacer nlohmann::json par simdjson si bottleneck
+  * [ ] Parsing en streaming pour très gros JSON (> 1MB)
+* [ ] Compression
+  * [ ] Compresser JSON sur disque (gzip)
+  * [ ] Décompresser à la volée lors du load
+  * [ ] Réduction taille fichiers ~70%
+* [ ] Cache de phenotypes
+  * [ ] Sauvegarder phenotype généré sur disque (format binaire)
+  * [ ] Hash du genome → path cache
+  * [ ] Si genome inchangé, charger phenotype depuis cache au lieu de régénérer
+  * [ ] Invalider cache si version code change
+
+**Tests Phase 9.6 :**
+- Test fast parsing : mesurer temps parsing JSON (simdjson vs nlohmann)
+- Test compression : taille fichier compressé < 50% original
+- Test cache : charger depuis cache → temps << génération from scratch
+
+### 9.7 Benchmarks et validation performance
+* [ ] Suite de benchmarks
+  * [ ] Benchmark parsing : divers tailles JSON (1KB, 10KB, 100KB)
+  * [ ] Benchmark génération : divers complexités genome (simple, moyen, complexe)
+  * [ ] Benchmark rendering : divers nombres triangles (1K, 10K, 100K, 1M)
+* [ ] Objectifs de performance
+  * [ ] Parsing JSON 10KB : < 10ms
+  * [ ] Génération genome moyen : < 100ms
+  * [ ] Rendering 100K triangles : > 60 FPS
+  * [ ] Mémoire totale : < 500MB pour créature complexe
+* [ ] Régression performance
+  * [ ] CI run benchmarks automatiquement
+  * [ ] Comparer avec baseline (commit précédent)
+  * [ ] Alerter si régression > 10%
+
+**Tests Phase 9.7 :**
+- Benchmarks : tous objectifs atteints (parsing < 10ms, génération < 100ms, FPS > 60)
+- CI benchmark : pipeline exécute et rapporte résultats
+- Pas de régression : nouveau commit n'augmente pas temps > 10%
+
+### 9.8 Documentation optimisations
+* [ ] Guide d'optimisation
+  * [ ] Documenter profiling setup (Tracy, Chrome Tracing)
+  * [ ] Lister optimisations appliquées et gains mesurés
+  * [ ] Conseils pour futures optimisations (where to look next)
+* [ ] Performance tips pour utilisateurs
+  * [ ] Recommandations taille genome (limits raisonnables)
+  * [ ] Paramètres qualité vs performance (LOD, shadow quality)
+  * [ ] Hardware recommandé (GPU, RAM)
+
+**Tests Phase 9.8 :**
+- Documentation écrite et accessible dans `docs/PERFORMANCE.md`
+- Guide validé : contributeur peut reproduire profiling setup
+
+---
+
+## **Phase 10 – Fonctionnalités avancées (optionnel)**
+
+### 10.1 Animation et simulation physique
+* [ ] Système de squelette (skeleton)
+  * [ ] Générer bones depuis spine nodes
+  * [ ] Weights par vertex (skinning)
+  * [ ] Matrices de transformation par bone
+* [ ] Animation procédurale
+  * [ ] Ondulation (nage, vol) basée sur sine waves
+  * [ ] IK (Inverse Kinematics) pour appendices
+  * [ ] Blend entre animations (idle, walk, swim)
+* [ ] Simulation physique basique
+  * [ ] Verlet integration pour nodes
+  * [ ] Contraintes de distance (edges spine)
+  * [ ] Collisions simples (sphères, plans)
+* [ ] Contrôles animation
+  * [ ] Timeline ImGui pour scrubbing
+  * [ ] Boutons play/pause/reset
+  * [ ] Sliders vitesse animation
+
+**Tests Phase 10.1 :**
+- Test skeleton : bones générés correspondent aux spine nodes
+- Test animation : créature ondule de manière fluide
+- Test physique : créature tombe avec gravité, rebondit sur sol
+
+### 10.2 Système d'évolution et fitness
+* [ ] Fonction de fitness
+  * [ ] Critères : vitesse nage, stabilité, efficacité énergétique
+  * [ ] Simulation environnement (eau, air, sol)
+  * [ ] Mesurer performance créature
+* [ ] Algorithme génétique
+  * [ ] Population de N créatures
+  * [ ] Évaluation fitness pour toutes
+  * [ ] Sélection (roulette wheel, tournament)
+  * [ ] Reproduction (crossover + mutation)
+  * [ ] Nouvelle génération
+* [ ] Visualisation évolution
+  * [ ] Panel "Population" listant créatures
+  * [ ] Graphe fitness au cours des générations
+  * [ ] Afficher meilleure créature de chaque génération
+  * [ ] Mode "gallery" montrant diversité population
+
+**Tests Phase 10.2 :**
+- Test fitness : calculer fitness pour créature test, valeur cohérente
+- Test GA : run 10 générations → fitness moyenne augmente
+- Test diversité : vérifier variété génotypes dans population
+
+### 10.3 Export et partage
+* [ ] Export mesh
+  * [ ] Format OBJ (standard, simple)
+  * [ ] Format glTF/GLB (moderne, avec matériaux)
+  * [ ] Format STL (pour impression 3D)
+* [ ] Export génome
+  * [ ] JSON pretty-printed
+  * [ ] QR code du genome (pour partage facile)
+  * [ ] URL encoding pour partage web
+* [ ] Import externe
+  * [ ] Drag & drop fichier JSON dans application
+  * [ ] Import genome depuis URL
+  * [ ] Import population (batch)
+* [ ] Galerie en ligne (serveur optionnel)
+  * [ ] Upload créature vers serveur
+  * [ ] Browse galerie communautaire
+  * [ ] Like, comment, fork créatures
+
+**Tests Phase 10.3 :**
+- Test export OBJ : mesh exporté ouvre dans Blender correctement
+- Test export glTF : matériaux préservés
+- Test import : drag & drop JSON → créature chargée
+- Test galerie : upload puis download → genome identique
+
+### 10.4 Éditeur visuel de genome
+* [ ] Éditeur graphique alternatif au JSON
+  * [ ] Panel "Genome Editor" avec arbre hiérarchique
+  * [ ] Spines listés avec expand/collapse
+  * [ ] Nodes éditables avec sliders visuels
+  * [ ] Attachments avec preview icons
+* [ ] Édition directe 3D
+  * [ ] Cliquer node dans viewport → sélectionner
+  * [ ] Gizmos pour déplacer node (translate)
+  * [ ] Gizmos pour redimensionner (scale radius)
+  * [ ] Gizmos pour orienter attachments (rotate)
+* [ ] Synchronisation JSON ↔ visuel
+  * [ ] Modifier dans éditeur graphique → JSON mis à jour
+  * [ ] Modifier JSON → éditeur graphique refresh
+  * [ ] Validation temps réel des deux côtés
+
+**Tests Phase 10.4 :**
+- Test éditeur : cliquer spine → propriétés affichées
+- Test gizmos : déplacer node avec gizmo → position change
+- Test sync : éditer JSON → arbre graphique update
+- Test validation : éditer valeur invalide → erreur immédiate
+
+### 10.5 Mode multi-créatures et écosystème
+* [ ] Scène multi-créatures
+  * [ ] Charger plusieurs genomes simultanément
+  * [ ] Positionner créatures dans scène 3D
+  * [ ] Caméra libre pour naviguer scène
+* [ ] Interactions entre créatures
+  * [ ] Détection proximité (spatial hashing)
+  * [ ] Comportements simples (fuite, poursuite, groupement)
+  * [ ] Simulation prédateur-proie
+* [ ] Environnement
+  * [ ] Terrain procédural (heightmap)
+  * [ ] Végétation (herbe, algues) procédurale
+  * [ ] Cycles jour/nuit (lighting dynamique)
+  * [ ] Particules (bulles eau, poussière)
+* [ ] Interface écosystème
+  * [ ] Panel "World" avec paramètres environnement
+  * [ ] Panel "Creatures" listant toutes créatures actives
+  * [ ] Statistiques population (nombre, fitness moyenne)
+
+**Tests Phase 10.5 :**
+- Test multi-créatures : charger 10 créatures → toutes affichées
+- Test interactions : prédateur proche proie → proie fuit
+- Test environnement : terrain généré sans artifacts
+- Test perf : 100 créatures actives → FPS > 30
+
+### 10.6 Outils de debug et analyse
+* [ ] Visualisation debug
+  * [ ] Afficher bones/skeleton en wireframe
+  * [ ] Afficher normals comme flèches
+  * [ ] Afficher bounding boxes
+  * [ ] Afficher influence organizers (heatmap)
+* [ ] Profiling in-app
+  * [ ] Panel "Performance" avec graphe FPS temps réel
+  * [ ] Breakdown temps : update, render, UI
+  * [ ] Stats GPU : draw calls, vertices, texture memory
+* [ ] Logs et diagnostics
+  * [ ] Panel "Console" avec logs colorés (info, warn, error)
+  * [ ] Filter logs par niveau ou mot-clé
+  * [ ] Export logs vers fichier
+* [ ] Outils comparaison
+  * [ ] Diff entre deux genomes (highlight différences)
+  * [ ] Side-by-side view de deux créatures
+  * [ ] Morph animation entre deux créatures
+
+**Tests Phase 10.6 :**
+- Test debug viz : activer bones → skeleton visible
+- Test profiling : panel performance affiche FPS et breakdown
+- Test console : générer erreur → log apparaît en rouge
+- Test diff : comparer deux genomes → différences listées
+
+---
+
+## **Phase 11 – Polish et release**
+
+### 11.1 UI/UX finalisations
+* [ ] Thème et style consistant
+  * [ ] Choisir palette couleurs (ex: dark theme)
+  * [ ] Fonts lisibles et adaptées
+  * [ ] Icons pour boutons principaux
+  * [ ] Transitions et animations UI subtiles
+* [ ] Tooltips et aide contextuelle
+  * [ ] Hover boutons → tooltip explicatif
+  * [ ] Panel "Help" avec raccourcis clavier
+  * [ ] Tutorial interactif pour nouveaux utilisateurs
+* [ ] Gestion erreurs utilisateur
+  * [ ] Messages d'erreur clairs et actionnables
+  * [ ] Suggestions de fix quand erreur détectée
+  * [ ] Pas de crash pour inputs invalides (graceful degradation)
+
+**Tests Phase 11.1 :**
+- Test thème : tous panels cohérents visuellement
+- Test tooltips : hover tous boutons → tooltips s'affichent
+- Test erreurs : inputs invalides variés → messages clairs, pas de crash
+
+### 11.2 Documentation utilisateur
+* [ ] README complet
+  * [ ] Description projet
+  * [ ] Screenshots / GIFs
+  * [ ] Instructions build (Windows, macOS, Linux)
+  * [ ] Quick start guide
+* [ ] Manuel utilisateur
+  * [ ] Guide interface (panels, contrôles)
+  * [ ] Tutorial création première créature
+  * [ ] Explication paramètres genome
+  * [ ] FAQ (problèmes courants)
+* [ ] Documentation développeur
+  * [ ] Architecture code (diagrammes)
+  * [ ] Guide contribution (CONTRIBUTING.md)
+  * [ ] API reference (Doxygen ou similaire)
+  * [ ] Guide extension (plugins, custom developers)
+
+**Tests Phase 11.2 :**
+- README : reviewer externe peut build et run en suivant instructions
+- Manuel : tester tutorial avec utilisateur naïf → succès
+- Doc dev : contributeur peut ajouter feature en suivant guide
+
+### 11.3 Tests cross-platform
+* [ ] Build Windows
+  * [ ] MSVC 2019+ compilation
+  * [ ] Dependencies packaging (DLLs)
+  * [ ] Installer (NSIS ou Inno Setup)
+* [ ] Build macOS
+  * [ ] Xcode/clang compilation
+  * [ ] Bundle .app avec frameworks
+  * [ ] Code signing (optionnel)
+* [ ] Build Linux
+  * [ ] GCC/Clang compilation
+  * [ ] Package .deb ou .rpm
+  * [ ] AppImage pour portabilité
+
+**Tests Phase 11.3 :**
+- Test Windows : build et run sur Win10/11
+- Test macOS : build et run sur macOS 12+
+- Test Linux : build et run sur Ubuntu 22.04, Fedora 38
+
+### 11.4 Release preparation
+* [ ] Versioning (Semantic Versioning)
+  * [ ] Définir version initiale : v0.1.0 ou v1.0.0
+  * [ ] CHANGELOG.md avec historique versions
+  * [ ] Git tags pour releases
+* [ ] Assets finaux
+  * [ ] Exemples genomes (10+ créatures variées)
+  * [ ] Icône application
+  * [ ] Screenshots haute qualité
+  * [ ] Vidéo démo (YouTube)
+* [ ] Distribution
+  * [ ] GitHub Releases avec binaires
+  * [ ] Itch.io page (si jeu/tool interactif)
+  * [ ] Optionnel : Steam, Microsoft Store
+* [ ] Communication
+  * [ ] Post sur forums (Reddit, forums CG)
+  * [ ] Article blog / devlog
+  * [ ] Social media (Twitter, Mastodon)
+
+**Tests Phase 11.4 :**
+- Release v1.0.0 créée sur GitHub avec binaires
+- Télécharger et tester binaires sur plateformes cibles
+- Vidéo démo publiée et accessible
+
+### 11.5 Feedback et itération
+* [ ] Collecte feedback
+  * [ ] Issue tracker GitHub actif
+  * [ ] Discord/forum communauté (optionnel)
+  * [ ] Analytics usage (optionnel, anonymisé)
+* [ ] Bug fixes prioritaires
+  * [ ] Trier issues par sévérité
+  * [ ] Fix crashs critiques en priorité
+  * [ ] Release patches (v1.0.1, v1.0.2...)
+* [ ] Roadmap future
+  * [ ] Lister features demandées par users
+  * [ ] Prioriser selon impact/effort
+  * [ ] Communiquer roadmap publiquement
+
+**Tests Phase 11.5 :**
+- Issues triées et labellées (bug, enhancement, priority)
+- Au moins 1 patch release avec bug fixes
+- Roadmap publique accessible (GitHub Projects ou ROADMAP.md)
