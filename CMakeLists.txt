@@ -86,15 +86,17 @@ add_library(phenolab-core STATIC
     src/core/GenomeParser.cpp
     src/core/GenomeValidator.cpp
     src/developer/SimpleDeveloper.cpp
+    src/renderer/GLMesh.cpp
     src/ui/EditorPanel.cpp
     src/ui/Viewport3D.cpp
 )
 
 target_include_directories(phenolab-core PUBLIC
     ${CMAKE_SOURCE_DIR}/src
+    ${CMAKE_SOURCE_DIR}/include
 )
 
-target_link_libraries(phenolab-core PUBLIC nlohmann_json::nlohmann_json glm::glm imgui)
+target_link_libraries(phenolab-core PUBLIC nlohmann_json::nlohmann_json glm::glm imgui OpenGL::GL)
 
 # Executable: phenolab-app
 add_executable(phenolab-app
@@ -103,9 +105,8 @@ add_executable(phenolab-app
 
 target_link_libraries(phenolab-app PRIVATE phenolab-core glfw imgui)
 
-# OpenGL
+# OpenGL (déjà linké via phenolab-core)
 find_package(OpenGL REQUIRED)
-target_link_libraries(phenolab-app PRIVATE OpenGL::GL)
 
 # Tests
 if(BUILD_TESTS)

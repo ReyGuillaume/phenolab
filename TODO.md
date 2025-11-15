@@ -351,24 +351,38 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 
 ## **Phase 5 – Mesh & buffers OpenGL**
 
-### 5.1 Classe de gestion des buffers OpenGL
-* [ ] Classe `GLMesh` encapsulant VAO/VBO/EBO
-  * [ ] Constructeur prenant vertices, normals, colors, indices
-  * [ ] Méthode `upload()` : créer et remplir buffers OpenGL
-  * [ ] Méthode `bind()` / `unbind()`
-  * [ ] Méthode `draw()` : glDrawElements avec bon index count
-  * [ ] Destructeur : cleanup buffers (glDeleteBuffers)
-* [ ] Layout des vertex attributes
-  * [ ] Attribute 0 : position (vec3)
-  * [ ] Attribute 1 : normal (vec3)
-  * [ ] Attribute 2 : color (vec3)
-  * [ ] Attribute 3 : material (vec2 : roughness, metallic)
-  * [ ] Stride et offsets calculés automatiquement
+### 5.1 Classe de gestion des buffers OpenGL ✅
+* [x] Classe `GLMesh` encapsulant VAO/VBO/EBO
+  * [x] Constructeur prenant vertices, normals, colors, indices
+  * [x] Méthode `upload()` : créer et remplir buffers OpenGL
+  * [x] Méthode `bind()` / `unbind()`
+  * [x] Méthode `draw()` : glDrawElements avec bon index count
+  * [x] Destructeur : cleanup buffers (glDeleteBuffers)
+* [x] Layout des vertex attributes
+  * [x] Attribute 0 : position (vec3)
+  * [x] Attribute 1 : normal (vec3)
+  * [x] Attribute 2 : color (vec3)
+  * [x] Attribute 3 : material (vec2 : roughness, metallic)
+  * [x] Stride et offsets calculés automatiquement
 
-**Tests Phase 5.1 :**
-- Test upload : GLMesh(vertices, normals...) → buffers GL créés sans erreur
-- Test draw : appeler draw() → glDrawElements exécuté (spy/mock GL calls)
-- Test cleanup : détruire GLMesh → buffers libérés (pas de leak)
+**Implémentation :**
+- Structure `Vertex` : layout interleaved (44 bytes) avec position, normal, color, material
+- Classe `GLMesh` : encapsulation complète VAO/VBO/EBO avec RAII
+- `upload()` : crée buffers si nécessaire, upload données, configure vertex attributes
+- `setupVertexAttributes()` : configure les 4 attributes avec stride/offset automatiques
+- Move semantics : constructeur et opérateur move implémentés (buffers non copiables)
+- `cleanup()` : libère automatiquement les buffers OpenGL via destructeur
+- Gestion erreurs : vérification glGetError() après opérations critiques
+- Headers OpenGL natifs : utilise OpenGL/gl3.h (macOS) sans dépendance GLAD
+
+**Tests Phase 5.1 :** ✅
+- ✅ Test upload : triangle simple uploadé, VAO/VBO/EBO créés, counts corrects (3 vertices, 3 indices)
+- ✅ Test draw : quad dessiné avec glDrawElements, pas d'erreur OpenGL
+- ✅ Test cleanup : VAO supprimé après destruction du mesh (glIsVertexArray retourne false)
+- ✅ Test move semantics : move constructor et assignment fonctionnent, source invalidée
+- ✅ Test empty data : données vides → pas de buffers créés, isUploaded() = false
+- ✅ Test re-upload : mise à jour mesh (1→3 vertices) fonctionne sans leak
+- ✅ Test vertex attributes : 4 attributes activés avec sizes corrects (3,3,3,2) - 7 tests total
 
 ### 5.2 Conversion Phenotype → GLMesh
 * [ ] Classe `MeshBuilder`

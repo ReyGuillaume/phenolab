@@ -8,6 +8,7 @@ add_executable(phenolab-tests
     core/test_genome_parser.cpp
     core/test_genome_validator.cpp
     core/test_genome_export.cpp
+    renderer/test_glmesh.cpp
     utils/test_build.cpp
     ui/test_window.cpp
     ui/test_editor_panel.cpp
@@ -25,6 +26,7 @@ target_link_libraries(phenolab-tests PRIVATE
 
 target_include_directories(phenolab-tests PRIVATE
     ${CMAKE_SOURCE_DIR}/src
+    ${CMAKE_SOURCE_DIR}/include
 )
 
 # Discover tests
