@@ -616,25 +616,33 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 
 **Total tests : 214 (204 précédents + 10 nouveaux) - TOUS PASSENT ✅**
 
-### 6.4 Matrices Model/View/Projection
-* [ ] Calcul et upload des matrices
-  * [ ] Model matrix : identité ou transformations objet (rotation, scale)
-  * [ ] View matrix : depuis OrbitCamera.getViewMatrix()
-  * [ ] Projection matrix : depuis OrbitCamera.getProjectionMatrix(aspect)
-  * [ ] MVP = Projection × View × Model
-* [ ] Uniforms shader
-  * [ ] Passer MVP en uniform mat4 au vertex shader
-  * [ ] Passer Model et View séparément pour lighting dans world space
-  * [ ] Update uniforms chaque frame si caméra bouge
-* [ ] Frustum culling (optionnel)
-  * [ ] Calculer frustum planes depuis MVP
-  * [ ] Test bounding box objet vs frustum
-  * [ ] Skip draw si objet hors frustum
+### 6.4 Matrices Model/View/Projection ✅
+* [x] Calcul et upload des matrices
+  * [x] Model matrix : translation + rotation animée autour Y
+  * [x] View matrix : depuis OrbitCamera.getViewMatrix()
+  * [x] Projection matrix : depuis OrbitCamera.getProjectionMatrix(aspect)
+  * [x] Normal matrix : transpose(inverse(mat3(model))) pour lighting
+* [x] Uniforms shader
+  * [x] Upload uModel, uView, uProjection, uNormalMatrix chaque frame
+  * [x] Upload lighting uniforms : uLightDir, uLightColor, uViewPos, uAmbientStrength, uSpecularStrength
+  * [x] Méthode updateShaderMatrices() appelée avant draw
+* [x] Rendering moderne
+  * [x] Test cube mesh : 24 vertices (6 faces colorées), 12 triangles
+  * [x] Remplacer immediate mode (glBegin/glEnd) par shader-based rendering
+  * [x] GLMesh avec Vertex structure (position, normal, color, material)
+  * [x] Shader loading depuis assets/shaders/basic.vert et basic.frag
 
-**Tests Phase 6.4 :**
-- Test MVP : matrices calculées correctement (déterminant non nul)
-- Test upload : uniforms reçus par shader sans erreur
-- Test culling : objet hors frustum → pas dessiné
+**Tests Phase 6.4 :** ✅ 10 tests
+- ✅ ViewportHasValidCamera : camera existe avec defaults corrects
+- ✅ ViewMatrixUpdatesWithCamera : matrices changent quand camera bouge
+- ✅ ProjectionMatrixRespectsAspectRatio : aspects différents → projections différentes
+- ✅ MVPCompositionIsValid : projection × view × model a déterminant non-nul
+- ✅ ModelMatrixWithRotation : rotation 90° transforme correctement
+- ✅ NormalMatrixCalculation : gère scaling non-uniforme
+- ✅ CameraZoomAffectsProjection : zoom change view matrix
+- ✅ CameraPanAffectsView : pan change target et view
+- ✅ ViewportResizeUpdatesAspectRatio : resize → aspect ratios différents
+- ✅ CompleteRenderingPipeline : pipeline complet MVP valide
 
 ### 6.5 Interaction avancée (picking)
 * [ ] Ray casting depuis souris

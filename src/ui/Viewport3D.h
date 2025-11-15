@@ -18,6 +18,8 @@
 namespace phenolab {
     class OrbitCamera;
     class InputManager;
+    class Shader;
+    class GLMesh;
 }
 
 namespace PhenoLab {
@@ -102,7 +104,7 @@ private:
     void drawGrid();
 
     /**
-     * @brief Dessiner un cube de test
+     * @brief Dessiner un cube de test avec shaders modernes
      */
     void drawTestCube();
 
@@ -115,6 +117,16 @@ private:
      * @brief Configurer les callbacks InputManager → OrbitCamera
      */
     void setupInputCallbacks();
+
+    /**
+     * @brief Initialiser les shaders et géométrie de test
+     */
+    void initializeRenderResources();
+
+    /**
+     * @brief Calculer et uploader les matrices MVP vers les shaders
+     */
+    void updateShaderMatrices();
 
     // Dimensions du viewport
     int m_width;
@@ -140,6 +152,15 @@ private:
     // État de l'input
     bool m_isHovered;
     glm::vec2 m_lastMousePos;
+
+    // Rendering resources
+    std::unique_ptr<phenolab::Shader> m_shader;
+    std::unique_ptr<phenolab::GLMesh> m_testCubeMesh;
+
+    // Matrices
+    glm::mat4 m_modelMatrix;
+    glm::mat4 m_viewMatrix;
+    glm::mat4 m_projectionMatrix;
 };
 
 } // namespace PhenoLab

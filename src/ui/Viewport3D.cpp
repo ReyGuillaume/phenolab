@@ -1,9 +1,13 @@
 #include "Viewport3D.h"
 #include "renderer/OrbitCamera.h"
 #include "renderer/InputManager.h"
+#include "renderer/Shader.h"
+#include "renderer/GLMesh.h"
 #include <imgui.h>
 #include <iostream>
 #include <cmath>
+#include <glm/gtc/matrix_transform.hpp>
+#include <glm/gtc/type_ptr.hpp>
 
 // Silencer les avertissements OpenGL sur macOS
 #define GL_SILENCE_DEPRECATION
@@ -24,9 +28,13 @@ Viewport3D::Viewport3D()
     , m_inputManager(std::make_unique<phenolab::InputManager>())
     , m_isHovered(false)
     , m_lastMousePos(0.0f, 0.0f)
+    , m_modelMatrix(1.0f)
+    , m_viewMatrix(1.0f)
+    , m_projectionMatrix(1.0f)
 {
     createFramebuffer(m_width, m_height);
     setupInputCallbacks();
+    initializeRenderResources();
     std::cout << "Viewport3D créé (" << m_width << "x" << m_height << ")" << std::endl;
 }
 
@@ -62,13 +70,16 @@ void Viewport3D::render() {
         // Activer le test de profondeur
         glEnable(GL_DEPTH_TEST);
 
-        // Dessiner la grille si activée
+        // Update shader matrices
+        updateShaderMatrices();
+
+        // Dessiner la grille si activée (still using immediate mode for simplicity)
         if (m_showGrid) {
             drawGrid();
         }
 
-        // Dessiner un cube de test
-        if (m_showTestCube) {
+        // Dessiner un cube de test avec shaders modernes
+        if (m_showTestCube && m_shader && m_shader->isValid() && m_testCubeMesh) {
             drawTestCube();
         }
 
@@ -206,62 +217,14 @@ void Viewport3D::drawGrid() {
 }
 
 void Viewport3D::drawTestCube() {
-    // Dessiner un cube simple pour tester
-    static float rotation = 0.0f;
-    rotation += 0.5f;
+    // Draw test cube using modern OpenGL with shaders
+    if (!m_shader || !m_testCubeMesh) {
+        return;
+    }
 
-    glPushMatrix();
-    glTranslatef(0.0f, 1.0f, 0.0f);
-    glRotatef(rotation, 0.0f, 1.0f, 0.0f);
-
-    // Cube avec faces colorées
-    glBegin(GL_QUADS);
-    
-    // Face avant (rouge)
-    glColor3f(1.0f, 0.3f, 0.3f);
-    glVertex3f(-0.5f, -0.5f,  0.5f);
-    glVertex3f( 0.5f, -0.5f,  0.5f);
-    glVertex3f( 0.5f,  0.5f,  0.5f);
-    glVertex3f(-0.5f,  0.5f,  0.5f);
-    
-    // Face arrière (vert)
-    glColor3f(0.3f, 1.0f, 0.3f);
-    glVertex3f(-0.5f, -0.5f, -0.5f);
-    glVertex3f(-0.5f,  0.5f, -0.5f);
-    glVertex3f( 0.5f,  0.5f, -0.5f);
-    glVertex3f( 0.5f, -0.5f, -0.5f);
-    
-    // Face haut (bleu)
-    glColor3f(0.3f, 0.3f, 1.0f);
-    glVertex3f(-0.5f,  0.5f, -0.5f);
-    glVertex3f(-0.5f,  0.5f,  0.5f);
-    glVertex3f( 0.5f,  0.5f,  0.5f);
-    glVertex3f( 0.5f,  0.5f, -0.5f);
-    
-    // Face bas (jaune)
-    glColor3f(1.0f, 1.0f, 0.3f);
-    glVertex3f(-0.5f, -0.5f, -0.5f);
-    glVertex3f( 0.5f, -0.5f, -0.5f);
-    glVertex3f( 0.5f, -0.5f,  0.5f);
-    glVertex3f(-0.5f, -0.5f,  0.5f);
-    
-    // Face droite (cyan)
-    glColor3f(0.3f, 1.0f, 1.0f);
-    glVertex3f( 0.5f, -0.5f, -0.5f);
-    glVertex3f( 0.5f,  0.5f, -0.5f);
-    glVertex3f( 0.5f,  0.5f,  0.5f);
-    glVertex3f( 0.5f, -0.5f,  0.5f);
-    
-    // Face gauche (magenta)
-    glColor3f(1.0f, 0.3f, 1.0f);
-    glVertex3f(-0.5f, -0.5f, -0.5f);
-    glVertex3f(-0.5f, -0.5f,  0.5f);
-    glVertex3f(-0.5f,  0.5f,  0.5f);
-    glVertex3f(-0.5f,  0.5f, -0.5f);
-    
-    glEnd();
-
-    glPopMatrix();
+    m_shader->use();
+    m_testCubeMesh->draw();
+    m_shader->unuse();
 }
 
 void Viewport3D::setupInputCallbacks() {
@@ -419,6 +382,130 @@ void Viewport3D::renderCameraDebugPanel() {
     }
 
     ImGui::End();
+}
+
+void Viewport3D::initializeRenderResources() {
+    // Create shader
+    m_shader = std::make_unique<phenolab::Shader>();
+    try {
+        m_shader->loadFromFile("../assets/shaders/basic.vert", "../assets/shaders/basic.frag");
+        std::cout << "Shaders loaded successfully" << std::endl;
+    } catch (const std::exception& e) {
+        std::cerr << "Failed to load shaders: " << e.what() << std::endl;
+        std::cerr << "Error log: " << m_shader->getErrorLog() << std::endl;
+    }
+
+    // Create test cube mesh
+    std::vector<phenolab::Vertex> vertices;
+    std::vector<uint32_t> indices;
+
+    // Cube vertices (8 corners)
+    float size = 0.5f;
+    glm::vec3 cubeVertices[8] = {
+        {-size, -size, -size}, {size, -size, -size}, {size, size, -size}, {-size, size, -size},
+        {-size, -size, size}, {size, -size, size}, {size, size, size}, {-size, size, size}
+    };
+
+    // Cube faces (6 faces, each with 4 vertices)
+    struct Face {
+        int v[4];
+        glm::vec3 normal;
+        glm::vec3 color;
+    };
+
+    Face faces[6] = {
+        {{4, 5, 6, 7}, {0, 0, 1}, {1.0f, 0.3f, 0.3f}},   // Front (red)
+        {{1, 0, 3, 2}, {0, 0, -1}, {0.3f, 1.0f, 0.3f}},  // Back (green)
+        {{3, 7, 6, 2}, {0, 1, 0}, {0.3f, 0.3f, 1.0f}},   // Top (blue)
+        {{0, 4, 5, 1}, {0, -1, 0}, {1.0f, 1.0f, 0.3f}},  // Bottom (yellow)
+        {{5, 1, 2, 6}, {1, 0, 0}, {0.3f, 1.0f, 1.0f}},   // Right (cyan)
+        {{0, 4, 7, 3}, {-1, 0, 0}, {1.0f, 0.3f, 1.0f}}   // Left (magenta)
+    };
+
+    // Build mesh data
+    for (int f = 0; f < 6; f++) {
+        uint32_t baseIdx = vertices.size();
+        
+        // Add 4 vertices for this face
+        for (int v = 0; v < 4; v++) {
+            phenolab::Vertex vertex;
+            glm::vec3 pos = cubeVertices[faces[f].v[v]];
+            glm::vec3 normal = faces[f].normal;
+            glm::vec3 color = faces[f].color;
+            
+            vertex.position[0] = pos.x;
+            vertex.position[1] = pos.y;
+            vertex.position[2] = pos.z;
+            
+            vertex.normal[0] = normal.x;
+            vertex.normal[1] = normal.y;
+            vertex.normal[2] = normal.z;
+            
+            vertex.color[0] = color.r;
+            vertex.color[1] = color.g;
+            vertex.color[2] = color.b;
+            
+            vertex.material[0] = 0.5f;  // roughness
+            vertex.material[1] = 0.0f;  // metallic
+            
+            vertices.push_back(vertex);
+        }
+        
+        // Add 2 triangles (6 indices) for this face
+        indices.push_back(baseIdx + 0);
+        indices.push_back(baseIdx + 1);
+        indices.push_back(baseIdx + 2);
+        indices.push_back(baseIdx + 0);
+        indices.push_back(baseIdx + 2);
+        indices.push_back(baseIdx + 3);
+    }
+
+    // Create and upload mesh
+    m_testCubeMesh = std::make_unique<phenolab::GLMesh>();
+    m_testCubeMesh->upload(vertices, indices);
+
+    std::cout << "Test cube mesh created: " << vertices.size() << " vertices, " 
+              << indices.size() / 3 << " triangles" << std::endl;
+}
+
+void Viewport3D::updateShaderMatrices() {
+    if (!m_shader || !m_shader->isValid()) {
+        return;
+    }
+
+    // Calculate aspect ratio
+    float aspectRatio = m_width > 0 && m_height > 0 ? 
+                        static_cast<float>(m_width) / static_cast<float>(m_height) : 1.0f;
+
+    // Get matrices from camera
+    m_viewMatrix = m_camera->getViewMatrix();
+    m_projectionMatrix = m_camera->getProjectionMatrix(aspectRatio);
+
+    // Model matrix with rotation animation
+    static float rotation = 0.0f;
+    rotation += 0.5f;
+    m_modelMatrix = glm::mat4(1.0f);
+    m_modelMatrix = glm::translate(m_modelMatrix, glm::vec3(0.0f, 1.0f, 0.0f));
+    m_modelMatrix = glm::rotate(m_modelMatrix, glm::radians(rotation), glm::vec3(0.0f, 1.0f, 0.0f));
+
+    // Use shader and upload matrices
+    m_shader->use();
+    m_shader->setMat4("uModel", m_modelMatrix);
+    m_shader->setMat4("uView", m_viewMatrix);
+    m_shader->setMat4("uProjection", m_projectionMatrix);
+
+    // Calculate and upload normal matrix (inverse transpose of model matrix for non-uniform scaling)
+    glm::mat3 normalMatrix = glm::transpose(glm::inverse(glm::mat3(m_modelMatrix)));
+    m_shader->setMat3("uNormalMatrix", normalMatrix);
+
+    // Upload lighting parameters
+    m_shader->setVec3("uLightDir", glm::vec3(-0.5f, -1.0f, -0.5f)); // Directional light from above
+    m_shader->setVec3("uLightColor", glm::vec3(1.0f, 1.0f, 1.0f));
+    m_shader->setVec3("uViewPos", m_camera->getPosition());
+    m_shader->setFloat("uAmbientStrength", 0.3f);
+    m_shader->setFloat("uSpecularStrength", 0.5f);
+
+    m_shader->unuse();
 }
 
 } // namespace PhenoLab
