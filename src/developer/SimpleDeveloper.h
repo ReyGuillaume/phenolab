@@ -130,10 +130,56 @@ private:
     std::vector<Vec3> calculateSmoothNormals(const std::vector<Vec3>& vertices, 
                                               const std::vector<uint32_t>& indices) const;
     
+    // ========== Phase 4.3 : Advanced Attachment Geometry ==========
+    
+    /**
+     * @brief Génère géométrie avancée pour un attachment (planar ou cylindrical)
+     * @param attachment L'attachment à générer
+     * @param parentNodePos Position 3D du node parent
+     * @param parentRadius Rayon du node parent
+     * @return Phenotype contenant la géométrie de l'attachment
+     */
+    Phenotype generateAttachmentGeometry(const Attachment& attachment, 
+                                         const Vec3& parentNodePos,
+                                         double parentRadius);
+    
+    /**
+     * @brief Génère un quad subdivisé pour attachment planar
+     * @param attachment L'attachment planar
+     * @param basePos Position de base (sur le spine)
+     * @param orientation Direction principale de l'attachment
+     * @return Phenotype contenant le quad subdivisé
+     */
+    Phenotype generatePlanarAttachment(const Attachment& attachment,
+                                       const Vec3& basePos,
+                                       const Vec3& orientation);
+    
+    /**
+     * @brief Génère un cylindre allongé pour attachment cylindrical
+     * @param attachment L'attachment cylindrical
+     * @param basePos Position de base (sur le spine)
+     * @param orientation Direction du cylindre
+     * @return Phenotype contenant le cylindre avec caps
+     */
+    Phenotype generateCylindricalAttachment(const Attachment& attachment,
+                                            const Vec3& basePos,
+                                            const Vec3& orientation);
+    
+    /**
+     * @brief Trouve la position 3D d'un node dans un spine
+     * @param spine Le spine contenant le node
+     * @param nodeIndex Index du node recherché
+     * @param outPos Position du node (output)
+     * @param outRadius Rayon du node (output)
+     * @return true si le node existe, false sinon
+     */
+    bool findNodeInSpine(const Spine& spine, int nodeIndex, Vec3& outPos, double& outRadius) const;
+    
     // Paramètres de génération
     static constexpr int MAX_BRANCH_DEPTH = 3;  ///< Limite de profondeur de récursion
     static constexpr int MIN_SUBDIVISION = 4;   ///< Nombre minimum de subdivisions par segment
     static constexpr int MAX_SUBDIVISION = 32;  ///< Nombre maximum de subdivisions
+    static constexpr int PLANAR_SUBDIVISIONS = 2;  ///< Subdivisions pour attachments planaires
 };
 
 } // namespace PhenoLab

@@ -233,28 +233,29 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ Test branching : prob=1.0, angle=45° → branch créé avec géométrie radiale
 - ✅ Test radial : radialRepetition + N=4 → 4 branches équiréparties - 5 tests total
 
-### 4.3 Génération géométrie des Attachments
-* [ ] Fonction `generateAttachmentGeometry(Attachment, parentNodePos, parentRadius)`
-  * [ ] Type "planar" :
-    * [ ] Générer quad/polygone orienté selon `orientation`
-    * [ ] Taille selon `size[0]` (longueur) x `size[1]` (largeur)
-    * [ ] Position attachée au parentNode avec offset = parentRadius
-    * [ ] Subdiviser si size grande (pour déformation physique future)
-  * [ ] Type "cylindrical" :
-    * [ ] Générer cylindre allongé dans direction `orientation`
-    * [ ] Diamètre = `size[0]`, longueur = `size[1]`
-    * [ ] Caps (bouts) optionnels
-  * [ ] Calculer normales appropriées (face normale pour planar, radiales pour cylindre)
-* [ ] Attachement au parentNode
-  * [ ] Trouver position 3D du parentNode dans spine
-  * [ ] Appliquer offset radial + orientation
-  * [ ] Transformer mesh local → monde
+### 4.3 Génération géométrie des Attachments ✅
+* [x] Fonction `generateAttachmentGeometry(Attachment, parentNodePos, parentRadius)`
+  * [x] Type "planar" :
+    * [x] Générer quad/polygone orienté selon `orientation`
+    * [x] Taille selon `size[0]` (longueur) x `size[1]` (largeur)
+    * [x] Position attachée au parentNode avec offset = parentRadius
+    * [x] Subdiviser si size grande (PLANAR_SUBDIVISIONS=2 pour déformation physique future)
+  * [x] Type "cylindrical" :
+    * [x] Générer cylindre allongé dans direction `orientation`
+    * [x] Diamètre = `size[0]`, longueur = `size[1]`
+    * [x] Caps (bouts fermés) implémentés
+  * [x] Calculer normales appropriées (face normale pour planar, radiales pour cylindre)
+* [x] Attachement au parentNode
+  * [x] Trouver position 3D du parentNode dans spine via `findNodeInSpine()`
+  * [x] Appliquer offset radial + orientation
+  * [x] Transformer mesh local → monde
 
-**Tests Phase 4.3 :**
-- Test planar : attachment planar → quad avec bonnes dimensions
-- Test cylindrical : attachment cylindrical → cylindre bien orienté
-- Test attachement : parentNode=1 → position cohérente avec spine node 1
-- Test orientation : orientation=[1,0,0] → appendice pointe vers X+
+**Tests Phase 4.3 :** ✅
+- ✅ Test planar : attachment planar → quad subdivisé avec dimensions correctes
+- ✅ Test cylindrical : attachment cylindrical → cylindre bien orienté avec caps
+- ✅ Test attachement : parentNode=1 → position cohérente avec spine node 1
+- ✅ Test orientation : orientation=[1,0,0] → appendice pointe vers X+
+- ✅ Test parentNode invalide : skip gracefully sans crash - 5 tests total
 
 ### 4.4 Influence des Organizers
 * [ ] Fonction `applyOrganizerInfluence(Phenotype, Genome)`

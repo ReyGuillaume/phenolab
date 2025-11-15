@@ -30,16 +30,15 @@ Phenotype SimpleDeveloper::develop(const Genome& genome) {
                          spineMesh.indices());
     }
     
-    // Générer géométrie pour chaque attachment
+    // Générer géométrie pour chaque attachment (Phase 4.3: support avancé planar/cylindrical)
     for (const auto& attachment : genome.attachments) {
         // Trouver le node parent dans les spines
         Vec3 parentPos = {0, 0, 0};
+        double parentRadius = 0.1;
         bool foundParent = false;
         
         for (const auto& spine : genome.spines) {
-            if (attachment.parentNode >= 0 && 
-                attachment.parentNode < static_cast<int>(spine.nodes.size())) {
-                parentPos = spine.nodes[attachment.parentNode].pos;
+            if (findNodeInSpine(spine, attachment.parentNode, parentPos, parentRadius)) {
                 foundParent = true;
                 break;
             }
@@ -49,14 +48,14 @@ Phenotype SimpleDeveloper::develop(const Genome& genome) {
             continue; // Skip si parent introuvable
         }
         
-        // Générer plan pour cet attachment
-        Phenotype planeMesh = generatePlane(attachment, parentPos);
+        // Générer géométrie avancée pour cet attachment
+        Phenotype attachmentMesh = generateAttachmentGeometry(attachment, parentPos, parentRadius);
         
         // Fusionner avec phénotype principal
-        phenotype.addMesh(planeMesh.vertices(),
-                         planeMesh.normals(),
-                         planeMesh.colors(),
-                         planeMesh.indices());
+        phenotype.addMesh(attachmentMesh.vertices(),
+                         attachmentMesh.normals(),
+                         attachmentMesh.colors(),
+                         attachmentMesh.indices());
     }
     
     return phenotype;
@@ -503,6 +502,223 @@ std::vector<Vec3> SimpleDeveloper::calculateSmoothNormals(const std::vector<Vec3
     }
     
     return normals;
+}
+
+// ========== Phase 4.3 : Advanced Attachment Geometry Implementation ==========
+
+Phenotype SimpleDeveloper::generateAttachmentGeometry(const Attachment& attachment,
+                                                      const Vec3& parentNodePos,
+                                                      double parentRadius) {
+    Phenotype phenotype;
+    
+    // Position de base : parentNode + offset radial
+    Vec3 orientation = attachment.orientation;
+    if (orientation.length() < 0.001) {
+        orientation = {1, 0, 0}; // Direction par défaut
+    }
+    orientation = orientation.normalized();
+    
+    // Position de l'attachment : sur la surface du spine parent
+    Vec3 attachmentPos = parentNodePos + orientation * parentRadius;
+    
+    // Générer géométrie selon le type
+    if (attachment.type == "cylindrical") {
+        return generateCylindricalAttachment(attachment, attachmentPos, orientation);
+    } else {
+        // Type "planar" par défaut
+        return generatePlanarAttachment(attachment, attachmentPos, orientation);
+    }
+}
+
+Phenotype SimpleDeveloper::generatePlanarAttachment(const Attachment& attachment,
+                                                    const Vec3& basePos,
+                                                    const Vec3& orientation) {
+    Phenotype mesh;
+    
+    std::vector<Vec3> vertices;
+    std::vector<Vec3> normals;
+    std::vector<Color> colors;
+    std::vector<uint32_t> indices;
+    
+    // Dimensions de l'attachment
+    double width = attachment.size[0];   // Largeur
+    double height = attachment.size[1];  // Hauteur
+    
+    if (width < 0.001 || height < 0.001) {
+        return mesh; // Dimensions invalides
+    }
+    
+    // Construire base orthonormale
+    // Le plan s'étend dans la direction de l'orientation (dir)
+    // right et forward sont perpendiculaires et définissent le plan
+    Vec3 dir = orientation.normalized();
+    Vec3 up = {0, 1, 0};
+    if (std::abs(dir.dot(up)) > 0.99) {
+        up = {0, 0, 1};
+    }
+    Vec3 right = dir.cross(up).normalized();
+    Vec3 forward = dir.cross(right).normalized();
+    
+    // Centre du quad : prolongé dans la direction de l'orientation
+    Vec3 center = basePos + dir * (width * 0.5);
+    
+    // Générer quad subdivisé pour déformation physique future
+    int subdivX = PLANAR_SUBDIVISIONS;
+    int subdivY = PLANAR_SUBDIVISIONS;
+    
+    for (int iy = 0; iy <= subdivY; ++iy) {
+        for (int ix = 0; ix <= subdivX; ++ix) {
+            double u = static_cast<double>(ix) / subdivX - 0.5; // [-0.5, 0.5]
+            double v = static_cast<double>(iy) / subdivY - 0.5; // [-0.5, 0.5]
+            
+            Vec3 localPos = right * (u * width) + forward * (v * height);
+            Vec3 worldPos = center + localPos;
+            
+            vertices.push_back(worldPos);
+            // Normale perpendiculaire au plan (right x forward)
+            Vec3 normal = right.cross(forward).normalized();
+            normals.push_back(normal);
+            colors.push_back(attachment.appearance.color);
+        }
+    }
+    
+    // Générer indices pour quads
+    for (int iy = 0; iy < subdivY; ++iy) {
+        for (int ix = 0; ix < subdivX; ++ix) {
+            int i0 = iy * (subdivX + 1) + ix;
+            int i1 = i0 + 1;
+            int i2 = (iy + 1) * (subdivX + 1) + ix + 1;
+            int i3 = (iy + 1) * (subdivX + 1) + ix;
+            
+            // Triangle 1
+            indices.push_back(i0);
+            indices.push_back(i1);
+            indices.push_back(i2);
+            
+            // Triangle 2
+            indices.push_back(i0);
+            indices.push_back(i2);
+            indices.push_back(i3);
+        }
+    }
+    
+    mesh.addMesh(vertices, normals, colors, indices);
+    return mesh;
+}
+
+Phenotype SimpleDeveloper::generateCylindricalAttachment(const Attachment& attachment,
+                                                         const Vec3& basePos,
+                                                         const Vec3& orientation) {
+    Phenotype mesh;
+    
+    std::vector<Vec3> vertices;
+    std::vector<Vec3> normals;
+    std::vector<Color> colors;
+    std::vector<uint32_t> indices;
+    
+    // Dimensions : size[0] = diamètre, size[1] = longueur
+    double diameter = attachment.size[0];
+    double length = attachment.size[1];
+    double radius = diameter * 0.5;
+    
+    if (radius < 0.001 || length < 0.001) {
+        return mesh; // Dimensions invalides
+    }
+    
+    Vec3 direction = orientation.normalized();
+    
+    // Construire base orthonormale
+    Vec3 up = {0, 1, 0};
+    if (std::abs(direction.dot(up)) > 0.99) {
+        up = {0, 0, 1};
+    }
+    Vec3 right = direction.cross(up).normalized();
+    Vec3 forward = direction.cross(right).normalized();
+    
+    int radialSegments = 8;
+    int lengthSegments = 2; // Nombre de segments le long de la longueur
+    
+    // Générer cylindre
+    for (int l = 0; l <= lengthSegments; ++l) {
+        double t = static_cast<double>(l) / lengthSegments;
+        Vec3 center = basePos + direction * (length * t);
+        
+        for (int i = 0; i < radialSegments; ++i) {
+            double angle = (2.0 * M_PI * i) / radialSegments;
+            Vec3 radialDir = right * std::cos(angle) + forward * std::sin(angle);
+            
+            Vec3 vertex = center + radialDir * radius;
+            vertices.push_back(vertex);
+            normals.push_back(radialDir); // Normale radiale
+            colors.push_back(attachment.appearance.color);
+        }
+    }
+    
+    // Indices pour le corps du cylindre
+    for (int l = 0; l < lengthSegments; ++l) {
+        for (int i = 0; i < radialSegments; ++i) {
+            int next = (i + 1) % radialSegments;
+            
+            int i0 = l * radialSegments + i;
+            int i1 = l * radialSegments + next;
+            int i2 = (l + 1) * radialSegments + next;
+            int i3 = (l + 1) * radialSegments + i;
+            
+            // Triangle 1
+            indices.push_back(i0);
+            indices.push_back(i1);
+            indices.push_back(i2);
+            
+            // Triangle 2
+            indices.push_back(i0);
+            indices.push_back(i2);
+            indices.push_back(i3);
+        }
+    }
+    
+    // Ajouter caps (bouts fermés)
+    // Cap début
+    Vec3 capCenter0 = basePos;
+    uint32_t capCenterIdx0 = vertices.size();
+    vertices.push_back(capCenter0);
+    normals.push_back(-direction); // Normale vers l'arrière
+    colors.push_back(attachment.appearance.color);
+    
+    for (int i = 0; i < radialSegments; ++i) {
+        int next = (i + 1) % radialSegments;
+        indices.push_back(capCenterIdx0);
+        indices.push_back(next); // Inverser pour normale correcte
+        indices.push_back(i);
+    }
+    
+    // Cap fin
+    Vec3 capCenter1 = basePos + direction * length;
+    uint32_t capCenterIdx1 = vertices.size();
+    vertices.push_back(capCenter1);
+    normals.push_back(direction); // Normale vers l'avant
+    colors.push_back(attachment.appearance.color);
+    
+    int lastRingStart = lengthSegments * radialSegments;
+    for (int i = 0; i < radialSegments; ++i) {
+        int next = (i + 1) % radialSegments;
+        indices.push_back(capCenterIdx1);
+        indices.push_back(lastRingStart + i);
+        indices.push_back(lastRingStart + next);
+    }
+    
+    mesh.addMesh(vertices, normals, colors, indices);
+    return mesh;
+}
+
+bool SimpleDeveloper::findNodeInSpine(const Spine& spine, int nodeIndex, 
+                                      Vec3& outPos, double& outRadius) const {
+    if (nodeIndex < 0 || nodeIndex >= static_cast<int>(spine.nodes.size())) {
+        return false;
+    }
+    
+    outPos = spine.nodes[nodeIndex].pos;
+    outRadius = spine.nodes[nodeIndex].radius;
+    return true;
 }
 
 } // namespace PhenoLab

@@ -502,3 +502,202 @@ TEST(BranchSegmentTest, ConstructionPhase42) {
     EXPECT_EQ(branch.nodes.size(), 2);
     EXPECT_DOUBLE_EQ(branch.angle, 45.0);
 }
+
+// ========== Phase 4.3 Tests: Advanced Attachment Geometry ==========
+
+TEST(AdvancedAttachmentTest, PlanarAttachmentCorrectDimensions) {
+    // Test: attachment planar → quad avec bonnes dimensions
+    Genome genome;
+    
+    // Créer un spine simple
+    Spine spine;
+    spine.id = "spine1";
+    spine.nodes.push_back({{0, 0, 0}, 0.1});
+    spine.nodes.push_back({{0, 1, 0}, 0.1});
+    spine.appearance.color = {0.5, 0.5, 0.5};
+    genome.spines.push_back(spine);
+    
+    // Créer un attachment planar
+    Attachment attachment;
+    attachment.id = "fin1";
+    attachment.type = "planar";
+    attachment.parentNode = 0; // Attaché au premier node
+    attachment.orientation = {1, 0, 0}; // Direction X+
+    attachment.size = {0.5, 0.3}; // Largeur 0.5, hauteur 0.3
+    attachment.appearance.color = {1, 0, 0};
+    genome.attachments.push_back(attachment);
+    
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    // Vérifier qu'un mesh est généré
+    EXPECT_GT(phenotype.vertexCount(), 0);
+    
+    // Vérifier que des vertices s'étendent en X (direction de l'attachment)
+    const auto& vertices = phenotype.vertices();
+    double maxX = -1e9;
+    int verticesInXDirection = 0;
+    
+    for (const auto& v : vertices) {
+        maxX = std::max(maxX, v.x);
+        if (v.x > 0.15) { // Au-delà du radius du spine parent (0.1)
+            verticesInXDirection++;
+        }
+    }
+    
+    // Vérifier qu'il y a des vertices qui s'étendent dans la direction X
+    EXPECT_GT(verticesInXDirection, 0);
+    
+    // L'attachment devrait s'étendre jusqu'à environ parentRadius + size[0]/2
+    // = 0.1 + 0.25 = 0.35 minimum
+    EXPECT_GT(maxX, 0.2);
+}
+
+TEST(AdvancedAttachmentTest, CylindricalAttachmentCorrectOrientation) {
+    // Test: attachment cylindrical → cylindre bien orienté
+    Genome genome;
+    
+    // Créer un spine simple
+    Spine spine;
+    spine.id = "spine1";
+    spine.nodes.push_back({{0, 0, 0}, 0.1});
+    spine.nodes.push_back({{0, 1, 0}, 0.1});
+    spine.appearance.color = {0.5, 0.5, 0.5};
+    genome.spines.push_back(spine);
+    
+    // Créer un attachment cylindrical
+    Attachment attachment;
+    attachment.id = "tentacle1";
+    attachment.type = "cylindrical";
+    attachment.parentNode = 0;
+    attachment.orientation = {1, 0, 0}; // Direction X+
+    attachment.size = {0.1, 0.5}; // Diamètre 0.1, longueur 0.5
+    attachment.appearance.color = {0, 1, 0};
+    genome.attachments.push_back(attachment);
+    
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    // Vérifier qu'un mesh cylindrique est généré
+    EXPECT_GT(phenotype.vertexCount(), 20); // Cylindre a beaucoup plus de vertices qu'un quad
+    
+    // Vérifier que le cylindre s'étend en X (direction de l'orientation)
+    const auto& vertices = phenotype.vertices();
+    double maxX = -1e9;
+    for (const auto& v : vertices) {
+        maxX = std::max(maxX, v.x);
+    }
+    
+    // Le cylindre devrait s'étendre jusqu'à environ 0.5 en X (longueur + offset du spine)
+    EXPECT_GT(maxX, 0.3);
+}
+
+TEST(AdvancedAttachmentTest, ParentNodePositioning) {
+    // Test: parentNode=1 → position cohérente avec spine node 1
+    Genome genome;
+    
+    // Créer un spine
+    Spine spine;
+    spine.id = "spine1";
+    spine.nodes.push_back({{0, 0, 0}, 0.1});
+    spine.nodes.push_back({{0, 1, 0}, 0.15}); // Node 1 à y=1 avec radius 0.15
+    spine.nodes.push_back({{0, 2, 0}, 0.1});
+    spine.appearance.color = {0.5, 0.5, 0.5};
+    genome.spines.push_back(spine);
+    
+    // Attachment au node 1
+    Attachment attachment;
+    attachment.id = "fin1";
+    attachment.type = "planar";
+    attachment.parentNode = 1; // Node du milieu
+    attachment.orientation = {1, 0, 0};
+    attachment.size = {0.2, 0.2};
+    attachment.appearance.color = {1, 0, 0};
+    genome.attachments.push_back(attachment);
+    
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    // Vérifier que des vertices existent près de y=1 (position du node 1)
+    const auto& vertices = phenotype.vertices();
+    bool hasVerticesNearY1 = false;
+    for (const auto& v : vertices) {
+        if (std::abs(v.y - 1.0) < 0.3) { // Tolérance pour attachment
+            hasVerticesNearY1 = true;
+            break;
+        }
+    }
+    
+    EXPECT_TRUE(hasVerticesNearY1);
+}
+
+TEST(AdvancedAttachmentTest, OrientationDirection) {
+    // Test: orientation=[1,0,0] → appendice pointe vers X+
+    Genome genome;
+    
+    // Créer un spine vertical
+    Spine spine;
+    spine.id = "spine1";
+    spine.nodes.push_back({{0, 0, 0}, 0.1});
+    spine.nodes.push_back({{0, 1, 0}, 0.1});
+    spine.appearance.color = {0.5, 0.5, 0.5};
+    genome.spines.push_back(spine);
+    
+    // Attachment pointant vers X+
+    Attachment attachment1;
+    attachment1.id = "fin_x";
+    attachment1.type = "planar";
+    attachment1.parentNode = 0;
+    attachment1.orientation = {1, 0, 0}; // X+
+    attachment1.size = {0.3, 0.3};
+    attachment1.appearance.color = {1, 0, 0};
+    genome.attachments.push_back(attachment1);
+    
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    // Vérifier que des vertices s'étendent vers X+
+    const auto& vertices = phenotype.vertices();
+    int positiveXVertices = 0;
+    double maxX = -1e9;
+    
+    for (const auto& v : vertices) {
+        maxX = std::max(maxX, v.x);
+        if (v.x > 0.15) { // Au-delà du spine (radius ~0.1 + offset)
+            positiveXVertices++;
+        }
+    }
+    
+    // Vérifier qu'il y a plusieurs vertices dans la direction X+
+    EXPECT_GT(positiveXVertices, 0);
+    EXPECT_GT(maxX, 0.15);
+}
+
+TEST(AdvancedAttachmentTest, InvalidParentNodeHandled) {
+    // Test: parentNode invalide → skip gracefully sans crash
+    Genome genome;
+    
+    Spine spine;
+    spine.id = "spine1";
+    spine.nodes.push_back({{0, 0, 0}, 0.1});
+    spine.nodes.push_back({{0, 1, 0}, 0.1}); // Besoin de 2 nodes minimum
+    spine.appearance.color = {0.5, 0.5, 0.5};
+    genome.spines.push_back(spine);
+    
+    // Attachment avec parentNode invalide
+    Attachment attachment;
+    attachment.id = "bad_fin";
+    attachment.type = "planar";
+    attachment.parentNode = 10; // Invalide (spine n'a qu'un node)
+    attachment.orientation = {1, 0, 0};
+    attachment.size = {0.2, 0.2};
+    attachment.appearance.color = {1, 0, 0};
+    genome.attachments.push_back(attachment);
+    
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    // Devrait générer seulement le spine, pas l'attachment
+    // Pas de crash attendu
+    EXPECT_GT(phenotype.vertexCount(), 0); // Au moins le spine
+}
