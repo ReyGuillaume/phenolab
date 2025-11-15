@@ -157,22 +157,23 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ Test physique : rigidity=2.0 → WARNING suggérant valeur < 1.0
 - ✅ Test references : correlatedBlock référence spine inexistant → ERROR (19 tests)
 
-### 3.4 Génération et export de Genome
-* [ ] Méthode `Genome::toJSON()` pour sérialisation
-  * [ ] Export complet avec tous champs
-  * [ ] Pretty print avec indentation
-* [ ] Fonction `createDefaultGenome()` pour template de base
-  * [ ] Spine simple (3 nodes linéaires)
-  * [ ] 2 organizers (anterior/posterior)
-  * [ ] 1-2 attachments basiques
-* [ ] Sauvegarde fichier
-  * [ ] `saveToFile(filename)` écrit JSON sur disque
-  * [ ] Gestion erreurs I/O avec messages clairs
+### 3.4 Génération et export de Genome ✅
+* [x] Méthode `genomeToJSON()` pour sérialisation
+  * [x] Export complet avec tous champs
+  * [x] Pretty print avec indentation (paramètre indent)
+* [x] Fonction `createDefaultGenome()` pour template de base
+  * [x] Spine simple (3 nodes linéaires)
+  * [x] 1 organizer central
+  * [x] 2 attachments symétriques (fins)
+* [x] Sauvegarde fichier
+  * [x] `saveGenomeToFile(filename, genome)` écrit JSON sur disque
+  * [x] `loadGenomeFromFile(filename)` charge depuis disque
+  * [x] Gestion erreurs I/O avec messages clairs
 
-**Tests Phase 3.4 :**
-- Test export : Genome → JSON → parsing → valeurs identiques
-- Test default : createDefaultGenome() → JSON valide
-- Test fichier : save puis load → données préservées
+**Tests Phase 3.4 :** ✅
+- ✅ Test export : Genome → JSON → parsing → valeurs identiques
+- ✅ Test default : createDefaultGenome() → JSON valide
+- ✅ Test fichier : save puis load → données préservées (11 tests)
 
 ### 3.5 Système de mutation (optionnel, pour évolution)
 * [ ] Classe `GenomeMutator`

@@ -82,6 +82,7 @@ target_link_libraries(imgui PUBLIC glfw)
 # Library: phenolab-core
 add_library(phenolab-core STATIC
     src/core/Phenotype.cpp
+    src/core/Genome.cpp
     src/core/GenomeParser.cpp
     src/core/GenomeValidator.cpp
     src/biology/Gene.cpp

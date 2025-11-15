@@ -479,4 +479,37 @@ inline void from_json(const json& j, Genome& g) {
     if (j.contains("multiScale")) g.multiScale = j["multiScale"].get<MultiScale>();
 }
 
+// ========================================
+// API de génération et export (Phase 3.4)
+// ========================================
+
+/**
+ * @brief Convertit un Genome en JSON avec indentation
+ * @param genome Le genome à sérialiser
+ * @param indent Nombre d'espaces d'indentation (défaut: 2)
+ * @return String JSON formatée
+ */
+std::string genomeToJSON(const Genome& genome, int indent = 2);
+
+/**
+ * @brief Crée un genome par défaut valide et minimal
+ * @return Genome avec spine simple, organizer, attachments basiques
+ */
+Genome createDefaultGenome();
+
+/**
+ * @brief Sauvegarde un genome dans un fichier JSON
+ * @param filename Chemin du fichier de destination
+ * @param genome Le genome à sauvegarder
+ * @return true si succès, false si erreur I/O
+ */
+bool saveGenomeToFile(const std::string& filename, const Genome& genome);
+
+/**
+ * @brief Charge un genome depuis un fichier JSON
+ * @param filename Chemin du fichier source
+ * @return Genome chargé (ou exception si erreur)
+ */
+Genome loadGenomeFromFile(const std::string& filename);
+
 } // namespace PhenoLab
