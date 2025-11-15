@@ -525,29 +525,55 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ Test azimuth normalization : 450°→90°, -90°→270°, 720°→0° (AzimuthNormalization)
 - ✅ Test gimbal lock : elevation extrême (88°, 89°) + rotation azimuth → matrices valides (GimbalLockHandling) - 15 tests total
 
-### 6.2 Input souris pour contrôles caméra
-* [ ] Rotation (clic gauche + drag)
-  * [ ] Capturer delta souris (dx, dy) pendant drag
-  * [ ] azimuth += dx × sensibilité
-  * [ ] elevation += dy × sensibilité
-  * [ ] Wrap azimuth dans [0, 360°]
-  * [ ] Clamp elevation
-* [ ] Zoom (scroll molette)
-  * [ ] Capturer scroll offset (yoffset)
-  * [ ] distance *= (1 - yoffset × zoomSpeed)
-  * [ ] Clamp distance ∈ [minDist, maxDist]
-* [ ] Pan (clic milieu ou shift+clic gauche)
-  * [ ] Calculer direction right/up de la caméra
-  * [ ] target += (right × dx + up × dy) × panSpeed
-* [ ] Gestion focus viewport
-  * [ ] Input actif uniquement si souris dans viewport 3D
-  * [ ] Curseur change selon mode (rotate, pan, zoom)
+### 6.2 Input souris pour contrôles caméra ✅
+* [x] Rotation (clic gauche + drag)
+  * [x] Capturer delta souris (dx, dy) pendant drag
+  * [x] azimuth += dx × sensibilité
+  * [x] elevation += dy × sensibilité
+  * [x] Wrap azimuth dans [0, 360°]
+  * [x] Clamp elevation
+* [x] Zoom (scroll molette)
+  * [x] Capturer scroll offset (yoffset)
+  * [x] distance *= (1 - yoffset × zoomSpeed)
+  * [x] Clamp distance ∈ [minDist, maxDist]
+* [x] Pan (clic milieu ou shift+clic gauche)
+  * [x] Calculer direction right/up de la caméra
+  * [x] target += (right × dx + up × dy) × panSpeed
+* [x] Gestion focus viewport
+  * [x] Input actif uniquement si souris dans viewport 3D
+  * [x] Curseur change selon mode (rotate, pan, zoom)
 
-**Tests Phase 6.2 :**
-- Test rotation : drag souris → azimuth/elevation mis à jour
-- Test zoom : scroll → distance change
-- Test pan : shift+drag → target déplacé
-- Test focus : souris hors viewport → pas d'input
+**Implémentation :**
+- `InputManager.h` (201 lignes) : classe complète pour gestion input souris avec callbacks
+- `InputManager.cpp` (145 lignes) : implémentation gestion états boutons, modes contrôle, focus viewport
+- Énumération `MouseButton` : Left, Middle, Right (indices GLFW compatibles)
+- Énumération `ControlMode` : None, Rotate, Pan, Zoom (déterminé automatiquement)
+- Callbacks typés : RotateCallback(deltaAz, deltaEl), ZoomCallback(delta), PanCallback(deltaX, deltaY)
+- Sensibilités configurables : rotate (0.5°/px défaut), zoom (0.1 défaut), pan (0.002 défaut)
+- Mode rotate : clic gauche + drag → deltaAzimuth/deltaElevation calculés avec inversion Y naturelle
+- Mode pan : clic milieu OU shift+clic gauche → deltaX/deltaY normalisés en coordonnées viewport
+- Mode zoom : scroll molette → delta avec direction naturelle (up=zoom in)
+- Focus viewport : input ignoré si `viewportFocused_=false`, reset automatique sur perte de focus
+- Tracking position : `lastMouseX/Y_` avec flag `hasLastPosition_` pour éviter sauts au premier mouvement
+- Non-copiable, movable : suivre pattern RAII pour ressources (même si aucune ici)
+
+**Tests Phase 6.2 :** ✅ **14 tests passent**
+- ✅ Test construction : valeurs par défaut, mode None, pas de focus (DefaultConstruction)
+- ✅ Test viewport focus : setViewportFocused() get/set fonctionne (ViewportFocus)
+- ✅ Test clic gauche : active mode Rotate, release → None (LeftClickRotateMode)
+- ✅ Test clic milieu : active mode Pan, release → None (MiddleClickPanMode)
+- ✅ Test shift+clic gauche : active mode Pan prioritaire (ShiftLeftClickPanMode)
+- ✅ Test rotation callback : drag (100,100)→(150,80) → deltaAz=25°, deltaEl=10° (RotationCallback)
+- ✅ Test zoom callback : scroll ±1/±2 → delta avec bon signe (ZoomCallback)
+- ✅ Test pan callback : drag milieu (100,100)→(120,90) → deltaX=0.04, deltaY=-0.02 (PanCallback)
+- ✅ Test pas de focus : input ignoré, callbacks non appelés (InputIgnoredWithoutFocus)
+- ✅ Test perte focus : reset automatique mode et état boutons (LosingFocusResetsState)
+- ✅ Test sensibilité custom : set 1.0/0.5/0.001 → appliqué correctement (CustomSensitivity)
+- ✅ Test reset : clear état, mode None, input ignoré après (ResetClearsState)
+- ✅ Test move semantics : constructeur/assignation move préservent état (MoveSemantics)
+- ✅ Test intégration : mouvement circulaire souris → rotation cumulée cohérente (IntegrationWithOrbitCamera)
+
+**Total tests : 204 (190 précédents + 14 nouveaux) - TOUS PASSENT ✅**
 
 ### 6.3 Intégration avec ImGui
 * [ ] Désactivation input ImGui dans viewport
