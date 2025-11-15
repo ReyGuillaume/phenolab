@@ -26,14 +26,35 @@ void EditorPanel::render() {
     ImGui::Text("Éditeur de Génome JSON");
     ImGui::Separator();
     
+    // Check for Ctrl+Enter keyboard shortcut
+    bool shouldGenerate = false;
+    ImGuiIO& io = ImGui::GetIO();
+    if ((io.KeyCtrl || io.KeySuper) && ImGui::IsKeyPressed(ImGuiKey_Enter)) {
+        shouldGenerate = true;
+    }
+    
     // Boutons d'action
-    if (ImGui::Button("Générer Créature")) {
-        if (m_generateCallback) {
+    std::string content(m_textBuffer.data());
+    bool isContentEmpty = content.empty() || content.find_first_not_of(" \t\n\r") == std::string::npos;
+    
+    // Style button with color for "Generate"
+    if (!m_isGenerating) {
+        ImGui::PushStyleColor(ImGuiCol_Button, ImVec4(0.2f, 0.7f, 0.3f, 1.0f));
+        ImGui::PushStyleColor(ImGuiCol_ButtonHovered, ImVec4(0.3f, 0.8f, 0.4f, 1.0f));
+        ImGui::PushStyleColor(ImGuiCol_ButtonActive, ImVec4(0.1f, 0.6f, 0.2f, 1.0f));
+    } else {
+        ImGui::PushStyleColor(ImGuiCol_Button, ImVec4(0.5f, 0.5f, 0.5f, 1.0f));
+        ImGui::PushStyleColor(ImGuiCol_ButtonHovered, ImVec4(0.5f, 0.5f, 0.5f, 1.0f));
+        ImGui::PushStyleColor(ImGuiCol_ButtonActive, ImVec4(0.5f, 0.5f, 0.5f, 1.0f));
+    }
+    
+    // Disable button if generating or empty
+    ImGui::BeginDisabled(m_isGenerating || isContentEmpty);
+    if (ImGui::Button("Générer Créature (Ctrl+Enter)") || shouldGenerate) {
+        if (m_generateCallback && !isContentEmpty) {
             m_isGenerating = true;
             m_hasError = false;
             m_errorMessage.clear();
-            
-            std::string content(m_textBuffer.data());
             
             // Validation JSON basique
             std::string validationError;
@@ -52,6 +73,8 @@ void EditorPanel::render() {
             }
         }
     }
+    ImGui::EndDisabled();
+    ImGui::PopStyleColor(3);
     
     ImGui::SameLine();
     
@@ -74,9 +97,17 @@ void EditorPanel::render() {
         ImGui::Separator();
     }
     
-    // État de génération
+    // État de génération avec spinner
     if (m_isGenerating) {
-        ImGui::Text("Génération en cours...");
+        ImGui::Text("Génération en cours");
+        ImGui::SameLine();
+        
+        // Simple text-based spinner animation
+        const char* spinner_chars = "|/-\\";
+        static int spinner_idx = 0;
+        spinner_idx = (spinner_idx + 1) % 4;
+        ImGui::Text("%c", spinner_chars[spinner_idx]);
+        
         ImGui::Separator();
     }
     

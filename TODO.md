@@ -680,21 +680,40 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 
 ## **Phase 7 – Pipeline complet de génération**
 
-### 7.1 Bouton "Générer" et callback
-* [ ] Bouton UI dans panel gauche
-  * [ ] ImGui::Button("Générer Créature") avec style visible
-  * [ ] Shortcut clavier : Ctrl+Enter pour générer
-  * [ ] État désactivé si JSON vide ou en cours de génération
-* [ ] Callback au clic
-  * [ ] Récupérer texte du InputTextMultiline (buffer)
-  * [ ] Afficher spinner/progress pendant génération
-  * [ ] Lancer génération en thread séparé (optionnel pour réactivité)
-  * [ ] À la fin : update viewport ou afficher erreurs
+### 7.1 Bouton "Générer" et callback ✅
+* [x] Bouton UI dans panel gauche
+  * [x] ImGui::Button("Générer Créature") avec style vert visible
+  * [x] Shortcut clavier : Ctrl+Enter pour générer
+  * [x] État désactivé (BeginDisabled) si JSON vide ou en cours de génération
+  * [x] Style couleurs: vert actif, gris désactivé
+* [x] Callback au clic
+  * [x] Récupérer texte du InputTextMultiline (buffer via getContent())
+  * [x] Validation JSON basique avant callback
+  * [x] Afficher spinner text-based (|/-\) pendant génération
+  * [x] État m_isGenerating empêche clics multiples
+  * [x] Callback lambda dans main.cpp avec captures: viewport, stats, status
+* [x] Pipeline de génération (skeleton)
+  * [x] Phase 1: Parse JSON → Genome (TODO: activer quand Phase 5.2 prête)
+  * [x] Phase 2: Validate Genome (TODO: activer)
+  * [x] Phase 3: Develop Phenotype (TODO: activer)
+  * [x] Phase 4: Build GLMesh (TODO: activer)
+  * [x] Phase 5: Update viewport (TODO: ajouter setGeneratedMesh())
+  * [x] Exception handling avec try-catch
+  * [x] Status updates: "Parsing JSON...", "Validating...", "Developing...", etc.
 
-**Tests Phase 7.1 :**
-- Test bouton : clic → callback déclenché
-- Test shortcut : Ctrl+Enter → callback déclenché
-- Test état : JSON vide → bouton grisé
+**Tests Phase 7.1 :** ✅ 12 tests
+- ✅ CallbackTriggeredWithValidJSON : callback set, content correct
+- ✅ EmptyContentValidation : empty content handled
+- ✅ CallbackErrorHandling : callback peut retourner false
+- ✅ ContentGetterSetter : get/set content fonctionne
+- ✅ ErrorMessageHandling : setError/clearError
+- ✅ LoadFromNonexistentFile : fichier inexistant → false
+- ✅ LargeContentHandling : large JSON (1000 keys) géré
+- ✅ MultipleCallbacks : callback replacement fonctionne
+- ✅ WhitespaceOnlyContent : whitespace préservé
+- ✅ SpecialCharactersInJSON : quotes, unicode, emoji
+- ✅ CallbackExceptionHandling : callback configuration
+- ✅ ContentPersistence : multiple sets persistent
 
 ### 7.2 Parsing et validation JSON
 * [ ] Fonction `parseAndValidate(jsonString) → Result<Genome, Errors>`

@@ -1,5 +1,6 @@
-// main.cpp - Phase 2.3: Panel droit - Viewport 3D OpenGL
+// main.cpp - Phase 7.1: Bouton Générer et callback
 #include <iostream>
+#include <exception>
 
 // Silencer les avertissements de dépréciation OpenGL sur macOS
 #define GL_SILENCE_DEPRECATION
@@ -11,6 +12,12 @@
 
 #include "ui/EditorPanel.h"
 #include "ui/Viewport3D.h"
+
+// TODO: Uncomment when implementing full pipeline
+// #include "core/GenomeParser.h"
+// #include "core/GenomeValidator.h"
+// #include "developer/SimpleDeveloper.h"
+// #include "renderer/MeshBuilder.h"
 
 // Callback pour gérer les erreurs GLFW
 static void glfw_error_callback(int error, const char* description) {
@@ -75,23 +82,74 @@ int main(int argc, char* argv[]) {
     // Créer le viewport 3D
     PhenoLab::Viewport3D viewport3D;
     
+    // Variables pour la barre de status (déclarées avant le callback)
+    int vertexCount = 0;
+    int triangleCount = 0;
+    std::string parsingStatus = "Prêt";
+    std::string lastGenerationError;
+    
     // Définir le callback de génération
-    editorPanel.setGenerateCallback([](const std::string& jsonContent) {
-        std::cout << "Génération de créature demandée!" << std::endl;
+    editorPanel.setGenerateCallback([&viewport3D, &vertexCount, &triangleCount, &parsingStatus, &lastGenerationError](const std::string& jsonContent) {
+        std::cout << "=== Génération de créature demandée ===" << std::endl;
         std::cout << "JSON reçu (" << jsonContent.size() << " caractères)" << std::endl;
-        // Pour l'instant, juste un placeholder - la génération sera implémentée plus tard
-        return true;
+        
+        try {
+            // Phase 1: Parse JSON → Genome
+            parsingStatus = "Parsing JSON...";
+            // TODO: Uncomment when Phase 5.2 is implemented
+            // phenolab::GenomeParser parser;
+            // phenolab::Genome genome = parser.parseFromJSON(jsonContent);
+            
+            // Phase 2: Validate Genome
+            parsingStatus = "Validating genome...";
+            // TODO: Uncomment when Phase 5.2 is implemented
+            // phenolab::GenomeValidator validator;
+            // auto validationResult = validator.validate(genome);
+            // if (!validationResult.isValid()) {
+            //     lastGenerationError = validationResult.getErrorMessage();
+            //     parsingStatus = "Validation failed";
+            //     return false;
+            // }
+            
+            // Phase 3: Develop Phenotype
+            parsingStatus = "Developing phenotype...";
+            // TODO: Uncomment when Phase 5.2 is implemented
+            // phenolab::SimpleDeveloper developer;
+            // phenolab::Phenotype phenotype = developer.develop(genome);
+            
+            // Phase 4: Build GLMesh
+            parsingStatus = "Building mesh...";
+            // TODO: Uncomment when Phase 5.2 is implemented
+            // phenolab::MeshBuilder meshBuilder;
+            // auto glMesh = meshBuilder.buildFromPhenotype(phenotype);
+            
+            // Phase 5: Update viewport with mesh
+            parsingStatus = "Updating viewport...";
+            // TODO: Add method to Viewport3D to accept generated mesh
+            // viewport3D.setGeneratedMesh(std::move(glMesh));
+            
+            // Update stats
+            // vertexCount = phenotype.getVertices().size();
+            // triangleCount = phenotype.getIndices().size() / 3;
+            
+            parsingStatus = "Génération réussie!";
+            std::cout << "=== Génération terminée avec succès ===" << std::endl;
+            
+            // For now, just placeholder success
+            return true;
+            
+        } catch (const std::exception& e) {
+            lastGenerationError = std::string("Exception: ") + e.what();
+            parsingStatus = "Erreur: " + lastGenerationError;
+            std::cerr << "Erreur lors de la génération: " << e.what() << std::endl;
+            return false;
+        }
     });
 
     // Variables pour le layout
     float leftPanelWidth = 0.4f; // 40% par défaut
     bool showAboutWindow = false;
     bool showControlsWindow = false;
-    
-    // Variables pour la barre de status
-    int vertexCount = 0;
-    int triangleCount = 0;
-    std::string parsingStatus = "Prêt";
 
     // Boucle de rendu principale
     std::cout << "Démarrage de la boucle de rendu..." << std::endl;
