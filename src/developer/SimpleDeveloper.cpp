@@ -58,6 +58,9 @@ Phenotype SimpleDeveloper::develop(const Genome& genome) {
                          attachmentMesh.indices());
     }
     
+    // Phase 4.4 : Appliquer l'influence des organizers sur la géométrie générée
+    applyOrganizerInfluence(phenotype, genome);
+    
     return phenotype;
 }
 
@@ -719,6 +722,115 @@ bool SimpleDeveloper::findNodeInSpine(const Spine& spine, int nodeIndex,
     outPos = spine.nodes[nodeIndex].pos;
     outRadius = spine.nodes[nodeIndex].radius;
     return true;
+}
+
+// ========== Phase 4.4 : Organizer Influence ==========
+
+void SimpleDeveloper::applyOrganizerInfluence(Phenotype& phenotype, const Genome& genome) {
+    if (genome.organizers.empty()) {
+        return; // Pas d'organizers, pas d'influence
+    }
+    
+    // Pour chaque vertex, calculer influence cumulative de tous les organizers
+    std::vector<Vec3>& vertices = phenotype.vertices();
+    
+    for (size_t i = 0; i < vertices.size(); ++i) {
+        Vec3& vertex = vertices[i];
+        double totalInfluence = 0.0;
+        Vec3 influenceVector = {0.0, 0.0, 0.0};
+        
+        // Accumuler influences de tous les organizers
+        for (const auto& organizer : genome.organizers) {
+            double influence = calculateOrganizerInfluence(vertex, organizer);
+            
+            if (influence > 0.0) {
+                // Direction de l'influence : du vertex vers l'organizer
+                Vec3 toOrganizer = {
+                    organizer.position.x - vertex.x,
+                    organizer.position.y - vertex.y,
+                    organizer.position.z - vertex.z
+                };
+                
+                // Normaliser la direction
+                double length = std::sqrt(toOrganizer.x * toOrganizer.x + 
+                                         toOrganizer.y * toOrganizer.y + 
+                                         toOrganizer.z * toOrganizer.z);
+                
+                if (length > 1e-6) {
+                    toOrganizer.x /= length;
+                    toOrganizer.y /= length;
+                    toOrganizer.z /= length;
+                    
+                    // L'influence déplace le vertex vers l'organizer, proportionnellement à intensity
+                    double displacement = influence * organizer.intensity * organizer.radius * 0.1;
+                    influenceVector.x += toOrganizer.x * displacement;
+                    influenceVector.y += toOrganizer.y * displacement;
+                    influenceVector.z += toOrganizer.z * displacement;
+                    
+                    totalInfluence += influence * organizer.intensity;
+                }
+            }
+        }
+        
+        // Clamp l'influence totale pour éviter déformations extrêmes
+        if (totalInfluence > MAX_ORGANIZER_INFLUENCE) {
+            double scale = MAX_ORGANIZER_INFLUENCE / totalInfluence;
+            influenceVector.x *= scale;
+            influenceVector.y *= scale;
+            influenceVector.z *= scale;
+        }
+        
+        // Appliquer le déplacement au vertex
+        vertex.x += influenceVector.x;
+        vertex.y += influenceVector.y;
+        vertex.z += influenceVector.z;
+    }
+    
+    // Recalculer les normales après déformation (optionnel, pour meilleur rendu)
+    if (!phenotype.vertices().empty() && !phenotype.indices().empty()) {
+        std::vector<Vec3> newNormals = calculateSmoothNormals(phenotype.vertices(), 
+                                                               phenotype.indices());
+        phenotype.normals() = newNormals;
+    }
+}
+
+double SimpleDeveloper::calculateOrganizerInfluence(const Vec3& point, 
+                                                     const Organizer& organizer) const {
+    // Calculer distance au point
+    double dx = point.x - organizer.position.x;
+    double dy = point.y - organizer.position.y;
+    double dz = point.z - organizer.position.z;
+    double distance = std::sqrt(dx * dx + dy * dy + dz * dz);
+    
+    // Distance normalisée par le radius de l'organizer
+    double normalizedDistance = distance / organizer.radius;
+    
+    // Appliquer la fonction de falloff
+    double falloff = calculateFalloff(normalizedDistance, organizer.falloff);
+    
+    // L'influence est le produit du falloff et de la persistence
+    return falloff * organizer.persistence;
+}
+
+double SimpleDeveloper::calculateFalloff(double distance, double falloff) const {
+    if (distance <= 0.0) {
+        return 1.0; // Influence maximale au centre
+    }
+    
+    if (distance >= 1.0) {
+        // Au-delà du radius, influence décroît exponentiellement
+        // falloff contrôle la vitesse de décroissance
+        return std::exp(-falloff * (distance - 1.0));
+    }
+    
+    // À l'intérieur du radius, interpolation lisse
+    // Utiliser une courbe en S (smoothstep) pour transition douce
+    double t = 1.0 - distance; // Inverse pour que t=1 au centre
+    double smooth = t * t * (3.0 - 2.0 * t); // Smoothstep
+    
+    // Mélanger avec une décroissance linéaire basée sur falloff
+    double linear = 1.0 - distance;
+    return smooth * (1.0 - falloff) + linear * falloff;
 }
 
 } // namespace PhenoLab

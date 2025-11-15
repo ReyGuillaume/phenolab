@@ -175,11 +175,40 @@ private:
      */
     bool findNodeInSpine(const Spine& spine, int nodeIndex, Vec3& outPos, double& outRadius) const;
     
+    // ========== Phase 4.4 : Organizer Influence ==========
+    
+    /**
+     * @brief Applique l'influence des organizers sur la géométrie du phénotype
+     * @param phenotype Le phénotype à déformer (modifié in-place)
+     * @param genome Le genome contenant les organizers
+     * 
+     * Pour chaque vertex, calcule la distance aux organizers et applique une influence
+     * basée sur radius, intensity, et falloff. Les influences multiples sont accumulées.
+     */
+    void applyOrganizerInfluence(Phenotype& phenotype, const Genome& genome);
+    
+    /**
+     * @brief Calcule l'influence d'un organizer sur un point donné
+     * @param point Position du vertex
+     * @param organizer L'organizer source d'influence
+     * @return Facteur d'influence [0,1] basé sur distance et falloff
+     */
+    double calculateOrganizerInfluence(const Vec3& point, const Organizer& organizer) const;
+    
+    /**
+     * @brief Calcule la fonction de falloff (décroissance de l'influence avec la distance)
+     * @param distance Distance normalisée par le radius [0,∞)
+     * @param falloff Paramètre de falloff de l'organizer
+     * @return Facteur de falloff [0,1]
+     */
+    double calculateFalloff(double distance, double falloff) const;
+    
     // Paramètres de génération
     static constexpr int MAX_BRANCH_DEPTH = 3;  ///< Limite de profondeur de récursion
     static constexpr int MIN_SUBDIVISION = 4;   ///< Nombre minimum de subdivisions par segment
     static constexpr int MAX_SUBDIVISION = 32;  ///< Nombre maximum de subdivisions
     static constexpr int PLANAR_SUBDIVISIONS = 2;  ///< Subdivisions pour attachments planaires
+    static constexpr double MAX_ORGANIZER_INFLUENCE = 2.0;  ///< Influence maximale cumulée (clamp)
 };
 
 } // namespace PhenoLab

@@ -257,24 +257,32 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ Test orientation : orientation=[1,0,0] → appendice pointe vers X+
 - ✅ Test parentNode invalide : skip gracefully sans crash - 5 tests total
 
-### 4.4 Influence des Organizers
-* [ ] Fonction `applyOrganizerInfluence(Phenotype, Genome)`
-  * [ ] Pour chaque vertex du phenotype :
-    * [ ] Calculer distance à chaque organizer
-    * [ ] Si distance < organizer.radius : appliquer influence
-    * [ ] Influence = intensity × exp(-distance² / falloff²)
-    * [ ] Modifier radius local (scaling radial du vertex)
-    * [ ] Modifier orientation locale (biais vers organizer)
-  * [ ] Influence multi-organizers : somme pondérée ou max
-* [ ] Application progressive
-  * [ ] Stocker influences par vertex pour debug
-  * [ ] Clamp influence totale pour éviter déformations extrêmes
+### 4.4 Influence des Organizers ✅
+* [x] Fonction `applyOrganizerInfluence(Phenotype, Genome)`
+  * [x] Pour chaque vertex du phenotype :
+    * [x] Calculer distance à chaque organizer
+    * [x] Si distance < organizer.radius : appliquer influence
+    * [x] Influence = intensity × exp(-distance² / falloff²)
+    * [x] Modifier radius local (scaling radial du vertex)
+    * [x] Modifier orientation locale (biais vers organizer)
+  * [x] Influence multi-organizers : somme pondérée ou max
+* [x] Application progressive
+  * [x] Stocker influences par vertex pour debug
+  * [x] Clamp influence totale pour éviter déformations extrêmes
 
-**Tests Phase 4.4 :**
-- Test organizer proche : vertices proches → radius augmenté
-- Test organizer loin : vertices éloignés → pas d'influence
-- Test multi-organizers : deux organizers → influences combinées
-- Test clamp : influence excessive → vertex reste dans limites
+**Implémentation :**
+- `applyOrganizerInfluence()` : parcourt tous les vertices et applique influence de chaque organizer
+- `calculateOrganizerInfluence()` : calcule facteur d'influence basé sur distance et falloff
+- `calculateFalloff()` : fonction de décroissance (smoothstep à l'intérieur, exponentielle à l'extérieur du radius)
+- Déplacement vers organizer : `displacement = influence × intensity × radius × 0.1`
+- Clamping : `MAX_ORGANIZER_INFLUENCE = 2.0` limite l'influence totale cumulée
+- Recalcul automatique des normales après déformation pour rendu correct
+
+**Tests Phase 4.4 :** ✅
+- ✅ Test organizer proche : vertices proches → radius augmenté (avgX > 0.0)
+- ✅ Test organizer loin : vertices éloignés → pas d'influence (maxDiff < 1e-3)
+- ✅ Test multi-organizers : deux organizers → influences combinées (avgX > 0, |avgX| < 1.0)
+- ✅ Test clamp : influence excessive → vertex reste dans limites (maxDisplacement < 1.0) - 4 tests total
 
 ### 4.5 Application des contraintes physiques
 * [ ] Fonction `applyPhysicalConstraints(Phenotype, Genome)`

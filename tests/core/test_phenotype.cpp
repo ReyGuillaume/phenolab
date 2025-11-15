@@ -701,3 +701,228 @@ TEST(AdvancedAttachmentTest, InvalidParentNodeHandled) {
     // Pas de crash attendu
     EXPECT_GT(phenotype.vertexCount(), 0); // Au moins le spine
 }
+
+// ========================================
+// Phase 4.4 : Organizer Influence Tests
+// ========================================
+
+/**
+ * @brief Test que les organizers proches influencent les vertices
+ * 
+ * Vérifie qu'un organizer proche déplace les vertices vers lui
+ */
+TEST(OrganizerInfluenceTest, CloseOrganizerInfluencesVertices) {
+    // Créer genome avec spine simple et organizer proche
+    Genome genome;
+    genome.meta.id = "test-organizer-close";
+    
+    // Spine vertical simple
+    Spine spine;
+    spine.id = "spine-main";
+    spine.nodes = {
+        {{0, 0, 0}, 0.1},
+        {{0, 1, 0}, 0.1}
+    };
+    spine.growthRules.curvatureSensitivity = 0.0; // Pas de courbure
+    spine.appearance.color = {0.5, 0.5, 0.5};
+    genome.spines.push_back(spine);
+    
+    // Organizer proche du spine (à droite)
+    Organizer organizer;
+    organizer.id = "org-right";
+    organizer.position = {0.3, 0.5, 0.0}; // À côté du milieu du spine
+    organizer.radius = 0.5;
+    organizer.intensity = 1.0;
+    organizer.falloff = 0.5;
+    organizer.persistence = 1.0;
+    genome.organizers.push_back(organizer);
+    
+    // Générer phénotype
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    // Vérifier que des vertices ont été générés
+    ASSERT_GT(phenotype.vertexCount(), 0);
+    
+    // Calculer le centroïde avant influence (théoriquement devrait être proche de x=0)
+    // Après influence, devrait être décalé vers l'organizer (x > 0)
+    double avgX = 0.0;
+    for (size_t i = 0; i < phenotype.vertexCount(); ++i) {
+        avgX += phenotype.vertices()[i].x;
+    }
+    avgX /= phenotype.vertexCount();
+    
+    // Le centroïde devrait être déplacé vers l'organizer (x positif)
+    EXPECT_GT(avgX, 0.0) << "Vertices should be displaced toward organizer";
+}
+
+/**
+ * @brief Test que les organizers éloignés n'influencent pas les vertices
+ * 
+ * Vérifie qu'un organizer très éloigné n'a pas d'effet sur la géométrie
+ */
+TEST(OrganizerInfluenceTest, DistantOrganizerNoInfluence) {
+    // Créer genome avec spine et organizer très éloigné
+    Genome genome;
+    genome.meta.id = "test-organizer-distant";
+    
+    // Spine vertical simple
+    Spine spine;
+    spine.id = "spine-main";
+    spine.nodes = {
+        {{0, 0, 0}, 0.1},
+        {{0, 1, 0}, 0.1}
+    };
+    spine.growthRules.curvatureSensitivity = 0.0;
+    spine.appearance.color = {0.5, 0.5, 0.5};
+    genome.spines.push_back(spine);
+    
+    // Organizer très éloigné
+    Organizer farOrganizer;
+    farOrganizer.id = "org-far";
+    farOrganizer.position = {100.0, 100.0, 100.0}; // Très loin
+    farOrganizer.radius = 0.5;
+    farOrganizer.intensity = 1.0;
+    farOrganizer.falloff = 0.5;
+    farOrganizer.persistence = 1.0;
+    genome.organizers.push_back(farOrganizer);
+    
+    // Générer phénotype avec organizer
+    SimpleDeveloper developer;
+    Phenotype phenotypeWithOrganizer = developer.develop(genome);
+    
+    // Générer phénotype sans organizer pour comparaison
+    genome.organizers.clear();
+    Phenotype phenotypeWithoutOrganizer = developer.develop(genome);
+    
+    // Les deux devraient avoir le même nombre de vertices
+    EXPECT_EQ(phenotypeWithOrganizer.vertexCount(), phenotypeWithoutOrganizer.vertexCount());
+    
+    // Calculer la différence de position moyenne
+    double maxDiff = 0.0;
+    for (size_t i = 0; i < phenotypeWithOrganizer.vertexCount(); ++i) {
+        const Vec3& v1 = phenotypeWithOrganizer.vertices()[i];
+        const Vec3& v2 = phenotypeWithoutOrganizer.vertices()[i];
+        double diff = std::sqrt((v1.x - v2.x) * (v1.x - v2.x) +
+                               (v1.y - v2.y) * (v1.y - v2.y) +
+                               (v1.z - v2.z) * (v1.z - v2.z));
+        maxDiff = std::max(maxDiff, diff);
+    }
+    
+    // La différence devrait être négligeable (< 1e-3)
+    EXPECT_LT(maxDiff, 1e-3) << "Distant organizer should have negligible influence";
+}
+
+/**
+ * @brief Test que plusieurs organizers combinent leurs influences
+ * 
+ * Vérifie que les influences de multiples organizers s'accumulent correctement
+ */
+TEST(OrganizerInfluenceTest, MultipleOrganizersAccumulate) {
+    // Créer genome avec spine et deux organizers opposés
+    Genome genome;
+    genome.meta.id = "test-multi-organizers";
+    
+    // Spine vertical simple au centre
+    Spine spine;
+    spine.id = "spine-main";
+    spine.nodes = {
+        {{0, 0, 0}, 0.1},
+        {{0, 1, 0}, 0.1}
+    };
+    spine.growthRules.curvatureSensitivity = 0.0;
+    spine.appearance.color = {0.5, 0.5, 0.5};
+    genome.spines.push_back(spine);
+    
+    // Organizer à gauche
+    Organizer orgLeft;
+    orgLeft.id = "org-left";
+    orgLeft.position = {-0.3, 0.5, 0.0};
+    orgLeft.radius = 0.4;
+    orgLeft.intensity = 0.8;
+    orgLeft.falloff = 0.5;
+    orgLeft.persistence = 1.0;
+    genome.organizers.push_back(orgLeft);
+    
+    // Organizer à droite (plus intense)
+    Organizer orgRight;
+    orgRight.id = "org-right";
+    orgRight.position = {0.3, 0.5, 0.0};
+    orgRight.radius = 0.4;
+    orgRight.intensity = 1.2; // Plus intense
+    orgRight.falloff = 0.5;
+    orgRight.persistence = 1.0;
+    genome.organizers.push_back(orgRight);
+    
+    // Générer phénotype
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    ASSERT_GT(phenotype.vertexCount(), 0);
+    
+    // Calculer position moyenne en X
+    double avgX = 0.0;
+    for (size_t i = 0; i < phenotype.vertexCount(); ++i) {
+        avgX += phenotype.vertices()[i].x;
+    }
+    avgX /= phenotype.vertexCount();
+    
+    // L'organizer de droite étant plus intense, le centroïde devrait être déplacé vers la droite
+    EXPECT_GT(avgX, 0.0) << "Stronger right organizer should pull vertices right";
+    
+    // Vérifier que l'influence n'est pas excessive (< 1.0 unité de déplacement moyen)
+    EXPECT_LT(std::abs(avgX), 1.0) << "Combined influence should be reasonable";
+}
+
+/**
+ * @brief Test que l'influence totale est clampée pour éviter déformations extrêmes
+ * 
+ * Vérifie que MAX_ORGANIZER_INFLUENCE limite les déplacements excessifs
+ */
+TEST(OrganizerInfluenceTest, InfluenceIsClamped) {
+    // Créer genome avec spine et organizer très intense
+    Genome genome;
+    genome.meta.id = "test-clamp";
+    
+    // Spine vertical simple
+    Spine spine;
+    spine.id = "spine-main";
+    spine.nodes = {
+        {{0, 0, 0}, 0.1},
+        {{0, 1, 0}, 0.1}
+    };
+    spine.growthRules.curvatureSensitivity = 0.0;
+    spine.appearance.color = {0.5, 0.5, 0.5};
+    genome.spines.push_back(spine);
+    
+    // Plusieurs organizers très intenses au même endroit (pour forcer clamping)
+    for (int i = 0; i < 5; ++i) {
+        Organizer org;
+        org.id = "org-intense-" + std::to_string(i);
+        org.position = {0.2, 0.5, 0.0};
+        org.radius = 0.8;
+        org.intensity = 2.0; // Très intense
+        org.falloff = 0.1; // Falloff faible = influence forte
+        org.persistence = 1.0;
+        genome.organizers.push_back(org);
+    }
+    
+    // Générer phénotype
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    ASSERT_GT(phenotype.vertexCount(), 0);
+    
+    // Calculer déplacement maximal depuis l'origine théorique
+    double maxDisplacement = 0.0;
+    for (size_t i = 0; i < phenotype.vertexCount(); ++i) {
+        const Vec3& v = phenotype.vertices()[i];
+        // Position initiale théorique serait sur cylindre de radius ~0.1 autour de y-axis
+        double displacement = std::sqrt(v.x * v.x + v.z * v.z) - 0.1;
+        maxDisplacement = std::max(maxDisplacement, displacement);
+    }
+    
+    // Le déplacement maximal devrait être limité par le clamping
+    // Avec MAX_ORGANIZER_INFLUENCE=2.0 et radius~0.1, displacement < 0.5 raisonnable
+    EXPECT_LT(maxDisplacement, 1.0) << "Influence should be clamped to prevent extreme deformation";
+}
