@@ -1,6 +1,7 @@
 // main.cpp - Phase 7.1: Bouton Générer et callback
 #include <iostream>
 #include <exception>
+#include <chrono>
 
 // Silencer les avertissements de dépréciation OpenGL sur macOS
 #define GL_SILENCE_DEPRECATION
@@ -177,11 +178,17 @@ int main(int argc, char* argv[]) {
             parsingStatus = "Developing phenotype...";
             std::cout << "Phase 3: Developing phenotype..." << std::endl;
             
+            auto startTime = std::chrono::high_resolution_clock::now();
+            
             PhenoLab::SimpleDeveloper developer;
             PhenoLab::Phenotype phenotype = developer.develop(genome);
             
+            auto endTime = std::chrono::high_resolution_clock::now();
+            auto duration = std::chrono::duration_cast<std::chrono::milliseconds>(endTime - startTime);
+            
             std::cout << "  ✓ Phenotype généré: " << phenotype.vertexCount() 
-                      << " vertices, " << phenotype.triangleCount() << " triangles" << std::endl;
+                      << " vertices, " << phenotype.triangleCount() << " triangles" 
+                      << " (" << duration.count() << " ms)" << std::endl;
             
             // Phase 4: Build GLMesh
             parsingStatus = "Building mesh...";

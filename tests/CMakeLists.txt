@@ -21,6 +21,7 @@ add_executable(phenolab-tests
     ui/test_editor_panel.cpp
     ui/test_editor_generation.cpp
     ui/test_editor_parsing.cpp
+    ui/test_phenotype_generation.cpp
     ui/test_viewport3d.cpp
     ui/test_layout.cpp
 )
