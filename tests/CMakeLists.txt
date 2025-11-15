@@ -15,6 +15,7 @@ add_executable(phenolab-tests
     renderer/test_inputmanager.cpp
     renderer/test_camera_imgui_integration.cpp
     renderer/test_mvp_matrices.cpp
+    renderer/test_picking.cpp
     utils/test_build.cpp
     ui/test_window.cpp
     ui/test_editor_panel.cpp

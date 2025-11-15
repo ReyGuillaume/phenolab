@@ -20,6 +20,7 @@ namespace phenolab {
     class InputManager;
     class Shader;
     class GLMesh;
+    struct RayHit;
 }
 
 namespace PhenoLab {
@@ -87,6 +88,29 @@ public:
      */
     void handleInput(GLFWwindow* window);
 
+    /**
+     * @brief Vérifier si un objet est survolé par la souris
+     */
+    bool isObjectHovered() const { return m_hoveredObject; }
+
+    /**
+     * @brief Vérifier si un objet est sélectionné
+     */
+    bool isObjectSelected() const { return m_selectedObject; }
+
+    /**
+     * @brief Désélectionner l'objet actuel
+     */
+    void deselectObject() { m_selectedObject = false; }
+
+    /**
+     * @brief Effectuer un test de picking à la position de la souris
+     * @param mouseX Position X de la souris
+     * @param mouseY Position Y de la souris
+     * @return RayHit avec informations sur l'objet touché (ou invalid)
+     */
+    phenolab::RayHit performPicking(float mouseX, float mouseY);
+
 private:
     /**
      * @brief Créer ou recréer le framebuffer
@@ -128,6 +152,11 @@ private:
      */
     void updateShaderMatrices();
 
+    /**
+     * @brief Mettre à jour l'état de hover basé sur la position de la souris
+     */
+    void updateHoverState();
+
     // Dimensions du viewport
     int m_width;
     int m_height;
@@ -161,6 +190,11 @@ private:
     glm::mat4 m_modelMatrix;
     glm::mat4 m_viewMatrix;
     glm::mat4 m_projectionMatrix;
+
+    // Picking state
+    bool m_hoveredObject;   // Object under mouse cursor
+    bool m_selectedObject;  // Object selected by click
+    glm::vec2 m_currentMousePos;
 };
 
 } // namespace PhenoLab

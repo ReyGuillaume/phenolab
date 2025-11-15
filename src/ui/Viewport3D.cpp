@@ -3,6 +3,7 @@
 #include "renderer/InputManager.h"
 #include "renderer/Shader.h"
 #include "renderer/GLMesh.h"
+#include "renderer/RayCaster.h"
 #include <imgui.h>
 #include <iostream>
 #include <cmath>
@@ -31,6 +32,9 @@ Viewport3D::Viewport3D()
     , m_modelMatrix(1.0f)
     , m_viewMatrix(1.0f)
     , m_projectionMatrix(1.0f)
+    , m_hoveredObject(false)
+    , m_selectedObject(false)
+    , m_currentMousePos(0.0f, 0.0f)
 {
     createFramebuffer(m_width, m_height);
     setupInputCallbacks();
@@ -100,6 +104,9 @@ void Viewport3D::render() {
         
         // Gérer l'input après l'affichage pour détecter le hover
         handleInput(nullptr);
+        
+        // Update hover state based on mouse position
+        updateHoverState();
         
         ImGui::EndChild();
     }
@@ -223,6 +230,21 @@ void Viewport3D::drawTestCube() {
     }
 
     m_shader->use();
+    
+    // Apply highlight tint based on hover/selection state
+    if (m_selectedObject) {
+        // Selection: strong yellow tint
+        m_shader->setVec3("uHighlightColor", glm::vec3(1.0f, 0.9f, 0.0f));
+        m_shader->setFloat("uHighlightStrength", 0.4f);
+    } else if (m_hoveredObject) {
+        // Hover: subtle white tint
+        m_shader->setVec3("uHighlightColor", glm::vec3(1.0f, 1.0f, 1.0f));
+        m_shader->setFloat("uHighlightStrength", 0.2f);
+    } else {
+        // No highlight
+        m_shader->setFloat("uHighlightStrength", 0.0f);
+    }
+    
     m_testCubeMesh->draw();
     m_shader->unuse();
 }
@@ -262,9 +284,23 @@ void Viewport3D::handleInput(GLFWwindow* window) {
         double x = mousePos.x - windowPos.x - cursorPos.x;
         double y = mousePos.y - windowPos.y - cursorPos.y;
 
+        // Update current mouse position for hover detection
+        m_currentMousePos = glm::vec2(x, y);
+
         // Boutons souris
         if (ImGui::IsMouseClicked(ImGuiMouseButton_Left)) {
             bool shift = ImGui::GetIO().KeyShift;
+            
+            // Handle selection on left click (if not in camera control mode)
+            if (!shift) {
+                phenolab::RayHit hit = performPicking(x, y);
+                if (hit.isValid()) {
+                    m_selectedObject = true;
+                } else {
+                    m_selectedObject = false; // Deselect on background click
+                }
+            }
+            
             m_inputManager->onMouseButtonDown(phenolab::InputManager::MouseButton::Left, x, y, shift);
         }
         if (ImGui::IsMouseClicked(ImGuiMouseButton_Middle)) {
@@ -506,6 +542,76 @@ void Viewport3D::updateShaderMatrices() {
     m_shader->setFloat("uSpecularStrength", 0.5f);
 
     m_shader->unuse();
+}
+
+phenolab::RayHit Viewport3D::performPicking(float mouseX, float mouseY) {
+    // Create ray from mouse position
+    phenolab::Ray ray = phenolab::RayCaster::createRayFromScreen(
+        mouseX, mouseY,
+        m_width, m_height,
+        m_viewMatrix, m_projectionMatrix
+    );
+
+    // For now, test against the test cube mesh
+    // Extract vertices and indices from test cube
+    if (!m_testCubeMesh) {
+        return phenolab::RayHit(); // Invalid hit
+    }
+
+    // We need to transform the cube vertices by the model matrix
+    // For now, create a simple test with cube at origin
+    std::vector<glm::vec3> vertices = {
+        // Front face
+        glm::vec3(-0.5f, -0.5f,  0.5f),
+        glm::vec3( 0.5f, -0.5f,  0.5f),
+        glm::vec3( 0.5f,  0.5f,  0.5f),
+        glm::vec3(-0.5f,  0.5f,  0.5f),
+        // Back face
+        glm::vec3(-0.5f, -0.5f, -0.5f),
+        glm::vec3(-0.5f,  0.5f, -0.5f),
+        glm::vec3( 0.5f,  0.5f, -0.5f),
+        glm::vec3( 0.5f, -0.5f, -0.5f)
+    };
+
+    std::vector<uint32_t> indices = {
+        // Front
+        0, 1, 2, 2, 3, 0,
+        // Back
+        4, 5, 6, 6, 7, 4,
+        // Left
+        4, 0, 3, 3, 5, 4,
+        // Right
+        1, 7, 6, 6, 2, 1,
+        // Top
+        3, 2, 6, 6, 5, 3,
+        // Bottom
+        4, 7, 1, 1, 0, 4
+    };
+
+    // Transform vertices by model matrix
+    std::vector<glm::vec3> transformedVertices;
+    transformedVertices.reserve(vertices.size());
+    for (const auto& v : vertices) {
+        glm::vec4 transformed = m_modelMatrix * glm::vec4(v, 1.0f);
+        transformedVertices.push_back(glm::vec3(transformed));
+    }
+
+    // Simple normals (not used for picking, but required by intersectMesh)
+    std::vector<glm::vec3> normals(vertices.size(), glm::vec3(0.0f, 1.0f, 0.0f));
+
+    // Perform intersection test
+    return phenolab::RayCaster::intersectMesh(ray, transformedVertices, indices, normals);
+}
+
+void Viewport3D::updateHoverState() {
+    if (!m_isHovered) {
+        m_hoveredObject = false;
+        return;
+    }
+
+    // Perform picking at current mouse position
+    phenolab::RayHit hit = performPicking(m_currentMousePos.x, m_currentMousePos.y);
+    m_hoveredObject = hit.isValid();
 }
 
 } // namespace PhenoLab

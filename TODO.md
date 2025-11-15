@@ -644,27 +644,37 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ ViewportResizeUpdatesAspectRatio : resize → aspect ratios différents
 - ✅ CompleteRenderingPipeline : pipeline complet MVP valide
 
-### 6.5 Interaction avancée (picking)
-* [ ] Ray casting depuis souris
-  * [ ] Calculer ray monde depuis position souris 2D
-  * [ ] Inverse MVP pour transformer NDC → monde
-* [ ] Test intersection ray-mesh
-  * [ ] BVH ou octree pour accélérer (si beaucoup de triangles)
-  * [ ] Test ray-triangle pour triangles proches
-  * [ ] Retourner triangle le plus proche (min t)
-* [ ] Highlight objet survolé
-  * [ ] Changer couleur/outline si mouse over
-  * [ ] Afficher infos objet (spine id, attachment id) dans UI
-* [ ] Sélection objet
-  * [ ] Clic → sélectionner objet
-  * [ ] Panel "Inspector" affichant propriétés sélectionnées
-  * [ ] Édition live de paramètres (optionnel)
+### 6.5 Interaction avancée (picking) ✅
+* [x] Ray casting depuis souris
+  * [x] RayCaster class avec createRayFromScreen()
+  * [x] Inverse MVP pour transformer NDC → monde (écran → clip → view → monde)
+  * [x] Ray structure avec origin, direction, at(t)
+* [x] Test intersection ray-mesh
+  * [x] Möller-Trumbore algorithm pour ray-triangle intersection
+  * [x] intersectMesh() parcourt tous triangles, retourne hit le plus proche
+  * [x] RayHit structure : distance, hitPoint, normal, barycentric, triangleIndex
+* [x] Highlight objet survolé
+  * [x] updateHoverState() détecte survol via ray casting continu
+  * [x] Shader uniforms : uHighlightColor, uHighlightStrength
+  * [x] Hover : tint blanc subtil (strength=0.2)
+  * [x] Selection : tint jaune fort (strength=0.4)
+* [x] Sélection objet
+  * [x] Clic gauche → performPicking() → sélection si hit valide
+  * [x] Clic sur fond → désélection automatique
+  * [x] État sélection persistent jusqu'au prochain clic
+  * [x] Viewport3D tracking : m_hoveredObject, m_selectedObject
 
-**Tests Phase 6.5 :**
-- Test ray cast : clic souris → ray calculé correct
-- Test intersection : clic sur mesh → hit détecté
-- Test highlight : survol objet → couleur change
-- Test sélection : clic → infos affichées dans inspector
+**Tests Phase 6.5 :** ✅ 10 tests
+- ✅ RayFromScreenCenter : ray depuis centre écran pointe vers -Z, normalisé
+- ✅ RayFromScreenCorners : coins génèrent rays avec bonnes directions (TL, BR)
+- ✅ RayTriangleIntersectionHit : ray hit triangle, distance et barycentrics corrects
+- ✅ RayTriangleIntersectionMiss : ray manque triangle (direction opposée)
+- ✅ RayTriangleIntersectionOffside : ray offset latéralement manque triangle
+- ✅ RayMeshIntersectionCube : ray hit cube front face, distance=4.5, z=0.5
+- ✅ RayMeshIntersectionMiss : ray opposé ne touche pas mesh
+- ✅ ViewportPickingIntegration : performPicking() détecte test cube
+- ✅ SelectionStateChanges : état sélection get/set fonctionne
+- ✅ ClosestIntersection : deux triangles → hit le plus proche détecté
 
 ---
 

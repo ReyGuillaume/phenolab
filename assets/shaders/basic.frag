@@ -13,6 +13,10 @@ uniform vec3 uViewPos;          // Camera position in world space
 uniform float uAmbientStrength; // Ambient light strength
 uniform float uSpecularStrength;// Specular light strength
 
+// Picking/Selection uniforms
+uniform vec3 uHighlightColor;   // Highlight color (for hover/selection)
+uniform float uHighlightStrength;// Highlight strength [0,1]
+
 // Output
 out vec4 FragColor;
 
@@ -48,6 +52,11 @@ void main()
     
     // --- Combine lighting components ---
     vec3 result = (ambient + diffuse + specular) * vColor;
+    
+    // --- Apply highlight (for hover/selection) ---
+    if (uHighlightStrength > 0.0) {
+        result = mix(result, uHighlightColor, uHighlightStrength);
+    }
     
     // Output final color
     FragColor = vec4(result, 1.0);

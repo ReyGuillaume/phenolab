@@ -91,6 +91,7 @@ add_library(phenolab-core STATIC
     src/renderer/Shader.cpp
     src/renderer/OrbitCamera.cpp
     src/renderer/InputManager.cpp
+    src/renderer/RayCaster.cpp
     src/ui/EditorPanel.cpp
     src/ui/Viewport3D.cpp
 )
