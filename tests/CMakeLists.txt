@@ -11,6 +11,7 @@ add_executable(phenolab-tests
     renderer/test_glmesh.cpp
     renderer/test_meshbuilder.cpp
     renderer/test_shader.cpp
+    renderer/test_orbitcamera.cpp
     utils/test_build.cpp
     ui/test_window.cpp
     ui/test_editor_panel.cpp

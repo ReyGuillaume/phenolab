@@ -482,24 +482,48 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 
 ## **Phase 6 – Camera et interaction**
 
-### 6.1 Classe Camera orbitale
-* [ ] Classe `OrbitCamera`
-  * [ ] Paramètres : target (center), distance, azimuth (yaw), elevation (pitch)
-  * [ ] Méthode `getViewMatrix()` : calcul lookAt depuis params
-  * [ ] Méthode `getProjectionMatrix(aspect, fov, near, far)`
-  * [ ] Contraintes : elevation ∈ [-89°, 89°], distance > 0.1
-* [ ] Calcul position caméra
-  * [ ] Coordonnées sphériques → cartésiennes
-  * [ ] Position = target + (cos(elev)×cos(azim), sin(elev), cos(elev)×sin(azim)) × distance
-  * [ ] Up vector fixe (0,1,0) ou calculé pour éviter gimbal lock
-* [ ] Smooth interpolation (optionnel)
-  * [ ] Lerp/Slerp pour transitions douces lors de changements
-  * [ ] Damping pour inertie naturelle
+### 6.1 Classe Camera orbitale ✅
+* [x] Classe `OrbitCamera`
+  * [x] Paramètres : target (center), distance, azimuth (yaw), elevation (pitch)
+  * [x] Méthode `getViewMatrix()` : calcul lookAt depuis params
+  * [x] Méthode `getProjectionMatrix(aspect, fov, near, far)`
+  * [x] Contraintes : elevation ∈ [-89°, 89°], distance > 0.1
+* [x] Calcul position caméra
+  * [x] Coordonnées sphériques → cartésiennes
+  * [x] Position = target + (cos(elev)×sin(azim), sin(elev), cos(elev)×cos(azim)) × distance
+  * [x] Up vector calculé pour éviter gimbal lock (vecteur forward si elevation > 85°)
+* [x] Fonctionnalités additionnelles
+  * [x] rotate(deltaAzimuth, deltaElevation) : rotation interactive
+  * [x] zoom(deltaDistance) : ajustement distance avec contraintes
+  * [x] pan(deltaX, deltaY) : déplacement target en screen space
+  * [x] reset() : retour position par défaut
+  * [x] frameObject(center, radius) : cadrage automatique objet
 
-**Tests Phase 6.1 :**
-- Test matrices : getViewMatrix() × getProjectionMatrix() → MVP valide
-- Test orbite : varier azimuth → caméra tourne autour target
-- Test contraintes : elevation=95° → clampé à 89°
+**Implémentation :**
+- `OrbitCamera.h` (178 lignes) : interface complète avec getters/setters, contrôles, contraintes
+- `OrbitCamera.cpp` (133 lignes) : conversion sphérique→cartésien, matrices view/projection, pan scaling avec distance
+- Constantes : MIN_DISTANCE=0.1, MAX_DISTANCE=1000, MIN_ELEVATION=-89°, MAX_ELEVATION=89°
+- Defaults : distance=5, azimuth=0°, elevation=30°, FOV=45°, near=0.1, far=1000
+- Azimuth normalization : [0, 360) automatique via setAzimuth
+- Pan speed : 0.001 × distance (plus loin = déplacement plus rapide)
+- frameObject : calcule distance optimale depuis FOV (distance = radius / tan(FOV/2) × 1.2 margin)
+- Gimbal lock avoidé : up vector = forward si |elevation| > 85°, sinon world up (0,1,0)
+
+**Tests Phase 6.1 :** ✅
+- ✅ Test construction : default et paramétrisée (DefaultConstruction, ParameterizedConstruction)
+- ✅ Test position : conversion sphérique→cartésien correcte (azim=0→z+5, azim=90→x+5, elev=89→y+5) (PositionCalculation)
+- ✅ Test contraintes elevation : clamp [-89, 89] fonctionne (ElevationConstraints)
+- ✅ Test contraintes distance : clamp [0.1, 1000] fonctionne (DistanceConstraints)
+- ✅ Test view matrix : lookAt valide, camera pos → origin en view space (ViewMatrixCalculation)
+- ✅ Test projection matrix : perspective correcte (ProjectionMatrixCalculation)
+- ✅ Test rotation : orbite change position, distance constante (Rotation)
+- ✅ Test zoom : distance ajustée, contraintes respectées (Zoom)
+- ✅ Test pan : target déplacé, distance relative maintenue (Pan)
+- ✅ Test reset : retour defaults (Reset)
+- ✅ Test frame object : target=center, distance calculée depuis radius+FOV (FrameObject)
+- ✅ Test MVP composition : matrices valides (MVPComposition)
+- ✅ Test azimuth normalization : 450°→90°, -90°→270°, 720°→0° (AzimuthNormalization)
+- ✅ Test gimbal lock : elevation extrême (88°, 89°) + rotation azimuth → matrices valides (GimbalLockHandling) - 15 tests total
 
 ### 6.2 Input souris pour contrôles caméra
 * [ ] Rotation (clic gauche + drag)
