@@ -64,12 +64,22 @@ public:
     std::vector<Vec3>& normals() { return normals_; }
     std::vector<Color>& colors() { return colors_; }
     std::vector<uint32_t>& indices() { return indices_; }
+    
+    // Accesseurs pour propriétés matériau (Phase 4.6)
+    const std::vector<double>& roughness() const { return roughness_; }
+    const std::vector<double>& metallic() const { return metallic_; }
+    std::vector<double>& roughness() { return roughness_; }
+    std::vector<double>& metallic() { return metallic_; }
 
 private:
     std::vector<Vec3> vertices_;      ///< Positions des vertices
     std::vector<Vec3> normals_;       ///< Normales des vertices
     std::vector<Color> colors_;       ///< Couleurs RGB des vertices
     std::vector<uint32_t> indices_;   ///< Indices des triangles
+    
+    // Propriétés matériau par vertex (Phase 4.6)
+    std::vector<double> roughness_;   ///< Rugosité par vertex [0,1]
+    std::vector<double> metallic_;    ///< Métallicité par vertex [0,1]
 };
 
 } // namespace PhenoLab

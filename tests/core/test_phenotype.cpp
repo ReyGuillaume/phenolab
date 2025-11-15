@@ -1087,3 +1087,225 @@ TEST(PhysicalConstraintsTest, InvalidConstraintsDetected) {
         EXPECT_GT(phenotype.vertexCount(), 0) << "Should generate geometry despite invalid maxBendAngle";
     }
 }
+
+// ========================================
+// Phase 4.6 : Appearance Application Tests
+// ========================================
+
+/**
+ * @brief Test que les couleurs sont correctement assignées aux vertices
+ * 
+ * Vérifie qu'un genome avec une couleur spécifique génère des vertices colorés
+ */
+TEST(AppearanceTest, ColorAssignedToVertices) {
+    // Créer genome avec couleur rouge
+    Genome genome;
+    genome.meta.id = "test-color-red";
+    
+    Spine spine;
+    spine.id = "spine-main";
+    spine.nodes = {
+        {{0, 0, 0}, 0.1},
+        {{0, 1, 0}, 0.1}
+    };
+    spine.growthRules.curvatureSensitivity = 0.0;
+    spine.appearance.color = {1.0, 0.0, 0.0}; // Rouge pur
+    spine.appearance.colorVariation = 0.0; // Pas de variation
+    genome.spines.push_back(spine);
+    
+    // Générer phénotype
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    ASSERT_GT(phenotype.vertexCount(), 0);
+    ASSERT_EQ(phenotype.colors().size(), phenotype.vertexCount());
+    
+    // Vérifier que les couleurs sont proches du rouge
+    for (size_t i = 0; i < phenotype.vertexCount(); ++i) {
+        const Color& color = phenotype.colors()[i];
+        EXPECT_NEAR(color.x, 1.0, 0.1) << "Red channel should be near 1.0";
+        EXPECT_NEAR(color.y, 0.0, 0.1) << "Green channel should be near 0.0";
+        EXPECT_NEAR(color.z, 0.0, 0.1) << "Blue channel should be near 0.0";
+    }
+}
+
+/**
+ * @brief Test que colorVariation crée des variations de couleur
+ * 
+ * Vérifie qu'avec colorVariation > 0, les couleurs varient autour de la couleur de base
+ */
+TEST(AppearanceTest, ColorVariationApplied) {
+    // Créer deux genomes identiques sauf colorVariation
+    Genome genomeNoVariation;
+    genomeNoVariation.meta.id = "test-no-variation";
+    
+    Spine spineNoVar;
+    spineNoVar.id = "spine-main";
+    spineNoVar.nodes = {
+        {{0, 0, 0}, 0.1},
+        {{0, 1, 0}, 0.1}
+    };
+    spineNoVar.growthRules.curvatureSensitivity = 0.0;
+    spineNoVar.appearance.color = {0.5, 0.5, 0.5};
+    spineNoVar.appearance.colorVariation = 0.0; // Pas de variation
+    genomeNoVariation.spines.push_back(spineNoVar);
+    
+    Genome genomeWithVariation = genomeNoVariation;
+    genomeWithVariation.meta.id = "test-with-variation";
+    genomeWithVariation.spines[0].appearance.colorVariation = 0.3; // 30% variation
+    
+    // Générer phénotypes
+    SimpleDeveloper developer;
+    Phenotype phenotypeNoVar = developer.develop(genomeNoVariation);
+    Phenotype phenotypeWithVar = developer.develop(genomeWithVariation);
+    
+    ASSERT_GT(phenotypeNoVar.vertexCount(), 0);
+    ASSERT_GT(phenotypeWithVar.vertexCount(), 0);
+    
+    // Calculer variance des couleurs
+    auto calculateColorVariance = [](const Phenotype& p) {
+        double sumR = 0.0, sumG = 0.0, sumB = 0.0;
+        for (const auto& c : p.colors()) {
+            sumR += c.x;
+            sumG += c.y;
+            sumB += c.z;
+        }
+        double avgR = sumR / p.colors().size();
+        double avgG = sumG / p.colors().size();
+        double avgB = sumB / p.colors().size();
+        
+        double varR = 0.0, varG = 0.0, varB = 0.0;
+        for (const auto& c : p.colors()) {
+            varR += (c.x - avgR) * (c.x - avgR);
+            varG += (c.y - avgG) * (c.y - avgG);
+            varB += (c.z - avgB) * (c.z - avgB);
+        }
+        return (varR + varG + varB) / (3.0 * p.colors().size());
+    };
+    
+    double varianceNoVar = calculateColorVariance(phenotypeNoVar);
+    double varianceWithVar = calculateColorVariance(phenotypeWithVar);
+    
+    // Avec variation, la variance devrait être plus élevée
+    EXPECT_GT(varianceWithVar, varianceNoVar) << "Color variation should increase variance";
+}
+
+/**
+ * @brief Test que roughness et metallic sont stockés correctement
+ * 
+ * Vérifie que les propriétés matériau sont présentes pour tous les vertices
+ */
+TEST(AppearanceTest, MaterialPropertiesStored) {
+    // Créer genome avec propriétés matériau spécifiques
+    Genome genome;
+    genome.meta.id = "test-materials";
+    
+    Spine spine;
+    spine.id = "spine-main";
+    spine.nodes = {
+        {{0, 0, 0}, 0.1},
+        {{0, 1, 0}, 0.1}
+    };
+    spine.growthRules.curvatureSensitivity = 0.0;
+    spine.appearance.color = {0.5, 0.5, 0.5};
+    spine.appearance.roughness = 0.8; // Très rugueux
+    spine.appearance.metallic = 0.2;  // Légèrement métallique
+    genome.spines.push_back(spine);
+    
+    // Générer phénotype
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    ASSERT_GT(phenotype.vertexCount(), 0);
+    
+    // Vérifier que les propriétés matériau sont présentes
+    EXPECT_EQ(phenotype.roughness().size(), phenotype.vertexCount()) 
+        << "Roughness should be defined for all vertices";
+    EXPECT_EQ(phenotype.metallic().size(), phenotype.vertexCount()) 
+        << "Metallic should be defined for all vertices";
+    
+    // Vérifier que les valeurs sont proches des valeurs définies
+    double avgRoughness = 0.0;
+    double avgMetallic = 0.0;
+    for (size_t i = 0; i < phenotype.vertexCount(); ++i) {
+        avgRoughness += phenotype.roughness()[i];
+        avgMetallic += phenotype.metallic()[i];
+        
+        // Vérifier que les valeurs sont dans [0,1]
+        EXPECT_GE(phenotype.roughness()[i], 0.0);
+        EXPECT_LE(phenotype.roughness()[i], 1.0);
+        EXPECT_GE(phenotype.metallic()[i], 0.0);
+        EXPECT_LE(phenotype.metallic()[i], 1.0);
+    }
+    avgRoughness /= phenotype.vertexCount();
+    avgMetallic /= phenotype.vertexCount();
+    
+    EXPECT_NEAR(avgRoughness, 0.8, 0.15) << "Average roughness should be near defined value";
+    EXPECT_NEAR(avgMetallic, 0.2, 0.15) << "Average metallic should be near defined value";
+}
+
+/**
+ * @brief Test que tous les attributs d'apparence sont présents
+ * 
+ * Vérifie qu'un phénotype complet a colors, roughness, et metallic pour tous les vertices
+ */
+TEST(AppearanceTest, AllAttributesPresent) {
+    // Créer genome complet avec spine et attachments
+    Genome genome;
+    genome.meta.id = "test-all-attributes";
+    
+    // Spine principal
+    Spine spine;
+    spine.id = "spine-main";
+    spine.nodes = {
+        {{0, 0, 0}, 0.1},
+        {{0, 1, 0}, 0.1}
+    };
+    spine.growthRules.curvatureSensitivity = 0.0;
+    spine.appearance.color = {0.3, 0.7, 0.2};
+    spine.appearance.roughness = 0.6;
+    spine.appearance.metallic = 0.1;
+    spine.appearance.colorVariation = 0.1;
+    genome.spines.push_back(spine);
+    
+    // Attachment
+    Attachment attachment;
+    attachment.id = "fin-left";
+    attachment.type = "planar";
+    attachment.parentNode = 1;
+    attachment.orientation = {1, 0, 0};
+    attachment.size = {0.2, 0.1};
+    attachment.appearance.color = {0.6, 0.4, 0.3};
+    attachment.appearance.roughness = 0.5;
+    attachment.appearance.metallic = 0.0;
+    genome.attachments.push_back(attachment);
+    
+    // Générer phénotype
+    SimpleDeveloper developer;
+    Phenotype phenotype = developer.develop(genome);
+    
+    ASSERT_GT(phenotype.vertexCount(), 0);
+    
+    // Vérifier que tous les attributs sont présents et cohérents
+    EXPECT_EQ(phenotype.colors().size(), phenotype.vertexCount()) 
+        << "Colors count mismatch";
+    EXPECT_EQ(phenotype.normals().size(), phenotype.vertexCount()) 
+        << "Normals count mismatch";
+    EXPECT_EQ(phenotype.roughness().size(), phenotype.vertexCount()) 
+        << "Roughness count mismatch";
+    EXPECT_EQ(phenotype.metallic().size(), phenotype.vertexCount()) 
+        << "Metallic count mismatch";
+    
+    // Vérifier qu'aucune valeur n'est invalide
+    for (size_t i = 0; i < phenotype.vertexCount(); ++i) {
+        const Color& c = phenotype.colors()[i];
+        EXPECT_TRUE(c.x >= 0.0 && c.x <= 1.0) << "Color R out of range at vertex " << i;
+        EXPECT_TRUE(c.y >= 0.0 && c.y <= 1.0) << "Color G out of range at vertex " << i;
+        EXPECT_TRUE(c.z >= 0.0 && c.z <= 1.0) << "Color B out of range at vertex " << i;
+        
+        EXPECT_TRUE(phenotype.roughness()[i] >= 0.0 && phenotype.roughness()[i] <= 1.0) 
+            << "Roughness out of range at vertex " << i;
+        EXPECT_TRUE(phenotype.metallic()[i] >= 0.0 && phenotype.metallic()[i] <= 1.0) 
+            << "Metallic out of range at vertex " << i;
+    }
+}

@@ -34,6 +34,8 @@ void Phenotype::clear() {
     normals_.clear();
     colors_.clear();
     indices_.clear();
+    roughness_.clear();
+    metallic_.clear();
 }
 
 } // namespace PhenoLab

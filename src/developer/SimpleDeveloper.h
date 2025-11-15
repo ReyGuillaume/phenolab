@@ -248,6 +248,34 @@ private:
      */
     std::string validateConstraints(const PhysicalConstraints& constraints) const;
     
+    // ========== Phase 4.6 : Appearance Application ==========
+    
+    /**
+     * @brief Applique l'apparence (couleurs, matériaux) au phénotype
+     * @param phenotype Le phénotype à colorer
+     * @param genome Le genome contenant les définitions d'apparence
+     * 
+     * Pour chaque vertex, assigne couleur de base avec variation procédurale,
+     * stocke roughness et metallic pour le rendu PBR.
+     */
+    void applyAppearance(Phenotype& phenotype, const Genome& genome);
+    
+    /**
+     * @brief Applique une variation de couleur procédurale à une couleur de base
+     * @param baseColor Couleur de base RGB
+     * @param variation Facteur de variation [0,1]
+     * @param seed Seed pour variation reproductible
+     * @return Couleur variée
+     */
+    Color applyColorVariation(const Color& baseColor, double variation, uint32_t seed) const;
+    
+    /**
+     * @brief Génère un nombre pseudo-aléatoire simple et rapide
+     * @param seed Seed d'entrée
+     * @return Valeur entre 0 et 1
+     */
+    double simpleRandom(uint32_t seed) const;
+    
     // Paramètres de génération
     static constexpr int MAX_BRANCH_DEPTH = 3;  ///< Limite de profondeur de récursion
     static constexpr int MIN_SUBDIVISION = 4;   ///< Nombre minimum de subdivisions par segment

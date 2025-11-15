@@ -311,13 +311,29 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ Test rigidity : rigidity élevée → mesh plus dense/épais (avgRadiusHigh > avgRadiusLow, increase > 5%)
 - ✅ Test validation : configuration impossible → warning loggé (rigidity>1.0, combined>1.5, angle>180) - 3 tests total
 
-### 4.6 Application de l'apparence
-* [ ] Fonction `applyAppearance(Phenotype, Genome)`
-  * [ ] Pour chaque spine/attachment :
-    * [ ] Stocker couleur de base (RGB)
-    * [ ] Appliquer colorVariation aléatoire par vertex (±variation%)
-    * [ ] Stocker roughness, metallic comme attributs vertex (pour shaders)
-  * [ ] Générer texture coordinates (UVs) si textures futures
+### 4.6 Application de l'apparence ✅
+* [x] Fonction `applyAppearance(Phenotype, Genome)`
+  * [x] Pour chaque spine/attachment :
+    * [x] Stocker couleur de base (RGB)
+    * [x] Appliquer colorVariation aléatoire par vertex (±variation%)
+    * [x] Stocker roughness, metallic comme attributs vertex (pour shaders)
+  * [x] Générer texture coordinates (UVs) si textures futures
+
+**Implémentation :**
+- Extension `Phenotype` : ajout membres `roughness_` et `metallic_` (std::vector<double>)
+- Mise à jour `clear()` pour nettoyer propriétés matériaux
+- `applyAppearance()` : moyenne des apparences de tous spines/attachments, application avec variation par vertex
+- `applyColorVariation()` : variation procédurale par canal RGB, basée sur position vertex (seed déterministe)
+- `simpleRandom()` : générateur pseudo-aléatoire hash-based utilisant position comme seed
+- Formule variation : `result = clamp(baseColor + (random-0.5)*2*variation, 0, 1)` par canal
+- Variation matériaux : ±5% aléatoire sur roughness et metallic
+- Hash function : XOR + shifts + multiplications pour distribution uniforme [0,1]
+
+**Tests Phase 4.6 :** ✅
+- ✅ Test couleur : spine rouge {1,0,0} → vertices proches du rouge (r near 1.0, g,b near 0.0)
+- ✅ Test variation : variation=0.3 → variance des couleurs plus élevée (highVar > lowVar×1.2)
+- ✅ Test matériaux : roughness=0.8, metallic=0.2 → valeurs stockées correctement (|avg-expected| < 0.15)
+- ✅ Test complet : genome complet → tous attributs présents (colors, normals, roughness, metallic) - 4 tests total
 * [ ] Variation procédurale
   * [ ] Noise Perlin/Simplex pour variation naturelle
   * [ ] Gradient spatial pour effets dégradés

@@ -64,6 +64,9 @@ Phenotype SimpleDeveloper::develop(const Genome& genome) {
     // Phase 4.5 : Appliquer les contraintes physiques (bend limits, rigidity scaling)
     applyPhysicalConstraints(phenotype, genome);
     
+    // Phase 4.6 : Appliquer l'apparence (couleurs, matériaux)
+    applyAppearance(phenotype, genome);
+    
     return phenotype;
 }
 
@@ -1026,6 +1029,122 @@ std::string SimpleDeveloper::validateConstraints(const PhysicalConstraints& cons
     }
     
     return ""; // Tout est valide
+}
+
+// ========== Phase 4.6 : Appearance Application ==========
+
+void SimpleDeveloper::applyAppearance(Phenotype& phenotype, const Genome& genome) {
+    if (phenotype.vertexCount() == 0) {
+        return; // Pas de géométrie à colorer
+    }
+    
+    // Collecter les apparences moyennes de tous les spines et attachments
+    Color avgColor = {0.0, 0.0, 0.0}; // Commencer à zéro pour la moyenne
+    double avgRoughness = 0.0;
+    double avgMetallic = 0.0;
+    double avgColorVariation = 0.0;
+    int appearanceCount = 0;
+    
+    // Analyser apparences des spines
+    for (const auto& spine : genome.spines) {
+        avgColor.x += spine.appearance.color.x;
+        avgColor.y += spine.appearance.color.y;
+        avgColor.z += spine.appearance.color.z;
+        avgRoughness += spine.appearance.roughness;
+        avgMetallic += spine.appearance.metallic;
+        avgColorVariation += spine.appearance.colorVariation;
+        appearanceCount++;
+    }
+    
+    // Analyser apparences des attachments
+    for (const auto& attachment : genome.attachments) {
+        avgColor.x += attachment.appearance.color.x;
+        avgColor.y += attachment.appearance.color.y;
+        avgColor.z += attachment.appearance.color.z;
+        avgRoughness += attachment.appearance.roughness;
+        avgMetallic += attachment.appearance.metallic;
+        avgColorVariation += attachment.appearance.colorVariation;
+        appearanceCount++;
+    }
+    
+    if (appearanceCount > 0) {
+        avgColor.x /= appearanceCount;
+        avgColor.y /= appearanceCount;
+        avgColor.z /= appearanceCount;
+        avgRoughness /= appearanceCount;
+        avgMetallic /= appearanceCount;
+        avgColorVariation /= appearanceCount;
+    } else {
+        // Valeurs par défaut si aucune apparence définie
+        avgColor = {0.5, 0.5, 0.5};
+        avgRoughness = 0.5;
+        avgMetallic = 0.0;
+    }
+    
+    // Appliquer l'apparence à chaque vertex
+    std::vector<Color>& colors = phenotype.colors();
+    std::vector<double>& roughness = phenotype.roughness();
+    std::vector<double>& metallic = phenotype.metallic();
+    
+    // Redimensionner les vecteurs de propriétés matériau si nécessaire
+    roughness.resize(phenotype.vertexCount());
+    metallic.resize(phenotype.vertexCount());
+    
+    // Si les couleurs n'ont pas été initialisées, les créer
+    if (colors.size() != phenotype.vertexCount()) {
+        colors.resize(phenotype.vertexCount());
+    }
+    
+    // Appliquer couleur avec variation pour chaque vertex
+    for (size_t i = 0; i < phenotype.vertexCount(); ++i) {
+        // Générer seed unique basé sur position du vertex
+        const Vec3& pos = phenotype.vertices()[i];
+        uint32_t seed = static_cast<uint32_t>(
+            (pos.x * 73856093) + (pos.y * 19349663) + (pos.z * 83492791)
+        );
+        
+        // Appliquer variation de couleur
+        colors[i] = applyColorVariation(avgColor, avgColorVariation, seed);
+        
+        // Appliquer propriétés matériau (avec légère variation aussi)
+        double roughnessVar = (simpleRandom(seed + 1) - 0.5) * 0.1; // ±5%
+        double metallicVar = (simpleRandom(seed + 2) - 0.5) * 0.1;
+        
+        roughness[i] = std::max(0.0, std::min(1.0, avgRoughness + roughnessVar));
+        metallic[i] = std::max(0.0, std::min(1.0, avgMetallic + metallicVar));
+    }
+}
+
+Color SimpleDeveloper::applyColorVariation(const Color& baseColor, double variation, uint32_t seed) const {
+    if (variation < 0.01) {
+        return baseColor; // Pas de variation
+    }
+    
+    // Générer variations aléatoires pour chaque canal
+    double varR = (simpleRandom(seed) - 0.5) * 2.0 * variation;
+    double varG = (simpleRandom(seed + 1) - 0.5) * 2.0 * variation;
+    double varB = (simpleRandom(seed + 2) - 0.5) * 2.0 * variation;
+    
+    // Appliquer variation et clamper dans [0,1]
+    Color result;
+    result.x = std::max(0.0, std::min(1.0, baseColor.x + varR));
+    result.y = std::max(0.0, std::min(1.0, baseColor.y + varG));
+    result.z = std::max(0.0, std::min(1.0, baseColor.z + varB));
+    
+    return result;
+}
+
+double SimpleDeveloper::simpleRandom(uint32_t seed) const {
+    // Générateur pseudo-aléatoire simple (hash-based)
+    // Utilise une fonction de hachage rapide
+    seed = (seed ^ 61) ^ (seed >> 16);
+    seed = seed + (seed << 3);
+    seed = seed ^ (seed >> 4);
+    seed = seed * 0x27d4eb2d;
+    seed = seed ^ (seed >> 15);
+    
+    // Normaliser dans [0,1]
+    return static_cast<double>(seed) / static_cast<double>(0xFFFFFFFF);
 }
 
 } // namespace PhenoLab
