@@ -45,21 +45,21 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ Test ImGui : fenêtre de debug ImGui (demo window) s'affiche correctement
 
 ### 2.2 Panel gauche - Éditeur JSON
-* [ ] Créer classe `EditorPanel`
-  * [ ] Widget `ImGui::InputTextMultiline` avec scroll
-  * [ ] Buffer texte redimensionnable (min 10KB)
-  * [ ] Syntax highlighting basique (optionnel, coloration manuelle)
-* [ ] Bouton "Générer" / "Parse Genome"
-  * [ ] Validation JSON basique avant parsing
-  * [ ] Affichage messages d'erreur en rouge si parsing échoue
-  * [ ] Callback vers système de génération phénotype
-* [ ] Bouton "Charger exemple" / "Reset"
-  * [ ] Charger template JSON valide depuis `assets/examples/`
+* [x] Créer classe `EditorPanel`
+  * [x] Widget `ImGui::InputTextMultiline` avec scroll
+  * [x] Buffer texte redimensionnable (min 10KB)
+  * [x] Syntax highlighting basique (optionnel, coloration manuelle)
+* [x] Bouton "Générer" / "Parse Genome"
+  * [x] Validation JSON basique avant parsing
+  * [x] Affichage messages d'erreur en rouge si parsing échoue
+  * [x] Callback vers système de génération phénotype
+* [x] Bouton "Charger exemple" / "Reset"
+  * [x] Charger template JSON valide depuis `assets/examples/`
 
 **Tests Phase 2.2 :**
-- Test édition : écrire et modifier JSON dans le panel sans perte
-- Test validation : JSON invalide → message d'erreur s'affiche
-- Test génération : JSON valide → callback déclenché avec succès
+- ✅ Test édition : écrire et modifier JSON dans le panel sans perte
+- ✅ Test validation : JSON invalide → message d'erreur s'affiche
+- ✅ Test génération : JSON valide → callback déclenché avec succès
 
 ### 2.3 Panel droit - Viewport 3D OpenGL
 * [ ] Créer classe `Viewport3D`

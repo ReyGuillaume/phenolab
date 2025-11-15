@@ -6,6 +6,7 @@ add_executable(phenolab-tests
     core/test_phenotype.cpp
     utils/test_build.cpp
     ui/test_window.cpp
+    ui/test_editor_panel.cpp
 )
 
 target_link_libraries(phenolab-tests PRIVATE

@@ -1,4 +1,4 @@
-// main.cpp - Phase 2.1: Initialisation de l'environnement graphique
+// main.cpp - Phase 2.2: Panel gauche - Éditeur JSON
 #include <iostream>
 
 // Silencer les avertissements de dépréciation OpenGL sur macOS
@@ -8,6 +8,8 @@
 #include <imgui.h>
 #include <imgui_impl_glfw.h>
 #include <imgui_impl_opengl3.h>
+
+#include "ui/EditorPanel.h"
 
 // Callback pour gérer les erreurs GLFW
 static void glfw_error_callback(int error, const char* description) {
@@ -68,6 +70,17 @@ int main(int argc, char* argv[]) {
     // Couleur de fond
     ImVec4 clear_color = ImVec4(0.15f, 0.15f, 0.15f, 1.0f);
 
+    // Créer le panel d'édition JSON
+    PhenoLab::EditorPanel editorPanel;
+    
+    // Définir le callback de génération
+    editorPanel.setGenerateCallback([](const std::string& jsonContent) {
+        std::cout << "Génération de créature demandée!" << std::endl;
+        std::cout << "JSON reçu (" << jsonContent.size() << " caractères)" << std::endl;
+        // Pour l'instant, juste un placeholder - la génération sera implémentée plus tard
+        return true;
+    });
+
     // Boucle de rendu principale
     std::cout << "Démarrage de la boucle de rendu..." << std::endl;
     
@@ -80,17 +93,37 @@ int main(int argc, char* argv[]) {
         ImGui_ImplGlfw_NewFrame();
         ImGui::NewFrame();
 
-        // Fenêtre de démonstration ImGui (pour tester)
-        ImGui::ShowDemoWindow();
-
-        // Afficher une fenêtre de bienvenue
-        ImGui::Begin("PhenoLab - Phase 2.1");
-        ImGui::Text("Environnement graphique initialisé avec succès!");
+        // Layout en deux colonnes
+        ImGui::SetNextWindowPos(ImVec2(0, 0));
+        ImGui::SetNextWindowSize(ImGui::GetIO().DisplaySize);
+        ImGui::Begin("PhenoLab", nullptr, 
+                     ImGuiWindowFlags_NoTitleBar | 
+                     ImGuiWindowFlags_NoResize | 
+                     ImGuiWindowFlags_NoMove | 
+                     ImGuiWindowFlags_NoCollapse |
+                     ImGuiWindowFlags_NoBringToFrontOnFocus);
+        
+        // Diviser en deux colonnes: 40% gauche (éditeur), 60% droite (viewport)
+        ImGui::Columns(2, "main_columns", true);
+        static bool first_time = true;
+        if (first_time) {
+            ImGui::SetColumnWidth(0, ImGui::GetWindowWidth() * 0.4f);
+            first_time = false;
+        }
+        
+        // Colonne gauche: Panel d'édition JSON
+        editorPanel.render();
+        
+        // Colonne droite: Viewport 3D (pour l'instant, juste un placeholder)
+        ImGui::NextColumn();
+        ImGui::BeginChild("Viewport3D", ImVec2(0, 0), true);
+        ImGui::Text("Viewport 3D");
         ImGui::Separator();
-        ImGui::Text("GLFW: %s", glfwGetVersionString());
-        ImGui::Text("ImGui: %s", ImGui::GetVersion());
-        ImGui::Text("Application moyenne %.3f ms/frame (%.1f FPS)", 
-                    1000.0f / io.Framerate, io.Framerate);
+        ImGui::Text("Le viewport 3D sera implémenté dans la phase 2.3");
+        ImGui::Text("Application: %.1f FPS", io.Framerate);
+        ImGui::EndChild();
+        
+        ImGui::Columns(1);
         ImGui::End();
 
         // Rendu

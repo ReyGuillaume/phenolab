@@ -89,13 +89,14 @@ add_library(phenolab-core STATIC
     src/developer/SimpleDeveloper.cpp
     src/renderer/Renderer.cpp
     src/utils/JsonParser.cpp
+    src/ui/EditorPanel.cpp
 )
 
 target_include_directories(phenolab-core PUBLIC
     ${CMAKE_SOURCE_DIR}/src
 )
 
-target_link_libraries(phenolab-core PUBLIC nlohmann_json::nlohmann_json glm::glm)
+target_link_libraries(phenolab-core PUBLIC nlohmann_json::nlohmann_json glm::glm imgui)
 
 # Executable: phenolab-app
 add_executable(phenolab-app
