@@ -3,7 +3,6 @@
 Ce fichier contient la roadmap détaillée du projet PhenoLab, découpée en phases numérotées.
 Chaque phase indique les tâches attendues et une spécification de tests unitaires / d'intégration à implémenter pour valider la fonctionnalité.
 
-
 ## Phase 1 : Configuration initiale et infastructure
 
 ### 1.1 Structure et build system
@@ -28,25 +27,22 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ Test runner : exécuter `ctest` ou l'exécutable de tests avec succès (7 tests passent)
 - ✅ Test CI : workflow GitHub Actions qui lance la compilation et les tests (`.github/workflows/ci.yml` créé)
 
-Voici une **checklist actionable au format Markdown**, organisée étape par étape, pour construire PhenoLab avec l’interface et le rendu OpenGL que vous décrivez :
-
----
 
 ## **Phase 2 – Interface en deux panneaux**
 
 ### 2.1 Initialisation de l'environnement graphique
-* [ ] Configurer GLFW pour fenêtre principale
-  * [ ] Créer contexte OpenGL 3.3+ (core profile)
-  * [ ] Configurer callbacks clavier/souris
-  * [ ] Initialiser gestion des événements (polling)
-* [ ] Intégrer Dear ImGui
-  * [ ] Initialiser ImGui avec backend GLFW + OpenGL3
-  * [ ] Configurer style et fonts
-  * [ ] Créer boucle de rendu principale (clear → ImGui → swap buffers)
+* [x] Configurer GLFW pour fenêtre principale
+  * [x] Créer contexte OpenGL 3.3+ (core profile)
+  * [x] Configurer callbacks clavier/souris
+  * [x] Initialiser gestion des événements (polling)
+* [x] Intégrer Dear ImGui
+  * [x] Initialiser ImGui avec backend GLFW + OpenGL3
+  * [x] Configurer style et fonts
+  * [x] Créer boucle de rendu principale (clear → ImGui → swap buffers)
 
 **Tests Phase 2.1 :**
-- Test fenêtre : application lance une fenêtre sans crash, affiche fond uni
-- Test ImGui : fenêtre de debug ImGui (demo window) s'affiche correctement
+- ✅ Test fenêtre : application lance une fenêtre sans crash, affiche fond uni
+- ✅ Test ImGui : fenêtre de debug ImGui (demo window) s'affiche correctement
 
 ### 2.2 Panel gauche - Éditeur JSON
 * [ ] Créer classe `EditorPanel`

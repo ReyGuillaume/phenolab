@@ -5,10 +5,13 @@ add_executable(phenolab-tests
     core/test_genome.cpp
     core/test_phenotype.cpp
     utils/test_build.cpp
+    ui/test_window.cpp
 )
 
 target_link_libraries(phenolab-tests PRIVATE
     phenolab-core
+    glfw
+    imgui
     GTest::gtest_main
 )
 
