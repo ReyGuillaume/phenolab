@@ -141,21 +141,21 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - ✅ Test valeurs limites : radius=0, prob=1.5 → erreurs détectées
 - ✅ Test par défaut : JSON minimal → valeurs par défaut appliquées (23 tests)
 
-### 3.3 Validation de cohérence du Genome - fichier GENOME.md
-* [ ] Classe `GenomeValidator`
-  * [ ] Valider cohérence spines : nodes en ordre croissant, radius positifs
-  * [ ] Valider attachments : parentNode existe, orientation normalisée
-  * [ ] Valider organizers : positions dans range raisonnable
-  * [ ] Valider correlatedBlocks : membres existent (spine-main, organizers[0]...)
-  * [ ] Vérifier contraintes physiques cohérentes (rigidity+elasticity < 1.5)
-* [ ] Retourner rapport de validation
-  * [ ] Niveau : ERROR, WARNING, INFO
-  * [ ] Message : description problème + suggestion de fix
+### 3.3 Validation de cohérence du Genome - fichier GENOME.md ✅
+* [x] Classe `GenomeValidator`
+  * [x] Valider cohérence spines : nodes en ordre croissant, radius positifs
+  * [x] Valider attachments : parentNode existe, orientation normalisée
+  * [x] Valider organizers : positions dans range raisonnable
+  * [x] Valider correlatedBlocks : membres existent (spine-main, organizers[0]...)
+  * [x] Vérifier contraintes physiques cohérentes (rigidity+elasticity < 1.5)
+* [x] Retourner rapport de validation
+  * [x] Niveau : ERROR, WARNING, INFO
+  * [x] Message : description problème + suggestion de fix
 
-**Tests Phase 3.3 :**
-- Test cohérence : parentNode invalide → ERROR détecté
-- Test physique : rigidity=2.0 → WARNING suggérant valeur < 1.0
-- Test references : correlatedBlock référence spine inexistant → ERROR
+**Tests Phase 3.3 :** ✅
+- ✅ Test cohérence : parentNode invalide → ERROR détecté
+- ✅ Test physique : rigidity=2.0 → WARNING suggérant valeur < 1.0
+- ✅ Test references : correlatedBlock référence spine inexistant → ERROR (19 tests)
 
 ### 3.4 Génération et export de Genome
 * [ ] Méthode `Genome::toJSON()` pour sérialisation
