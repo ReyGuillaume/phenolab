@@ -1,6 +1,7 @@
 #include "Embryo.h"
 #include <cmath>
 #include <algorithm>
+#include <iostream>
 
 namespace phenolab {
 
@@ -87,6 +88,10 @@ void Embryo::step(float deltaTime) {
         return;
     }
     
+    // Increment counters at the start for consistent logging
+    currentStep_++;
+    currentTime_ += deltaTime;
+    
     // Apply organizers (morphogen sources/sinks)
     applyOrganizers(deltaTime);
     
@@ -110,10 +115,6 @@ void Embryo::step(float deltaTime) {
     
     // Check stop conditions
     checkStopConditions();
-    
-    // Increment counters
-    currentStep_++;
-    currentTime_ += deltaTime;
 }
 
 // ============================================================================
@@ -123,7 +124,9 @@ void Embryo::step(float deltaTime) {
 void Embryo::applyOrganizers(float deltaTime) {
     for (const auto& organizer : genome_.organizers) {
         Morphogen* morphogen = getMorphogen(organizer.morphogen);
-        if (!morphogen) continue;
+        if (!morphogen) {
+            continue;
+        }
         
         // Find cells within radius of organizer
         auto affectedCells = getCellsInRadius(organizer.pos, organizer.radius);
@@ -312,8 +315,12 @@ void Embryo::checkStopConditions() {
             return;
         }
         
-        if (cells_.size() < static_cast<size_t>(sc.minCells)) {
-            // Too few cells - could be death condition
+        // Check minCells ONLY after significant development (to allow growth from 1 cell)
+        // This prevents false positives at the start and gives time for proliferation
+        if (currentStep_ > 50 && cells_.size() < static_cast<size_t>(sc.minCells)) {
+            // Too few cells after significant development - death condition
+            std::cout << "[Embryo] Development failed: only " << cells_.size() 
+                      << " cells remaining (< minCells=" << sc.minCells << ")" << std::endl;
             developmentComplete_ = true;
             currentStage_ = "failed";
             return;

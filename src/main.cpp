@@ -1,4 +1,4 @@
-// main.cpp - Phase 3.1: Éditeur JSON Evo-Devo
+// main.cpp - Phase 3.3: Pipeline interactif avec SimulationController
 #include <iostream>
 #include <exception>
 #include <chrono>
@@ -14,13 +14,9 @@
 
 #include "ui/EditorPanel.h"
 #include "ui/Viewport3D.h"
-
-// Système Evo-Devo
-#include "core/evo/GenomeEvoParser.h"
-#include "core/evo/Embryo.h"
-#include "core/evo/DeveloperEvo.h"
-#include "biology/MeshGenerator.h"
-#include "renderer/MeshBuilder.h"
+#include "ui/SimulationController.h"
+#include "core/evo/GenomeEvoParser.h"  // Pour GenomeEvoParseException
+#include "core/evo/Embryo.h"          // Pour Embryo::getCellCount()
 
 // Callback pour gérer les erreurs GLFW
 static void glfw_error_callback(int error, const char* description) {
@@ -28,7 +24,7 @@ static void glfw_error_callback(int error, const char* description) {
 }
 
 int main(int argc, char* argv[]) {
-    std::cout << "PhenoLab v0.2.0 - Phase 3.1: Éditeur JSON Evo-Devo" << std::endl;
+    std::cout << "PhenoLab v0.3.0 - Phase 3.3: Pipeline interactif UI" << std::endl;
 
     // Configuration des callbacks d'erreur GLFW
     glfwSetErrorCallback(glfw_error_callback);
@@ -89,149 +85,120 @@ int main(int argc, char* argv[]) {
     // Créer le viewport 3D
     PhenoLab::Viewport3D viewport3D;
     
-    // Variables pour la barre de status (déclarées avant le callback)
-    int vertexCount = 0;
-    int triangleCount = 0;
-    std::string parsingStatus = "Prêt - Système Evo-Devo actif";
-    std::string lastGenerationError;
+    // Créer le contrôleur de simulation (Phase 3.3)
+    PhenoLab::SimulationController simController;
+    simController.setEditorPanel(&editorPanel);
+    simController.setViewport3D(&viewport3D);
     
-    // Variables pour le système Evo-Devo
-    std::unique_ptr<phenolab::GenomeEvo> currentGenome;
-    std::unique_ptr<phenolab::Embryo> currentEmbryo;
-    std::unique_ptr<phenolab::DeveloperEvo> currentDeveloper;
+    // Variables pour la barre de status
+    std::string parsingStatus = "Prêt - Système Evo-Devo actif";
+    
+    // ===== CONFIGURATION DES CALLBACKS =====
     
     // Callback de validation
-    editorPanel.setValidateCallback([&editorPanel](const std::string& jsonContent, std::string& error) -> bool {
+    editorPanel.setValidateCallback([&simController](const std::string& jsonContent, std::string& error) -> bool {
         std::cout << "=== Validation du génome Evo-Devo ===" << std::endl;
-        try {
-            auto genome = phenolab::GenomeEvoParser::parseString(jsonContent);
-            std::cout << "  ✓ Génome validé (id: " << genome.meta.id << ")" << std::endl;
-            return true;
-        } catch (const phenolab::GenomeEvoParseException& e) {
-            error = std::string("Erreur de parsing: ") + e.what();
-            std::cerr << "  ✗ " << error << std::endl;
-            return false;
-        } catch (const std::exception& e) {
-            error = std::string("Erreur: ") + e.what();
-            std::cerr << "  ✗ " << error << std::endl;
+        
+        // Utiliser SimulationController pour charger et valider
+        if (!simController.loadGenome(jsonContent)) {
+            error = simController.getErrorMessage();
             return false;
         }
+        
+        if (!simController.validateGenome()) {
+            error = simController.getErrorMessage();
+            return false;
+        }
+        
+        std::cout << "  ✓ Génome validé avec succès" << std::endl;
+        return true;
     });
     
+        
     // Callback de génération d'embryon
-    editorPanel.setGenerateEmbryoCallback([&editorPanel, &currentGenome, &currentEmbryo, &parsingStatus](const std::string& jsonContent) -> bool {
-        std::cout << "=== Génération de l'embryon initial ===" << std::endl;
-        try {
-            // Parser le génome
-            currentGenome = std::make_unique<phenolab::GenomeEvo>(phenolab::GenomeEvoParser::parseString(jsonContent));
-            std::cout << "  ✓ Génome chargé (id: " << currentGenome->meta.id << ")" << std::endl;
-            
-            // Créer l'embryon initial
-            currentEmbryo = std::make_unique<phenolab::Embryo>();
-            currentEmbryo->initialize(*currentGenome);
-            std::cout << "  ✓ Embryon initialisé avec " << currentEmbryo->getCellCount() << " cellules" << std::endl;
-            
-            parsingStatus = "Embryon prêt (" + std::to_string(currentEmbryo->getCellCount()) + " cellules)";
-            editorPanel.setDevelopmentInfo(currentEmbryo->getCellCount(), 0, 0.0f);
-            
-            return true;
-        } catch (const phenolab::GenomeEvoParseException& e) {
-            std::string error = std::string("Erreur parsing: ") + e.what();
-            editorPanel.setError(error);
-            parsingStatus = "Erreur parsing";
-            std::cerr << "  ✗ " << error << std::endl;
-            return false;
-        } catch (const std::exception& e) {
-            std::string error = std::string("Erreur: ") + e.what();
-            editorPanel.setError(error);
-            parsingStatus = "Erreur";
-            std::cerr << "  ✗ " << error << std::endl;
+    editorPanel.setGenerateEmbryoCallback([&simController, &parsingStatus](const std::string& jsonContent) -> bool {
+        std::cout << "=== Génération de l'embryon ===" << std::endl;
+        
+        // Charger le génome si pas déjà fait
+        if (!simController.getGenome()) {
+            if (!simController.loadGenome(jsonContent)) {
+                parsingStatus = "Erreur chargement génome";
+                return false;
+            }
+        }
+        
+        // Générer l'embryon
+        if (!simController.generateEmbryo()) {
+            parsingStatus = "Erreur génération embryon";
             return false;
         }
+        
+        int cellCount = simController.getEmbryo() ? simController.getEmbryo()->getCellCount() : 0;
+        parsingStatus = "Embryon prêt (" + std::to_string(cellCount) + " cellules)";
+        std::cout << "  ✓ Embryon généré avec " << cellCount << " cellules" << std::endl;
+        
+        return true;
     });
     
     // Callback de développement
-    editorPanel.setDevelopCallback([&editorPanel, &currentGenome, &currentEmbryo, &currentDeveloper, &viewport3D, &vertexCount, &triangleCount, &parsingStatus](bool stepByStep) -> bool {
+    editorPanel.setDevelopCallback([&simController, &parsingStatus](bool stepByStep) -> bool {
         std::cout << "=== Développement Evo-Devo ===" << std::endl;
+        std::cout << "État actuel: " << static_cast<int>(simController.getState()) << std::endl;
         
-        if (!currentGenome || !currentEmbryo) {
-            editorPanel.setError("Aucun embryon généré. Cliquez d'abord sur 'Générer Embryon'.");
-            return false;
-        }
-        
-        try {
-            auto startTime = std::chrono::high_resolution_clock::now();
+        if (stepByStep) {
+            // Mode pas-à-pas : vérifier si déjà initialisé
+            if (simController.getState() == PhenoLab::SimulationController::State::Idle ||
+                simController.getState() == PhenoLab::SimulationController::State::Completed) {
+                // Première fois : initialiser le mode pas-à-pas
+                std::cout << "  → Initialisation du mode pas-à-pas" << std::endl;
+                if (!simController.startDevelopment(100, true)) {
+                    parsingStatus = "Erreur initialisation pas-à-pas";
+                    return false;
+                }
+                std::cout << "  ✓ Mode pas-à-pas initialisé (première étape exécutée)" << std::endl;
+            } else {
+                // Déjà initialisé : exécuter une étape supplémentaire
+                std::cout << "  → Exécution d'une étape supplémentaire" << std::endl;
+                if (!simController.stepDevelopment()) {
+                    parsingStatus = "Erreur développement pas-à-pas";
+                    return false;
+                }
+                std::cout << "  ✓ Étape de développement exécutée" << std::endl;
+            }
             
-            // Créer le développeur
-            currentDeveloper = std::make_unique<phenolab::DeveloperEvo>(*currentGenome);
-            
-            std::cout << "  Développement en cours..." << std::endl;
-            
-            // Développer (maxSteps basé sur le mode)
-            int maxSteps = stepByStep ? 1 : 100;
-            phenolab::DevelopmentResult devResult = currentDeveloper->develop(maxSteps);
-            
-            auto endTime = std::chrono::high_resolution_clock::now();
-            auto duration = std::chrono::duration_cast<std::chrono::milliseconds>(endTime - startTime);
-            
-            if (!devResult.success) {
-                std::string error = "Échec du développement: " + devResult.errorMessage;
-                editorPanel.setError(error);
-                editorPanel.setDevelopmentState(PhenoLab::EditorPanel::DevelopmentState::Error);
-                std::cerr << "  ✗ " << error << std::endl;
+            std::cout << "État après: " << static_cast<int>(simController.getState()) << std::endl;
+            parsingStatus = "Développement en cours (pas-à-pas)";
+            return true;
+        } else {
+            // Développement complet
+            if (!simController.startDevelopment(100, false)) {
+                parsingStatus = "Erreur développement";
                 return false;
             }
             
-            std::cout << "  ✓ Développement terminé: " << devResult.phenotype.vertices().size() 
-                      << " vertices (" << duration.count() << " ms)" << std::endl;
-            
-            // Convertir en mesh et afficher
-            std::vector<phenolab::Vertex> vertices;
-            std::vector<uint32_t> indices;
-            phenolab::MeshBuilder::convertPhenotypeToVertices(devResult.phenotype, vertices, indices);
-            phenolab::BoundingBox bbox = phenolab::MeshBuilder::calculateBoundingBox(devResult.phenotype);
-            
-            viewport3D.setGeneratedMeshData(vertices, indices, bbox, true);
-            
-            vertexCount = static_cast<int>(vertices.size());
-            triangleCount = static_cast<int>(indices.size() / 3);
-            
-            editorPanel.setDevelopmentInfo(
-                devResult.finalCellCount,
-                devResult.finalStep,
-                static_cast<float>(duration.count())
-            );
-            editorPanel.setDevelopmentState(PhenoLab::EditorPanel::DevelopmentState::Completed);
-            
-            parsingStatus = "Développement réussi (" + std::to_string(vertexCount) + " vertices, " 
-                          + std::to_string(triangleCount) + " triangles)";
+            // Mettre à jour les statistiques
+            // Note: SimulationController met déjà à jour l'EditorPanel via updateUI()
+            parsingStatus = "Développement réussi";
+            std::cout << "  ✓ Développement terminé avec succès" << std::endl;
             
             return true;
-        } catch (const std::exception& e) {
-            std::string error = std::string("Erreur développement: ") + e.what();
-            editorPanel.setError(error);
-            editorPanel.setDevelopmentState(PhenoLab::EditorPanel::DevelopmentState::Error);
-            parsingStatus = "Erreur développement";
-            std::cerr << "  ✗ " << error << std::endl;
-            return false;
         }
     });
     
     // Callback d'export phenotype
-    editorPanel.setExportPhenotypeCallback([&editorPanel](const std::string& filepath) -> bool {
-        std::cout << "=== Export Phenotype (non implémenté) ===" << std::endl;
-        // TODO: Implémenter l'export .obj/.stl/.ply (Phase 4.3)
-        editorPanel.setError("Export mesh non encore implémenté (Phase 4.3)");
-        return false;
+    editorPanel.setExportPhenotypeCallback([&simController](const std::string& filepath) -> bool {
+        std::cout << "=== Export Phenotype ===" << std::endl;
+        return simController.exportPhenotype(filepath);
     });
     
     // Callback de sauvegarde génome
-    editorPanel.setSaveGenomeCallback([&editorPanel](const std::string& filepath) -> bool {
-        std::cout << "=== Sauvegarde Génome (non implémenté) ===" << std::endl;
-        // TODO: Implémenter la sauvegarde JSON (Phase 4.3)
-        editorPanel.setError("Sauvegarde génome non encore implémentée (Phase 4.3)");
-        return false;
+    editorPanel.setSaveGenomeCallback([&simController](const std::string& filepath) -> bool {
+        std::cout << "=== Sauvegarde Génome ===" << std::endl;
+        return simController.exportGenome(filepath);
     });
+    
+    // Connecter l'EditorPanel au contrôleur pour les mises à jour de vitesse
+    editorPanel.setSimulationController(&simController);
 
     // Variables pour le layout
     float leftPanelWidth = 0.4f; // 40% par défaut
@@ -249,6 +216,9 @@ int main(int argc, char* argv[]) {
         ImGui_ImplOpenGL3_NewFrame();
         ImGui_ImplGlfw_NewFrame();
         ImGui::NewFrame();
+        
+        // Mise à jour du développement automatique progressif
+        simController.update(ImGui::GetIO().DeltaTime);
 
         // Fenêtre principale plein écran
         ImGui::SetNextWindowPos(ImVec2(0, 0));
@@ -330,6 +300,15 @@ int main(int argc, char* argv[]) {
         ImGui::Text("%.1f FPS", ImGui::GetIO().Framerate);
         ImGui::Separator();
         
+        // Contrôles de caméra (compact)
+        if (ImGui::Button("🎯 Centrer")) {
+            viewport3D.frameMesh();
+        }
+        ImGui::SameLine();
+        ImGui::TextColored(ImVec4(0.6f, 0.6f, 0.6f, 1.0f), 
+                          "🖱️ Left-drag: Rotate | Wheel: Zoom | Right-drag: Pan");
+        ImGui::Separator();
+        
         // Rendu du viewport 3D
         viewport3D.render();
         
@@ -338,8 +317,6 @@ int main(int argc, char* argv[]) {
         // === BARRE DE STATUS ===
         ImGui::Separator();
         ImGui::Text("Status: %s", parsingStatus.c_str());
-        ImGui::SameLine(ImGui::GetWindowWidth() * 0.4f);
-        ImGui::Text("Vertices: %d | Triangles: %d", vertexCount, triangleCount);
         ImGui::SameLine(ImGui::GetWindowWidth() * 0.8f);
         ImGui::Text("%.1f FPS", ImGui::GetIO().Framerate);
         

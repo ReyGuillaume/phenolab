@@ -229,10 +229,10 @@ Cette roadmap décrit les étapes nécessaires pour migrer PhenoLab vers un syst
   - [x] États : Idle, Developing, Paused, Completed, Error
   - [x] Méthodes : `loadGenome()`, `startDevelopment()`, `pause()`, `resume()`, `reset()`
   - [x] Callbacks vers UI pour mise à jour
-- [ ] Intégrer dans `main.cpp`
-  - [ ] Connecter EditorPanel → SimulationController
-  - [ ] Connecter SimulationController → Viewport3D
-  - [ ] Gérer état global de l'application
+- [x] Intégrer dans `main.cpp`
+  - [x] Connecter EditorPanel → SimulationController
+  - [x] Connecter SimulationController → Viewport3D
+  - [x] Gérer état global de l'application
 - [x] Gestion d'erreurs robuste
   - [x] Attraper exceptions de parsing
   - [x] Attraper erreurs de développement

@@ -12,6 +12,7 @@
 #include <iostream>
 #include <fstream>
 #include <chrono>
+#include <thread>
 
 namespace PhenoLab {
 
@@ -22,6 +23,9 @@ SimulationController::SimulationController()
     , m_maxSteps(100)
     , m_stepByStep(false)
     , m_currentStep(0)
+    , m_developmentSpeed(1.0f)
+    , m_timeSinceLastStep(0.0f)
+    , m_autoRunning(false)
 {
     std::cout << "SimulationController: Initialized" << std::endl;
 }
@@ -142,6 +146,7 @@ bool SimulationController::startDevelopment(int maxSteps, bool stepByStep) {
     m_maxSteps = maxSteps;
     m_stepByStep = stepByStep;
     m_currentStep = 0;
+    m_timeSinceLastStep = 0.0f;
     
     setState(State::Developing);
     
@@ -150,41 +155,18 @@ bool SimulationController::startDevelopment(int maxSteps, bool stepByStep) {
         m_currentDeveloper = std::make_unique<phenolab::DeveloperEvo>(*m_currentGenome);
         
         if (!m_stepByStep) {
-            // Développement complet
-            auto startTime = std::chrono::high_resolution_clock::now();
+            // Mode automatique progressif : activer l'auto-run
+            m_autoRunning = true;
+            std::cout << "SimulationController: Auto development started (progressive mode)" << std::endl;
+        } else {
+            // Mode step-by-step manuel : désactiver l'auto-run
+            m_autoRunning = false;
+            std::cout << "SimulationController: Step-by-step mode activated" << std::endl;
             
-            auto result = m_currentDeveloper->develop(maxSteps);
-            
-            auto endTime = std::chrono::high_resolution_clock::now();
-            auto duration = std::chrono::duration_cast<std::chrono::milliseconds>(endTime - startTime);
-            
-            if (!result.success) {
-                setError("Development failed: " + result.errorMessage);
+            // Exécuter la première étape
+            if (!stepDevelopment()) {
                 return false;
             }
-            
-            // Stocker le phénotype
-            m_currentPhenotype = std::make_unique<phenolab::Phenotype>(result.phenotype);
-            
-            // Mettre à jour l'UI
-            if (m_editorPanel) {
-                m_editorPanel->setDevelopmentInfo(
-                    result.finalCellCount,
-                    result.finalStep,
-                    duration.count() / 1000.0f
-                );
-                m_editorPanel->setDevelopmentState(EditorPanel::DevelopmentState::Completed);
-            }
-            
-            // Générer le mesh
-            generateMesh();
-            
-            setState(State::Completed);
-            std::cout << "SimulationController: Development completed in " 
-                      << duration.count() << "ms" << std::endl;
-        } else {
-            // Mode step-by-step
-            std::cout << "SimulationController: Step-by-step mode activated" << std::endl;
         }
         
         return true;
@@ -211,6 +193,9 @@ bool SimulationController::stepDevelopment() {
         m_currentEmbryo->step();
         m_currentStep++;
         
+        std::cout << "  → Step " << m_currentStep << " executed, " 
+                  << m_currentEmbryo->getCellCount() << " cells" << std::endl;
+        
         // Mettre à jour l'UI
         if (m_editorPanel) {
             m_editorPanel->setDevelopmentInfo(
@@ -220,13 +205,24 @@ bool SimulationController::stepDevelopment() {
             );
         }
         
-        // Vérifier si terminé
-        if (m_currentEmbryo->isComplete() || m_currentStep >= m_maxSteps) {
+        // Générer le mesh à chaque étape pour visualiser la progression
+        // (seulement toutes les 5 étapes pour ne pas ralentir)
+        if (m_currentStep % 5 == 0 || m_currentStep == 1) {
+            generateMesh();
+        }
+        
+        // Vérifier si on a atteint le nombre max d'étapes
+        if (m_currentStep >= m_maxSteps) {
+            std::cout << "  → Max steps reached (" << m_maxSteps << ")" << std::endl;
             setState(State::Completed);
             if (m_editorPanel) {
                 m_editorPanel->setDevelopmentState(EditorPanel::DevelopmentState::Completed);
             }
+            // Générer le mesh final
+            generateMesh();
         }
+        // Note: En mode pas-à-pas, on ne vérifie PAS isComplete() automatiquement
+        // L'utilisateur continue manuellement jusqu'à maxSteps ou fait Reset
         
         // Notifier la progression
         if (m_progressCallback) {
@@ -468,6 +464,44 @@ bool SimulationController::generateMesh() {
         std::cerr << "SimulationController: Mesh generation error: " << e.what() << std::endl;
         return false;
     }
+}
+
+// ============================================================================
+// DÉVELOPPEMENT AUTOMATIQUE PROGRESSIF
+// ============================================================================
+
+void SimulationController::update(float deltaTime) {
+    // Ne rien faire si pas en mode automatique ou pas en développement
+    if (!m_autoRunning || m_state != State::Developing) {
+        return;
+    }
+    
+    // Accumuler le temps
+    m_timeSinceLastStep += deltaTime;
+    
+    // Calculer l'intervalle entre steps
+    float stepInterval = (m_developmentSpeed > 0.0f) ? (1.0f / m_developmentSpeed) : 1.0f;
+    
+    // Exécuter des steps si assez de temps s'est écoulé
+    while (m_timeSinceLastStep >= stepInterval && m_autoRunning) {
+        m_timeSinceLastStep -= stepInterval;
+        
+        // Exécuter un step
+        if (!stepDevelopment()) {
+            // Développement terminé ou erreur
+            m_autoRunning = false;
+            break;
+        }
+        
+        // Générer le mesh tous les 5 steps pour feedback visuel
+        if (m_currentStep % 5 == 0) {
+            generateMesh();
+        }
+    }
+}
+
+void SimulationController::setDevelopmentSpeed(float stepsPerSecond) {
+    m_developmentSpeed = std::max(0.1f, std::min(stepsPerSecond, 100.0f));
 }
 
 } // namespace PhenoLab

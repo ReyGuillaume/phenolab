@@ -1,5 +1,6 @@
 #include "Cell.h"
 #include <cmath>
+#include <iostream>
 
 namespace phenolab {
 
@@ -58,7 +59,9 @@ bool Cell::canDivide(const ProliferationRule* rule) const {
     float concentration = it->second;
     
     // Check threshold
-    if (concentration < rule->threshold) return false;
+    if (concentration < rule->threshold) {
+        return false;
+    }
     
     return true;
 }

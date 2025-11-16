@@ -40,23 +40,23 @@
         {
             "type": "source",
             "morphogen": "A",
-            "pos": [0.0, 0.5, 0.0],
-            "rate": 1.0,
-            "radius": 0.3
+            "pos": [0.0, 0.0, 0.0],
+            "rate": 0.5,
+            "radius": 0.5
         },
         {
             "type": "source",
             "morphogen": "B",
-            "pos": [0.0, -0.5, 0.0],
-            "rate": 0.8,
-            "radius": 0.25
+            "pos": [0.0, 0.0, 0.0],
+            "rate": 0.4,
+            "radius": 0.5
         },
         {
             "type": "source",
             "morphogen": "C",
-            "pos": [0.0, 0.0, 0.5],
-            "rate": 0.6,
-            "radius": 0.2
+            "pos": [0.0, 0.0, 0.0],
+            "rate": 0.3,
+            "radius": 0.5
         },
         {
             "type": "sink",
@@ -69,9 +69,9 @@
     "cellRules": {
         "proliferation": {
             "morphogen": "A",
-            "threshold": 0.3,
-            "rate": 0.05,
-            "maxDivisions": 8
+            "threshold": 0.5,
+            "rate": 0.02,
+            "maxDivisions": 6
         },
         "differentiation": [
             {

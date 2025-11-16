@@ -6,6 +6,7 @@
 #include <memory>
 #include <string>
 #include <vector>
+#include <functional>
 
 namespace phenolab {
 
@@ -68,6 +69,14 @@ struct DevelopmentResult {
 class DeveloperEvo {
 public:
     /**
+     * @brief Callback function for development progress updates
+     * @param currentStep Current simulation step
+     * @param cellCount Current number of cells
+     * @param isComplete True if development is finished
+     */
+    using ProgressCallback = std::function<void(int currentStep, int cellCount, bool isComplete)>;
+    
+    /**
      * @brief Construct developer with a genome
      * @param genome The genetic specification for development
      */
@@ -77,9 +86,10 @@ public:
      * @brief Run complete development simulation
      * @param maxSteps Maximum number of simulation steps (default: 100)
      * @param deltaTime Time step for each simulation step (default: 1.0f)
+     * @param progressCallback Optional callback for progress updates (called every step)
      * @return Development result containing success status, Phenotype, and history
      */
-    DevelopmentResult develop(int maxSteps = 100, float deltaTime = 1.0f);
+    DevelopmentResult develop(int maxSteps = 100, float deltaTime = 1.0f, ProgressCallback progressCallback = nullptr);
     
     /**
      * @brief Run a single development step (for interactive debugging)

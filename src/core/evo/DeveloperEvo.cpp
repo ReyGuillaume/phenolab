@@ -2,6 +2,7 @@
 #include <cmath>
 #include <algorithm>
 #include <stdexcept>
+#include <iostream>
 
 namespace phenolab {
 
@@ -24,7 +25,7 @@ DeveloperEvo::DeveloperEvo(const GenomeEvo& genome)
     }
 }
 
-DevelopmentResult DeveloperEvo::develop(int maxSteps, float deltaTime) {
+DevelopmentResult DeveloperEvo::develop(int maxSteps, float deltaTime, ProgressCallback progressCallback) {
     DevelopmentResult result;
     result.success = false;
     result.error = DevelopmentError::NONE;
@@ -32,14 +33,36 @@ DevelopmentResult DeveloperEvo::develop(int maxSteps, float deltaTime) {
     // Reset to initial state
     reset();
     
+    // Notify initial state
+    if (progressCallback) {
+        progressCallback(0, embryo_.getCellCount(), false);
+    }
+    
     // Main development loop
+    int iterations = 0;
     while (currentStep_ < maxSteps && !complete_) {
+        iterations++;
+        
         // Run one simulation step
         if (!step(deltaTime)) {
             // Error occurred or development complete
             break;
         }
+        
+        // Notify progress after each step
+        if (progressCallback) {
+            progressCallback(currentStep_, embryo_.getCellCount(), complete_);
+        }
+        
+        // Safety: prevent infinite loops
+        if (iterations > maxSteps + 10) {
+            std::cout << "[DeveloperEvo] ERROR: Too many iterations, breaking!" << std::endl;
+            break;
+        }
     }
+    
+    std::cout << "[DeveloperEvo] Development finished: " << iterations << " steps, " 
+              << embryo_.getCellCount() << " cells" << std::endl;
     
     // Check final state
     if (lastError_ != DevelopmentError::NONE) {

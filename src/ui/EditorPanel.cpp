@@ -1,4 +1,5 @@
 #include "EditorPanel.h"
+#include "SimulationController.h"
 #include "core/evo/GenomeEvoParser.h"
 #include <imgui.h>
 #include <fstream>
@@ -19,14 +20,16 @@ EditorPanel::EditorPanel()
     , m_errorLine(-1)
     , m_autoValidate(true)
     , m_lastValidationTime(0.0f)
+    , m_isLoading(false)
     , m_developmentState(DevelopmentState::Idle)
     , m_currentCellCount(0)
     , m_currentDevelopmentStep(0)
     , m_lastComputeTime(0.0f)
-    , m_simulationSpeed(10.0f)
+    , m_simulationSpeed(1.0f)
     , m_maxDevelopmentSteps(100)
     , m_stepByStepMode(false)
     , m_historyPlaybackIndex(-1)
+    , m_simulationController(nullptr)
 {
     // Charger l'exemple par défaut au démarrage
     loadExample("luca_evo");
@@ -151,12 +154,18 @@ void EditorPanel::renderToolbar() {
     
     if (ImGui::Button("🚀 Développer")) {
         if (m_developCallback) {
+            std::cout << "[EditorPanel] Bouton Développer cliqué, état avant: " 
+                      << static_cast<int>(m_developmentState) << std::endl;
             m_developmentState = DevelopmentState::Developing;
             m_stepByStepMode = false;
             bool success = m_developCallback(false);
+            std::cout << "[EditorPanel] Callback terminé, succès: " << success 
+                      << ", état après: " << static_cast<int>(m_developmentState) << std::endl;
             if (!success) {
                 m_developmentState = DevelopmentState::Error;
             }
+            // Note: en cas de succès, le SimulationController met déjà à jour 
+            // m_developmentState via setDevelopmentState(Completed) pendant le callback
         }
     }
     
@@ -164,9 +173,28 @@ void EditorPanel::renderToolbar() {
     
     ImGui::SameLine();
     
-    ImGui::BeginDisabled(m_developmentState != DevelopmentState::Idle);
+    // Le bouton "Pas-à-pas" est actif en mode Idle ou si déjà en mode pas-à-pas
+    ImGui::BeginDisabled(m_developmentState != DevelopmentState::Idle && 
+                        !(m_developmentState == DevelopmentState::Developing && m_stepByStepMode) &&
+                        m_developmentState != DevelopmentState::Completed);
     
-    if (ImGui::Button("🔬 Pas-à-pas")) {
+    // Sauvegarder l'état avant le bouton pour le PopStyleColor
+    bool shouldPopColors = (m_stepByStepMode && m_developmentState == DevelopmentState::Developing);
+    
+    // Changer la couleur du bouton si en mode pas-à-pas actif
+    if (shouldPopColors) {
+        ImGui::PushStyleColor(ImGuiCol_Button, ImVec4(0.2f, 0.5f, 0.8f, 0.8f));
+        ImGui::PushStyleColor(ImGuiCol_ButtonHovered, ImVec4(0.3f, 0.6f, 0.9f, 1.0f));
+        ImGui::PushStyleColor(ImGuiCol_ButtonActive, ImVec4(0.1f, 0.4f, 0.7f, 1.0f));
+    }
+    
+    // Texte du bouton adapté au contexte
+    const char* buttonText = "🔬 Pas-à-pas";
+    if (m_stepByStepMode && m_developmentState == DevelopmentState::Developing) {
+        buttonText = "➡️ Étape suivante";
+    }
+    
+    if (ImGui::Button(buttonText)) {
         if (m_developCallback) {
             m_developmentState = DevelopmentState::Developing;
             m_stepByStepMode = true;
@@ -175,6 +203,11 @@ void EditorPanel::renderToolbar() {
                 m_developmentState = DevelopmentState::Error;
             }
         }
+    }
+    
+    // Pop uniquement si on avait push
+    if (shouldPopColors) {
+        ImGui::PopStyleColor(3);
     }
     
     ImGui::EndDisabled();
@@ -197,33 +230,9 @@ void EditorPanel::renderToolbar() {
 void EditorPanel::renderEditor() {
     // Calculer les dimensions disponibles
     ImVec2 availSize = ImGui::GetContentRegionAvail();
-    float lineNumberWidth = 60.0f;
-    
-    ImGui::BeginChild("EditorContainer", availSize, false, ImGuiWindowFlags_HorizontalScrollbar);
-    
-    // Zone de numérotation des lignes (simulée - ImGui ne supporte pas nativement)
-    ImGui::BeginChild("LineNumbers", ImVec2(lineNumberWidth, 0), true);
-    
-    std::string content(m_textBuffer.data());
-    int lineCount = 1;
-    for (char c : content) {
-        if (c == '\n') lineCount++;
-    }
-    
-    for (int i = 1; i <= lineCount && i <= 1000; ++i) {
-        if (i == m_errorLine) {
-            ImGui::TextColored(ImVec4(1.0f, 0.3f, 0.3f, 1.0f), "%4d", i);
-        } else {
-            ImGui::TextColored(ImVec4(0.5f, 0.5f, 0.5f, 1.0f), "%4d", i);
-        }
-    }
-    
-    ImGui::EndChild();
-    
-    ImGui::SameLine();
     
     // Éditeur de texte principal
-    ImGui::BeginChild("TextEditor", ImVec2(0, 0), true);
+    ImGui::BeginChild("TextEditor", availSize, true, ImGuiWindowFlags_HorizontalScrollbar);
     
     ImGui::PushFont(ImGui::GetIO().Fonts->Fonts[0]); // Police monospace
     bool textChanged = ImGui::InputTextMultiline(
@@ -236,25 +245,28 @@ void EditorPanel::renderEditor() {
     ImGui::PopFont();
     
     // Validation en temps réel (avec throttling)
-    if (textChanged && m_autoValidate) {
+    if (textChanged && m_autoValidate && !m_isLoading) {
         float currentTime = ImGui::GetTime();
         if (currentTime - m_lastValidationTime > 0.5f) { // Valider toutes les 0.5s
             m_lastValidationTime = currentTime;
             std::string validationError;
             int errorLine;
+            // Créer une string en s'arrêtant au premier caractère nul
             std::string textContent(m_textBuffer.data());
             
-            if (!validateJSON(textContent, validationError, errorLine)) {
-                setError(validationError, errorLine);
-            } else if (!validateEvoDevo(textContent, validationError, errorLine)) {
-                setError(validationError, errorLine);
-            } else {
-                clearError();
+            // Ne valider que si le contenu n'est pas vide
+            if (!textContent.empty()) {
+                if (!validateJSON(textContent, validationError, errorLine)) {
+                    setError(validationError, errorLine);
+                } else if (!validateEvoDevo(textContent, validationError, errorLine)) {
+                    setError(validationError, errorLine);
+                } else {
+                    clearError();
+                }
             }
         }
     }
     
-    ImGui::EndChild();
     ImGui::EndChild();
 }
 
@@ -343,37 +355,53 @@ void EditorPanel::renderSimulationControls() {
     ImGui::PushStyleColor(ImGuiCol_ChildBg, ImVec4(0.15f, 0.15f, 0.2f, 0.3f));
     
     if (ImGui::BeginChild("SimControls", ImVec2(0, 100), true)) {
-        ImGui::Text("🎮 Contrôles Simulation:");
-        
-        // Boutons Play/Pause/Reset
-        if (m_developmentState == DevelopmentState::Paused) {
-            if (ImGui::Button("▶️ Reprendre")) {
-                m_developmentState = DevelopmentState::Developing;
-                if (m_developCallback) {
-                    m_developCallback(m_stepByStepMode);
-                }
-            }
-        } else if (m_developmentState == DevelopmentState::Developing) {
-            if (ImGui::Button("⏸️ Pause")) {
-                m_developmentState = DevelopmentState::Paused;
-            }
+        // Affichage différent selon le mode
+        if (m_stepByStepMode) {
+            ImGui::Text("🔬 Mode Pas-à-pas:");
+            ImGui::TextColored(ImVec4(0.3f, 0.8f, 1.0f, 1.0f), "Cliquez sur '🔬 Pas-à-pas' pour exécuter chaque étape");
+        } else {
+            ImGui::Text("🎮 Contrôles Simulation:");
         }
         
-        ImGui::SameLine();
+        // Boutons Play/Pause/Reset seulement en mode automatique
+        if (!m_stepByStepMode) {
+            if (m_developmentState == DevelopmentState::Paused) {
+                if (ImGui::Button("▶️ Reprendre")) {
+                    m_developmentState = DevelopmentState::Developing;
+                    if (m_developCallback) {
+                        m_developCallback(false);
+                    }
+                }
+            } else if (m_developmentState == DevelopmentState::Developing) {
+                if (ImGui::Button("⏸️ Pause")) {
+                    m_developmentState = DevelopmentState::Paused;
+                }
+            }
+            
+            ImGui::SameLine();
+        }
         
         if (ImGui::Button("🔄 Reset")) {
             m_developmentState = DevelopmentState::Idle;
+            m_stepByStepMode = false;
             m_currentCellCount = 0;
             m_currentDevelopmentStep = 0;
             m_cellCountHistory.clear();
             m_historyPlaybackIndex = -1;
         }
         
-        ImGui::SameLine();
-        
-        // Vitesse de simulation
-        ImGui::SetNextItemWidth(150);
-        ImGui::SliderFloat("Vitesse (steps/sec)", &m_simulationSpeed, 0.1f, 100.0f, "%.1f", ImGuiSliderFlags_Logarithmic);
+        if (!m_stepByStepMode) {
+            ImGui::SameLine();
+            
+            // Vitesse de simulation
+            ImGui::SetNextItemWidth(150);
+            if (ImGui::SliderFloat("Vitesse (steps/sec)", &m_simulationSpeed, 0.1f, 100.0f, "%.1f", ImGuiSliderFlags_Logarithmic)) {
+                // Mettre à jour la vitesse dans le contrôleur
+                if (m_simulationController) {
+                    m_simulationController->setDevelopmentSpeed(m_simulationSpeed);
+                }
+            }
+        }
         
         // Steps max
         ImGui::SetNextItemWidth(150);
@@ -436,6 +464,7 @@ void EditorPanel::setSaveGenomeCallback(SaveGenomeCallback callback) {
 
 const std::string& EditorPanel::getContent() const {
     static std::string content;
+    // Créer une string en s'arrêtant au premier caractère nul
     content = std::string(m_textBuffer.data());
     return content;
 }
@@ -447,9 +476,12 @@ void EditorPanel::setContent(const std::string& content) {
 }
 
 bool EditorPanel::loadFromFile(const std::string& filepath) {
+    m_isLoading = true; // Désactiver validation pendant chargement
+    
     std::ifstream file(filepath);
     if (!file.is_open()) {
         setError("Impossible d'ouvrir le fichier: " + filepath);
+        m_isLoading = false;
         return false;
     }
     
@@ -459,13 +491,15 @@ bool EditorPanel::loadFromFile(const std::string& filepath) {
     
     if (content.size() >= BUFFER_SIZE) {
         setError("Le fichier est trop grand (max " + std::to_string(BUFFER_SIZE) + " caractères)");
+        m_isLoading = false;
         return false;
     }
     
     setContent(content);
     clearError();
     
-    std::cout << "Fichier chargé: " << filepath << std::endl;
+    m_isLoading = false; // Réactiver validation
+    std::cout << "Fichier chargé: " << filepath << " (" << content.size() << " caractères)" << std::endl;
     return true;
 }
 
@@ -554,9 +588,9 @@ void EditorPanel::loadExample(const std::string& exampleName) {
     std::string filepath;
     
     if (exampleName == "luca") {
-        filepath = "examples/luca.json";
+        filepath = "../examples/luca.json";
     } else if (exampleName == "luca_evo") {
-        filepath = "examples/luca_evo.json";
+        filepath = "../examples/luca_evo.json";
     } else if (exampleName == "minimal") {
         // Template minimal en dur
         const std::string minimalJSON = R"({
@@ -610,6 +644,7 @@ void EditorPanel::loadExample(const std::string& exampleName) {
 })";
         setContent(minimalJSON);
         clearError();
+        m_isLoading = false;
         std::cout << "Template minimal chargé" << std::endl;
         return;
     }

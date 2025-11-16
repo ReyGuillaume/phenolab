@@ -94,6 +94,11 @@ public:
      * @brief Obtenir la vitesse de simulation (steps/sec)
      */
     float getSimulationSpeed() const { return m_simulationSpeed; }
+    
+    /**
+     * @brief Définir le contrôleur de simulation (pour vitesse temps-réel)
+     */
+    void setSimulationController(class SimulationController* controller) { m_simulationController = controller; }
 
 private:
     /**
@@ -134,6 +139,7 @@ private:
     bool m_hasError;
     bool m_autoValidate;  // Validation en temps réel
     float m_lastValidationTime;
+    bool m_isLoading;     // Flag pour éviter validation pendant chargement
     
     // État du développement
     DevelopmentState m_developmentState;
@@ -149,6 +155,9 @@ private:
     // Historique (pour slider de navigation)
     std::vector<int> m_cellCountHistory;
     int m_historyPlaybackIndex;
+    
+    // Référence au contrôleur de simulation (pour vitesse temps-réel)
+    class SimulationController* m_simulationController;
 };
 
 } // namespace PhenoLab

@@ -177,6 +177,11 @@ public:
      */
     void clearGeneratedMesh();
     
+    /**
+     * @brief Centrer la caméra sur le mesh actuel
+     */
+    void frameMesh();
+    
     // ===== FONCTIONNALITÉS EVO-DEVO (Phase 3.2) =====
     
     /**
@@ -357,6 +362,7 @@ private:
         bool autoFrame;
     };
     std::unique_ptr<PendingMeshUpload> m_pendingMeshUpload;
+    phenolab::BoundingBox m_currentMeshBBox;  // Store bbox after upload
 
     // Matrices
     glm::mat4 m_modelMatrix;

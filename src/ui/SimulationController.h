@@ -104,6 +104,23 @@ public:
      * @brief Réinitialiser la simulation
      */
     void reset();
+    
+    /**
+     * @brief Mettre à jour le développement automatique (appelé chaque frame)
+     * @param deltaTime Temps écoulé depuis la dernière frame (secondes)
+     */
+    void update(float deltaTime);
+    
+    /**
+     * @brief Définir la vitesse de développement automatique
+     * @param stepsPerSecond Nombre de steps par seconde
+     */
+    void setDevelopmentSpeed(float stepsPerSecond);
+    
+    /**
+     * @brief Obtenir la vitesse de développement actuelle
+     */
+    float getDevelopmentSpeed() const { return m_developmentSpeed; }
 
     // ===== ÉTAT ET INFORMATIONS =====
     
@@ -216,6 +233,11 @@ private:
     int m_maxSteps;
     bool m_stepByStep;
     int m_currentStep;
+    
+    // Développement automatique progressif
+    float m_developmentSpeed;        // Steps par seconde
+    float m_timeSinceLastStep;       // Accumulateur de temps
+    bool m_autoRunning;              // Mode automatique actif
     
     // Callbacks
     std::function<void(State)> m_stateChangeCallback;

@@ -98,6 +98,9 @@ void Viewport3D::render() {
             // Upload in the correct OpenGL context
             m_generatedMesh->upload(m_pendingMeshUpload->vertices, m_pendingMeshUpload->indices);
             
+            // Store bbox for later framing
+            m_currentMeshBBox = m_pendingMeshUpload->bbox;
+            
             // Auto-frame if requested
             if (m_pendingMeshUpload->autoFrame && m_camera) {
                 const auto& bbox = m_pendingMeshUpload->bbox;
@@ -712,12 +715,18 @@ void Viewport3D::updateShaderMatrices() {
     m_viewMatrix = m_camera->getViewMatrix();
     m_projectionMatrix = m_camera->getProjectionMatrix(aspectRatio);
 
-    // Model matrix with rotation animation
-    static float rotation = 0.0f;
-    rotation += 0.5f;
-    m_modelMatrix = glm::mat4(1.0f);
-    m_modelMatrix = glm::translate(m_modelMatrix, glm::vec3(0.0f, 1.0f, 0.0f));
-    m_modelMatrix = glm::rotate(m_modelMatrix, glm::radians(rotation), glm::vec3(0.0f, 1.0f, 0.0f));
+    // Model matrix - identity for generated meshes (they already have correct positions)
+    // Rotation animation only for test cube
+    if (!m_generatedMesh && m_showTestCube) {
+        static float rotation = 0.0f;
+        rotation += 0.5f;
+        m_modelMatrix = glm::mat4(1.0f);
+        m_modelMatrix = glm::translate(m_modelMatrix, glm::vec3(0.0f, 1.0f, 0.0f));
+        m_modelMatrix = glm::rotate(m_modelMatrix, glm::radians(rotation), glm::vec3(0.0f, 1.0f, 0.0f));
+    } else {
+        // For generated meshes, use identity matrix (mesh is already at correct position)
+        m_modelMatrix = glm::mat4(1.0f);
+    }
 }
 
 phenolab::RayHit Viewport3D::performPicking(float mouseX, float mouseY) {
@@ -956,6 +965,15 @@ void Viewport3D::drawMorphogenHeatmap() {
 }
 
 void Viewport3D::renderVisualizationControls() {
+    // Camera controls
+    ImGui::Text("Camera Controls");
+    if (ImGui::Button("🎯 Center on Creature", ImVec2(-FLT_MIN, 0))) {
+        frameMesh();
+    }
+    ImGui::TextColored(ImVec4(0.6f, 0.6f, 0.6f, 1.0f), 
+                      "🖱️ Left-drag: Rotate | Wheel: Zoom | Right-drag: Pan");
+    
+    ImGui::Separator();
     ImGui::Text("Visualization Mode");
     if (ImGui::RadioButton("Organism", m_viewportMode == ViewportMode::Organism)) {
         setViewportMode(ViewportMode::Organism);
@@ -1032,6 +1050,66 @@ void Viewport3D::renderCellInfoPanel() {
             ImGui::Text("  Cell %d", neighborIdx);
         }
         ImGui::TreePop();
+    }
+}
+
+void Viewport3D::frameMesh() {
+    if (!m_camera) return;
+    
+    std::cout << "[Viewport3D::frameMesh] Called" << std::endl;
+    
+    // Frame generated mesh if available
+    if (m_generatedMesh) {
+        const auto& bbox = m_currentMeshBBox;
+        glm::vec3 center(
+            (bbox.minX + bbox.maxX) * 0.5f,
+            (bbox.minY + bbox.maxY) * 0.5f,
+            (bbox.minZ + bbox.maxZ) * 0.5f
+        );
+        glm::vec3 extents(
+            bbox.maxX - bbox.minX,
+            bbox.maxY - bbox.minY,
+            bbox.maxZ - bbox.minZ
+        );
+        float radius = glm::length(extents) * 0.5f;
+        
+        std::cout << "  Framing generated mesh:" << std::endl;
+        std::cout << "    BBox: (" << bbox.minX << "," << bbox.minY << "," << bbox.minZ 
+                  << ") to (" << bbox.maxX << "," << bbox.maxY << "," << bbox.maxZ << ")" << std::endl;
+        std::cout << "    Center: (" << center.x << "," << center.y << "," << center.z << ")" << std::endl;
+        std::cout << "    Radius: " << radius << std::endl;
+        
+        m_camera->frameObject(center, radius);
+        
+        std::cout << "  Camera after framing:" << std::endl;
+        std::cout << "    Target: (" << m_camera->getTarget().x << "," << m_camera->getTarget().y << "," << m_camera->getTarget().z << ")" << std::endl;
+        std::cout << "    Distance: " << m_camera->getDistance() << std::endl;
+    }
+    // Frame embryo if in cell mode
+    else if (m_embryo && !m_embryo->getCells().empty()) {
+        // Calculate bounding sphere of all cells
+        const auto& cells = m_embryo->getCells();
+        glm::vec3 minPos(FLT_MAX), maxPos(-FLT_MAX);
+        
+        for (const auto& cell : cells) {
+            const auto& pos = cell->getPosition();
+            minPos = glm::min(minPos, glm::vec3(pos.x, pos.y, pos.z));
+            maxPos = glm::max(maxPos, glm::vec3(pos.x, pos.y, pos.z));
+        }
+        
+        glm::vec3 center = (minPos + maxPos) * 0.5f;
+        float radius = glm::length(maxPos - minPos) * 0.5f;
+        
+        std::cout << "  Framing embryo with " << cells.size() << " cells:" << std::endl;
+        std::cout << "    Center: (" << center.x << "," << center.y << "," << center.z << ")" << std::endl;
+        std::cout << "    Radius: " << radius << std::endl;
+        
+        m_camera->frameObject(center, std::max(radius, 0.1f));
+    }
+    // Default: frame origin
+    else {
+        std::cout << "  No mesh/embryo, framing origin" << std::endl;
+        m_camera->frameObject(glm::vec3(0.0f), 2.0f);
     }
 }
 
