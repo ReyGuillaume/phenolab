@@ -177,21 +177,13 @@ void Viewport3D::destroyFramebuffer() {
 
 void Viewport3D::drawGrid() {
     // Dessiner une grille simple au sol avec OpenGL immediate mode (pour l'instant)
+    // IMPORTANT: Utiliser les matrices de la caméra OrbitCamera
+    
     glMatrixMode(GL_PROJECTION);
-    glLoadIdentity();
-    float aspect = (float)m_width / (float)m_height;
-    // Projection perspective simple
-    float fov = 45.0f;
-    float near = 0.1f;
-    float far = 100.0f;
-    float f = 1.0f / tanf(fov * 0.5f * 3.14159f / 180.0f);
-    glFrustum(-aspect * near / f, aspect * near / f, -near / f, near / f, near, far);
+    glLoadMatrixf(glm::value_ptr(m_projectionMatrix));
 
     glMatrixMode(GL_MODELVIEW);
-    glLoadIdentity();
-    // Vue de la caméra
-    glTranslatef(0.0f, -2.0f, -8.0f);
-    glRotatef(30.0f, 1.0f, 0.0f, 0.0f);
+    glLoadMatrixf(glm::value_ptr(m_viewMatrix));
 
     // Dessiner la grille
     glColor3f(0.4f, 0.4f, 0.4f);
@@ -249,6 +241,22 @@ void Viewport3D::drawTestCube() {
     }
 
     m_shader->use();
+    
+    // Upload matrices (must be done after use() and before draw())
+    m_shader->setMat4("uModel", m_modelMatrix);
+    m_shader->setMat4("uView", m_viewMatrix);
+    m_shader->setMat4("uProjection", m_projectionMatrix);
+    
+    // Calculate and upload normal matrix
+    glm::mat3 normalMatrix = glm::transpose(glm::inverse(glm::mat3(m_modelMatrix)));
+    m_shader->setMat3("uNormalMatrix", normalMatrix);
+    
+    // Upload lighting parameters
+    m_shader->setVec3("uLightDir", glm::vec3(-0.5f, -1.0f, -0.5f));
+    m_shader->setVec3("uLightColor", glm::vec3(1.0f, 1.0f, 1.0f));
+    m_shader->setVec3("uViewPos", m_camera->getPosition());
+    m_shader->setFloat("uAmbientStrength", 0.3f);
+    m_shader->setFloat("uSpecularStrength", 0.5f);
     
     // Apply highlight tint based on hover/selection state
     if (m_selectedObject) {
@@ -555,10 +563,6 @@ void Viewport3D::initializeRenderResources() {
 }
 
 void Viewport3D::updateShaderMatrices() {
-    if (!m_shader || !m_shader->isValid()) {
-        return;
-    }
-
     // Calculate aspect ratio
     float aspectRatio = m_width > 0 && m_height > 0 ? 
                         static_cast<float>(m_width) / static_cast<float>(m_height) : 1.0f;
@@ -573,25 +577,6 @@ void Viewport3D::updateShaderMatrices() {
     m_modelMatrix = glm::mat4(1.0f);
     m_modelMatrix = glm::translate(m_modelMatrix, glm::vec3(0.0f, 1.0f, 0.0f));
     m_modelMatrix = glm::rotate(m_modelMatrix, glm::radians(rotation), glm::vec3(0.0f, 1.0f, 0.0f));
-
-    // Use shader and upload matrices
-    m_shader->use();
-    m_shader->setMat4("uModel", m_modelMatrix);
-    m_shader->setMat4("uView", m_viewMatrix);
-    m_shader->setMat4("uProjection", m_projectionMatrix);
-
-    // Calculate and upload normal matrix (inverse transpose of model matrix for non-uniform scaling)
-    glm::mat3 normalMatrix = glm::transpose(glm::inverse(glm::mat3(m_modelMatrix)));
-    m_shader->setMat3("uNormalMatrix", normalMatrix);
-
-    // Upload lighting parameters
-    m_shader->setVec3("uLightDir", glm::vec3(-0.5f, -1.0f, -0.5f)); // Directional light from above
-    m_shader->setVec3("uLightColor", glm::vec3(1.0f, 1.0f, 1.0f));
-    m_shader->setVec3("uViewPos", m_camera->getPosition());
-    m_shader->setFloat("uAmbientStrength", 0.3f);
-    m_shader->setFloat("uSpecularStrength", 0.5f);
-
-    m_shader->unuse();
 }
 
 phenolab::RayHit Viewport3D::performPicking(float mouseX, float mouseY) {
