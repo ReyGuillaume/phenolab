@@ -55,9 +55,9 @@ TEST(GenomeEvoStructures, Axes) {
     EXPECT_FLOAT_EQ(axes.LR.direction.x, 1.0f);
 }
 
-// Test Morphogen structure
+// Test MorphogenDef structure
 TEST(GenomeEvoStructures, Morphogen) {
-    Morphogen morph;
+    MorphogenDef morph;
     morph.diffusion = 0.8f;
     morph.decay = 0.02f;
     morph.production = 0.0f;

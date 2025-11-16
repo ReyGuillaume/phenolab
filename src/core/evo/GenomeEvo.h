@@ -54,12 +54,12 @@ struct Axes {
 // Morphogens - Diffusible signaling molecules
 // ============================================================================
 
-struct Morphogen {
+struct MorphogenDef {
     float diffusion;   // Diffusion rate [0.0 - 1.0]
     float decay;       // Decay rate [0.0 - 1.0]
     float production;  // Base production rate [>= 0.0]
     
-    Morphogen() : diffusion(0.5f), decay(0.02f), production(0.0f) {}
+    MorphogenDef() : diffusion(0.5f), decay(0.02f), production(0.0f) {}
 };
 
 // ============================================================================
@@ -231,7 +231,7 @@ class GenomeEvo {
 public:
     MetaData meta;
     Axes axes;
-    std::map<std::string, Morphogen> morphogens;
+    std::map<std::string, MorphogenDef> morphogens;
     std::vector<Organizer> organizers;
     CellRules cellRules;
     Mechanics mechanics;

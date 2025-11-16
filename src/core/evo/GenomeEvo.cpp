@@ -550,7 +550,7 @@ GenomeEvo GenomeEvo::fromJson(const nlohmann::json& j) {
     // Morphogens
     auto morphJson = j.at("morphogens");
     for (auto it = morphJson.begin(); it != morphJson.end(); ++it) {
-        Morphogen morph;
+        MorphogenDef morph;
         morph.diffusion = it.value().at("diffusion").get<float>();
         morph.decay = it.value().at("decay").get<float>();
         morph.production = it.value().value("production", 0.0f);

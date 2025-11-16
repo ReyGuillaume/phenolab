@@ -14,7 +14,7 @@ GenomeEvo createMinimalValidGenome() {
     genome.axes.DV.direction = Vec3(0.0f, 0.0f, 1.0f);
     genome.axes.LR.direction = Vec3(1.0f, 0.0f, 0.0f);
     
-    Morphogen morph;
+    MorphogenDef morph;
     morph.diffusion = 0.5f;
     morph.decay = 0.02f;
     genome.morphogens["A"] = morph;
@@ -151,7 +151,7 @@ TEST(GenomeEvoValidation, InvalidAxisReference) {
     EXPECT_NE(errorMsg.find("axis"), std::string::npos);
 }
 
-// Test: Morphogen diffusion out of bounds
+// Test: MorphogenDef diffusion out of bounds
 TEST(GenomeEvoValidation, MorphogenDiffusionOutOfBounds) {
     GenomeEvo genome = createMinimalValidGenome();
     genome.morphogens["A"].diffusion = 1.5f;  // > 1.0
@@ -161,7 +161,7 @@ TEST(GenomeEvoValidation, MorphogenDiffusionOutOfBounds) {
     EXPECT_NE(errorMsg.find("diffusion"), std::string::npos);
 }
 
-// Test: Morphogen decay out of bounds
+// Test: MorphogenDef decay out of bounds
 TEST(GenomeEvoValidation, MorphogenDecayOutOfBounds) {
     GenomeEvo genome = createMinimalValidGenome();
     genome.morphogens["A"].decay = -0.1f;  // < 0.0

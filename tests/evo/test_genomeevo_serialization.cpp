@@ -21,13 +21,13 @@ GenomeEvo createTestGenome() {
     genome.axes.DV.direction = Vec3(0.0f, 0.0f, 1.0f);
     genome.axes.LR.direction = Vec3(1.0f, 0.0f, 0.0f);
     
-    Morphogen morphA;
+    MorphogenDef morphA;
     morphA.diffusion = 0.8f;
     morphA.decay = 0.01f;
     morphA.production = 0.0f;
     genome.morphogens["A"] = morphA;
     
-    Morphogen morphB;
+    MorphogenDef morphB;
     morphB.diffusion = 0.2f;
     morphB.decay = 0.05f;
     morphB.production = 0.0f;

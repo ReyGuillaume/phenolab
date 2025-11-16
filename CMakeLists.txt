@@ -90,6 +90,9 @@ add_library(phenolab-core STATIC
     src/core/Phenotype.cpp
     src/core/evo/GenomeEvo.cpp
     src/core/evo/GenomeEvoParser.cpp
+    src/core/evo/Embryo.cpp
+    src/biology/Cell.cpp
+    src/biology/Morphogen.cpp
     src/renderer/GLMesh.cpp
     src/renderer/MeshBuilder.cpp
     src/renderer/Shader.cpp

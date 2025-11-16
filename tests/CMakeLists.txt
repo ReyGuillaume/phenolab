@@ -12,6 +12,11 @@ add_executable(phenolab-tests
     evo/test_genomeevo_validation.cpp
     evo/test_genomeevo_serialization.cpp
     evo/test_genomeevo_parser.cpp
+    biology/test_cell.cpp
+    biology/test_morphogen.cpp
+    biology/test_embryo_init.cpp
+    biology/test_embryo_step.cpp
+    biology/test_spatial_queries.cpp
     renderer/test_glmesh.cpp
     renderer/test_meshbuilder.cpp
     renderer/test_shader.cpp
