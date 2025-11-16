@@ -224,26 +224,26 @@ Cette roadmap décrit les étapes nécessaires pour migrer PhenoLab vers un syst
 - ✅ Test UI manuel : manipulations fluides, modes visuels clairs, picking précis
 
 ### 3.3 Pipeline interactif UI
-- [ ] Créer classe `src/ui/SimulationController.h` et `.cpp`
-  - [ ] Gère le cycle : GenomeEvo → DeveloperEvo → Phenotype → Rendu
-  - [ ] États : Idle, Developing, Paused, Completed, Error
-  - [ ] Méthodes : `loadGenome()`, `startDevelopment()`, `pause()`, `resume()`, `reset()`
-  - [ ] Callbacks vers UI pour mise à jour
+- [x] Créer classe `src/ui/SimulationController.h` et `.cpp`
+  - [x] Gère le cycle : GenomeEvo → DeveloperEvo → Phenotype → Rendu
+  - [x] États : Idle, Developing, Paused, Completed, Error
+  - [x] Méthodes : `loadGenome()`, `startDevelopment()`, `pause()`, `resume()`, `reset()`
+  - [x] Callbacks vers UI pour mise à jour
 - [ ] Intégrer dans `main.cpp`
   - [ ] Connecter EditorPanel → SimulationController
   - [ ] Connecter SimulationController → Viewport3D
   - [ ] Gérer état global de l'application
-- [ ] Gestion d'erreurs robuste
-  - [ ] Attraper exceptions de parsing
-  - [ ] Attraper erreurs de développement
-  - [ ] Afficher messages utilisateur clairs
-  - [ ] Permettre récupération sans crash
+- [x] Gestion d'erreurs robuste
+  - [x] Attraper exceptions de parsing
+  - [x] Attraper erreurs de développement
+  - [x] Afficher messages utilisateur clairs
+  - [x] Permettre récupération sans crash
 
 **Tests Phase 3.3 :**
-- ✅ `test_simulation_controller.cpp` : états et transitions corrects
-- ✅ `test_pipeline_integration.cpp` : pipeline complet sans erreur
-- ✅ `test_error_recovery.cpp` : erreurs gérées gracieusement
-- ✅ Test UI manuel : workflow complet fluide et intuitif
+- ⏳ `test_simulation_controller.cpp` : états et transitions corrects
+- ⏳ `test_pipeline_integration.cpp` : pipeline complet sans erreur
+- ⏳ `test_error_recovery.cpp` : erreurs gérées gracieusement
+- ⏳ Test UI manuel : workflow complet fluide et intuitif
 
 ---
 

@@ -103,6 +103,7 @@ add_library(phenolab-core STATIC
     src/renderer/RayCaster.cpp
     src/ui/EditorPanel.cpp
     src/ui/Viewport3D.cpp
+    src/ui/SimulationController.cpp
 )
 
 target_include_directories(phenolab-core PUBLIC ${CMAKE_SOURCE_DIR}/src)
