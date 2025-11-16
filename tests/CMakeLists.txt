@@ -42,6 +42,9 @@ add_executable(phenolab-tests
     ui/test_mesh_conversion.cpp
     ui/test_viewport3d.cpp
     ui/test_layout.cpp
+    ui/test_editor_evo_loading.cpp
+    ui/test_editor_evo_validation.cpp
+    ui/test_editor_evo_buttons.cpp
 )
 
 target_link_libraries(phenolab-tests PRIVATE

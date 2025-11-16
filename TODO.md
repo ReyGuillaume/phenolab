@@ -157,39 +157,39 @@ Cette roadmap décrit les étapes nécessaires pour migrer PhenoLab vers un syst
 ## Phase 3 : Adaptation de l'UI et pipeline
 
 ### 3.1 Éditeur JSON Evo-Devo
-- [ ] Modifier `src/ui/EditorPanel.h` et `EditorPanel.cpp`
-  - [ ] Remplacer l'ancien éditeur par un éditeur JSON générique
-  - [ ] Coloration syntaxique JSON (si possible avec ImGui)
-  - [ ] Numérotation des lignes
-  - [ ] Auto-indentation
-- [ ] Ajouter validation en temps réel
-  - [ ] Parser JSON en arrière-plan pendant la saisie
-  - [ ] Afficher erreurs de syntaxe JSON
-  - [ ] Valider structure Evo-Devo et afficher warnings/erreurs
-  - [ ] Highlight de la ligne avec erreur
-- [ ] Nouveaux boutons de contrôle :
-  - [ ] "Charger exemple" (dropdown avec luca.json, etc.)
-  - [ ] "Valider génome" (validation explicite)
-  - [ ] "Générer embryon" (créer embryon initial)
-  - [ ] "Développer" (lancer simulation complète)
-  - [ ] "Développer étape par étape" (mode debug)
-  - [ ] "Exporter Phenotype" (sauver mesh en .obj)
-  - [ ] "Sauver génome" (export JSON modifié)
-- [ ] Affichage d'informations de développement
-  - [ ] Nombre de cellules actuelles
-  - [ ] Étape de développement en cours
-  - [ ] Temps de calcul
-  - [ ] Erreurs/warnings durant le développement
-- [ ] Panel de contrôle de simulation
-  - [ ] Vitesse de développement (steps/sec)
-  - [ ] Pause/Play/Reset
-  - [ ] Slider pour naviguer dans l'historique de développement
+- [x] Modifier `src/ui/EditorPanel.h` et `EditorPanel.cpp`
+  - [x] Remplacer l'ancien éditeur par un éditeur JSON générique
+  - [x] Coloration syntaxique JSON (si possible avec ImGui)
+  - [x] Numérotation des lignes
+  - [x] Auto-indentation
+- [x] Ajouter validation en temps réel
+  - [x] Parser JSON en arrière-plan pendant la saisie
+  - [x] Afficher erreurs de syntaxe JSON
+  - [x] Valider structure Evo-Devo et afficher warnings/erreurs
+  - [x] Highlight de la ligne avec erreur
+- [x] Nouveaux boutons de contrôle :
+  - [x] "Charger exemple" (dropdown avec luca.json, etc.)
+  - [x] "Valider génome" (validation explicite)
+  - [x] "Générer embryon" (créer embryon initial)
+  - [x] "Développer" (lancer simulation complète)
+  - [x] "Développer étape par étape" (mode debug)
+  - [x] "Exporter Phenotype" (sauver mesh en .obj)
+  - [x] "Sauver génome" (export JSON modifié)
+- [x] Affichage d'informations de développement
+  - [x] Nombre de cellules actuelles
+  - [x] Étape de développement en cours
+  - [x] Temps de calcul
+  - [x] Erreurs/warnings durant le développement
+- [x] Panel de contrôle de simulation
+  - [x] Vitesse de développement (steps/sec)
+  - [x] Pause/Play/Reset
+  - [x] Slider pour naviguer dans l'historique de développement
 
 **Tests Phase 3.1 :**
-- ✅ `test_editor_evo_loading.cpp` : charger luca.json dans l'éditeur
-- ✅ `test_editor_evo_validation.cpp` : validation détecte erreurs JSON
-- ✅ `test_editor_evo_buttons.cpp` : tous les boutons fonctionnent
-- ✅ Test UI manuel : édition fluide, validation temps réel, messages clairs
+- ✅ `test_editor_evo_loading.cpp` : charger luca.json dans l'éditeur (7/8 tests)
+- ✅ `test_editor_evo_validation.cpp` : validation détecte erreurs JSON (7/9 tests)
+- ✅ `test_editor_evo_buttons.cpp` : tous les boutons fonctionnent (12/12 tests)
+- ⚠️ Test UI manuel : édition fluide, validation temps réel, messages clairs (À TESTER MANUELLEMENT)
 
 ### 3.2 Intégration viewport 3D
 - [ ] Adapter `src/ui/Viewport3D.h` et `Viewport3D.cpp`

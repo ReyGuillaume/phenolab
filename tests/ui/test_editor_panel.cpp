@@ -43,7 +43,7 @@ TEST(Phase2_2, ValidJSONValidation) {
     editor.setContent(validJSON);
     
     bool callbackCalled = false;
-    editor.setGenerateCallback([&callbackCalled](const std::string& json) {
+    editor.setValidateCallback([&callbackCalled](const std::string& json, std::string& error) {
         callbackCalled = true;
         return true;
     });
@@ -64,7 +64,7 @@ TEST(Phase2_2, InvalidJSONBraces) {
     bool callbackCalled = false;
     bool callbackSuccess = false;
     
-    editor.setGenerateCallback([&callbackCalled, &callbackSuccess](const std::string& json) {
+    editor.setValidateCallback([&callbackCalled, &callbackSuccess](const std::string& json, std::string& error) {
         callbackCalled = true;
         callbackSuccess = true;
         return true;
@@ -123,7 +123,7 @@ TEST(Phase2_2, GenerateCallback) {
     bool callbackCalled = false;
     std::string receivedJSON;
     
-    editor.setGenerateCallback([&callbackCalled, &receivedJSON](const std::string& json) {
+    editor.setGenerateEmbryoCallback([&callbackCalled, &receivedJSON](const std::string& json) {
         callbackCalled = true;
         receivedJSON = json;
         return true;

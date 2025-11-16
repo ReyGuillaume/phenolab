@@ -1,7 +1,8 @@
-// main.cpp - Phase 1.1: Nettoyage de l'ancien système
+// main.cpp - Phase 3.1: Éditeur JSON Evo-Devo
 #include <iostream>
 #include <exception>
 #include <chrono>
+#include <memory>
 
 // Silencer les avertissements de dépréciation OpenGL sur macOS
 #define GL_SILENCE_DEPRECATION
@@ -14,10 +15,11 @@
 #include "ui/EditorPanel.h"
 #include "ui/Viewport3D.h"
 
-// Pipeline includes - DÉSACTIVÉ pour migration Evo-Devo
-// #include "core/GenomeParser.h"  // Ancien système supprimé
-// #include "core/GenomeValidator.h"  // Ancien système supprimé
-// #include "developer/SimpleDeveloper.h"  // Ancien système supprimé
+// Système Evo-Devo
+#include "core/evo/GenomeEvoParser.h"
+#include "core/evo/Embryo.h"
+#include "core/evo/DeveloperEvo.h"
+#include "biology/MeshGenerator.h"
 #include "renderer/MeshBuilder.h"
 
 // Callback pour gérer les erreurs GLFW
@@ -26,7 +28,7 @@ static void glfw_error_callback(int error, const char* description) {
 }
 
 int main(int argc, char* argv[]) {
-    std::cout << "PhenoLab v0.1.0 - Phase 2.1: Environnement graphique" << std::endl;
+    std::cout << "PhenoLab v0.2.0 - Phase 3.1: Éditeur JSON Evo-Devo" << std::endl;
 
     // Configuration des callbacks d'erreur GLFW
     glfwSetErrorCallback(glfw_error_callback);
@@ -90,172 +92,145 @@ int main(int argc, char* argv[]) {
     // Variables pour la barre de status (déclarées avant le callback)
     int vertexCount = 0;
     int triangleCount = 0;
-    std::string parsingStatus = "Prêt";
+    std::string parsingStatus = "Prêt - Système Evo-Devo actif";
     std::string lastGenerationError;
     
-    // Définir le callback de génération (DÉSACTIVÉ pour migration Evo-Devo)
-    editorPanel.setGenerateCallback([&editorPanel, &viewport3D, &vertexCount, &triangleCount, &parsingStatus, &lastGenerationError](const std::string& jsonContent) {
-        std::cout << "=== Génération de créature désactivée (migration Evo-Devo) ===" << std::endl;
+    // Variables pour le système Evo-Devo
+    std::unique_ptr<phenolab::GenomeEvo> currentGenome;
+    std::unique_ptr<phenolab::Embryo> currentEmbryo;
+    std::unique_ptr<phenolab::DeveloperEvo> currentDeveloper;
+    
+    // Callback de validation
+    editorPanel.setValidateCallback([&editorPanel](const std::string& jsonContent, std::string& error) -> bool {
+        std::cout << "=== Validation du génome Evo-Devo ===" << std::endl;
+        try {
+            auto genome = phenolab::GenomeEvoParser::parseString(jsonContent);
+            std::cout << "  ✓ Génome validé (id: " << genome.meta.id << ")" << std::endl;
+            return true;
+        } catch (const phenolab::GenomeEvoParseException& e) {
+            error = std::string("Erreur de parsing: ") + e.what();
+            std::cerr << "  ✗ " << error << std::endl;
+            return false;
+        } catch (const std::exception& e) {
+            error = std::string("Erreur: ") + e.what();
+            std::cerr << "  ✗ " << error << std::endl;
+            return false;
+        }
+    });
+    
+    // Callback de génération d'embryon
+    editorPanel.setGenerateEmbryoCallback([&editorPanel, &currentGenome, &currentEmbryo, &parsingStatus](const std::string& jsonContent) -> bool {
+        std::cout << "=== Génération de l'embryon initial ===" << std::endl;
+        try {
+            // Parser le génome
+            currentGenome = std::make_unique<phenolab::GenomeEvo>(phenolab::GenomeEvoParser::parseString(jsonContent));
+            std::cout << "  ✓ Génome chargé (id: " << currentGenome->meta.id << ")" << std::endl;
+            
+            // Créer l'embryon initial
+            currentEmbryo = std::make_unique<phenolab::Embryo>();
+            currentEmbryo->initialize(*currentGenome);
+            std::cout << "  ✓ Embryon initialisé avec " << currentEmbryo->getCellCount() << " cellules" << std::endl;
+            
+            parsingStatus = "Embryon prêt (" + std::to_string(currentEmbryo->getCellCount()) + " cellules)";
+            editorPanel.setDevelopmentInfo(currentEmbryo->getCellCount(), 0, 0.0f);
+            
+            return true;
+        } catch (const phenolab::GenomeEvoParseException& e) {
+            std::string error = std::string("Erreur parsing: ") + e.what();
+            editorPanel.setError(error);
+            parsingStatus = "Erreur parsing";
+            std::cerr << "  ✗ " << error << std::endl;
+            return false;
+        } catch (const std::exception& e) {
+            std::string error = std::string("Erreur: ") + e.what();
+            editorPanel.setError(error);
+            parsingStatus = "Erreur";
+            std::cerr << "  ✗ " << error << std::endl;
+            return false;
+        }
+    });
+    
+    // Callback de développement
+    editorPanel.setDevelopCallback([&editorPanel, &currentGenome, &currentEmbryo, &currentDeveloper, &viewport3D, &vertexCount, &triangleCount, &parsingStatus](bool stepByStep) -> bool {
+        std::cout << "=== Développement Evo-Devo ===" << std::endl;
         
-        lastGenerationError = "Système de génération temporairement désactivé.\nMigration vers système Evo-Devo en cours (Phase 1.1).\n\nL'ancien système (Genome/Spine/Attachment) a été retiré.\nLe nouveau système sera implémenté dans les prochaines phases.";
-        parsingStatus = "Migration en cours";
-        editorPanel.setError(lastGenerationError);
-        
-        return false;
-        
-        /* ANCIEN CODE DÉSACTIVÉ - À REMPLACER PAR SYSTÈME EVO-DEVO
-        std::cout << "=== Génération de créature demandée ===" << std::endl;
-        std::cout << "JSON reçu (" << jsonContent.size() << " caractères)" << std::endl;
+        if (!currentGenome || !currentEmbryo) {
+            editorPanel.setError("Aucun embryon généré. Cliquez d'abord sur 'Générer Embryon'.");
+            return false;
+        }
         
         try {
-            // Phase 1: Parse JSON → Genome
-            parsingStatus = "Parsing JSON...";
-            std::cout << "Phase 1: Parsing JSON..." << std::endl;
-            
-            PhenoLab::ParseResult parseResult = PhenoLab::GenomeParser::parseFromJSON(jsonContent);
-            
-            if (!parseResult.isValid()) {
-                // Build error message from parse errors
-                std::string errorMsg = "Erreurs de parsing JSON:\n";
-                for (const auto& error : parseResult.errors) {
-                    errorMsg += "  [" + error.field + "] " + error.message;
-                    if (!error.suggestion.empty()) {
-                        errorMsg += " (Suggestion: " + error.suggestion + ")";
-                    }
-                    errorMsg += "\n";
-                }
-                lastGenerationError = errorMsg;
-                parsingStatus = "Erreur de parsing";
-                editorPanel.setError(errorMsg);
-                std::cerr << errorMsg << std::endl;
-                return false;
-            }
-            
-            PhenoLab::Genome genome = parseResult.genome.value();
-            std::cout << "  ✓ Genome parsé avec succès (id: " << genome.meta.id << ")" << std::endl;
-            
-            // Phase 2: Validate Genome
-            parsingStatus = "Validating genome...";
-            std::cout << "Phase 2: Validating genome..." << std::endl;
-            
-            PhenoLab::ValidationReport validation = PhenoLab::GenomeValidator::validateGenome(genome);
-            
-            if (!validation.isValid()) {
-                // Build error message from validation issues
-                std::string errorMsg = "Erreurs de validation du génome:\n";
-                
-                // Show errors first
-                for (const auto& issue : validation.issues) {
-                    if (issue.level == PhenoLab::ErrorLevel::ERROR) {
-                        errorMsg += "  [ERREUR] [" + issue.field + "] " + issue.message;
-                        if (!issue.suggestion.empty()) {
-                            errorMsg += " (Suggestion: " + issue.suggestion + ")";
-                        }
-                        errorMsg += "\n";
-                    }
-                }
-                
-                // Show warnings
-                for (const auto& issue : validation.issues) {
-                    if (issue.level == PhenoLab::ErrorLevel::WARNING) {
-                        errorMsg += "  [AVERTISSEMENT] [" + issue.field + "] " + issue.message;
-                        if (!issue.suggestion.empty()) {
-                            errorMsg += " (Suggestion: " + issue.suggestion + ")";
-                        }
-                        errorMsg += "\n";
-                    }
-                }
-                
-                lastGenerationError = errorMsg;
-                parsingStatus = "Erreur de validation";
-                editorPanel.setError(errorMsg);
-                std::cerr << errorMsg << std::endl;
-                return false;
-            }
-            
-            std::cout << "  ✓ Genome validé avec succès" << std::endl;
-            
-            // Show warnings if any
-            bool hasWarnings = false;
-            for (const auto& issue : validation.issues) {
-                if (issue.level == PhenoLab::ErrorLevel::WARNING) {
-                    if (!hasWarnings) {
-                        std::cout << "  ⚠ Avertissements:" << std::endl;
-                        hasWarnings = true;
-                    }
-                    std::cout << "    - [" << issue.field << "] " << issue.message << std::endl;
-                }
-            }
-            
-            // Phase 3: Develop Phenotype
-            parsingStatus = "Developing phenotype...";
-            std::cout << "Phase 3: Developing phenotype..." << std::endl;
-            
             auto startTime = std::chrono::high_resolution_clock::now();
             
-            PhenoLab::SimpleDeveloper developer;
-            PhenoLab::Phenotype phenotype = developer.develop(genome);
+            // Créer le développeur
+            currentDeveloper = std::make_unique<phenolab::DeveloperEvo>(*currentGenome);
+            
+            std::cout << "  Développement en cours..." << std::endl;
+            
+            // Développer (maxSteps basé sur le mode)
+            int maxSteps = stepByStep ? 1 : 100;
+            phenolab::DevelopmentResult devResult = currentDeveloper->develop(maxSteps);
             
             auto endTime = std::chrono::high_resolution_clock::now();
             auto duration = std::chrono::duration_cast<std::chrono::milliseconds>(endTime - startTime);
             
-            std::cout << "  ✓ Phenotype généré: " << phenotype.vertexCount() 
-                      << " vertices, " << phenotype.triangleCount() << " triangles" 
-                      << " (" << duration.count() << " ms)" << std::endl;
+            if (!devResult.success) {
+                std::string error = "Échec du développement: " + devResult.errorMessage;
+                editorPanel.setError(error);
+                editorPanel.setDevelopmentState(PhenoLab::EditorPanel::DevelopmentState::Error);
+                std::cerr << "  ✗ " << error << std::endl;
+                return false;
+            }
             
-            // Phase 4: Prepare mesh data (without OpenGL upload)
-            parsingStatus = "Building mesh...";
-            std::cout << "Phase 4: Converting phenotype to mesh data..." << std::endl;
+            std::cout << "  ✓ Développement terminé: " << devResult.phenotype.vertices().size() 
+                      << " vertices (" << duration.count() << " ms)" << std::endl;
             
-            auto meshStartTime = std::chrono::high_resolution_clock::now();
+            // Convertir en mesh et afficher
             std::vector<phenolab::Vertex> vertices;
             std::vector<uint32_t> indices;
-            phenolab::MeshBuilder::convertPhenotypeToVertices(phenotype, vertices, indices);
-            phenolab::BoundingBox bbox = phenolab::MeshBuilder::calculateBoundingBox(phenotype);
-            auto meshEndTime = std::chrono::high_resolution_clock::now();
-            auto meshDuration = std::chrono::duration_cast<std::chrono::milliseconds>(meshEndTime - meshStartTime);
+            phenolab::MeshBuilder::convertPhenotypeToVertices(devResult.phenotype, vertices, indices);
+            phenolab::BoundingBox bbox = phenolab::MeshBuilder::calculateBoundingBox(devResult.phenotype);
             
-            // Log statistics manually since we're not calling buildFromPhenotype
-            std::cout << "MeshBuilder: Mesh statistics:" << std::endl;
-            std::cout << "  - Vertices: " << vertices.size() << std::endl;
-            std::cout << "  - Triangles: " << indices.size() / 3 << std::endl;
-            std::cout << "  - Indices: " << indices.size() << std::endl;
-            
-            std::cout << "  ✓ Mesh data prepared (" << meshDuration.count() << " ms)" << std::endl;
-            
-            // Phase 5: Update viewport with mesh data (will upload in render context)
-            parsingStatus = "Updating viewport...";
-            std::cout << "Phase 5: Sending mesh data to viewport..." << std::endl;
             viewport3D.setGeneratedMeshData(vertices, indices, bbox, true);
-            std::cout << "  ✓ Viewport will upload mesh on next render" << std::endl;
             
-            // Update stats
-            vertexCount = phenotype.vertexCount();
-            triangleCount = phenotype.triangleCount();
+            vertexCount = static_cast<int>(vertices.size());
+            triangleCount = static_cast<int>(indices.size() / 3);
             
-            parsingStatus = "Génération réussie! (" + std::to_string(vertexCount) + " vertices, " 
-                          + std::to_string(triangleCount) + " triangles, " 
-                          + std::to_string(duration.count() + meshDuration.count()) + " ms)";
-            std::cout << "=== Génération terminée avec succès ===" << std::endl;
+            editorPanel.setDevelopmentInfo(
+                devResult.finalCellCount,
+                devResult.finalStep,
+                static_cast<float>(duration.count())
+            );
+            editorPanel.setDevelopmentState(PhenoLab::EditorPanel::DevelopmentState::Completed);
+            
+            parsingStatus = "Développement réussi (" + std::to_string(vertexCount) + " vertices, " 
+                          + std::to_string(triangleCount) + " triangles)";
             
             return true;
-            
-        } catch (const nlohmann::json::exception& e) {
-            // JSON parsing exception (syntax error)
-            lastGenerationError = std::string("Erreur de syntaxe JSON: ") + e.what();
-            parsingStatus = "Erreur de syntaxe JSON";
-            editorPanel.setError(lastGenerationError);
-            std::cerr << "JSON syntax error: " << e.what() << std::endl;
-            return false;
         } catch (const std::exception& e) {
-            // Other exceptions
-            lastGenerationError = std::string("Exception: ") + e.what();
-            parsingStatus = "Erreur: " + lastGenerationError;
-            editorPanel.setError(lastGenerationError);
-            std::cerr << "Erreur lors de la génération: " << e.what() << std::endl;
+            std::string error = std::string("Erreur développement: ") + e.what();
+            editorPanel.setError(error);
+            editorPanel.setDevelopmentState(PhenoLab::EditorPanel::DevelopmentState::Error);
+            parsingStatus = "Erreur développement";
+            std::cerr << "  ✗ " << error << std::endl;
             return false;
         }
-        FIN ANCIEN CODE DÉSACTIVÉ */
+    });
+    
+    // Callback d'export phenotype
+    editorPanel.setExportPhenotypeCallback([&editorPanel](const std::string& filepath) -> bool {
+        std::cout << "=== Export Phenotype (non implémenté) ===" << std::endl;
+        // TODO: Implémenter l'export .obj/.stl/.ply (Phase 4.3)
+        editorPanel.setError("Export mesh non encore implémenté (Phase 4.3)");
+        return false;
+    });
+    
+    // Callback de sauvegarde génome
+    editorPanel.setSaveGenomeCallback([&editorPanel](const std::string& filepath) -> bool {
+        std::cout << "=== Sauvegarde Génome (non implémenté) ===" << std::endl;
+        // TODO: Implémenter la sauvegarde JSON (Phase 4.3)
+        editorPanel.setError("Sauvegarde génome non encore implémentée (Phase 4.3)");
+        return false;
     });
 
     // Variables pour le layout

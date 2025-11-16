@@ -48,7 +48,7 @@ TEST_F(EditorPanelGenerationTest, CallbackTriggeredWithValidJSON) {
     bool callbackCalled = false;
     std::string receivedJSON;
     
-    panel->setGenerateCallback([&callbackCalled, &receivedJSON](const std::string& json) {
+    panel->setGenerateEmbryoCallback([&callbackCalled, &receivedJSON](const std::string& json) {
         callbackCalled = true;
         receivedJSON = json;
         return true;
@@ -70,7 +70,7 @@ TEST_F(EditorPanelGenerationTest, CallbackTriggeredWithValidJSON) {
 TEST_F(EditorPanelGenerationTest, EmptyContentValidation) {
     bool callbackCalled = false;
     
-    panel->setGenerateCallback([&callbackCalled](const std::string& json) {
+    panel->setGenerateEmbryoCallback([&callbackCalled](const std::string& json) {
         callbackCalled = true;
         return true;
     });
@@ -87,7 +87,7 @@ TEST_F(EditorPanelGenerationTest, EmptyContentValidation) {
 TEST_F(EditorPanelGenerationTest, CallbackErrorHandling) {
     int callCount = 0;
     
-    panel->setGenerateCallback([&callCount](const std::string& json) {
+    panel->setGenerateEmbryoCallback([&callCount](const std::string& json) {
         callCount++;
         return false; // Simulate generation error
     });
@@ -154,14 +154,14 @@ TEST_F(EditorPanelGenerationTest, MultipleCallbacks) {
     int callCount = 0;
     std::vector<std::string> receivedJSONs;
     
-    panel->setGenerateCallback([&callCount, &receivedJSONs](const std::string& json) {
+    panel->setGenerateEmbryoCallback([&callCount, &receivedJSONs](const std::string& json) {
         callCount++;
         receivedJSONs.push_back(json);
         return true;
     });
     
     // Change callback
-    panel->setGenerateCallback([&callCount](const std::string& json) {
+    panel->setGenerateEmbryoCallback([&callCount](const std::string& json) {
         callCount++;
         return false;
     });
@@ -201,7 +201,7 @@ TEST_F(EditorPanelGenerationTest, SpecialCharactersInJSON) {
 TEST_F(EditorPanelGenerationTest, CallbackExceptionHandling) {
     bool callbackCalled = false;
     
-    panel->setGenerateCallback([&callbackCalled](const std::string& json) {
+    panel->setGenerateEmbryoCallback([&callbackCalled](const std::string& json) {
         callbackCalled = true;
         // In real scenario, this might throw
         if (json.empty()) {
