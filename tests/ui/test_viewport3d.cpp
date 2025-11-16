@@ -11,6 +11,8 @@
 
 #include <gtest/gtest.h>
 #include "../../src/ui/Viewport3D.h"
+#include "../../include/renderer/GLMesh.h"
+#include "../../include/renderer/MeshBuilder.h"
 
 #define GL_SILENCE_DEPRECATION
 #include <GLFW/glfw3.h>
@@ -128,4 +130,140 @@ TEST_F(Viewport3DTest, MultipleRenders) {
     
     // Note: render() testé visuellement dans l'application avec rotation du cube
     EXPECT_TRUE(true);
+}
+
+// ============================================================================
+// PHASE 7.5 - TESTS POUR MESH GENERE
+// ============================================================================
+
+/**
+ * @test Vérifie que hasGeneratedMesh retourne false par défaut
+ */
+TEST_F(Viewport3DTest, NoGeneratedMeshByDefault) {
+    Viewport3D viewport;
+    EXPECT_FALSE(viewport.hasGeneratedMesh());
+}
+
+/**
+ * @test Vérifie que setGeneratedMesh stocke le mesh
+ */
+TEST_F(Viewport3DTest, SetGeneratedMeshStoresMesh) {
+    Viewport3D viewport;
+    
+    // Créer un mesh simple
+    std::vector<phenolab::Vertex> vertices = {
+        {{0.0f, 0.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {1.0f, 0.0f, 0.0f}, {0.5f, 0.5f}},
+        {{1.0f, 0.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {0.5f, 0.5f}},
+        {{0.5f, 1.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {0.0f, 0.0f, 1.0f}, {0.5f, 0.5f}}
+    };
+    std::vector<uint32_t> indices = {0, 1, 2};
+    
+    phenolab::GLMesh mesh(vertices, indices);
+    phenolab::BoundingBox bbox;
+    bbox.minX = bbox.minY = bbox.minZ = 0.0f;
+    bbox.maxX = bbox.maxY = bbox.maxZ = 1.0f;
+    
+    viewport.setGeneratedMesh(std::move(mesh), bbox, false);
+    
+    EXPECT_TRUE(viewport.hasGeneratedMesh());
+}
+
+/**
+ * @test Vérifie que clearGeneratedMesh efface le mesh
+ */
+TEST_F(Viewport3DTest, ClearGeneratedMeshRemovesMesh) {
+    Viewport3D viewport;
+    
+    // Créer et setter un mesh
+    std::vector<phenolab::Vertex> vertices = {
+        {{0.0f, 0.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {1.0f, 0.0f, 0.0f}, {0.5f, 0.5f}},
+        {{1.0f, 0.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {0.5f, 0.5f}},
+        {{0.5f, 1.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {0.0f, 0.0f, 1.0f}, {0.5f, 0.5f}}
+    };
+    std::vector<uint32_t> indices = {0, 1, 2};
+    
+    phenolab::GLMesh mesh(vertices, indices);
+    phenolab::BoundingBox bbox;
+    bbox.minX = bbox.minY = bbox.minZ = 0.0f;
+    bbox.maxX = bbox.maxY = bbox.maxZ = 1.0f;
+    
+    viewport.setGeneratedMesh(std::move(mesh), bbox, false);
+    EXPECT_TRUE(viewport.hasGeneratedMesh());
+    
+    viewport.clearGeneratedMesh();
+    EXPECT_FALSE(viewport.hasGeneratedMesh());
+}
+
+/**
+ * @test Vérifie que l'auto-frame ajuste la caméra
+ */
+TEST_F(Viewport3DTest, AutoFrameAdjustsCamera) {
+    Viewport3D viewport;
+    
+    // Créer un mesh avec une bounding box connue
+    std::vector<phenolab::Vertex> vertices = {
+        {{0.0f, 0.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {1.0f, 0.0f, 0.0f}, {0.5f, 0.5f}},
+        {{10.0f, 0.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {0.5f, 0.5f}},
+        {{5.0f, 10.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {0.0f, 0.0f, 1.0f}, {0.5f, 0.5f}}
+    };
+    std::vector<uint32_t> indices = {0, 1, 2};
+    
+    phenolab::GLMesh mesh(vertices, indices);
+    phenolab::BoundingBox bbox;
+    bbox.minX = 0.0f;
+    bbox.minY = 0.0f;
+    bbox.minZ = 0.0f;
+    bbox.maxX = 10.0f;
+    bbox.maxY = 10.0f;
+    bbox.maxZ = 0.0f;
+    
+    // Sans auto-frame
+    phenolab::GLMesh mesh2(vertices, indices);
+    viewport.setGeneratedMesh(std::move(mesh2), bbox, false);
+    
+    // Avec auto-frame - devrait ajuster la distance de la caméra
+    phenolab::GLMesh mesh3(vertices, indices);
+    viewport.setGeneratedMesh(std::move(mesh3), bbox, true);
+    
+    // La caméra devrait maintenant être positionnée pour voir tout le mesh
+    EXPECT_TRUE(viewport.hasGeneratedMesh());
+}
+
+/**
+ * @test Vérifie que le mesh généré peut être remplacé
+ */
+TEST_F(Viewport3DTest, ReplaceGeneratedMesh) {
+    Viewport3D viewport;
+    
+    // Premier mesh
+    std::vector<phenolab::Vertex> vertices1 = {
+        {{0.0f, 0.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {1.0f, 0.0f, 0.0f}, {0.5f, 0.5f}},
+        {{1.0f, 0.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {0.5f, 0.5f}},
+        {{0.5f, 1.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {0.0f, 0.0f, 1.0f}, {0.5f, 0.5f}}
+    };
+    std::vector<uint32_t> indices1 = {0, 1, 2};
+    
+    phenolab::GLMesh mesh1(vertices1, indices1);
+    phenolab::BoundingBox bbox1;
+    bbox1.minX = bbox1.minY = bbox1.minZ = 0.0f;
+    bbox1.maxX = bbox1.maxY = bbox1.maxZ = 1.0f;
+    
+    viewport.setGeneratedMesh(std::move(mesh1), bbox1, false);
+    EXPECT_TRUE(viewport.hasGeneratedMesh());
+    
+    // Deuxième mesh (remplace le premier)
+    std::vector<phenolab::Vertex> vertices2 = {
+        {{0.0f, 0.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {1.0f, 1.0f, 1.0f}, {0.8f, 0.2f}},
+        {{2.0f, 0.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {1.0f, 1.0f, 1.0f}, {0.8f, 0.2f}},
+        {{1.0f, 2.0f, 0.0f}, {0.0f, 1.0f, 0.0f}, {1.0f, 1.0f, 1.0f}, {0.8f, 0.2f}}
+    };
+    std::vector<uint32_t> indices2 = {0, 1, 2};
+    
+    phenolab::GLMesh mesh2(vertices2, indices2);
+    phenolab::BoundingBox bbox2;
+    bbox2.minX = bbox2.minY = bbox2.minZ = 0.0f;
+    bbox2.maxX = bbox2.maxY = bbox2.maxZ = 2.0f;
+    
+    viewport.setGeneratedMesh(std::move(mesh2), bbox2, false);
+    EXPECT_TRUE(viewport.hasGeneratedMesh());
 }

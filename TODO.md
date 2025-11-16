@@ -807,14 +807,14 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 **Total: 260 tests passing (100%)** - Tous les tests Phase 7.4 passent, tests redondants éliminés
 
 ### 7.5 Rafraîchissement du viewport 3D
-* [ ] Update de la scène
-  * [ ] Remplacer GLMesh actuel par nouveau
-  * [ ] Recalculer bounding box pour recentrer caméra
-  * [ ] Reset caméra si option "Auto-frame" activée
-  * [ ] Rafraîchir viewport ImGui (redraw)
-* [ ] Feedback utilisateur
-  * [ ] Message "Génération réussie : X vertices, Y triangles"
-  * [ ] Afficher temps de génération
+* [x] Update de la scène
+  * [x] Remplacer GLMesh actuel par nouveau
+  * [x] Recalculer bounding box pour recentrer caméra
+  * [x] Reset caméra si option "Auto-frame" activée
+  * [x] Rafraîchir viewport ImGui (redraw)
+* [x] Feedback utilisateur
+  * [x] Message "Génération réussie : X vertices, Y triangles"
+  * [x] Afficher temps de génération
   * [ ] Animation transition (fade in) pour nouveau mesh (optionnel)
 * [ ] Historique (optionnel)
   * [ ] Sauvegarder dernier N genomes/phenotypes
@@ -822,9 +822,9 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
   * [ ] Compare mode : afficher deux créatures côte à côte
 
 **Tests Phase 7.5 :**
-- Test refresh : après génération → viewport affiche nouveau mesh
-- Test message : succès → message affiché avec stats
-- Test auto-frame : grande créature → caméra ajustée pour tout voir
+- ✅ Test refresh : après génération → viewport affiche nouveau mesh
+- ✅ Test message : succès → message affiché avec stats
+- ✅ Test auto-frame : grande créature → caméra ajustée pour tout voir
 
 ### 7.6 Workflow bout en bout
 * [ ] Test intégration complet

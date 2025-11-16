@@ -21,6 +21,7 @@ namespace phenolab {
     class Shader;
     class GLMesh;
     struct RayHit;
+    struct BoundingBox;
 }
 
 namespace PhenoLab {
@@ -111,6 +112,24 @@ public:
      */
     phenolab::RayHit performPicking(float mouseX, float mouseY);
 
+    /**
+     * @brief Définir le mesh généré à afficher (Phase 7.5)
+     * @param mesh Mesh généré depuis le génome
+     * @param bbox Bounding box du mesh pour auto-frame
+     * @param autoFrame Si true, cadre automatiquement la caméra sur le mesh
+     */
+    void setGeneratedMesh(phenolab::GLMesh&& mesh, const phenolab::BoundingBox& bbox, bool autoFrame = true);
+
+    /**
+     * @brief Vérifier si un mesh généré est actuellement affiché
+     */
+    bool hasGeneratedMesh() const { return m_generatedMesh != nullptr; }
+
+    /**
+     * @brief Effacer le mesh généré et revenir au cube de test
+     */
+    void clearGeneratedMesh();
+
 private:
     /**
      * @brief Créer ou recréer le framebuffer
@@ -185,6 +204,7 @@ private:
     // Rendering resources
     std::unique_ptr<phenolab::Shader> m_shader;
     std::unique_ptr<phenolab::GLMesh> m_testCubeMesh;
+    std::unique_ptr<phenolab::GLMesh> m_generatedMesh;  // Phase 7.5: Generated creature mesh
 
     // Matrices
     glm::mat4 m_modelMatrix;

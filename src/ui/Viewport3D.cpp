@@ -4,6 +4,7 @@
 #include "renderer/Shader.h"
 #include "renderer/GLMesh.h"
 #include "renderer/RayCaster.h"
+#include "renderer/MeshBuilder.h"
 #include <imgui.h>
 #include <iostream>
 #include <cmath>
@@ -82,9 +83,15 @@ void Viewport3D::render() {
             drawGrid();
         }
 
-        // Dessiner un cube de test avec shaders modernes
-        if (m_showTestCube && m_shader && m_shader->isValid() && m_testCubeMesh) {
-            drawTestCube();
+        // Dessiner le mesh généré ou le cube de test (Phase 7.5)
+        if (m_shader && m_shader->isValid()) {
+            if (m_generatedMesh) {
+                // Afficher le mesh généré
+                drawTestCube();  // Utilise la même logique mais avec m_generatedMesh
+            } else if (m_showTestCube && m_testCubeMesh) {
+                // Fallback: afficher le cube de test
+                drawTestCube();
+            }
         }
 
         // Désactiver le test de profondeur
@@ -224,8 +231,20 @@ void Viewport3D::drawGrid() {
 }
 
 void Viewport3D::drawTestCube() {
-    // Draw test cube using modern OpenGL with shaders
-    if (!m_shader || !m_testCubeMesh) {
+    // Draw generated mesh or test cube using modern OpenGL with shaders
+    if (!m_shader) {
+        return;
+    }
+
+    // Determine which mesh to draw
+    phenolab::GLMesh* meshToDraw = nullptr;
+    if (m_generatedMesh) {
+        meshToDraw = m_generatedMesh.get();
+    } else if (m_testCubeMesh) {
+        meshToDraw = m_testCubeMesh.get();
+    }
+
+    if (!meshToDraw) {
         return;
     }
 
@@ -245,8 +264,39 @@ void Viewport3D::drawTestCube() {
         m_shader->setFloat("uHighlightStrength", 0.0f);
     }
     
-    m_testCubeMesh->draw();
+    meshToDraw->draw();
     m_shader->unuse();
+}
+
+void Viewport3D::setGeneratedMesh(phenolab::GLMesh&& mesh, const phenolab::BoundingBox& bbox, bool autoFrame) {
+    // Store the generated mesh
+    m_generatedMesh = std::make_unique<phenolab::GLMesh>(std::move(mesh));
+    
+    // Auto-frame camera on the new mesh if requested
+    if (autoFrame && m_generatedMesh) {
+        // Calculate center and radius from bounding box
+        glm::vec3 center(
+            (bbox.minX + bbox.maxX) * 0.5f,
+            (bbox.minY + bbox.maxY) * 0.5f,
+            (bbox.minZ + bbox.maxZ) * 0.5f
+        );
+        
+        glm::vec3 extents(
+            bbox.maxX - bbox.minX,
+            bbox.maxY - bbox.minY,
+            bbox.maxZ - bbox.minZ
+        );
+        float radius = glm::length(extents) * 0.5f;
+        
+        // Frame the object with camera
+        if (m_camera) {
+            m_camera->frameObject(center, radius);
+        }
+    }
+}
+
+void Viewport3D::clearGeneratedMesh() {
+    m_generatedMesh.reset();
 }
 
 void Viewport3D::setupInputCallbacks() {

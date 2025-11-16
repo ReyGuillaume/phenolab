@@ -196,22 +196,25 @@ int main(int argc, char* argv[]) {
             
             auto meshStartTime = std::chrono::high_resolution_clock::now();
             phenolab::GLMesh glMesh = phenolab::MeshBuilder::buildFromPhenotype(phenotype);
+            phenolab::BoundingBox bbox = phenolab::MeshBuilder::calculateBoundingBox(phenotype);
             auto meshEndTime = std::chrono::high_resolution_clock::now();
             auto meshDuration = std::chrono::duration_cast<std::chrono::milliseconds>(meshEndTime - meshStartTime);
             
             std::cout << "  ✓ Mesh built (" << meshDuration.count() << " ms)" << std::endl;
             
-            // Phase 5: Update viewport with mesh
+            // Phase 5: Update viewport with mesh (Phase 7.5)
             parsingStatus = "Updating viewport...";
             std::cout << "Phase 5: Updating viewport..." << std::endl;
-            // TODO: Add method to Viewport3D to accept generated mesh
-            // viewport3D.setGeneratedMesh(std::move(glMesh));
+            viewport3D.setGeneratedMesh(std::move(glMesh), bbox, true);
+            std::cout << "  ✓ Viewport updated with auto-frame" << std::endl;
             
             // Update stats
             vertexCount = phenotype.vertexCount();
             triangleCount = phenotype.triangleCount();
             
-            parsingStatus = "Génération réussie! (" + std::to_string(vertexCount) + " vertices)";
+            parsingStatus = "Génération réussie! (" + std::to_string(vertexCount) + " vertices, " 
+                          + std::to_string(triangleCount) + " triangles, " 
+                          + std::to_string(duration.count() + meshDuration.count()) + " ms)";
             std::cout << "=== Génération terminée avec succès ===" << std::endl;
             
             return true;
