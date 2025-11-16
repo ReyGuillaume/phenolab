@@ -61,6 +61,12 @@ endif()
 # Include directories
 include_directories(${CMAKE_SOURCE_DIR}/src)
 
+# Note: Les répertoires suivants sont prêts pour le système Evo-Devo (Phase 2+):
+# - src/core/evo/     : GenomeEvo, Embryo, DeveloperEvo, GenomeEvoParser
+# - src/biology/      : Cell, Morphogen, MeshGenerator
+# - tests/evo/        : Tests unitaires du système Evo-Devo
+# Les fichiers seront ajoutés à phenolab-core au fur et à mesure de leur implémentation.
+
 # ImGui as a library
 add_library(imgui STATIC
     ${imgui_SOURCE_DIR}/imgui.cpp

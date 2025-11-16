@@ -22,12 +22,12 @@ Cette roadmap décrit les étapes nécessaires pour migrer PhenoLab vers un syst
 - ✅ Test absence de références : aucune référence à `Genome`, `Spine`, `Attachment` dans le code
 
 ### 1.2 Préparation de l'arborescence
-- [ ] Créer la structure de dossiers pour le système Evo-Devo :
-  - [ ] `src/core/evo/` pour les classes Evo-Devo
-  - [ ] `src/biology/` pour les concepts biologiques (Cell, Morphogen)
-  - [ ] `tests/evo/` pour les tests du nouveau système
-- [ ] Ajouter des fichiers README dans chaque nouveau dossier expliquant leur rôle
-- [ ] Mettre à jour `CMakeLists.txt` pour inclure les nouveaux répertoires
+- [x] Créer la structure de dossiers pour le système Evo-Devo :
+  - [x] `src/core/evo/` pour les classes Evo-Devo
+  - [x] `src/biology/` pour les concepts biologiques (Cell, Morphogen)
+  - [x] `tests/evo/` pour les tests du nouveau système
+- [x] Ajouter des fichiers README dans chaque nouveau dossier expliquant leur rôle
+- [x] Mettre à jour `CMakeLists.txt` pour inclure les nouveaux répertoires
 
 **Tests Phase 1.2 :**
 - ✅ Test structure : tous les dossiers existent et sont dans CMake
