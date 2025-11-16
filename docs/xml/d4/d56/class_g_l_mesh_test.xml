@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d4/d56/class_g_l_mesh_test" kind="class" language="C++" prot="public">
+    <compoundname>GLMeshTest</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">testing::Test</basecompoundref>
+    <sectiondef kind="protected-static-attrib">
+      <memberdef kind="variable" id="d4/d56/class_g_l_mesh_test_1a5ac37de51ff78783df90abfa33e6d878" prot="protected" static="yes" mutable="no">
+        <type>GLFWwindow *</type>
+        <definition>GLFWwindow * GLMeshTest::window</definition>
+        <argsstring></argsstring>
+        <name>window</name>
+        <qualifiedname>GLMeshTest::window</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_glmesh.cpp" line="57" column="23" bodyfile="tests/renderer/test_glmesh.cpp" bodystart="57" bodyend="-1"/>
+        <referencedby refid="d4/d56/class_g_l_mesh_test_1afafafcfbc7ec03058f028cee6326cc55" compoundref="d3/d78/test__glmesh_8cpp" startline="52" endline="55">SetUp</referencedby>
+        <referencedby refid="d4/d56/class_g_l_mesh_test_1a7a65487ea368b9a4cfdc4b41dc1092fb" compoundref="d3/d78/test__glmesh_8cpp" startline="18" endline="42">SetUpTestSuite</referencedby>
+        <referencedby refid="d4/d56/class_g_l_mesh_test_1a1f345a1d30d6edf9862b2ecf753d6728" compoundref="d3/d78/test__glmesh_8cpp" startline="44" endline="50">TearDownTestSuite</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="protected-static-func">
+      <memberdef kind="function" id="d4/d56/class_g_l_mesh_test_1a7a65487ea368b9a4cfdc4b41dc1092fb" prot="protected" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void GLMeshTest::SetUpTestSuite</definition>
+        <argsstring>()</argsstring>
+        <name>SetUpTestSuite</name>
+        <qualifiedname>GLMeshTest::SetUpTestSuite</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_glmesh.cpp" line="18" column="17" bodyfile="tests/renderer/test_glmesh.cpp" bodystart="18" bodyend="42"/>
+        <references refid="d4/d56/class_g_l_mesh_test_1a5ac37de51ff78783df90abfa33e6d878" compoundref="d3/d78/test__glmesh_8cpp" startline="57">window</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d56/class_g_l_mesh_test_1a1f345a1d30d6edf9862b2ecf753d6728" prot="protected" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void GLMeshTest::TearDownTestSuite</definition>
+        <argsstring>()</argsstring>
+        <name>TearDownTestSuite</name>
+        <qualifiedname>GLMeshTest::TearDownTestSuite</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_glmesh.cpp" line="44" column="17" bodyfile="tests/renderer/test_glmesh.cpp" bodystart="44" bodyend="50"/>
+        <references refid="d4/d56/class_g_l_mesh_test_1a5ac37de51ff78783df90abfa33e6d878" compoundref="d3/d78/test__glmesh_8cpp" startline="57">window</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="protected-func">
+      <memberdef kind="function" id="d4/d56/class_g_l_mesh_test_1afafafcfbc7ec03058f028cee6326cc55" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void GLMeshTest::SetUp</definition>
+        <argsstring>() override</argsstring>
+        <name>SetUp</name>
+        <qualifiedname>GLMeshTest::SetUp</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_glmesh.cpp" line="52" column="10" bodyfile="tests/renderer/test_glmesh.cpp" bodystart="52" bodyend="55"/>
+        <references refid="d4/d56/class_g_l_mesh_test_1a5ac37de51ff78783df90abfa33e6d878" compoundref="d3/d78/test__glmesh_8cpp" startline="57">window</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>GLMeshTest</label>
+        <link refid="d4/d56/class_g_l_mesh_test"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>testing::Test</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>GLMeshTest</label>
+        <link refid="d4/d56/class_g_l_mesh_test"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>testing::Test</label>
+      </node>
+    </collaborationgraph>
+    <location file="tests/renderer/test_glmesh.cpp" line="16" column="1" bodyfile="tests/renderer/test_glmesh.cpp" bodystart="16" bodyend="58"/>
+    <listofallmembers>
+      <member refid="d4/d56/class_g_l_mesh_test_1afafafcfbc7ec03058f028cee6326cc55" prot="protected" virt="non-virtual"><scope>GLMeshTest</scope><name>SetUp</name></member>
+      <member refid="d4/d56/class_g_l_mesh_test_1a7a65487ea368b9a4cfdc4b41dc1092fb" prot="protected" virt="non-virtual"><scope>GLMeshTest</scope><name>SetUpTestSuite</name></member>
+      <member refid="d4/d56/class_g_l_mesh_test_1a1f345a1d30d6edf9862b2ecf753d6728" prot="protected" virt="non-virtual"><scope>GLMeshTest</scope><name>TearDownTestSuite</name></member>
+      <member refid="d4/d56/class_g_l_mesh_test_1a5ac37de51ff78783df90abfa33e6d878" prot="protected" virt="non-virtual"><scope>GLMeshTest</scope><name>window</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

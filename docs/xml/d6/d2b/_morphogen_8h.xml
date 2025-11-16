@@ -1,0 +1,292 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d6/d2b/_morphogen_8h" kind="file" language="C++">
+    <compoundname>Morphogen.h</compoundname>
+    <includes local="no">string</includes>
+    <includes local="no">map</includes>
+    <includes local="no">memory</includes>
+    <includes local="no">vector</includes>
+    <includes refid="dd/dcf/_cell_8h" local="yes">Cell.h</includes>
+    <includedby refid="df/db0/_morphogen_8cpp" local="yes">src/biology/Morphogen.cpp</includedby>
+    <includedby refid="d4/d0b/_embryo_8h" local="yes">src/core/evo/Embryo.h</includedby>
+    <includedby refid="d7/d9c/test__morphogen_8cpp" local="yes">tests/biology/test_morphogen.cpp</includedby>
+    <incdepgraph>
+      <node id="6">
+        <label>Cell.h</label>
+        <link refid="dd/dcf/_cell_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/biology/Morphogen.h</label>
+        <link refid="d6/d2b/_morphogen_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>../core/evo/GenomeEvo.h</label>
+        <link refid="d7/d35/_genome_evo_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>map</label>
+      </node>
+      <node id="4">
+        <label>memory</label>
+      </node>
+      <node id="9">
+        <label>nlohmann/json.hpp</label>
+      </node>
+      <node id="8">
+        <label>optional</label>
+      </node>
+      <node id="2">
+        <label>string</label>
+      </node>
+      <node id="5">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="5">
+        <label>src/biology/MeshGenerator.cpp</label>
+        <link refid="d4/d71/_mesh_generator_8cpp"/>
+      </node>
+      <node id="4">
+        <label>src/biology/MeshGenerator.h</label>
+        <link refid="d4/d0d/_mesh_generator_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>src/biology/Morphogen.cpp</label>
+        <link refid="df/db0/_morphogen_8cpp"/>
+      </node>
+      <node id="1">
+        <label>src/biology/Morphogen.h</label>
+        <link refid="d6/d2b/_morphogen_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>src/core/evo/DeveloperEvo.cpp</label>
+        <link refid="d3/dc2/_developer_evo_8cpp"/>
+      </node>
+      <node id="12">
+        <label>src/core/evo/DeveloperEvo.h</label>
+        <link refid="d3/dce/_developer_evo_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>src/core/evo/Embryo.cpp</label>
+        <link refid="d2/dfd/_embryo_8cpp"/>
+      </node>
+      <node id="3">
+        <label>src/core/evo/Embryo.h</label>
+        <link refid="d4/d0b/_embryo_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>src/main.cpp</label>
+        <link refid="df/d0a/main_8cpp"/>
+      </node>
+      <node id="6">
+        <label>src/ui/SimulationController.cpp</label>
+        <link refid="de/d1d/_simulation_controller_8cpp"/>
+      </node>
+      <node id="19">
+        <label>src/ui/Viewport3D.cpp</label>
+        <link refid="d0/db8/_viewport3_d_8cpp"/>
+      </node>
+      <node id="20">
+        <label>tests/biology/test_embryo_init.cpp</label>
+        <link refid="d0/d27/test__embryo__init_8cpp"/>
+      </node>
+      <node id="21">
+        <label>tests/biology/test_embryo_step.cpp</label>
+        <link refid="d3/d44/test__embryo__step_8cpp"/>
+      </node>
+      <node id="7">
+        <label>tests/biology/test_meshgenerator_colors.cpp</label>
+        <link refid="d3/d80/test__meshgenerator__colors_8cpp"/>
+      </node>
+      <node id="8">
+        <label>tests/biology/test_meshgenerator_complex.cpp</label>
+        <link refid="d2/d24/test__meshgenerator__complex_8cpp"/>
+      </node>
+      <node id="9">
+        <label>tests/biology/test_meshgenerator_normals.cpp</label>
+        <link refid="dd/dc9/test__meshgenerator__normals_8cpp"/>
+      </node>
+      <node id="10">
+        <label>tests/biology/test_meshgenerator_simple.cpp</label>
+        <link refid="dc/da8/test__meshgenerator__simple_8cpp"/>
+      </node>
+      <node id="23">
+        <label>tests/biology/test_morphogen.cpp</label>
+        <link refid="d7/d9c/test__morphogen_8cpp"/>
+      </node>
+      <node id="11">
+        <label>tests/biology/test_phenotype_integration.cpp</label>
+        <link refid="d3/d6e/test__phenotype__integration_8cpp"/>
+      </node>
+      <node id="22">
+        <label>tests/biology/test_spatial_queries.cpp</label>
+        <link refid="db/dde/test__spatial__queries_8cpp"/>
+      </node>
+      <node id="14">
+        <label>tests/evo/test_developerevo_errors.cpp</label>
+        <link refid="d3/d8e/test__developerevo__errors_8cpp"/>
+      </node>
+      <node id="15">
+        <label>tests/evo/test_developerevo_init.cpp</label>
+        <link refid="d0/d60/test__developerevo__init_8cpp"/>
+      </node>
+      <node id="16">
+        <label>tests/evo/test_developerevo_simulation.cpp</label>
+        <link refid="d1/de4/test__developerevo__simulation_8cpp"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="dd/dbc/classphenolab_1_1_morphogen" prot="public">phenolab::Morphogen</innerclass>
+    <innernamespace refid="df/d73/namespacephenolab">phenolab</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;string&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;map&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;memory&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;vector&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="dd/dcf/_cell_8h" kindref="compound">Cell.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref><sp/>{</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Morphogen<sp/>-<sp/>Represents<sp/>a<sp/>diffusible<sp/>signaling<sp/>molecule</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="dd/dbc/classphenolab_1_1_morphogen" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a0b0ae00437cb6c113c4ab9b59c3bb78d" kindref="member">Morphogen</ref><sp/>{</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Constructor</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a0b0ae00437cb6c113c4ab9b59c3bb78d" kindref="member">Morphogen</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>name,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>diffusion,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1ad87afe9a2a3b920ad479fe796e1a7219" kindref="member">decay</ref>,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>production);</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Getters</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="dd/dbc/classphenolab_1_1_morphogen_1a2cafbbe09a73c2073bab130dcd0fb93b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a2cafbbe09a73c2073bab130dcd0fb93b" kindref="member">getName</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a5cd4fc971908b07916cae7145a730e5e" kindref="member">name_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="22" refid="dd/dbc/classphenolab_1_1_morphogen_1abbfa814d483e3fe415b311a2fe83a35b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1abbfa814d483e3fe415b311a2fe83a35b" kindref="member">getDiffusion</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a51da2dad09c48cb85a381c5c5197e0d7" kindref="member">diffusion_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="23" refid="dd/dbc/classphenolab_1_1_morphogen_1a6809cb6ff4a6f73e5de9a1c8f16da485" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6809cb6ff4a6f73e5de9a1c8f16da485" kindref="member">getDecay</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a52d9ec54bb3777bf04b88da23e2d7186" kindref="member">decay_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="24" refid="dd/dbc/classphenolab_1_1_morphogen_1a48d55fa41d153604d212e9686ff46e98" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a48d55fa41d153604d212e9686ff46e98" kindref="member">getProduction</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a22b6d3225826dacf4a0885ad94f9a3ab" kindref="member">production_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Get<sp/>concentration<sp/>at<sp/>a<sp/>specific<sp/>cell</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>cellId)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Set<sp/>concentration<sp/>at<sp/>a<sp/>specific<sp/>cell</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>cellId,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>concentration);</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Simulation<sp/>methods</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a349bcd9fa6eae222f33448b491517984" kindref="member">diffuse</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::vector&lt;std::shared_ptr&lt;Cell&gt;&gt;&amp;<sp/>cells,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>deltaTime);</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1ad87afe9a2a3b920ad479fe796e1a7219" kindref="member">decay</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>deltaTime);</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1addcbbaa35f88e260d07a6365e5761695" kindref="member">produceAt</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>cellId,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>rate,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>deltaTime);</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Clear<sp/>all<sp/>concentrations</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a7c77f0c9d5c6e436b68811515169c566" kindref="member">clear</ref>();</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="41" refid="dd/dbc/classphenolab_1_1_morphogen_1a5cd4fc971908b07916cae7145a730e5e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a5cd4fc971908b07916cae7145a730e5e" kindref="member">name_</ref>;</highlight></codeline>
+<codeline lineno="42" refid="dd/dbc/classphenolab_1_1_morphogen_1a51da2dad09c48cb85a381c5c5197e0d7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a51da2dad09c48cb85a381c5c5197e0d7" kindref="member">diffusion_</ref>;<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Diffusion<sp/>rate<sp/>(0-1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="dd/dbc/classphenolab_1_1_morphogen_1a52d9ec54bb3777bf04b88da23e2d7186" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a52d9ec54bb3777bf04b88da23e2d7186" kindref="member">decay_</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Decay<sp/>rate<sp/>(0-1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="dd/dbc/classphenolab_1_1_morphogen_1a22b6d3225826dacf4a0885ad94f9a3ab" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1a22b6d3225826dacf4a0885ad94f9a3ab" kindref="member">production_</ref>;<sp/><sp/></highlight><highlight class="comment">//<sp/>Base<sp/>production<sp/>rate</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Map<sp/>from<sp/>cell<sp/>ID<sp/>to<sp/>concentration</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="dd/dbc/classphenolab_1_1_morphogen_1adeeca32bef00b1da3e85ff8ca2afef02" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::map&lt;int,<sp/>float&gt;<sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1adeeca32bef00b1da3e85ff8ca2afef02" kindref="member">concentrations_</ref>;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Helper<sp/>to<sp/>compute<sp/>distance<sp/>between<sp/>cells</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen_1aa224869a9e3cc31cf398311bc83ccdc6" kindref="member">distance</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>&amp;<sp/>a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>&amp;<sp/>b)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="51"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>phenolab</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/biology/Morphogen.h"/>
+  </compounddef>
+</doxygen>

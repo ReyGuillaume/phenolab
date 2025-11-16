@@ -1,0 +1,5 @@
+<map id="PhenoLab::Viewport3D::isObjectHovered" name="PhenoLab::Viewport3D::isObjectHovered">
+<area shape="rect" id="Node000001" title="Vérifier si un objet est survolé par la souris." alt="" coords="124,5,279,46"/>
+<area shape="rect" id="Node000002" href="$df/d04/test__picking_8cpp.html#aa9017728c660a05ccc5df8038267a5d6" title=" " alt="" coords="5,13,76,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,26,76,28,76,23,111,25"/>
+</map>

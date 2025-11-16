@@ -1,0 +1,234 @@
+<map id="main" name="main">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,1255,55,1280"/>
+<area shape="rect" id="Node000002" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#a2a09830ae124db53064b054ac35ee410" title="Exporter le génome actuel en JSON." alt="" coords="103,416,307,457"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="29,1254,35,1103,49,859,70,620,84,534,92,504,100,485,125,463,123,468,105,488,97,506,89,535,75,621,54,859,40,1103,34,1255"/>
+<area shape="rect" id="Node000006" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#afa073818a212cda7ae671723ba0a9175" title="Exporter le phénotype en mesh." alt="" coords="103,278,307,318"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="29,1254,32,1075,43,782,52,630,64,495,80,391,90,355,100,333,109,326,107,331,105,336,95,357,85,392,70,495,57,630,48,782,38,1075,34,1254"/>
+<area shape="rect" id="Node000007" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a6431c6b6ccd8569d4020e03171eb5e49" title="Centrer la caméra sur le mesh actuel." alt="" coords="127,1116,282,1157"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="35,1253,60,1211,79,1188,101,1168,114,1161,112,1166,104,1172,83,1192,65,1214,40,1255"/>
+<area shape="rect" id="Node000008" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#a1ff6164f79dda5b099dc0f0f3b5baccd" title="Générer l&#39;embryon initial depuis le génome." alt="" coords="103,346,307,386"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="29,1254,33,1088,45,818,55,678,67,553,82,457,91,424,100,403,112,394,110,399,105,406,96,426,87,458,72,553,60,678,51,818,39,1089,34,1255"/>
+<area shape="rect" id="Node000009" href="$d5/dda/classphenolab_1_1_embryo.html#adec5b5dd64cd69549a5a32fbc731e63e" title=" " alt="" coords="1607,1300,1782,1341"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="30,1254,35,1222,47,1179,68,1137,83,1118,101,1103,154,1076,179,1069,203,1068,253,1078,308,1103,326,1119,334,1137,341,1156,356,1171,410,1191,481,1203,563,1210,651,1212,826,1209,960,1205,1216,1205,1293,1214,1398,1236,1611,1295,1606,1296,1396,1242,1292,1219,1215,1210,961,1210,826,1214,651,1217,563,1215,480,1208,409,1196,354,1175,336,1159,329,1139,322,1122,306,1107,251,1083,203,1073,180,1075,156,1080,104,1107,87,1122,72,1140,52,1181,40,1223,35,1255"/>
+<area shape="rect" id="Node000010" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#adb8c548a7ed3346661fb64ad4bad7c2d" title="Obtenir l&#39;embryon actuel." alt="" coords="103,1182,307,1222"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="53,1255,102,1233,125,1226,121,1230,104,1238,57,1258"/>
+<area shape="rect" id="Node000011" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#ab4bc9519629b557168c5955430f9baf1" title="Obtenir le message d&#39;erreur actuel." alt="" coords="103,1247,307,1288"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="54,1265,89,1266,85,1269,57,1270"/>
+<area shape="rect" id="Node000012" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#ab7ae6fc58858ed0919e903f9811b5d50" title="Obtenir le génome actuel." alt="" coords="103,1312,307,1353"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="54,1276,104,1297,125,1306,121,1308,102,1302,56,1281"/>
+<area shape="rect" id="Node000013" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#a88ec1c25d1f9823b9be6161c1bca56dd" title="Obtenir l&#39;état actuel." alt="" coords="103,1378,307,1418"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="37,1278,65,1321,83,1343,104,1363,113,1369,109,1371,101,1367,79,1347,60,1324,38,1283"/>
+<area shape="rect" id="Node000014" href="$df/d0a/main_8cpp.html#a14c3332320afb7420f44fd067c1a7c9f" title=" " alt="" coords="138,1443,272,1468"/>
+<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="33,1278,42,1311,54,1351,75,1393,104,1428,126,1442,121,1444,101,1432,70,1396,49,1353,37,1312,33,1283"/>
+<area shape="rect" id="Node000015" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#afa61ba9ca3992f346e4b087cc02de28d" title="Charger un génome depuis JSON." alt="" coords="355,483,559,524"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="29,1254,33,1109,45,877,54,757,66,652,82,572,91,545,101,528,128,507,158,491,190,480,224,474,293,471,359,478,355,482,293,476,225,479,192,485,160,496,131,511,105,532,95,547,87,573,72,653,60,758,50,877,39,1109,34,1255"/>
+<area shape="rect" id="Node000028" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a8d937af8bd0e3cd21b262388207394aa" title="Afficher le panel dans ImGui." alt="" coords="128,998,282,1038"/>
+<area shape="poly" id="edge33_Node000001_Node000028" title=" " alt="" coords="30,1254,34,1217,46,1165,67,1109,82,1083,101,1059,121,1044,118,1049,105,1063,87,1086,72,1112,51,1167,40,1218,35,1255"/>
+<area shape="rect" id="Node000042" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a95a16102164f013ca5bf54dd5617a15d" title="Afficher le viewport dans ImGui." alt="" coords="127,1492,282,1533"/>
+<area shape="poly" id="edge57_Node000001_Node000042" title=" " alt="" coords="32,1278,38,1319,49,1372,70,1429,85,1456,105,1479,116,1489,111,1491,101,1483,81,1459,65,1432,44,1374,33,1320,32,1283"/>
+<area shape="rect" id="Node000065" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#adebaf841aba3e56f533093e09890cfc9" title=" " alt="" coords="128,1558,282,1598"/>
+<area shape="poly" id="edge82_Node000001_Node000065" title=" " alt="" coords="31,1278,34,1329,41,1399,50,1438,63,1476,81,1511,105,1543,117,1554,112,1556,101,1547,76,1514,58,1478,45,1439,36,1400,28,1329,31,1283"/>
+<area shape="rect" id="Node000066" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#a576904682125ee84ee886ca86d47f827" title="Connecter l&#39;EditorPanel." alt="" coords="103,1623,307,1664"/>
+<area shape="poly" id="edge83_Node000001_Node000066" title=" " alt="" coords="32,1278,42,1349,55,1448,76,1545,89,1583,105,1609,108,1612,103,1614,101,1612,85,1585,71,1546,50,1449,36,1350,32,1284"/>
+<area shape="rect" id="Node000067" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a3d49ca8085cd69ce60767834205d8f07" title=" " alt="" coords="106,1688,304,1729"/>
+<area shape="poly" id="edge84_Node000001_Node000067" title=" " alt="" coords="32,1278,39,1360,51,1479,72,1596,87,1642,105,1674,108,1678,103,1679,101,1677,82,1645,67,1598,46,1479,34,1361,32,1284"/>
+<area shape="rect" id="Node000068" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#ae23facddc5108af0ef7aa7152b934a5d" title=" " alt="" coords="107,1754,303,1794"/>
+<area shape="poly" id="edge85_Node000001_Node000068" title=" " alt="" coords="32,1278,37,1371,47,1509,56,1581,69,1647,85,1702,105,1739,108,1743,102,1744,100,1742,80,1704,63,1649,51,1582,42,1510,32,1372,31,1283"/>
+<area shape="rect" id="Node000069" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#ad98bde6193b4e4cf162ff1042f476091" title=" " alt="" coords="116,1819,294,1860"/>
+<area shape="poly" id="edge86_Node000001_Node000069" title=" " alt="" coords="31,1278,35,1383,44,1540,52,1623,65,1699,82,1762,93,1786,105,1805,108,1808,102,1809,101,1808,88,1789,77,1764,60,1700,47,1623,38,1541,30,1383,31,1284"/>
+<area shape="rect" id="Node000070" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#af70381a9a54a5b3e8dd9722afdfdd6f0" title="Définir le contrôleur de simulation (pour vitesse temps&#45;réel)." alt="" coords="123,1884,287,1925"/>
+<area shape="poly" id="edge87_Node000001_Node000070" title=" " alt="" coords="31,1278,33,1394,40,1571,48,1664,61,1750,80,1821,92,1849,105,1870,112,1878,107,1879,101,1873,87,1851,75,1823,56,1751,43,1665,35,1571,28,1394,31,1284"/>
+<area shape="rect" id="Node000071" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a76403d31a862555c75004c56be3d5157" title="Définir les callbacks." alt="" coords="128,1950,282,1990"/>
+<area shape="poly" id="edge88_Node000001_Node000071" title=" " alt="" coords="32,1278,41,1414,55,1622,77,1824,90,1896,105,1935,117,1948,112,1948,100,1938,85,1898,71,1825,50,1623,36,1414,32,1284"/>
+<area shape="rect" id="Node000072" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#ac0da41004bdaa569f8ffc4f2a094a275" title="Connecter le Viewport3D." alt="" coords="103,2015,307,2056"/>
+<area shape="poly" id="edge89_Node000001_Node000072" title=" " alt="" coords="32,1278,40,1425,53,1655,75,1878,89,1958,97,1984,105,2001,107,2005,102,2004,100,2004,92,1986,84,1959,70,1878,48,1655,35,1426,32,1284"/>
+<area shape="rect" id="Node000073" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#acc66a2ae64329101fec3b0c0786458bb" title="Démarrer le développement." alt="" coords="103,542,307,582"/>
+<area shape="poly" id="edge90_Node000001_Node000073" title=" " alt="" coords="29,1254,36,1122,51,914,72,713,85,640,100,599,112,590,110,595,105,602,90,641,77,713,56,914,42,1122,35,1254"/>
+<area shape="rect" id="Node000074" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#ac20c23f084cc6ddbc8905bea37af59a9" title="Exécuter une étape de développement (mode step&#45;by&#45;step)." alt="" coords="355,599,559,640"/>
+<area shape="poly" id="edge126_Node000001_Node000074" title=" " alt="" coords="29,1254,35,1129,49,934,70,746,84,679,92,657,101,643,117,632,140,623,200,613,269,609,341,611,337,614,269,615,200,618,142,629,120,637,105,647,97,659,89,681,75,747,54,934,41,1129,35,1255"/>
+<area shape="rect" id="Node000099" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#a4eed301766e0376c241370a47cf51963" title="Mettre à jour le développement automatique (appelé chaque frame)." alt="" coords="103,656,307,697"/>
+<area shape="poly" id="edge127_Node000001_Node000099" title=" " alt="" coords="32,1254,58,1143,100,985,148,832,192,709,191,714,153,834,105,987,63,1144,37,1255"/>
+<area shape="rect" id="Node000100" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#a3f65a47eb035da6576b817c7f8dbdfbd" title="Valider le génome actuel." alt="" coords="355,216,559,257"/>
+<area shape="poly" id="edge130_Node000001_Node000100" title=" " alt="" coords="29,1254,29,1062,37,745,45,581,58,435,76,325,87,287,101,264,127,243,157,227,189,215,222,209,290,205,356,212,352,215,290,210,223,214,190,221,159,231,130,247,105,268,92,289,81,326,63,436,51,581,42,745,35,1062,34,1254"/>
+<area shape="rect" id="Node000003" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#a12cba7891a4d3dca1aef000164477c65" title="Définir un message d&#39;erreur et passer en état Error." alt="" coords="607,274,812,314"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="300,414,425,384,559,346,641,318,637,322,560,351,426,389,304,418"/>
+<area shape="rect" id="Node000004" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#a079464cbd3b909562d6cc4ed3c457ed0" title="Changer l&#39;état de la simulation." alt="" coords="860,299,1064,340"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="811,302,846,306,842,309,813,307"/>
+<area shape="rect" id="Node000005" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#a30723dfb36448da5b6809943106a0990" title="Mettre à jour l&#39;UI avec les informations actuelles." alt="" coords="1112,242,1316,282"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1053,296,1109,285,1105,288,1056,301"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="306,295,594,293,590,297,309,300"/>
+<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="306,350,593,309,590,313,309,354"/>
+<area shape="poly" id="edge30_Node000015_Node000003" title=" " alt="" coords="532,481,557,463,570,447,577,431,581,398,585,365,592,348,605,331,621,320,618,325,609,335,597,351,590,367,586,399,582,432,574,450,561,467,537,484"/>
+<area shape="poly" id="edge31_Node000015_Node000004" title=" " alt="" coords="517,481,558,462,582,447,606,432,662,409,707,396,753,385,811,368,859,350,884,343,880,347,861,355,812,373,755,390,709,401,664,414,609,437,585,451,561,467,521,484"/>
+<area shape="poly" id="edge32_Node000015_Node000005" title=" " alt="" coords="549,481,558,475,568,464,575,453,581,430,587,405,606,382,632,363,658,353,705,346,754,342,781,336,810,324,824,314,833,304,843,294,859,285,918,267,979,256,1040,251,1099,252,1094,255,1040,257,980,262,919,272,861,290,846,298,837,308,828,318,813,329,783,341,755,348,706,351,659,358,635,368,609,385,592,408,586,431,580,455,572,467,561,479,553,484"/>
+<area shape="rect" id="Node000016" href="$d6/d45/classphenolab_1_1_genome_evo_parser.html#aa1c3fd253a26f87f4f8f976c7775a1a7" title=" " alt="" coords="866,364,1058,405"/>
+<area shape="poly" id="edge17_Node000015_Node000016" title=" " alt="" coords="547,480,811,418,862,408,858,411,812,423,550,485"/>
+<area shape="rect" id="Node000017" href="$d6/d45/classphenolab_1_1_genome_evo_parser.html#af1895f962cf38e130c33197a82d17cc5" title=" " alt="" coords="1118,307,1310,348"/>
+<area shape="poly" id="edge18_Node000016_Node000017" title=" " alt="" coords="1053,362,1109,350,1105,353,1056,366"/>
+<area shape="rect" id="Node000018" href="$db/d31/classphenolab_1_1_genome_evo.html#a540f2906f9aa55497a952a7afed62d6f" title=" " alt="" coords="1373,103,1526,144"/>
+<area shape="poly" id="edge19_Node000017_Node000018" title=" " alt="" coords="1293,305,1315,292,1351,261,1382,225,1429,159,1432,155,1387,228,1355,265,1318,296,1296,309"/>
+<area shape="rect" id="Node000023" href="$db/d31/classphenolab_1_1_genome_evo.html#ae8196b96fed28e9c53d2e661f1e215e8" title=" " alt="" coords="1373,299,1526,340"/>
+<area shape="poly" id="edge25_Node000017_Node000023" title=" " alt="" coords="1309,322,1360,321,1355,324,1312,327"/>
+<area shape="rect" id="Node000019" href="$db/d31/classphenolab_1_1_genome_evo.html#a7e8cc0afaed185394ab45c244acdb726" title=" " alt="" coords="1618,103,1772,144"/>
+<area shape="poly" id="edge20_Node000018_Node000019" title=" " alt="" coords="1525,121,1605,122,1600,125,1527,126"/>
+<area shape="rect" id="Node000020" href="$d1/d74/structphenolab_1_1_vec3.html#a441381bb8a123af3e04d0bdbeec5adf1" title=" " alt="" coords="1604,29,1786,55"/>
+<area shape="poly" id="edge22_Node000018_Node000020" title=" " alt="" coords="1493,100,1582,65,1614,58,1609,61,1584,70,1496,105"/>
+<area shape="poly" id="edge21_Node000019_Node000019" title=" " alt="" coords="1649,102,1646,93,1654,84,1670,79,1695,77,1721,79,1739,87,1733,88,1720,84,1695,82,1671,84,1657,89,1652,94,1654,103"/>
+<area shape="rect" id="Node000021" href="$d1/d74/structphenolab_1_1_vec3.html#ab67337fc520fbe2b3012ece2bbbcd13c" title=" " alt="" coords="1863,5,2017,31"/>
+<area shape="poly" id="edge23_Node000020_Node000021" title=" " alt="" coords="1785,31,1850,26,1845,28,1788,36"/>
+<area shape="rect" id="Node000022" href="$d1/d74/structphenolab_1_1_vec3.html#aca805e29af593884ade20298b51589c2" title=" " alt="" coords="1866,55,2015,80"/>
+<area shape="poly" id="edge24_Node000020_Node000022" title=" " alt="" coords="1786,49,1853,57,1848,59,1787,54"/>
+<area shape="rect" id="Node000024" href="$db/d31/classphenolab_1_1_genome_evo.html#afe06db33f412c892fb5baa1079de6d57" title=" " alt="" coords="1611,168,1778,209"/>
+<area shape="poly" id="edge26_Node000023_Node000024" title=" " alt="" coords="1472,297,1521,258,1581,220,1600,214,1596,217,1584,225,1524,262,1476,300"/>
+<area shape="rect" id="Node000025" href="$db/d31/classphenolab_1_1_genome_evo.html#ae64e06c3b3ac3f2e8318ea0a9b29ea6a" title=" " alt="" coords="1618,234,1772,274"/>
+<area shape="poly" id="edge27_Node000023_Node000025" title=" " alt="" coords="1525,297,1605,277,1601,280,1528,301"/>
+<area shape="rect" id="Node000026" href="$db/d31/classphenolab_1_1_genome_evo.html#a2880aa379a67f2e9ea36ea9e82843ef9" title=" " alt="" coords="1592,299,1798,340"/>
+<area shape="poly" id="edge28_Node000023_Node000026" title=" " alt="" coords="1525,317,1579,318,1574,321,1527,322"/>
+<area shape="rect" id="Node000027" href="$db/d31/classphenolab_1_1_genome_evo.html#ae7979966b3643ed245620ed7b818f6f2" title=" " alt="" coords="1611,364,1778,405"/>
+<area shape="poly" id="edge29_Node000023_Node000027" title=" " alt="" coords="1526,337,1603,359,1598,361,1527,342"/>
+<area shape="rect" id="Node000029" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a2e824d824759026a5e1bb810a2fd8a21" title=" " alt="" coords="375,1055,539,1096"/>
+<area shape="poly" id="edge34_Node000028_Node000029" title=" " alt="" coords="281,1033,362,1052,357,1055,284,1038"/>
+<area shape="rect" id="Node000030" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a2f5dbd9fb8547f3c5f3794cf1e55e8e3" title=" " alt="" coords="380,859,534,900"/>
+<area shape="poly" id="edge35_Node000028_Node000030" title=" " alt="" coords="228,996,284,953,354,910,371,904,368,908,356,915,287,958,233,999"/>
+<area shape="rect" id="Node000035" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#ac256122e16f113680752433a3d9048b8" title=" " alt="" coords="380,1120,534,1161"/>
+<area shape="poly" id="edge41_Node000028_Node000035" title=" " alt="" coords="265,1037,308,1059,323,1071,333,1083,342,1094,356,1105,368,1113,363,1114,354,1110,338,1098,329,1086,319,1075,306,1063,267,1041"/>
+<area shape="rect" id="Node000036" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a832857c31287d3e995c8c9c88c87c4e2" title=" " alt="" coords="370,990,545,1030"/>
+<area shape="poly" id="edge42_Node000028_Node000036" title=" " alt="" coords="281,1014,356,1012,352,1015,284,1018"/>
+<area shape="rect" id="Node000037" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#ab00138803cd875b5c80933d17a21e503" title="Rendu des différentes sections de l&#39;UI." alt="" coords="380,924,534,965"/>
+<area shape="poly" id="edge43_Node000028_Node000037" title=" " alt="" coords="276,995,372,968,368,972,279,999"/>
+<area shape="rect" id="Node000031" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a92e6fa80b96b72b4888104aaf40c97a4" title=" " alt="" coords="1372,1004,1527,1045"/>
+<area shape="poly" id="edge36_Node000030_Node000031" title=" " alt="" coords="534,882,939,912,1158,936,1249,949,1317,964,1394,997,1389,998,1316,969,1248,954,1157,941,938,917,536,887"/>
+<area shape="rect" id="Node000032" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a708f5d06a9aa5f48bb772a44f19dcd16" title="Afficher un message d&#39;erreur avec ligne optionnelle." alt="" coords="1372,932,1527,973"/>
+<area shape="poly" id="edge37_Node000030_Node000032" title=" " alt="" coords="534,871,607,866,710,863,812,866,962,879,1112,897,1360,936,1355,938,1111,903,962,885,812,871,710,868,607,871,536,875"/>
+<area shape="rect" id="Node000033" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#ac9881369fc842af6bd6cbbca97614714" title=" " alt="" coords="632,591,787,632"/>
+<area shape="poly" id="edge38_Node000030_Node000033" title=" " alt="" coords="464,858,483,813,513,755,554,695,578,667,606,643,620,635,617,639,609,647,582,671,558,698,517,758,487,815,469,860"/>
+<area shape="rect" id="Node000034" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a34b6427df88fe5ea972611582ec1cf57" title="Validation JSON et Evo&#45;Devo." alt="" coords="632,924,787,965"/>
+<area shape="poly" id="edge40_Node000030_Node000034" title=" " alt="" coords="534,897,620,920,615,922,536,902"/>
+<area shape="poly" id="edge39_Node000033_Node000016" title=" " alt="" coords="785,589,810,571,823,553,830,535,833,498,836,460,843,441,858,422,873,412,869,416,862,425,848,444,841,462,838,498,835,536,828,555,814,575,789,593"/>
+<area shape="poly" id="edge44_Node000037_Node000031" title=" " alt="" coords="534,959,561,976,573,991,580,1007,584,1037,589,1065,596,1078,609,1089,657,1117,708,1137,761,1152,815,1161,871,1166,926,1166,1038,1155,1144,1133,1241,1105,1324,1076,1393,1050,1388,1053,1326,1081,1243,1111,1145,1138,1038,1160,927,1171,870,1171,814,1167,759,1157,706,1142,655,1121,606,1094,592,1081,584,1067,579,1038,575,1008,569,994,558,980,535,965"/>
+<area shape="poly" id="edge54_Node000037_Node000032" title=" " alt="" coords="534,962,608,974,665,978,709,978,812,974,1359,955,1355,958,812,979,709,984,664,984,607,979,536,967"/>
+<area shape="poly" id="edge55_Node000037_Node000033" title=" " alt="" coords="533,928,557,910,578,877,586,844,586,811,581,779,576,745,575,712,583,678,605,643,621,632,618,636,609,647,588,680,580,712,581,745,586,778,591,811,592,845,583,879,561,913,537,932"/>
+<area shape="poly" id="edge56_Node000037_Node000034" title=" " alt="" coords="533,943,619,943,615,946,536,947"/>
+<area shape="rect" id="Node000038" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a4af674396b10e1da375b96f07118495a" title=" " alt="" coords="632,1039,787,1080"/>
+<area shape="poly" id="edge45_Node000037_Node000038" title=" " alt="" coords="532,963,561,976,576,987,585,997,609,1019,632,1032,627,1033,606,1023,582,1001,572,991,558,980,534,968"/>
+<area shape="rect" id="Node000039" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#ac30f6b695ba9c2d86fdb3af8afa27a75" title="Charger des exemples." alt="" coords="885,1038,1039,1078"/>
+<area shape="poly" id="edge46_Node000038_Node000039" title=" " alt="" coords="786,1057,872,1057,867,1060,788,1062"/>
+<area shape="poly" id="edge47_Node000039_Node000031" title=" " alt="" coords="1039,1050,1359,1030,1355,1032,1040,1055"/>
+<area shape="poly" id="edge48_Node000039_Node000039" title=" " alt="" coords="915,1037,912,1028,920,1019,937,1013,962,1011,989,1014,1007,1022,1002,1023,988,1019,962,1016,938,1018,923,1023,917,1029,920,1038"/>
+<area shape="rect" id="Node000040" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a4846f10aa8f33f176c3bfb7f72dbb4d3" title="Charger un fichier JSON dans l&#39;éditeur." alt="" coords="1137,978,1291,1018"/>
+<area shape="poly" id="edge49_Node000039_Node000040" title=" " alt="" coords="1038,1037,1124,1019,1120,1021,1041,1042"/>
+<area shape="rect" id="Node000041" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a70c1a13389dffd78e0dea9142ca039c8" title=" " alt="" coords="1372,1080,1527,1121"/>
+<area shape="poly" id="edge53_Node000039_Node000041" title=" " alt="" coords="1039,1062,1359,1092,1355,1094,1040,1067"/>
+<area shape="poly" id="edge50_Node000040_Node000031" title=" " alt="" coords="1291,1004,1360,1014,1355,1015,1292,1009"/>
+<area shape="poly" id="edge52_Node000040_Node000032" title=" " alt="" coords="1291,981,1359,969,1355,972,1293,986"/>
+<area shape="poly" id="edge51_Node000040_Node000041" title=" " alt="" coords="1262,1016,1390,1073,1384,1074,1263,1022"/>
+<area shape="rect" id="Node000043" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#aca126f51fa40f40cfabca9f9afc29ba1" title="Créer ou recréer le framebuffer." alt="" coords="380,1496,535,1537"/>
+<area shape="poly" id="edge58_Node000042_Node000043" title=" " alt="" coords="282,1512,366,1514,362,1517,284,1516"/>
+<area shape="rect" id="Node000045" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#ab01b60d0f39f9130e7f985d1939101ed" title="Dessiner la bounding box." alt="" coords="380,1562,535,1602"/>
+<area shape="poly" id="edge60_Node000042_Node000045" title=" " alt="" coords="281,1531,368,1556,364,1558,282,1536"/>
+<area shape="rect" id="Node000046" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#afe0ed23e464e62495ac21f5aab968298" title="Dessiner les cellules individuelles (mode Cells)." alt="" coords="380,1627,535,1668"/>
+<area shape="poly" id="edge61_Node000042_Node000046" title=" " alt="" coords="282,1530,309,1544,325,1561,333,1579,341,1596,357,1612,368,1621,363,1621,353,1616,337,1599,329,1581,321,1564,305,1548,284,1535"/>
+<area shape="rect" id="Node000047" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#aafafbe5d875b17b7aa59dc3431a3fce6" title="Dessiner les axes de développement (mode Axes)." alt="" coords="375,1692,539,1733"/>
+<area shape="poly" id="edge62_Node000042_Node000047" title=" " alt="" coords="283,1527,309,1544,322,1561,330,1579,334,1613,337,1646,344,1662,357,1678,364,1685,359,1686,353,1681,340,1664,332,1647,328,1613,325,1580,318,1564,305,1548,284,1532"/>
+<area shape="rect" id="Node000048" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a24c2ace5823ce34ce7540a90a7edcca4" title="Dessiner la grille embryonnaire." alt="" coords="380,1758,535,1798"/>
+<area shape="poly" id="edge63_Node000042_Node000048" title=" " alt="" coords="282,1526,309,1544,327,1570,334,1596,336,1621,334,1646,332,1670,333,1695,340,1719,357,1743,369,1755,364,1755,353,1747,335,1721,328,1695,326,1670,328,1645,330,1621,329,1596,322,1572,305,1548,283,1531"/>
+<area shape="rect" id="Node000049" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#ae8d519a0948fe1420adf44fe6f32af74" title="Dessiner heatmap de morphogènes." alt="" coords="370,1823,544,1864"/>
+<area shape="poly" id="edge64_Node000042_Node000049" title=" " alt="" coords="282,1525,309,1544,331,1579,339,1612,339,1646,334,1679,329,1711,328,1743,336,1776,357,1809,361,1814,355,1813,353,1812,331,1778,323,1744,323,1711,328,1678,333,1645,334,1613,326,1581,305,1548,283,1531"/>
+<area shape="rect" id="Node000050" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a32e232a7adfc559b4f3ccbbd55a6bceb" title="Dessiner les normales (debug)." alt="" coords="380,1888,535,1929"/>
+<area shape="poly" id="edge65_Node000042_Node000050" title=" " alt="" coords="283,1525,309,1544,324,1566,335,1587,344,1629,342,1671,334,1711,326,1752,323,1792,332,1833,342,1853,357,1874,369,1886,363,1886,353,1877,338,1856,327,1834,318,1792,320,1751,328,1710,336,1670,339,1630,330,1589,320,1569,305,1548,283,1530"/>
+<area shape="rect" id="Node000051" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a1b2496dd2dc01c2e4d68f85d85634229" title="Dessiner un cube de test avec shaders modernes." alt="" coords="380,1954,535,1994"/>
+<area shape="poly" id="edge66_Node000042_Node000051" title=" " alt="" coords="283,1525,309,1544,327,1570,339,1596,346,1621,349,1646,345,1695,334,1744,323,1792,319,1841,321,1865,328,1889,340,1914,357,1939,369,1952,363,1951,353,1943,335,1917,323,1891,316,1866,313,1841,317,1792,328,1743,339,1695,343,1646,341,1622,334,1598,322,1573,305,1548,284,1530"/>
+<area shape="rect" id="Node000054" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a39f5bec0f81e3d3796e4b91f6d0bd0d7" title="Dessiner le mesh en wireframe." alt="" coords="380,2019,535,2060"/>
+<area shape="poly" id="edge69_Node000042_Node000054" title=" " alt="" coords="282,1525,309,1544,330,1575,343,1604,351,1634,353,1663,347,1720,334,1777,320,1833,314,1889,316,1918,324,1946,337,1975,357,2004,369,2018,364,2016,353,2008,332,1978,319,1948,311,1918,309,1889,315,1832,328,1776,342,1719,348,1663,346,1635,338,1606,325,1577,305,1548,283,1530"/>
+<area shape="rect" id="Node000055" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a583af34364d29d94fdcc67e66d666dc2" title="Traiter les événements d&#39;input GLFW." alt="" coords="380,1300,535,1341"/>
+<area shape="poly" id="edge70_Node000042_Node000055" title=" " alt="" coords="281,1495,305,1479,318,1464,324,1449,328,1417,333,1385,340,1368,353,1352,368,1343,364,1348,357,1356,345,1371,338,1386,334,1418,329,1450,322,1467,309,1483,285,1499"/>
+<area shape="rect" id="Node000062" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#ad0b0d1844fed754ad513d8588e14b7c8" title="Afficher le panneau de debug de la caméra." alt="" coords="366,1366,548,1406"/>
+<area shape="poly" id="edge77_Node000042_Node000062" title=" " alt="" coords="281,1492,305,1479,320,1464,329,1449,337,1433,353,1417,365,1412,362,1416,357,1422,342,1436,333,1452,325,1467,309,1483,285,1496"/>
+<area shape="rect" id="Node000063" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a8f00f82e250a1a9d6a62d617ff154e13" title="Mettre à jour l&#39;état de hover basé sur la position de la souris." alt="" coords="380,1235,535,1276"/>
+<area shape="poly" id="edge78_Node000042_Node000063" title=" " alt="" coords="281,1496,305,1479,322,1456,329,1432,330,1409,328,1385,327,1361,328,1337,336,1312,353,1287,368,1277,365,1281,357,1291,341,1314,333,1337,332,1361,334,1385,336,1409,334,1433,326,1458,309,1483,285,1500"/>
+<area shape="rect" id="Node000064" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a441a02c8c4fbbb36079c0814a271a88b" title="Calculer et uploader les matrices MVP vers les shaders." alt="" coords="378,1431,537,1472"/>
+<area shape="poly" id="edge81_Node000042_Node000064" title=" " alt="" coords="282,1492,364,1473,360,1476,285,1496"/>
+<area shape="rect" id="Node000044" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#aeae475ae41a1d81d4b39f62616fa2424" title="Détruire le framebuffer." alt="" coords="632,1496,787,1537"/>
+<area shape="poly" id="edge59_Node000043_Node000044" title=" " alt="" coords="535,1514,619,1516,614,1518,536,1519"/>
+<area shape="rect" id="Node000052" href="$d7/dc2/classphenolab_1_1_g_l_mesh.html#a65c4608b6474f0ca2e54a3c64901ffef" title="Bind le VAO pour le rendu." alt="" coords="628,1937,791,1963"/>
+<area shape="poly" id="edge67_Node000051_Node000052" title=" " alt="" coords="535,1964,615,1959,610,1960,536,1969"/>
+<area shape="rect" id="Node000053" href="$d7/dc2/classphenolab_1_1_g_l_mesh.html#a1597a02a3d14f0d495dea77aa17792d8" title="Dessine le mesh." alt="" coords="626,1987,793,2012"/>
+<area shape="poly" id="edge68_Node000051_Node000053" title=" " alt="" coords="535,1979,614,1990,608,1990,535,1985"/>
+<area shape="rect" id="Node000056" href="$d2/d5e/structphenolab_1_1_ray_hit.html#a5cf60d62c8a896d7afed2409325b08b1" title=" " alt="" coords="625,1309,794,1335"/>
+<area shape="poly" id="edge71_Node000055_Node000056" title=" " alt="" coords="534,1319,612,1320,607,1323,537,1324"/>
+<area shape="rect" id="Node000057" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a430706c74988bf2f17c5d05a29cbb922" title="Effectuer un test de picking à la position de la souris." alt="" coords="632,1244,787,1285"/>
+<area shape="poly" id="edge72_Node000055_Node000057" title=" " alt="" coords="534,1301,619,1284,614,1287,537,1306"/>
+<area shape="rect" id="Node000058" href="$d4/dd7/classphenolab_1_1_ray_caster.html#a0667084dd6f36511a0b43e118b66c9e1" title="Create ray from screen coordinates." alt="" coords="882,1244,1042,1285"/>
+<area shape="poly" id="edge73_Node000057_Node000058" title=" " alt="" coords="787,1262,869,1264,864,1266,789,1267"/>
+<area shape="rect" id="Node000059" href="$d4/dd7/classphenolab_1_1_ray_caster.html#aa03531721576bb10a3b9875bfa3fa2e4" title="Test ray intersection with mesh." alt="" coords="890,1310,1034,1350"/>
+<area shape="poly" id="edge74_Node000057_Node000059" title=" " alt="" coords="787,1282,877,1307,872,1309,788,1288"/>
+<area shape="rect" id="Node000060" href="$d3/da0/structphenolab_1_1_ray.html#ac66ac66f1400183d4566583388ae85c2" title="Get point along ray at distance t." alt="" coords="1152,1289,1276,1315"/>
+<area shape="poly" id="edge75_Node000059_Node000060" title=" " alt="" coords="1034,1320,1139,1310,1134,1312,1035,1325"/>
+<area shape="rect" id="Node000061" href="$d4/dd7/classphenolab_1_1_ray_caster.html#af430f4eba3976a6b00ad6fbf947d01f9" title="Test ray intersection with a single triangle Uses Möller&#45;Trumbore algorithm." alt="" coords="1142,1339,1286,1380"/>
+<area shape="poly" id="edge76_Node000059_Node000061" title=" " alt="" coords="1034,1336,1129,1349,1124,1350,1035,1341"/>
+<area shape="poly" id="edge79_Node000063_Node000056" title=" " alt="" coords="532,1274,608,1294,641,1304,636,1306,607,1299,533,1279"/>
+<area shape="poly" id="edge80_Node000063_Node000057" title=" " alt="" coords="534,1256,618,1260,614,1263,537,1261"/>
+<area shape="poly" id="edge91_Node000073_Node000003" title=" " alt="" coords="233,540,288,504,354,469,385,457,412,450,461,444,507,434,531,423,558,405,574,388,581,370,589,350,606,331,625,320,622,324,609,335,594,353,586,372,578,391,561,410,534,428,509,439,462,449,413,456,386,462,356,474,291,509,237,543"/>
+<area shape="poly" id="edge92_Node000073_Node000004" title=" " alt="" coords="306,567,366,566,430,561,495,551,558,533,572,526,582,517,606,499,637,485,664,478,713,471,759,461,784,450,810,432,826,413,833,393,841,372,858,351,868,346,865,350,861,355,845,374,838,394,831,415,813,436,786,455,761,466,714,476,665,483,638,491,609,503,586,521,575,530,560,538,496,556,430,566,366,571,309,571"/>
+<area shape="poly" id="edge93_Node000073_Node000074" title=" " alt="" coords="296,581,352,594,348,597,299,585"/>
+<area shape="poly" id="edge124_Node000074_Node000003" title=" " alt="" coords="486,597,522,568,557,534,599,480,636,424,693,326,691,331,640,427,603,483,561,537,526,572,491,600"/>
+<area shape="poly" id="edge125_Node000074_Node000004" title=" " alt="" coords="523,597,686,537,761,503,790,486,810,470,821,455,828,441,832,411,838,381,845,366,858,351,866,347,863,351,862,355,850,369,843,383,838,412,833,442,826,458,814,473,793,490,763,507,688,542,527,601"/>
+<area shape="rect" id="Node000075" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#a6380ba98ba1386e535535f6459fc3bdd" title="Générer le mesh à partir de l&#39;embryon." alt="" coords="607,656,812,697"/>
+<area shape="poly" id="edge94_Node000074_Node000075" title=" " alt="" coords="549,638,605,651,600,654,551,643"/>
+<area shape="rect" id="Node000076" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a149a42bbed767ff5e5f6e6598347d0d3" title=" " alt="" coords="1866,423,2015,464"/>
+<area shape="poly" id="edge95_Node000075_Node000076" title=" " alt="" coords="793,654,810,642,823,624,829,607,832,570,835,533,843,515,858,498,902,465,943,445,982,433,1022,430,1108,434,1213,440,1451,440,1852,442,1847,444,1451,445,1213,445,1107,439,1022,435,983,439,945,450,904,470,861,501,847,518,840,534,837,570,835,608,828,627,814,645,797,658"/>
+<area shape="rect" id="Node000077" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a6734ffe5a5726f1e891b2be97430d9c6" title="Génère un Phenotype à partir d&#39;un embryon développé" alt="" coords="877,762,1047,802"/>
+<area shape="poly" id="edge96_Node000075_Node000077" title=" " alt="" coords="749,695,861,746,881,755,876,757,859,751,751,700"/>
+<area shape="rect" id="Node000081" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#aa1dfe37db0927bd92f4a366ecaca7e3e" title=" " alt="" coords="1866,491,2015,532"/>
+<area shape="poly" id="edge119_Node000075_Node000081" title=" " alt="" coords="791,654,810,641,820,630,826,619,832,595,839,571,846,559,858,548,904,519,946,499,986,488,1025,484,1109,486,1213,490,1451,490,1666,495,1852,505,1847,507,1666,500,1451,495,1213,495,1109,491,1025,489,987,494,948,504,907,523,861,552,850,563,844,573,837,596,831,621,825,633,813,646,795,658"/>
+<area shape="rect" id="Node000082" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a6166ada05f67bddfd2d0e3541e5bba53" title=" " alt="" coords="1866,562,2015,602"/>
+<area shape="poly" id="edge121_Node000075_Node000082" title=" " alt="" coords="785,654,810,641,824,629,833,617,843,605,858,593,908,570,952,555,991,545,1030,540,1111,539,1213,541,1451,541,1559,544,1666,550,1852,570,1847,572,1666,556,1558,549,1451,546,1213,546,1111,544,1030,545,992,550,953,560,910,575,861,598,846,608,837,620,828,633,813,646,789,658"/>
+<area shape="rect" id="Node000083" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a41fa15b2235ffd9ad138ad3e2e72f2b4" title=" " alt="" coords="1866,636,2015,677"/>
+<area shape="poly" id="edge123_Node000075_Node000083" title=" " alt="" coords="777,654,811,641,834,628,859,617,916,608,961,608,1006,613,1064,617,1506,632,1852,651,1848,653,1505,637,1064,622,1006,618,961,614,916,613,860,622,836,633,813,646,780,658"/>
+<area shape="rect" id="Node000097" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a9306d1d4c1b3cfb32b2aac63711bbf4e" title=" " alt="" coords="887,631,1036,672"/>
+<area shape="poly" id="edge120_Node000075_Node000097" title=" " alt="" coords="811,664,874,659,869,662,813,669"/>
+<area shape="rect" id="Node000098" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a994ced2d75b5ee1bd92908a3017ff505" title=" " alt="" coords="887,696,1036,737"/>
+<area shape="poly" id="edge122_Node000075_Node000098" title=" " alt="" coords="811,691,875,702,870,704,813,695"/>
+<area shape="rect" id="Node000078" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a638edeaee4def437f47e344b7b499006" title="Génère un mesh par enveloppe convexe Plus rapide mais moins organique." alt="" coords="1127,762,1301,802"/>
+<area shape="poly" id="edge97_Node000077_Node000078" title=" " alt="" coords="1046,780,1114,781,1109,783,1048,785"/>
+<area shape="rect" id="Node000079" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a8d74983b5bf0ad40e3e1e4f3fe38ae70" title="Génère un mesh par metaballs/marching cubes Crée une surface organique fluide autour des cellules." alt="" coords="1364,867,1535,908"/>
+<area shape="poly" id="edge118_Node000077_Node000079" title=" " alt="" coords="1044,759,1112,748,1217,731,1262,731,1317,748,1353,768,1384,795,1430,854,1425,854,1380,799,1350,773,1315,753,1261,736,1217,736,1112,753,1047,764"/>
+<area shape="poly" id="edge98_Node000078_Node000079" title=" " alt="" coords="1273,800,1317,818,1399,859,1393,860,1315,823,1273,806"/>
+<area shape="poly" id="edge108_Node000079_Node000009" title=" " alt="" coords="1521,906,1537,919,1553,944,1564,968,1572,1015,1569,1061,1559,1106,1550,1151,1547,1196,1550,1218,1557,1240,1568,1263,1585,1286,1596,1298,1591,1298,1581,1289,1563,1266,1552,1242,1545,1219,1542,1196,1545,1150,1554,1105,1564,1060,1567,1015,1559,969,1548,946,1533,923,1521,911"/>
+<area shape="rect" id="Node000080" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a460ae495b54ba3686303960789681d23" title="Ajoute un mesh au phénotype." alt="" coords="1620,580,1770,621"/>
+<area shape="poly" id="edge99_Node000079_Node000080" title=" " alt="" coords="1459,865,1506,781,1541,730,1581,682,1612,653,1649,628,1645,632,1616,657,1585,685,1545,733,1511,784,1463,868"/>
+<area shape="rect" id="Node000084" href="$dd/d51/classphenolab_1_1_mesh_generator.html#aad8c064eb801f1479a248291d4085371" title="Calcule la bounding box de toutes les cellules." alt="" coords="1610,695,1780,736"/>
+<area shape="poly" id="edge104_Node000079_Node000084" title=" " alt="" coords="1463,865,1511,807,1544,774,1581,747,1598,740,1593,743,1584,751,1547,778,1515,810,1467,869"/>
+<area shape="rect" id="Node000085" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a66abfe9153dd2cbfca6dafeefcf8a444" title="Calcule les normales des vertices par interpolation." alt="" coords="1610,1170,1780,1210"/>
+<area shape="poly" id="edge105_Node000079_Node000085" title=" " alt="" coords="1521,906,1537,919,1556,950,1564,981,1564,1011,1560,1040,1557,1069,1557,1098,1565,1126,1585,1155,1598,1168,1593,1168,1581,1159,1560,1128,1552,1099,1551,1069,1555,1040,1558,1011,1558,982,1551,952,1533,923,1520,911"/>
+<area shape="rect" id="Node000087" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a198ecac190b23e1d373b2e5022339c66" title="Calcule la valeur du champ métaball à une position donnée." alt="" coords="1610,760,1780,801"/>
+<area shape="poly" id="edge107_Node000079_Node000087" title=" " alt="" coords="1481,864,1528,837,1582,810,1601,805,1596,808,1584,815,1530,842,1484,869"/>
+<area shape="rect" id="Node000088" href="$d5/dda/classphenolab_1_1_embryo.html#a1b28745c0bcffb1825857ff8645d03d0" title=" " alt="" coords="1604,825,1786,851"/>
+<area shape="poly" id="edge109_Node000079_Node000088" title=" " alt="" coords="1534,868,1615,853,1610,856,1536,873"/>
+<area shape="rect" id="Node000089" href="$d5/dda/classphenolab_1_1_embryo.html#ace63ddc45a604b22cd03d10cab53270a" title=" " alt="" coords="1584,875,1806,900"/>
+<area shape="poly" id="edge110_Node000079_Node000089" title=" " alt="" coords="1534,885,1571,887,1566,888,1536,890"/>
+<area shape="rect" id="Node000090" href="$d5/dda/classphenolab_1_1_embryo.html#a0b257ab451f849a0722d3637952d7202" title=" " alt="" coords="1583,924,1807,950"/>
+<area shape="poly" id="edge111_Node000079_Node000090" title=" " alt="" coords="1535,902,1615,920,1610,921,1536,907"/>
+<area shape="rect" id="Node000091" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a86879ee43392f2fa0d44e25178e86c85" title="Calcule la couleur interpolée à une position donnée Basé sur les cellules proches et leurs types." alt="" coords="1610,1039,1780,1080"/>
+<area shape="poly" id="edge112_Node000079_Node000091" title=" " alt="" coords="1518,906,1536,919,1548,933,1555,947,1561,974,1567,999,1573,1012,1584,1024,1599,1036,1594,1036,1581,1028,1569,1015,1562,1001,1556,975,1550,948,1544,936,1533,923,1518,911"/>
+<area shape="rect" id="Node000093" href="$dd/d51/classphenolab_1_1_mesh_generator.html#ac09d018e2c20457eda9877ed4a8c632b" title="Effectue le marching cubes sur un cube de la grille." alt="" coords="1610,1104,1780,1145"/>
+<area shape="poly" id="edge114_Node000079_Node000093" title=" " alt="" coords="1520,906,1537,919,1552,941,1559,964,1560,1007,1562,1049,1569,1069,1585,1090,1598,1102,1593,1102,1581,1093,1565,1072,1557,1050,1555,1007,1554,965,1547,944,1533,923,1520,911"/>
+<area shape="rect" id="Node000095" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a0bd2e78c095993c522ca3b068d90e484" title="Supprime les vertices dupliqués." alt="" coords="1607,974,1782,1014"/>
+<area shape="poly" id="edge116_Node000079_Node000095" title=" " alt="" coords="1510,906,1536,919,1560,940,1570,950,1584,960,1596,967,1590,968,1581,964,1566,954,1557,944,1533,923,1511,911"/>
+<area shape="rect" id="Node000096" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a1485557799c6f3d9b31dd1cda42df8dd" title=" " alt="" coords="1617,1235,1772,1276"/>
+<area shape="poly" id="edge117_Node000079_Node000096" title=" " alt="" coords="1521,906,1537,919,1560,959,1568,998,1566,1036,1560,1073,1553,1110,1552,1147,1561,1183,1585,1220,1606,1239,1600,1238,1581,1224,1556,1185,1547,1147,1548,1110,1554,1072,1561,1035,1563,998,1555,961,1533,923,1521,911"/>
+<area shape="poly" id="edge100_Node000080_Node000076" title=" " alt="" coords="1718,578,1778,529,1854,477,1873,469,1869,472,1856,482,1781,533,1721,582"/>
+<area shape="poly" id="edge101_Node000080_Node000081" title=" " alt="" coords="1752,578,1870,536,1865,539,1754,582"/>
+<area shape="poly" id="edge102_Node000080_Node000082" title=" " alt="" coords="1769,593,1852,588,1847,590,1771,598"/>
+<area shape="poly" id="edge103_Node000080_Node000083" title=" " alt="" coords="1769,615,1853,636,1848,637,1770,620"/>
+<area shape="rect" id="Node000086" href="$dd/d51/classphenolab_1_1_mesh_generator.html#aaa9c223703b32d9eebc490c1f2c192f9" title="Calcule la normale d&#39;un triangle." alt="" coords="1855,1170,2025,1210"/>
+<area shape="poly" id="edge106_Node000085_Node000086" title=" " alt="" coords="1780,1188,1842,1190,1837,1191,1781,1193"/>
+<area shape="rect" id="Node000092" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a291277a1be45986efcfbb0e4a66f14f4" title="Obtient la couleur d&#39;un type de cellule depuis le génome." alt="" coords="1855,1039,2025,1080"/>
+<area shape="poly" id="edge113_Node000091_Node000092" title=" " alt="" coords="1780,1057,1842,1059,1837,1060,1781,1062"/>
+<area shape="rect" id="Node000094" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a3d0168a817acd11a5bd663e1eced89ac" title=" " alt="" coords="1855,1104,2025,1145"/>
+<area shape="poly" id="edge115_Node000093_Node000094" title=" " alt="" coords="1780,1122,1842,1124,1837,1125,1781,1127"/>
+<area shape="poly" id="edge129_Node000099_Node000074" title=" " alt="" coords="296,654,352,642,348,646,299,658"/>
+<area shape="poly" id="edge128_Node000099_Node000075" title=" " alt="" coords="306,674,594,675,590,679,308,679"/>
+<area shape="poly" id="edge131_Node000100_Node000003" title=" " alt="" coords="548,255,605,268,600,271,551,260"/>
+<area shape="poly" id="edge132_Node000100_Node000004" title=" " alt="" coords="558,234,681,240,747,248,812,260,859,273,905,292,900,294,858,278,811,265,747,253,681,245,561,238"/>
+</map>

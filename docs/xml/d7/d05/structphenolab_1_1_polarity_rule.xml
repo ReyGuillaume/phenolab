@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d7/d05/structphenolab_1_1_polarity_rule" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::PolarityRule</compoundname>
+    <includes refid="d7/d35/_genome_evo_8h" local="no">GenomeEvo.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d7/d05/structphenolab_1_1_polarity_rule_1a880ea4e7ffb887ec587502a895dbd42a" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string phenolab::PolarityRule::axis</definition>
+        <argsstring></argsstring>
+        <name>axis</name>
+        <qualifiedname>phenolab::PolarityRule::axis</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="122" column="17" bodyfile="src/core/evo/GenomeEvo.h" bodystart="122" bodyend="-1"/>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1aa36d56781fbecda274c0b512716e5654" compoundref="d2/dfd/_embryo_8cpp" startline="167" endline="206">phenolab::Embryo::applyCellRules</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d7/d05/structphenolab_1_1_polarity_rule_1afe19b2c8d4d51b803961af34cf4d4388" compoundref="d7/d35/_genome_evo_8h" startline="126" endline="126">PolarityRule</referencedby>
+        <referencedby refid="d8/d47/test__genomeevo__parser_8cpp_1a5dbfcc8d2caaadc07645f3eab060e985" compoundref="d8/d47/test__genomeevo__parser_8cpp" startline="37" endline="42">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aa4b2f62b267e73ec854b7e4434d376fe" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="157" endline="175">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a3b0e41ad0f34a7220fb4c17d61dadfaf" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="255" endline="279">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a1d01338dcbb41d50576a505f7a539764" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="145" endline="154">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2cfd42db1bd68e039ca287b0f1dfb7c8" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="145" endline="152">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d7/d05/structphenolab_1_1_polarity_rule_1a9c15db936a72d687a50523eef781ded0" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::PolarityRule::sensitivity</definition>
+        <argsstring></argsstring>
+        <name>sensitivity</name>
+        <qualifiedname>phenolab::PolarityRule::sensitivity</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="123" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="123" bodyend="-1"/>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d7/d05/structphenolab_1_1_polarity_rule_1afe19b2c8d4d51b803961af34cf4d4388" compoundref="d7/d35/_genome_evo_8h" startline="126" endline="126">PolarityRule</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aa4b2f62b267e73ec854b7e4434d376fe" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="157" endline="175">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a1d01338dcbb41d50576a505f7a539764" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="145" endline="154">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1aa8eba2be046b57b25fce8873b53c9fb1" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="262" endline="269">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d7/d05/structphenolab_1_1_polarity_rule_1a8e12aab7e15470cd28aff6b0027c63ed" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string phenolab::PolarityRule::morphogenGradient</definition>
+        <argsstring></argsstring>
+        <name>morphogenGradient</name>
+        <qualifiedname>phenolab::PolarityRule::morphogenGradient</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="124" column="17" bodyfile="src/core/evo/GenomeEvo.h" bodystart="124" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a1d01338dcbb41d50576a505f7a539764" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="145" endline="154">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d7/d05/structphenolab_1_1_polarity_rule_1afe19b2c8d4d51b803961af34cf4d4388" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::PolarityRule::PolarityRule</definition>
+        <argsstring>()</argsstring>
+        <name>PolarityRule</name>
+        <qualifiedname>phenolab::PolarityRule::PolarityRule</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="126" column="5" bodyfile="src/core/evo/GenomeEvo.h" bodystart="126" bodyend="126"/>
+        <references refid="d7/d05/structphenolab_1_1_polarity_rule_1a880ea4e7ffb887ec587502a895dbd42a" compoundref="d7/d35/_genome_evo_8h" startline="122">axis</references>
+        <references refid="d7/d05/structphenolab_1_1_polarity_rule_1a9c15db936a72d687a50523eef781ded0" compoundref="d7/d35/_genome_evo_8h" startline="123">sensitivity</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/core/evo/GenomeEvo.h" line="121" column="1" bodyfile="src/core/evo/GenomeEvo.h" bodystart="121" bodyend="127"/>
+    <listofallmembers>
+      <member refid="d7/d05/structphenolab_1_1_polarity_rule_1a880ea4e7ffb887ec587502a895dbd42a" prot="public" virt="non-virtual"><scope>phenolab::PolarityRule</scope><name>axis</name></member>
+      <member refid="d7/d05/structphenolab_1_1_polarity_rule_1a8e12aab7e15470cd28aff6b0027c63ed" prot="public" virt="non-virtual"><scope>phenolab::PolarityRule</scope><name>morphogenGradient</name></member>
+      <member refid="d7/d05/structphenolab_1_1_polarity_rule_1afe19b2c8d4d51b803961af34cf4d4388" prot="public" virt="non-virtual"><scope>phenolab::PolarityRule</scope><name>PolarityRule</name></member>
+      <member refid="d7/d05/structphenolab_1_1_polarity_rule_1a9c15db936a72d687a50523eef781ded0" prot="public" virt="non-virtual"><scope>phenolab::PolarityRule</scope><name>sensitivity</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

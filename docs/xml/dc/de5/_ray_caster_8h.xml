@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dc/de5/_ray_caster_8h" kind="file" language="C++">
+    <compoundname>RayCaster.h</compoundname>
+    <includes local="no">glm/glm.hpp</includes>
+    <includes local="no">optional</includes>
+    <includes local="no">vector</includes>
+    <includedby refid="d0/d9a/_ray_caster_8cpp" local="yes">src/renderer/RayCaster.cpp</includedby>
+    <includedby refid="d0/db8/_viewport3_d_8cpp" local="yes">src/ui/Viewport3D.cpp</includedby>
+    <includedby refid="df/d04/test__picking_8cpp" local="yes">tests/renderer/test_picking.cpp</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>src/renderer/RayCaster.h</label>
+        <link refid="dc/de5/_ray_caster_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>glm/glm.hpp</label>
+      </node>
+      <node id="3">
+        <label>optional</label>
+      </node>
+      <node id="4">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>src/renderer/RayCaster.cpp</label>
+        <link refid="d0/d9a/_ray_caster_8cpp"/>
+      </node>
+      <node id="1">
+        <label>src/renderer/RayCaster.h</label>
+        <link refid="dc/de5/_ray_caster_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>src/ui/Viewport3D.cpp</label>
+        <link refid="d0/db8/_viewport3_d_8cpp"/>
+      </node>
+      <node id="4">
+        <label>tests/renderer/test_picking.cpp</label>
+        <link refid="df/d04/test__picking_8cpp"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="d3/da0/structphenolab_1_1_ray" prot="public">phenolab::Ray</innerclass>
+    <innerclass refid="d2/d5e/structphenolab_1_1_ray_hit" prot="public">phenolab::RayHit</innerclass>
+    <innerclass refid="d4/dd7/classphenolab_1_1_ray_caster" prot="public">phenolab::RayCaster</innerclass>
+    <innernamespace refid="df/d73/namespacephenolab">phenolab</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;glm/glm.hpp&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;optional&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;vector&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref><sp/>{</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="d3/da0/structphenolab_1_1_ray" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="d3/da0/structphenolab_1_1_ray" kindref="compound">Ray</ref><sp/>{</highlight></codeline>
+<codeline lineno="13" refid="d3/da0/structphenolab_1_1_ray_1aaeb556b019f834dc443434043101d873" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/><ref refid="d3/da0/structphenolab_1_1_ray_1aaeb556b019f834dc443434043101d873" kindref="member">origin</ref>;</highlight></codeline>
+<codeline lineno="14" refid="d3/da0/structphenolab_1_1_ray_1af6f5006850173038044a89a0bdd60688" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/><ref refid="d3/da0/structphenolab_1_1_ray_1af6f5006850173038044a89a0bdd60688" kindref="member">direction</ref>;<sp/><sp/></highlight><highlight class="comment">//<sp/>Must<sp/>be<sp/>normalized</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="19" refid="d3/da0/structphenolab_1_1_ray_1ac66ac66f1400183d4566583388ae85c2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/><ref refid="d3/da0/structphenolab_1_1_ray_1ac66ac66f1400183d4566583388ae85c2" kindref="member">at</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>t)</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d3/da0/structphenolab_1_1_ray_1aaeb556b019f834dc443434043101d873" kindref="member">origin</ref><sp/>+<sp/>t<sp/>*<sp/><ref refid="d3/da0/structphenolab_1_1_ray_1af6f5006850173038044a89a0bdd60688" kindref="member">direction</ref>;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="22"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="d2/d5e/structphenolab_1_1_ray_hit" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="d2/d5e/structphenolab_1_1_ray_hit_1a4e6d5dc51add8ceae81c53f2757aeea6" kindref="member">RayHit</ref><sp/>{</highlight></codeline>
+<codeline lineno="28" refid="d2/d5e/structphenolab_1_1_ray_hit_1a668e3dc34b671f8f3e00dcd7565b7f0c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d2/d5e/structphenolab_1_1_ray_hit_1a668e3dc34b671f8f3e00dcd7565b7f0c" kindref="member">distance</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Distance<sp/>along<sp/>ray<sp/>to<sp/>hit<sp/>point</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="d2/d5e/structphenolab_1_1_ray_hit_1afeeabf0762219cb35f92f68c95811d2f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/><ref refid="d2/d5e/structphenolab_1_1_ray_hit_1afeeabf0762219cb35f92f68c95811d2f" kindref="member">hitPoint</ref>;<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>World<sp/>space<sp/>hit<sp/>position</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="d2/d5e/structphenolab_1_1_ray_hit_1aa7c3268a3e210b9cec3e6bf3b1321582" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/><ref refid="d2/d5e/structphenolab_1_1_ray_hit_1aa7c3268a3e210b9cec3e6bf3b1321582" kindref="member">normal</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Interpolated<sp/>normal<sp/>at<sp/>hit<sp/>point</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="d2/d5e/structphenolab_1_1_ray_hit_1a76eb09c3d3d78feb423bf1e642d7aea2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/><ref refid="d2/d5e/structphenolab_1_1_ray_hit_1a76eb09c3d3d78feb423bf1e642d7aea2" kindref="member">barycentric</ref>;<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Barycentric<sp/>coordinates<sp/>(u,<sp/>v,<sp/>w)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="d2/d5e/structphenolab_1_1_ray_hit_1a1868b46369dd0054dbbdc36f30f3aae5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="d2/d5e/structphenolab_1_1_ray_hit_1a1868b46369dd0054dbbdc36f30f3aae5" kindref="member">triangleIndex</ref>;<sp/><sp/></highlight><highlight class="comment">//<sp/>Index<sp/>of<sp/>hit<sp/>triangle</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="34" refid="d2/d5e/structphenolab_1_1_ray_hit_1a4e6d5dc51add8ceae81c53f2757aeea6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d2/d5e/structphenolab_1_1_ray_hit_1a4e6d5dc51add8ceae81c53f2757aeea6" kindref="member">RayHit</ref>()<sp/>:<sp/><ref refid="d2/d5e/structphenolab_1_1_ray_hit_1a668e3dc34b671f8f3e00dcd7565b7f0c" kindref="member">distance</ref>(std::numeric_limits&lt;float&gt;::max()),<sp/></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d2/d5e/structphenolab_1_1_ray_hit_1a1868b46369dd0054dbbdc36f30f3aae5" kindref="member">triangleIndex</ref>(static_cast&lt;uint32_t&gt;(-1))<sp/>{}</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="37" refid="d2/d5e/structphenolab_1_1_ray_hit_1a5cf60d62c8a896d7afed2409325b08b1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d2/d5e/structphenolab_1_1_ray_hit_1a5cf60d62c8a896d7afed2409325b08b1" kindref="member">isValid</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d2/d5e/structphenolab_1_1_ray_hit_1a1868b46369dd0054dbbdc36f30f3aae5" kindref="member">triangleIndex</ref><sp/>!=<sp/></highlight><highlight class="keyword">static_cast&lt;</highlight><highlight class="normal">uint32_t</highlight><highlight class="keyword">&gt;</highlight><highlight class="normal">(-1);<sp/>}</highlight></codeline>
+<codeline lineno="38"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="d4/dd7/classphenolab_1_1_ray_caster" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6" kindref="member">RayCaster</ref><sp/>{</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="47" refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6" kindref="member">RayCaster</ref>()<sp/>=<sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="48" refid="d4/dd7/classphenolab_1_1_ray_caster_1a25261ff9fe25d81c7b5c04d8357d0c19" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a25261ff9fe25d81c7b5c04d8357d0c19" kindref="member">~RayCaster</ref>()<sp/>=<sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Non-copyable,<sp/>movable</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51" refid="d4/dd7/classphenolab_1_1_ray_caster_1a679b27792b8d65a19097e7b97ec3de8a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a679b27792b8d65a19097e7b97ec3de8a" kindref="member">RayCaster</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6" kindref="member">RayCaster</ref>&amp;)<sp/>=<sp/></highlight><highlight class="keyword">delete</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="52" refid="d4/dd7/classphenolab_1_1_ray_caster_1acce4b29ec46d1fbf6f2cf99b6d4d7d82" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6" kindref="member">RayCaster</ref>&amp;<sp/><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1acce4b29ec46d1fbf6f2cf99b6d4d7d82" kindref="member">operator=</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6" kindref="member">RayCaster</ref>&amp;)<sp/>=<sp/></highlight><highlight class="keyword">delete</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="53" refid="d4/dd7/classphenolab_1_1_ray_caster_1a6944530c3666a2648fe174be6e94abcb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a6944530c3666a2648fe174be6e94abcb" kindref="member">RayCaster</ref>(<ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6" kindref="member">RayCaster</ref>&amp;&amp;)<sp/>=<sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="54" refid="d4/dd7/classphenolab_1_1_ray_caster_1a8bdbd3bc0bbdaeebf9c6742b6f9ae485" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6" kindref="member">RayCaster</ref>&amp;<sp/><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a8bdbd3bc0bbdaeebf9c6742b6f9ae485" kindref="member">operator=</ref>(<ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6" kindref="member">RayCaster</ref>&amp;&amp;)<sp/>=<sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="d3/da0/structphenolab_1_1_ray" kindref="compound">Ray</ref><sp/><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a0667084dd6f36511a0b43e118b66c9e1" kindref="member">createRayFromScreen</ref>(</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>mouseX,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>mouseY,</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>screenWidth,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>screenHeight,</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>glm::mat4&amp;<sp/>viewMatrix,</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>glm::mat4&amp;<sp/>projectionMatrix</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>);</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1af430f4eba3976a6b00ad6fbf947d01f9" kindref="member">intersectTriangle</ref>(</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d3/da0/structphenolab_1_1_ray" kindref="compound">Ray</ref>&amp;<sp/>ray,</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>glm::vec3&amp;<sp/>v0,</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>glm::vec3&amp;<sp/>v1,</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>glm::vec3&amp;<sp/>v2,</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">&amp;<sp/>t,</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">&amp;<sp/>u,</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">&amp;<sp/>v</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/>);</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="d2/d5e/structphenolab_1_1_ray_hit" kindref="compound">RayHit</ref><sp/><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1aa03531721576bb10a3b9875bfa3fa2e4" kindref="member">intersectMesh</ref>(</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d3/da0/structphenolab_1_1_ray" kindref="compound">Ray</ref>&amp;<sp/>ray,</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::vector&lt;glm::vec3&gt;&amp;<sp/>vertices,</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::vector&lt;uint32_t&gt;&amp;<sp/>indices,</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::vector&lt;glm::vec3&gt;&amp;<sp/>normals</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/>);</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="108" refid="d4/dd7/classphenolab_1_1_ray_caster_1a88ea1b254c41500df61829d849e493ca" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a88ea1b254c41500df61829d849e493ca" kindref="member">EPSILON</ref><sp/>=<sp/>1e-6f;</highlight></codeline>
+<codeline lineno="109"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>phenolab</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/renderer/RayCaster.h"/>
+  </compounddef>
+</doxygen>

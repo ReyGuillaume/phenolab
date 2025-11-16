@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d8/d6b/src_2core_2evo_2_r_e_a_d_m_e_8md" kind="file" language="Markdown">
+    <compoundname>README.md</compoundname>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline><highlight class="normal">#<sp/>src/core/evo/</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Ce<sp/>répertoire<sp/>contient<sp/>les<sp/>classes<sp/>principales<sp/>du<sp/>système<sp/>Evo-Devo<sp/>de<sp/>PhenoLab.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Contenu</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>GenomeEvo</highlight></codeline>
+<codeline><highlight class="normal">**Fichiers**:<sp/>`GenomeEvo.h`,<sp/>`GenomeEvo.cpp`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Représente<sp/>le<sp/>génome<sp/>Evo-Devo<sp/>complet<sp/>:</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Morphogènes<sp/>(diffusion,<sp/>decay,<sp/>production)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Organisateurs<sp/>(sources,<sp/>puits,<sp/>gradients)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Règles<sp/>cellulaires<sp/>(prolifération,<sp/>différenciation,<sp/>polarité)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Paramètres<sp/>mécaniques<sp/>et<sp/>de<sp/>rendu</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Métadonnées<sp/>(id,<sp/>génération,<sp/>parents)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>GenomeEvoParser</highlight></codeline>
+<codeline><highlight class="normal">**Fichiers**:<sp/>`GenomeEvoParser.h`,<sp/>`GenomeEvoParser.cpp`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Parser<sp/>robuste<sp/>pour<sp/>charger<sp/>des<sp/>génomes<sp/>depuis<sp/>JSON<sp/>:</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Parsing<sp/>avec<sp/>validation</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Messages<sp/>d&apos;erreur<sp/>détaillés</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Support<sp/>de<sp/>valeurs<sp/>par<sp/>défaut</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Gestion<sp/>des<sp/>erreurs<sp/>de<sp/>syntaxe</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Embryo</highlight></codeline>
+<codeline><highlight class="normal">**Fichiers**:<sp/>`Embryo.h`,<sp/>`Embryo.cpp`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Structure<sp/>représentant<sp/>un<sp/>organisme<sp/>en<sp/>développement<sp/>:</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Grille/graph<sp/>de<sp/>cellules</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Morphogènes<sp/>actifs</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Horloge<sp/>de<sp/>développement</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Queries<sp/>spatiales<sp/>(voisins,<sp/>radius)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>DeveloperEvo</highlight></codeline>
+<codeline><highlight class="normal">**Fichiers**:<sp/>`DeveloperEvo.h`,<sp/>`DeveloperEvo.cpp`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Moteur<sp/>de<sp/>développement<sp/>transformant<sp/>un<sp/>génome<sp/>en<sp/>phénotype<sp/>:</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Initialisation<sp/>de<sp/>l&apos;embryon</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Boucle<sp/>de<sp/>simulation<sp/>(diffusion,<sp/>prolifération,<sp/>différenciation,<sp/>mécanique)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Génération<sp/>du<sp/>Phenotype<sp/>final</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Logs<sp/>et<sp/>gestion<sp/>d&apos;erreurs</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Dépendances</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">-<sp/>`src/biology/`<sp/>:<sp/>Cell,<sp/>Morphogen</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`src/core/Phenotype.h`<sp/>:<sp/>sortie<sp/>du<sp/>développement</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`nlohmann/json`<sp/>:<sp/>parsing<sp/>JSON</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Phase<sp/>de<sp/>développement</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Ces<sp/>classes<sp/>seront<sp/>implémentées<sp/>dans<sp/>la<sp/>**Phase<sp/>2**<sp/>de<sp/>la<sp/>roadmap<sp/>Evo-Devo.</highlight></codeline>
+    </programlisting>
+    <location file="src/core/evo/README.md"/>
+  </compounddef>
+</doxygen>

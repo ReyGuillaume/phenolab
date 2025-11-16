@@ -1,0 +1,33 @@
+<map id="PhenoLab::EditorPanel" name="PhenoLab::EditorPanel">
+<area shape="rect" id="Node000001" title="Panel d&#39;édition JSON Evo&#45;Devo." alt="" coords="1469,18,1623,44"/>
+<area shape="rect" id="Node000002" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html" title="Contrôleur de simulation Evo&#45;Devo." alt="" coords="1813,45,2017,71"/>
+<area shape="poly" id="edge2_Node000002_Node000001" title=" " alt="" coords="1638,26,1712,26,1789,31,1858,45,1853,44,1788,37,1712,32,1639,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1795,64,1723,66,1647,60,1590,47,1590,42,1648,54,1723,60,1800,64"/>
+<area shape="rect" id="Node000003" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html" title="Viewport 3D OpenGL pour afficher les créatures Evo&#45;Devo." alt="" coords="1468,98,1624,124"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="1639,105,1712,99,1788,89,1869,72,1874,71,1789,94,1713,104,1639,110"/>
+<area shape="rect" id="Node000004" href="$dc/d50/structphenolab_1_1_bounding_box.html" title="Structure représentant une bounding box (AABB)." alt="" coords="1132,72,1290,97"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="1306,89,1471,105,1465,105,1306,95"/>
+<area shape="rect" id="Node000005" href="$d5/dda/classphenolab_1_1_embryo.html" title=" " alt="" coords="1148,125,1274,151"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="1289,136,1364,135,1444,129,1484,125,1490,124,1445,134,1365,140,1290,142"/>
+<area shape="rect" id="Node000006" href="$db/d31/classphenolab_1_1_genome_evo.html" title=" " alt="" coords="870,125,1023,151"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="1038,135,1150,138,1145,138,1039,141"/>
+<area shape="rect" id="Node000007" href="$d7/db7/structphenolab_1_1_meta_data.html" title=" " alt="" coords="606,16,745,41"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="760,43,804,55,847,71,893,97,931,125,925,124,890,101,845,76,802,60,760,48"/>
+<area shape="rect" id="Node000008" href="$d5/db1/structphenolab_1_1_axes.html" title=" " alt="" coords="620,65,731,91"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="747,91,888,124,882,125,746,96"/>
+<area shape="rect" id="Node000009" href="$d3/d66/structphenolab_1_1_axis.html" title=" " alt="" coords="257,68,364,93"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="379,77,622,77,617,80,380,83"/>
+<area shape="rect" id="Node000010" href="$d1/d74/structphenolab_1_1_vec3.html" title=" " alt="" coords="5,96,117,121"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="131,98,258,85,254,89,133,103"/>
+<area shape="rect" id="Node000014" href="$d4/dd8/structphenolab_1_1_mechanics.html" title=" " alt="" coords="423,125,567,151"/>
+<area shape="poly" id="edge15_Node000014_Node000010" title=" " alt="" coords="125,123,141,125,216,133,291,137,425,139,420,141,291,142,215,138,140,130,127,128"/>
+<area shape="rect" id="Node000011" href="$d9/d32/structphenolab_1_1_cell_rules.html" title=" " alt="" coords="606,186,745,212"/>
+<area shape="poly" id="edge11_Node000006_Node000011" title=" " alt="" coords="760,192,845,177,884,164,916,152,921,151,885,169,846,182,760,197"/>
+<area shape="rect" id="Node000012" href="$d1/d0e/structphenolab_1_1_proliferation_rule.html" title=" " alt="" coords="222,180,399,205"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="415,192,609,198,603,198,415,197"/>
+<area shape="rect" id="Node000013" href="$d7/d05/structphenolab_1_1_polarity_rule.html" title=" " alt="" coords="234,233,386,259"/>
+<area shape="poly" id="edge13_Node000011_Node000013" title=" " alt="" coords="402,240,482,234,567,224,626,213,631,212,568,229,483,239,402,245"/>
+<area shape="poly" id="edge14_Node000006_Node000014" title=" " alt="" coords="582,135,872,137,866,138,583,141"/>
+<area shape="rect" id="Node000015" href="$d3/dc0/structphenolab_1_1_render_params.html" title=" " alt="" coords="591,236,760,261"/>
+<area shape="poly" id="edge16_Node000006_Node000015" title=" " alt="" coords="775,238,810,230,845,217,871,202,895,184,931,152,936,150,899,188,874,207,847,222,812,235,776,243"/>
+</map>

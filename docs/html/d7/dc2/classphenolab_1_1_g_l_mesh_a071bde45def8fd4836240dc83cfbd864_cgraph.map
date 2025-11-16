@@ -1,0 +1,5 @@
+<map id="phenolab::GLMesh::~GLMesh" name="phenolab::GLMesh::~GLMesh">
+<area shape="rect" id="Node000001" title="Destructeur &#45; libère automatiquement les buffers OpenGL." alt="" coords="5,5,144,46"/>
+<area shape="rect" id="Node000002" href="$d7/dc2/classphenolab_1_1_g_l_mesh.html#a204cb8d0f43dff8b04a2260fd6fa6f06" title="Libère les buffers OpenGL." alt="" coords="192,13,375,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,23,179,25,173,26,144,28"/>
+</map>

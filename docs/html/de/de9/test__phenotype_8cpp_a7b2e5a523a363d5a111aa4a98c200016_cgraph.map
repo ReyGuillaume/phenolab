@@ -1,0 +1,9 @@
+<map id="TEST" name="TEST">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,78,61,104"/>
+<area shape="rect" id="Node000002" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a7868e7bca0b3be0a72482a9f0e21400d" title="Retourne le nombre d&#39;indices." alt="" coords="109,5,258,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="60,77,122,50,120,55,62,81"/>
+<area shape="rect" id="Node000003" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a451a543afcc90a16e90b3dd1d44c2d6e" title="Retourne le nombre de triangles." alt="" coords="109,71,258,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="60,88,96,89,91,93,62,94"/>
+<area shape="rect" id="Node000004" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a2b54f12bd3dce0b3ff8340d7079dce52" title="Retourne le nombre de vertices." alt="" coords="109,136,258,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="61,100,123,128,119,131,61,105"/>
+</map>

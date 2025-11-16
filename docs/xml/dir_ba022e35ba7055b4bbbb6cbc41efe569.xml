@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dir_ba022e35ba7055b4bbbb6cbc41efe569" kind="dir">
+    <compoundname>src/biology</compoundname>
+    <innerfile refid="dd/ddd/_cell_8cpp">Cell.cpp</innerfile>
+    <innerfile refid="dd/dcf/_cell_8h">Cell.h</innerfile>
+    <innerfile refid="d4/d71/_mesh_generator_8cpp">MeshGenerator.cpp</innerfile>
+    <innerfile refid="d4/d0d/_mesh_generator_8h">MeshGenerator.h</innerfile>
+    <innerfile refid="df/db0/_morphogen_8cpp">Morphogen.cpp</innerfile>
+    <innerfile refid="d6/d2b/_morphogen_8h">Morphogen.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<sect1 id="dir_ba022e35ba7055b4bbbb6cbc41efe569_1autotoc_md0">
+<title>src/biology/</title><para>Ce répertoire contient les concepts biologiques fondamentaux du système Evo-Devo.</para>
+</sect1>
+<sect1 id="dir_ba022e35ba7055b4bbbb6cbc41efe569_1autotoc_md1">
+<title>Contenu</title><sect2 id="dir_ba022e35ba7055b4bbbb6cbc41efe569_1autotoc_md2">
+<title>Cell</title><para><bold>Fichiers</bold>: <computeroutput><ref refid="dd/dcf/_cell_8h" kindref="compound">Cell.h</ref></computeroutput>, <computeroutput><ref refid="dd/ddd/_cell_8cpp" kindref="compound">Cell.cpp</ref></computeroutput></para>
+<para>Représente une cellule dans l&apos;embryon :<itemizedlist>
+<listitem><para><bold>Type cellulaire</bold> : stem, differentiated, fin_cell, etc.</para>
+</listitem><listitem><para><bold>Position 3D</bold> : coordonnées dans l&apos;espace embryonnaire</para>
+</listitem><listitem><para><bold>État génétique</bold> : gènes actifs/inactifs</para>
+</listitem><listitem><para><bold>Récepteurs morphogènes</bold> : concentrations locales</para>
+</listitem><listitem><para><bold>Méthodes</bold> :<itemizedlist>
+<listitem><para><computeroutput>canDivide()</computeroutput> : vérifier si la cellule peut se diviser</para>
+</listitem><listitem><para><computeroutput>shouldDifferentiate()</computeroutput> : évaluer si différenciation nécessaire</para>
+</listitem><listitem><para><computeroutput>divide()</computeroutput> : créer cellule fille</para>
+</listitem><listitem><para><computeroutput>differentiate()</computeroutput> : changer de type</para>
+</listitem></itemizedlist>
+</para>
+</listitem><listitem><para><bold>Mécanique</bold> : connections, forces, vélocité</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="dir_ba022e35ba7055b4bbbb6cbc41efe569_1autotoc_md3">
+<title>Morphogen</title><para><bold>Fichiers</bold>: <computeroutput><ref refid="d6/d2b/_morphogen_8h" kindref="compound">Morphogen.h</ref></computeroutput>, <computeroutput><ref refid="df/db0/_morphogen_8cpp" kindref="compound">Morphogen.cpp</ref></computeroutput></para>
+<para>Substance chimique diffusant dans l&apos;embryon :<itemizedlist>
+<listitem><para><bold>Nom</bold> : identifiant du morphogène</para>
+</listitem><listitem><para><bold>Concentration</bold> : map&lt;Cell*, float&gt; pour stockage spatial</para>
+</listitem><listitem><para><bold>Paramètres</bold> :<itemizedlist>
+<listitem><para><computeroutput>diffusion</computeroutput> : vitesse de diffusion</para>
+</listitem><listitem><para><computeroutput>decay</computeroutput> : taux de dégradation</para>
+</listitem><listitem><para><computeroutput>production</computeroutput> : taux de production</para>
+</listitem></itemizedlist>
+</para>
+</listitem><listitem><para><bold>Méthodes</bold> :<itemizedlist>
+<listitem><para><computeroutput>diffuse()</computeroutput> : propager la concentration</para>
+</listitem><listitem><para><computeroutput>decay()</computeroutput> : appliquer la dégradation</para>
+</listitem><listitem><para><computeroutput>produceAt(Cell*, float)</computeroutput> : produire à une position</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="dir_ba022e35ba7055b4bbbb6cbc41efe569_1autotoc_md4">
+<title>MeshGenerator</title><para><bold>Fichiers</bold>: <computeroutput><ref refid="d4/d0d/_mesh_generator_8h" kindref="compound">MeshGenerator.h</ref></computeroutput>, <computeroutput><ref refid="d4/d71/_mesh_generator_8cpp" kindref="compound">MeshGenerator.cpp</ref></computeroutput></para>
+<para>Convertit un embryon en géométrie 3D :<itemizedlist>
+<listitem><para><bold>Entrée</bold> : Embryo + GenomeEvo</para>
+</listitem><listitem><para><bold>Sortie</bold> : Phenotype</para>
+</listitem><listitem><para><bold>Algorithmes</bold> :<itemizedlist>
+<listitem><para>Metaball / Marching cubes</para>
+</listitem><listitem><para>Génération de surface depuis points cellulaires</para>
+</listitem><listitem><para>Subdivision adaptative</para>
+</listitem></itemizedlist>
+</para>
+</listitem><listitem><para><bold>Rendu</bold> :<itemizedlist>
+<listitem><para>Couleurs selon types cellulaires</para>
+</listitem><listitem><para>Épaisseur/texture selon différenciation</para>
+</listitem><listitem><para>Calcul de normales et tangentes</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+</sect1>
+<sect1 id="dir_ba022e35ba7055b4bbbb6cbc41efe569_1autotoc_md5">
+<title>Concepts biologiques</title><sect2 id="dir_ba022e35ba7055b4bbbb6cbc41efe569_1autotoc_md6">
+<title>Morphogenèse</title><para>Les morphogènes créent des gradients de concentration qui influencent le développement cellulaire, similaire aux processus biologiques réels (ex: gradient BMP, Sonic Hedgehog).</para>
+</sect2>
+<sect2 id="dir_ba022e35ba7055b4bbbb6cbc41efe569_1autotoc_md7">
+<title>Différenciation</title><para>Les cellules changent de type en fonction des signaux morphogénétiques, permettant l&apos;émergence de structures spécialisées.</para>
+</sect2>
+<sect2 id="dir_ba022e35ba7055b4bbbb6cbc41efe569_1autotoc_md8">
+<title>Polarité</title><para>Les axes embryonnaires (AP, DV, LR) guident l&apos;orientation de la croissance et des divisions.</para>
+</sect2>
+</sect1>
+<sect1 id="dir_ba022e35ba7055b4bbbb6cbc41efe569_1autotoc_md9">
+<title>Dépendances</title><para><itemizedlist>
+<listitem><para><computeroutput><ref refid="d5/ddc/_basic_types_8h" kindref="compound">src/core/BasicTypes.h</ref></computeroutput> : Vec3, Color</para>
+</listitem><listitem><para><computeroutput><ref refid="db/df6/_phenotype_8h" kindref="compound">src/core/Phenotype.h</ref></computeroutput> : sortie géométrique</para>
+</listitem><listitem><para><computeroutput>src/core/evo/</computeroutput> : GenomeEvo, Embryo</para>
+</listitem></itemizedlist>
+</para>
+</sect1>
+<sect1 id="dir_ba022e35ba7055b4bbbb6cbc41efe569_1autotoc_md10">
+<title>Phase de développement</title><para>Ces classes seront implémentées dans la <bold>Phase 2</bold> de la roadmap Evo-Devo. </para>
+</sect1>
+    </detaileddescription>
+    <location file="src/biology/"/>
+  </compounddef>
+</doxygen>

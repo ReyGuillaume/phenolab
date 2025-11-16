@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d0/d1f/structphenolab_1_1_stop_conditions" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::StopConditions</compoundname>
+    <includes refid="d7/d35/_genome_evo_8h" local="no">GenomeEvo.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d0/d1f/structphenolab_1_1_stop_conditions_1a302acc94d0c009a52ea0f0f2e4dd46c1" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int phenolab::StopConditions::minCells</definition>
+        <argsstring></argsstring>
+        <name>minCells</name>
+        <qualifiedname>phenolab::StopConditions::minCells</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="200" column="9" bodyfile="src/core/evo/GenomeEvo.h" bodystart="200" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d0/d1f/structphenolab_1_1_stop_conditions_1aea5cf631425c1af087b2a91255e53392" compoundref="d7/d35/_genome_evo_8h" startline="205" endline="209">StopConditions</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a9e99c44a278910a307707ccb384a4ae0" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="236" endline="252">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d0/d1f/structphenolab_1_1_stop_conditions_1a95638ead802cf2dbff7215d71ecfdb40" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int phenolab::StopConditions::maxCells</definition>
+        <argsstring></argsstring>
+        <name>maxCells</name>
+        <qualifiedname>phenolab::StopConditions::maxCells</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="201" column="9" bodyfile="src/core/evo/GenomeEvo.h" bodystart="201" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d0/d1f/structphenolab_1_1_stop_conditions_1aea5cf631425c1af087b2a91255e53392" compoundref="d7/d35/_genome_evo_8h" startline="205" endline="209">StopConditions</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae6427a6d7bb66c05d219070d50854829" compoundref="d3/d44/test__embryo__step_8cpp" startline="395" endline="419">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a9e99c44a278910a307707ccb384a4ae0" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="236" endline="252">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d0/d1f/structphenolab_1_1_stop_conditions_1a49669e15ca48c39807121cc84c5b5d3a" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool phenolab::StopConditions::stabilization</definition>
+        <argsstring></argsstring>
+        <name>stabilization</name>
+        <qualifiedname>phenolab::StopConditions::stabilization</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="202" column="10" bodyfile="src/core/evo/GenomeEvo.h" bodystart="202" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d0/d1f/structphenolab_1_1_stop_conditions_1aea5cf631425c1af087b2a91255e53392" compoundref="d7/d35/_genome_evo_8h" startline="205" endline="209">StopConditions</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a9e99c44a278910a307707ccb384a4ae0" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="236" endline="252">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d0/d1f/structphenolab_1_1_stop_conditions_1a3e80cf9df627ccee1c1b57ac02ecbc79" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::StopConditions::stabilizationThreshold</definition>
+        <argsstring></argsstring>
+        <name>stabilizationThreshold</name>
+        <qualifiedname>phenolab::StopConditions::stabilizationThreshold</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="203" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="203" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d0/d1f/structphenolab_1_1_stop_conditions_1aea5cf631425c1af087b2a91255e53392" compoundref="d7/d35/_genome_evo_8h" startline="205" endline="209">StopConditions</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a9e99c44a278910a307707ccb384a4ae0" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="236" endline="252">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d0/d1f/structphenolab_1_1_stop_conditions_1aea5cf631425c1af087b2a91255e53392" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::StopConditions::StopConditions</definition>
+        <argsstring>()</argsstring>
+        <name>StopConditions</name>
+        <qualifiedname>phenolab::StopConditions::StopConditions</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="205" column="5" bodyfile="src/core/evo/GenomeEvo.h" bodystart="205" bodyend="209"/>
+        <references refid="d0/d1f/structphenolab_1_1_stop_conditions_1a95638ead802cf2dbff7215d71ecfdb40" compoundref="d7/d35/_genome_evo_8h" startline="201">maxCells</references>
+        <references refid="d0/d1f/structphenolab_1_1_stop_conditions_1a302acc94d0c009a52ea0f0f2e4dd46c1" compoundref="d7/d35/_genome_evo_8h" startline="200">minCells</references>
+        <references refid="d0/d1f/structphenolab_1_1_stop_conditions_1a49669e15ca48c39807121cc84c5b5d3a" compoundref="d7/d35/_genome_evo_8h" startline="202">stabilization</references>
+        <references refid="d0/d1f/structphenolab_1_1_stop_conditions_1a3e80cf9df627ccee1c1b57ac02ecbc79" compoundref="d7/d35/_genome_evo_8h" startline="203">stabilizationThreshold</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/core/evo/GenomeEvo.h" line="199" column="1" bodyfile="src/core/evo/GenomeEvo.h" bodystart="199" bodyend="210"/>
+    <listofallmembers>
+      <member refid="d0/d1f/structphenolab_1_1_stop_conditions_1a95638ead802cf2dbff7215d71ecfdb40" prot="public" virt="non-virtual"><scope>phenolab::StopConditions</scope><name>maxCells</name></member>
+      <member refid="d0/d1f/structphenolab_1_1_stop_conditions_1a302acc94d0c009a52ea0f0f2e4dd46c1" prot="public" virt="non-virtual"><scope>phenolab::StopConditions</scope><name>minCells</name></member>
+      <member refid="d0/d1f/structphenolab_1_1_stop_conditions_1a49669e15ca48c39807121cc84c5b5d3a" prot="public" virt="non-virtual"><scope>phenolab::StopConditions</scope><name>stabilization</name></member>
+      <member refid="d0/d1f/structphenolab_1_1_stop_conditions_1a3e80cf9df627ccee1c1b57ac02ecbc79" prot="public" virt="non-virtual"><scope>phenolab::StopConditions</scope><name>stabilizationThreshold</name></member>
+      <member refid="d0/d1f/structphenolab_1_1_stop_conditions_1aea5cf631425c1af087b2a91255e53392" prot="public" virt="non-virtual"><scope>phenolab::StopConditions</scope><name>StopConditions</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

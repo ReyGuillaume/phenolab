@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="df/d2e/docs_2architecture_2_r_e_a_d_m_e_8md" kind="file" language="Markdown">
+    <compoundname>README.md</compoundname>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline><highlight class="normal">#<sp/>Architecture<sp/>Diagrams</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">This<sp/>directory<sp/>contains<sp/>architectural<sp/>documentation<sp/>for<sp/>the<sp/>PhenoLab<sp/>Evo-Devo<sp/>system.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Planned<sp/>Diagrams</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Core<sp/>System<sp/>(Phase<sp/>2)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**GenomeEvo<sp/>Structure**:<sp/>Class<sp/>diagram<sp/>showing<sp/>genome<sp/>data<sp/>structures</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Development<sp/>Pipeline**:<sp/>Sequence<sp/>diagram<sp/>of<sp/>GenomeEvo<sp/>→<sp/>Embryo<sp/>→<sp/>Phenotype<sp/>flow</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Cell<sp/>Relationships**:<sp/>Class<sp/>diagram<sp/>of<sp/>Cell,<sp/>Morphogen,<sp/>and<sp/>their<sp/>interactions</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Embryo<sp/>Architecture**:<sp/>Component<sp/>diagram<sp/>of<sp/>Embryo<sp/>and<sp/>spatial<sp/>organization</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Algorithms<sp/>(Phase<sp/>2)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Morphogen<sp/>Diffusion**:<sp/>Flowchart<sp/>of<sp/>diffusion<sp/>algorithm</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Cell<sp/>Division**:<sp/>Flowchart<sp/>of<sp/>proliferation<sp/>logic</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Differentiation**:<sp/>Decision<sp/>tree<sp/>for<sp/>cell<sp/>type<sp/>changes</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Mechanics<sp/>Simulation**:<sp/>Flowchart<sp/>of<sp/>force<sp/>calculation<sp/>and<sp/>integration</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>UI<sp/>System<sp/>(Phase<sp/>3)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Application<sp/>Architecture**:<sp/>Component<sp/>diagram<sp/>of<sp/>UI<sp/>structure</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**User<sp/>Workflow**:<sp/>Sequence<sp/>diagram<sp/>of<sp/>typical<sp/>user<sp/>interaction</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Rendering<sp/>Pipeline**:<sp/>Flowchart<sp/>from<sp/>Embryo<sp/>to<sp/>OpenGL<sp/>rendering</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Evolution<sp/>System<sp/>(Phase<sp/>4)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Population<sp/>Management**:<sp/>Class<sp/>diagram<sp/>of<sp/>evolution<sp/>components</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Mutation<sp/>Operations**:<sp/>Flowchart<sp/>of<sp/>genome<sp/>mutation<sp/>strategies</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Fitness<sp/>Evaluation**:<sp/>Flowchart<sp/>of<sp/>fitness<sp/>calculation</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Diagram<sp/>Tools</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Diagrams<sp/>can<sp/>be<sp/>created<sp/>using:</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Mermaid**:<sp/>Text-based<sp/>diagrams<sp/>(recommended<sp/>for<sp/>version<sp/>control)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**PlantUML**:<sp/>UML<sp/>diagrams<sp/>from<sp/>text</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Draw.io**:<sp/>Visual<sp/>editor<sp/>(export<sp/>as<sp/>SVG)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**ASCII<sp/>art**:<sp/>Simple<sp/>text<sp/>diagrams<sp/>for<sp/>inline<sp/>documentation</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Example:<sp/>Mermaid<sp/>Class<sp/>Diagram</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">```mermaid</highlight></codeline>
+<codeline><highlight class="normal">classDiagram</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>class<sp/>GenomeEvo<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+MetaData<sp/>meta</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+Axes<sp/>axes</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+map~string,Morphogen~<sp/>morphogens</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+vector~Organizer~<sp/>organizers</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+CellRules<sp/>cellRules</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+Mechanics<sp/>mechanics</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+RenderParams<sp/>render</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+validate()<sp/>bool</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+toJson()<sp/>json</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>class<sp/>DeveloperEvo<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-GenomeEvo<sp/>genome</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-Embryo<sp/>embryo</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+develop(maxSteps)<sp/>Phenotype</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-initializeEmbryo()</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-simulateStep()</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>class<sp/>Embryo<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-vector~Cell~<sp/>cells</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-map~string,Morphogen~<sp/>morphogens</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+step()</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+applyCellRules()</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+applyMechanics()</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>class<sp/>Phenotype<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+vector~Vec3~<sp/>vertices</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+vector~int~<sp/>triangles</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+vector~Color~<sp/>colors</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>GenomeEvo<sp/>--&gt;<sp/>DeveloperEvo<sp/>:<sp/>defines</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>DeveloperEvo<sp/>--&gt;<sp/>Embryo<sp/>:<sp/>creates</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>DeveloperEvo<sp/>--&gt;<sp/>Phenotype<sp/>:<sp/>produces</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Embryo<sp/>--&gt;<sp/>Phenotype<sp/>:<sp/>converted<sp/>to</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Contributing<sp/>Diagrams</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">When<sp/>adding<sp/>diagrams:</highlight></codeline>
+<codeline><highlight class="normal">1.<sp/>Use<sp/>descriptive<sp/>filenames:<sp/>`genomeevo_class_diagram.md`</highlight></codeline>
+<codeline><highlight class="normal">2.<sp/>Include<sp/>both<sp/>source<sp/>(`.mmd`,<sp/>`.puml`)<sp/>and<sp/>rendered<sp/>(`.svg`,<sp/>`.png`)<sp/>versions</highlight></codeline>
+<codeline><highlight class="normal">3.<sp/>Add<sp/>a<sp/>brief<sp/>description<sp/>in<sp/>this<sp/>README</highlight></codeline>
+<codeline><highlight class="normal">4.<sp/>Keep<sp/>diagrams<sp/>up-to-date<sp/>with<sp/>code<sp/>changes</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Status</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Phase<sp/>1.3**:<sp/>Directory<sp/>created,<sp/>awaiting<sp/>diagram<sp/>generation<sp/>in<sp/>later<sp/>phases.</highlight></codeline>
+    </programlisting>
+    <location file="docs/architecture/README.md"/>
+  </compounddef>
+</doxygen>

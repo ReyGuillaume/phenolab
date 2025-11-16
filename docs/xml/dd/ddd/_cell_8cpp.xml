@@ -1,0 +1,285 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dd/ddd/_cell_8cpp" kind="file" language="C++">
+    <compoundname>Cell.cpp</compoundname>
+    <includes refid="dd/dcf/_cell_8h" local="yes">Cell.h</includes>
+    <includes local="no">cmath</includes>
+    <includes local="no">iostream</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/biology/Cell.cpp</label>
+        <link refid="dd/ddd/_cell_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Cell.h</label>
+        <link refid="dd/dcf/_cell_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>../core/evo/GenomeEvo.h</label>
+        <link refid="d7/d35/_genome_evo_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>cmath</label>
+      </node>
+      <node id="11">
+        <label>iostream</label>
+      </node>
+      <node id="4">
+        <label>map</label>
+      </node>
+      <node id="6">
+        <label>memory</label>
+      </node>
+      <node id="9">
+        <label>nlohmann/json.hpp</label>
+      </node>
+      <node id="8">
+        <label>optional</label>
+      </node>
+      <node id="3">
+        <label>string</label>
+      </node>
+      <node id="5">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <innernamespace refid="df/d73/namespacephenolab">phenolab</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&quot;<ref refid="dd/dcf/_cell_8h" kindref="compound">Cell.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;cmath&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;iostream&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5" refid="df/d73/namespacephenolab" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref><sp/>{</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Initialize<sp/>static<sp/>ID<sp/>counter</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a81e0ad35be1d2446a1e458af37f7f2d9" kindref="member">Cell::nextId_</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Constructors</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14" refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" refkind="member"><highlight class="normal"><ref refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" kindref="member">Cell::Cell</ref>()</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/>:<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ad8bb49c0cdfcb8bbba7557fa7710f845" kindref="member">id_</ref>(<ref refid="d5/d66/classphenolab_1_1_cell_1a81e0ad35be1d2446a1e458af37f7f2d9" kindref="member">nextId_</ref>++),</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" kindref="member">position_</ref>(0,<sp/>0,<sp/>0),</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a34a6d7185da3c6df9753dc7c9fe2f5c7" kindref="member">type_</ref>(<ref refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71" kindref="member">Type</ref>::STEM),</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a7c1774c2dbece6426ba2c827e17a50a1" kindref="member">typeString_</ref>(</highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">),</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ac0a13febc00ac15f6dd5d2a588bfb120" kindref="member">velocity_</ref>(0,<sp/>0,<sp/>0),</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a52aaee2e8be3e43e074d6369fc472e59" kindref="member">accumulatedForce_</ref>(0,<sp/>0,<sp/>0),</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a663df6cf32e1886f62cbad45d6386d2e" kindref="member">age_</ref>(0.0f)<sp/>{</highlight></codeline>
+<codeline lineno="22"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="d5/d66/classphenolab_1_1_cell_1afec6beeefd42ab3589f5bb4e43941a84" refkind="member"><highlight class="normal"><ref refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" kindref="member">Cell::Cell</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>&amp;<sp/>position,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>cellType)</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/>:<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ad8bb49c0cdfcb8bbba7557fa7710f845" kindref="member">id_</ref>(<ref refid="d5/d66/classphenolab_1_1_cell_1a81e0ad35be1d2446a1e458af37f7f2d9" kindref="member">nextId_</ref>++),</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" kindref="member">position_</ref>(position),</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a34a6d7185da3c6df9753dc7c9fe2f5c7" kindref="member">type_</ref>(cellType<sp/>==<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal"><sp/>?<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71" kindref="member">Type</ref>::STEM<sp/>:<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71" kindref="member">Type</ref>::DIFFERENTIATED),</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a7c1774c2dbece6426ba2c827e17a50a1" kindref="member">typeString_</ref>(cellType),</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ac0a13febc00ac15f6dd5d2a588bfb120" kindref="member">velocity_</ref>(0,<sp/>0,<sp/>0),</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a52aaee2e8be3e43e074d6369fc472e59" kindref="member">accumulatedForce_</ref>(0,<sp/>0,<sp/>0),</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a663df6cf32e1886f62cbad45d6386d2e" kindref="member">age_</ref>(0.0f)<sp/>{</highlight></codeline>
+<codeline lineno="32"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Morphogen<sp/>and<sp/>genetic<sp/>state<sp/>management</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" kindref="member">Cell::setMorphogenConcentration</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>morphogenName,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>concentration)<sp/>{</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a5d6d7be42a990f3ad5187dc1278a9e00" kindref="member">morphogenReceptors_</ref>[morphogenName]<sp/>=<sp/>concentration;</highlight></codeline>
+<codeline lineno="40"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="d5/d66/classphenolab_1_1_cell_1ab2fe13554cf23c7a7742f916cde45ee9" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ab2fe13554cf23c7a7742f916cde45ee9" kindref="member">Cell::setGeneActive</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>geneName,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>active)<sp/>{</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1af329b11904eec1b2fd3d98807f7b9dc3" kindref="member">geneticState_</ref>[geneName]<sp/>=<sp/>active;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Behavioral<sp/>queries</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="d5/d66/classphenolab_1_1_cell_1ab4ff372af32765d1b06634b29427ce62" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ab4ff372af32765d1b06634b29427ce62" kindref="member">Cell::canDivide</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d1/d0e/structphenolab_1_1_proliferation_rule" kindref="compound">ProliferationRule</ref>*<sp/>rule)</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!rule)<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Check<sp/>if<sp/>we<sp/>have<sp/>the<sp/>required<sp/>morphogen</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>it<sp/>=<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a5d6d7be42a990f3ad5187dc1278a9e00" kindref="member">morphogenReceptors_</ref>.find(rule-&gt;<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" kindref="member">morphogen</ref>);</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(it<sp/>==<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a5d6d7be42a990f3ad5187dc1278a9e00" kindref="member">morphogenReceptors_</ref>.end())<sp/>{</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>concentration<sp/>=<sp/>it-&gt;second;</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Check<sp/>threshold</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(concentration<sp/>&lt;<sp/>rule-&gt;threshold)<sp/>{</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="67"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" kindref="member">Cell::shouldDifferentiate</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="df/de0/structphenolab_1_1_differentiation_rule" kindref="compound">DifferentiationRule</ref>&amp;<sp/>rule)</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Already<sp/>differentiated<sp/>to<sp/>target<sp/>type</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="d5/d66/classphenolab_1_1_cell_1a7c1774c2dbece6426ba2c827e17a50a1" kindref="member">typeString_</ref><sp/>==<sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" kindref="member">target</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Check<sp/>if<sp/>simple<sp/>or<sp/>complex<sp/>rule</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1acd006e10bfd064e7147be9497b2509c7" kindref="member">isSimpleRule</ref>())<sp/>{</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Simple<sp/>rule:<sp/>single<sp/>morphogen<sp/>threshold</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>it<sp/>=<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a5d6d7be42a990f3ad5187dc1278a9e00" kindref="member">morphogenReceptors_</ref>.find(rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" kindref="member">morphogen</ref>);</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(it<sp/>==<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a5d6d7be42a990f3ad5187dc1278a9e00" kindref="member">morphogenReceptors_</ref>.end())<sp/>{</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>concentration<sp/>=<sp/>it-&gt;second;</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>(concentration<sp/>&gt;=<sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" kindref="member">min</ref><sp/>&amp;&amp;<sp/>concentration<sp/>&lt;=<sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" kindref="member">max</ref>);</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a525ea2499b71196425ac1dc319c5d81b" kindref="member">isComplexRule</ref>())<sp/>{</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Complex<sp/>rule:<sp/>evaluate<sp/>all<sp/>conditions</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>condition<sp/>:<sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a5ab65167d73b8c8b839a9978f8876a67" kindref="member">conditions</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>it<sp/>=<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a5d6d7be42a990f3ad5187dc1278a9e00" kindref="member">morphogenReceptors_</ref>.find(condition.morphogen);</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(it<sp/>==<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a5d6d7be42a990f3ad5187dc1278a9e00" kindref="member">morphogenReceptors_</ref>.end())<sp/>{</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>concentration<sp/>=<sp/>it-&gt;second;</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(concentration<sp/>&lt;<sp/>condition.min<sp/>||<sp/>concentration<sp/>&gt;<sp/>condition.max)<sp/>{</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="101"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103" refid="d5/d66/classphenolab_1_1_cell_1a2363c921bfe25695f9c74a2c34a7c9e4" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a2363c921bfe25695f9c74a2c34a7c9e4" kindref="member">Cell::differentiate</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>newType)<sp/>{</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a34a6d7185da3c6df9753dc7c9fe2f5c7" kindref="member">type_</ref><sp/>=<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71a33218b23cede607509b55804c1a8348b" kindref="member">Type::DIFFERENTIATED</ref>;</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a7c1774c2dbece6426ba2c827e17a50a1" kindref="member">typeString_</ref><sp/>=<sp/>newType;</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Could<sp/>also<sp/>modify<sp/>genetic<sp/>state<sp/>here</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1af329b11904eec1b2fd3d98807f7b9dc3" kindref="member">geneticState_</ref>[newType]<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="109"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Actions</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight></codeline>
+<codeline lineno="115" refid="d5/d66/classphenolab_1_1_cell_1ae3fe29b7fa6ea999770031bbf29eaa79" refkind="member"><highlight class="normal">std::shared_ptr&lt;Cell&gt;<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ae3fe29b7fa6ea999770031bbf29eaa79" kindref="member">Cell::divide</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>&amp;<sp/>direction)<sp/>{</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Create<sp/>daughter<sp/>cell<sp/>at<sp/>slightly<sp/>offset<sp/>position</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>offset<sp/>=<sp/>direction.<ref refid="d1/d74/structphenolab_1_1_vec3_1a441381bb8a123af3e04d0bdbeec5adf1" kindref="member">normalized</ref>();</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>offsetDistance<sp/>=<sp/>0.1f;<sp/></highlight><highlight class="comment">//<sp/>Small<sp/>offset</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>daughterPos(</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" kindref="member">position_</ref>.x<sp/>+<sp/>offset.<ref refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" kindref="member">x</ref><sp/>*<sp/>offsetDistance,</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" kindref="member">position_</ref>.y<sp/>+<sp/>offset.<ref refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" kindref="member">y</ref><sp/>*<sp/>offsetDistance,</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" kindref="member">position_</ref>.z<sp/>+<sp/>offset.<ref refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" kindref="member">z</ref><sp/>*<sp/>offsetDistance</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/>);</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>daughter<sp/>=<sp/>std::make_shared&lt;Cell&gt;(daughterPos,<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a7c1774c2dbece6426ba2c827e17a50a1" kindref="member">typeString_</ref>);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Inherit<sp/>genetic<sp/>state<sp/>and<sp/>morphogen<sp/>receptors</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/>daughter-&gt;geneticState_<sp/>=<sp/>this-&gt;<ref refid="d5/d66/classphenolab_1_1_cell_1af329b11904eec1b2fd3d98807f7b9dc3" kindref="member">geneticState_</ref>;</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/>daughter-&gt;morphogenReceptors_<sp/>=<sp/>this-&gt;<ref refid="d5/d66/classphenolab_1_1_cell_1a5d6d7be42a990f3ad5187dc1278a9e00" kindref="member">morphogenReceptors_</ref>;</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Both<sp/>cells<sp/>are<sp/>neighbors</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/>this-&gt;<ref refid="d5/d66/classphenolab_1_1_cell_1a66bce62d1371005bf29e8424b3d4cbf2" kindref="member">addNeighbor</ref>(daughter);</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/>daughter-&gt;addNeighbor(std::shared_ptr&lt;Cell&gt;(</highlight><highlight class="keyword">this</highlight><highlight class="normal">,<sp/>[](<ref refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" kindref="member">Cell</ref>*){}));<sp/></highlight><highlight class="comment">//<sp/>Non-owning</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>daughter;</highlight></codeline>
+<codeline lineno="137"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="139" refid="d5/d66/classphenolab_1_1_cell_1ae2a361d123f30d957120cd61692e81b9" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ae2a361d123f30d957120cd61692e81b9" kindref="member">Cell::applyForce</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>&amp;<sp/>force)<sp/>{</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a52aaee2e8be3e43e074d6369fc472e59" kindref="member">accumulatedForce_</ref>.x<sp/>+=<sp/>force.<ref refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" kindref="member">x</ref>;</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a52aaee2e8be3e43e074d6369fc472e59" kindref="member">accumulatedForce_</ref>.y<sp/>+=<sp/>force.<ref refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" kindref="member">y</ref>;</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a52aaee2e8be3e43e074d6369fc472e59" kindref="member">accumulatedForce_</ref>.z<sp/>+=<sp/>force.<ref refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" kindref="member">z</ref>;</highlight></codeline>
+<codeline lineno="143"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145" refid="d5/d66/classphenolab_1_1_cell_1ac4988d9071a05e98e8c0d5642cd3402b" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ac4988d9071a05e98e8c0d5642cd3402b" kindref="member">Cell::updatePosition</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>deltaTime)<sp/>{</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Simple<sp/>Euler<sp/>integration</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>velocity<sp/>+=<sp/>force<sp/>*<sp/>deltaTime<sp/>(assuming<sp/>unit<sp/>mass)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ac0a13febc00ac15f6dd5d2a588bfb120" kindref="member">velocity_</ref>.x<sp/>+=<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a52aaee2e8be3e43e074d6369fc472e59" kindref="member">accumulatedForce_</ref>.x<sp/>*<sp/>deltaTime;</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ac0a13febc00ac15f6dd5d2a588bfb120" kindref="member">velocity_</ref>.y<sp/>+=<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a52aaee2e8be3e43e074d6369fc472e59" kindref="member">accumulatedForce_</ref>.y<sp/>*<sp/>deltaTime;</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ac0a13febc00ac15f6dd5d2a588bfb120" kindref="member">velocity_</ref>.z<sp/>+=<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a52aaee2e8be3e43e074d6369fc472e59" kindref="member">accumulatedForce_</ref>.z<sp/>*<sp/>deltaTime;</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Update<sp/>position</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" kindref="member">position_</ref>.x<sp/>+=<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ac0a13febc00ac15f6dd5d2a588bfb120" kindref="member">velocity_</ref>.x<sp/>*<sp/>deltaTime;</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" kindref="member">position_</ref>.y<sp/>+=<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ac0a13febc00ac15f6dd5d2a588bfb120" kindref="member">velocity_</ref>.y<sp/>*<sp/>deltaTime;</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" kindref="member">position_</ref>.z<sp/>+=<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1ac0a13febc00ac15f6dd5d2a588bfb120" kindref="member">velocity_</ref>.z<sp/>*<sp/>deltaTime;</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Reset<sp/>accumulated<sp/>force<sp/>for<sp/>next<sp/>step</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a52aaee2e8be3e43e074d6369fc472e59" kindref="member">accumulatedForce_</ref><sp/>=<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0);</highlight></codeline>
+<codeline lineno="159"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight></codeline>
+<codeline lineno="161" refid="d5/d66/classphenolab_1_1_cell_1a6f62a7923ed059b9408f4eb8d05adaf6" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a6f62a7923ed059b9408f4eb8d05adaf6" kindref="member">Cell::incrementAge</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>deltaTime)<sp/>{</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a663df6cf32e1886f62cbad45d6386d2e" kindref="member">age_</ref><sp/>+=<sp/>deltaTime;</highlight></codeline>
+<codeline lineno="163"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Neighbor<sp/>management</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight></codeline>
+<codeline lineno="169" refid="d5/d66/classphenolab_1_1_cell_1a66bce62d1371005bf29e8424b3d4cbf2" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a66bce62d1371005bf29e8424b3d4cbf2" kindref="member">Cell::addNeighbor</ref>(std::shared_ptr&lt;Cell&gt;<sp/>neighbor)<sp/>{</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Check<sp/>if<sp/>already<sp/>in<sp/>list</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>n<sp/>:<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a66b4583dbaef07a62215cbd4eceeaa54" kindref="member">neighbors_</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>locked<sp/>=<sp/>n.lock())<sp/>{</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(locked-&gt;getId()<sp/>==<sp/>neighbor-&gt;getId())<sp/>{</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal">;<sp/></highlight><highlight class="comment">//<sp/>Already<sp/>a<sp/>neighbor</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a66b4583dbaef07a62215cbd4eceeaa54" kindref="member">neighbors_</ref>.push_back(neighbor);</highlight></codeline>
+<codeline lineno="179"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"></highlight></codeline>
+<codeline lineno="181" refid="d5/d66/classphenolab_1_1_cell_1a215f716a7b15f3f105e7c25cd9b7c2b4" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a215f716a7b15f3f105e7c25cd9b7c2b4" kindref="member">Cell::removeNeighbor</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>neighborId)<sp/>{</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a66b4583dbaef07a62215cbd4eceeaa54" kindref="member">neighbors_</ref>.erase(</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::remove_if(<ref refid="d5/d66/classphenolab_1_1_cell_1a66b4583dbaef07a62215cbd4eceeaa54" kindref="member">neighbors_</ref>.begin(),<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a66b4583dbaef07a62215cbd4eceeaa54" kindref="member">neighbors_</ref>.end(),</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>[neighborId](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::weak_ptr&lt;Cell&gt;&amp;<sp/>n)<sp/>{</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>if<sp/>(auto<sp/>locked<sp/>=<sp/>n.lock())<sp/>{</highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>locked-&gt;getId()<sp/>==<sp/>neighborId;</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;<sp/></highlight><highlight class="comment">//<sp/>Remove<sp/>expired<sp/>weak_ptrs</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}),</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>neighbors_.end()</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/>);</highlight></codeline>
+<codeline lineno="192"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"></highlight></codeline>
+<codeline lineno="194" refid="d5/d66/classphenolab_1_1_cell_1a50515b6b589dbbb5fe48cd29254ef51e" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a50515b6b589dbbb5fe48cd29254ef51e" kindref="member">Cell::clearDeadNeighbors</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a66b4583dbaef07a62215cbd4eceeaa54" kindref="member">neighbors_</ref>.erase(</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::remove_if(<ref refid="d5/d66/classphenolab_1_1_cell_1a66b4583dbaef07a62215cbd4eceeaa54" kindref="member">neighbors_</ref>.begin(),<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a66b4583dbaef07a62215cbd4eceeaa54" kindref="member">neighbors_</ref>.end(),</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>[](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::weak_ptr&lt;Cell&gt;&amp;<sp/>n)<sp/>{</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>n.expired();</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}),</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a66b4583dbaef07a62215cbd4eceeaa54" kindref="member">neighbors_</ref>.end()</highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/>);</highlight></codeline>
+<codeline lineno="202"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"></highlight></codeline>
+<codeline lineno="204"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>phenolab</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/biology/Cell.cpp"/>
+  </compounddef>
+</doxygen>

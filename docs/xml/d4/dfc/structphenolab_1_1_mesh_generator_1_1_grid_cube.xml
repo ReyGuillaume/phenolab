@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d4/dfc/structphenolab_1_1_mesh_generator_1_1_grid_cube" kind="struct" language="C++" prot="private">
+    <compoundname>phenolab::MeshGenerator::GridCube</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d4/dfc/structphenolab_1_1_mesh_generator_1_1_grid_cube_1a87443475b1dcf4282a37796ea81cd452" prot="public" static="no" mutable="no">
+        <type><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref></type>
+        <definition>Vec3 phenolab::MeshGenerator::GridCube::corners[8]</definition>
+        <argsstring>[8]</argsstring>
+        <name>corners</name>
+        <qualifiedname>phenolab::MeshGenerator::GridCube::corners</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="69" column="14" bodyfile="src/biology/MeshGenerator.h" bodystart="69" bodyend="-1"/>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1ac09d018e2c20457eda9877ed4a8c632b" compoundref="d4/d71/_mesh_generator_8cpp" startline="205" endline="300">phenolab::MeshGenerator::marchCube</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/dfc/structphenolab_1_1_mesh_generator_1_1_grid_cube_1a8b677599edec531d0d98d0d7cbeea031" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::MeshGenerator::GridCube::values[8]</definition>
+        <argsstring>[8]</argsstring>
+        <name>values</name>
+        <qualifiedname>phenolab::MeshGenerator::GridCube::values</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="70" column="15" bodyfile="src/biology/MeshGenerator.h" bodystart="70" bodyend="-1"/>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1ac09d018e2c20457eda9877ed4a8c632b" compoundref="d4/d71/_mesh_generator_8cpp" startline="205" endline="300">phenolab::MeshGenerator::marchCube</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Structure représentant un cube dans la grille de marching cubes. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>phenolab::MeshGenerator::GridCube</label>
+        <link refid="d4/dfc/structphenolab_1_1_mesh_generator_1_1_grid_cube"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>corners</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>phenolab::Vec3</label>
+        <link refid="d1/d74/structphenolab_1_1_vec3"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/biology/MeshGenerator.h" line="68" column="5" bodyfile="src/biology/MeshGenerator.h" bodystart="68" bodyend="71"/>
+    <listofallmembers>
+      <member refid="d4/dfc/structphenolab_1_1_mesh_generator_1_1_grid_cube_1a87443475b1dcf4282a37796ea81cd452" prot="public" virt="non-virtual"><scope>phenolab::MeshGenerator::GridCube</scope><name>corners</name></member>
+      <member refid="d4/dfc/structphenolab_1_1_mesh_generator_1_1_grid_cube_1a8b677599edec531d0d98d0d7cbeea031" prot="public" virt="non-virtual"><scope>phenolab::MeshGenerator::GridCube</scope><name>values</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

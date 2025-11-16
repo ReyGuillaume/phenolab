@@ -1,0 +1,12 @@
+<map id="phenolab::OrbitCamera::setDistance" name="phenolab::OrbitCamera::setDistance">
+<area shape="rect" id="Node000001" title="Set distance from target (clamped to valid range)." alt="" coords="312,72,467,113"/>
+<area shape="rect" id="Node000002" href="$dc/db1/test__orbitcamera_8cpp.html#a18ec24949841be66c979060da0995445" title=" " alt="" coords="159,5,214,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="323,67,263,45,214,29,214,23,265,40,328,66"/>
+<area shape="rect" id="Node000003" href="$dc/db1/test__orbitcamera_8cpp.html#a5c112eed22a9dc79964bb1ac759cab1b" title=" " alt="" coords="159,55,214,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="294,82,215,74,214,68,299,80"/>
+<area shape="rect" id="Node000004" href="$dc/db1/test__orbitcamera_8cpp.html#a4e0824843993c1df176f8a33606cd044" title=" " alt="" coords="5,135,61,160"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="297,110,61,146,60,141,297,104"/>
+<area shape="rect" id="Node000005" href="$d8/db0/classphenolab_1_1_orbit_camera.html#ae413b65ef953854c4738be36820bba88" title="Zoom camera (change distance)." alt="" coords="109,155,264,196"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="326,119,240,157,238,152,321,120"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="91,160,61,155,61,150,96,157"/>
+</map>

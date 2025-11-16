@@ -1,0 +1,506 @@
+\chapter{{\bfseries{Genome V7 – Système Générique et Évolutif (Détaillé)}} }
+\hypertarget{md__g_e_n_o_m_e}{}\label{md__g_e_n_o_m_e}\index{$<$strong$>$Genome V7 – Système Générique et Évolutif (Détaillé)$<$/strong$>$@{$<$strong$>$Genome V7 – Système Générique et Évolutif (Détaillé)$<$/strong$>$}}
+\label{md__g_e_n_o_m_e_autotoc_md22}%
+\Hypertarget{md__g_e_n_o_m_e_autotoc_md22}%
+
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ "{}meta"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}id"{}:\ "{}ind-\/0001"{},}
+\DoxyCodeLine{\ \ \ \ "{}generation"{}:\ 0,}
+\DoxyCodeLine{\ \ \ \ "{}lineage"{}:\ ["{}root-\/0001"{}]}
+\DoxyCodeLine{\ \ \},}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ "{}evolution"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}heritability"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}parameterWeight"{}:\ 0.95,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}structuralMutationProb"{}:\ 0.08,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}crossoverProb"{}:\ 0.7,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}asexualProb"{}:\ 0.1,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}elitismRate"{}:\ 0.05}
+\DoxyCodeLine{\ \ \ \ \},}
+\DoxyCodeLine{\ \ \ \ "{}mutationOperators"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}numericPerturb"{}:\ \{\ "{}type"{}:\ "{}gaussian"{},\ "{}sigmaFactor"{}:\ 1.0\ \},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}vectorPerturb"{}:\ \{\ "{}type"{}:\ "{}gaussian"{},\ "{}sigmaFactor"{}:\ 0.8\ \},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}swapProb"{}:\ 0.02,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}duplicateProb"{}:\ 0.01,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}deleteProb"{}:\ 0.01,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}typeMutateProb"{}:\ 0.02}
+\DoxyCodeLine{\ \ \ \ \},}
+\DoxyCodeLine{\ \ \ \ "{}recombination"{}:\ \{\ "{}method"{}:\ "{}twoPoint"{},\ "{}mixingRate"{}:\ 0.5\ \}}
+\DoxyCodeLine{\ \ \},}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ "{}globalGradients"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}AP"{}:\ \{\ "{}value"{}:\ 0.5,\ "{}mutationRate"{}:\ 0.02,\ "{}mutationMagnitude"{}:\ 0.05\ \},}
+\DoxyCodeLine{\ \ \ \ "{}DV"{}:\ \{\ "{}value"{}:\ 0.5,\ "{}mutationRate"{}:\ 0.02,\ "{}mutationMagnitude"{}:\ 0.05\ \},}
+\DoxyCodeLine{\ \ \ \ "{}LR"{}:\ \{\ "{}value"{}:\ 0.5,\ "{}mutationRate"{}:\ 0.02,\ "{}mutationMagnitude"{}:\ 0.05\ \}}
+\DoxyCodeLine{\ \ \},}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ "{}organizers"{}:\ [}
+\DoxyCodeLine{\ \ \ \ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}id"{}:\ "{}org-\/anterior"{},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}position"{}:\ [0,0,-\/0.5],}
+\DoxyCodeLine{\ \ \ \ \ \ "{}radius"{}:\ 0.3,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}intensity"{}:\ 0.8,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}falloff"{}:\ 0.5,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}persistence"{}:\ 0.9}
+\DoxyCodeLine{\ \ \ \ \},}
+\DoxyCodeLine{\ \ \ \ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}id"{}:\ "{}org-\/posterior"{},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}position"{}:\ [0,0,0.5],}
+\DoxyCodeLine{\ \ \ \ \ \ "{}radius"{}:\ 0.25,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}intensity"{}:\ 0.7,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}falloff"{}:\ 0.5,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}persistence"{}:\ 0.9}
+\DoxyCodeLine{\ \ \ \ \}}
+\DoxyCodeLine{\ \ ],}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ "{}spines"{}:\ [}
+\DoxyCodeLine{\ \ \ \ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}id"{}:\ "{}spine-\/main"{},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}nodes"{}:\ [}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ "{}pos"{}:[0,0,-\/0.5],\ "{}radius"{}:0.3\ \},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ "{}pos"{}:[0,0,0],\ "{}radius"{}:0.35\ \},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\ "{}pos"{}:[0,0,0.5],\ "{}radius"{}:0.25\ \}}
+\DoxyCodeLine{\ \ \ \ \ \ ],}
+\DoxyCodeLine{\ \ \ \ \ \ "{}growthRules"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}elongationRate"{}:\ 0.8,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}radiusShrinkRate"{}:\ 0.7,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}curvatureSensitivity"{}:\ 0.5,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}neighborInfluence"{}:\ 0.3,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}branchingProbability"{}:\ 0.5,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}branchingAngleRange"{}:\ [10,90],}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}radialRepetition"{}:\ true}
+\DoxyCodeLine{\ \ \ \ \ \ \},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}physicalConstraints"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}rigidity"{}:0.5,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}elasticity"{}:0.6,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}maxBendAngle"{}:45,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}maxCompression"{}:0.7,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}breakThreshold"{}:0.9}
+\DoxyCodeLine{\ \ \ \ \ \ \},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}appearance"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}color"{}:[0.5,0.7,0.3],}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}roughness"{}:0.2,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}metallic"{}:0.0,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}colorVariation"{}:0.15}
+\DoxyCodeLine{\ \ \ \ \ \ \},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}evoMeta"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}mutationRate"{}:0.02,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}mutationMagnitude"{}:0.05,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}structuralMutable"{}:\ true,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}persistence"{}:0.9}
+\DoxyCodeLine{\ \ \ \ \ \ \}}
+\DoxyCodeLine{\ \ \ \ \}}
+\DoxyCodeLine{\ \ ],}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ "{}attachments"{}:\ [}
+\DoxyCodeLine{\ \ \ \ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}id"{}:\ "{}limb-\/front-\/left"{},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}type"{}:\ "{}planar"{},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}parentNode"{}:\ 1,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}orientation"{}:\ [1,0,0],}
+\DoxyCodeLine{\ \ \ \ \ \ "{}size"{}:\ [0.2,0.05],}
+\DoxyCodeLine{\ \ \ \ \ \ "{}physicalConstraints"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}rigidity"{}:0.6,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}elasticity"{}:0.5,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}maxBendAngle"{}:30,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}breakThreshold"{}:0.85}
+\DoxyCodeLine{\ \ \ \ \ \ \},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}appearance"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}color"{}:[0.6,0.4,0.3],}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}roughness"{}:0.25,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}metallic"{}:0.0}
+\DoxyCodeLine{\ \ \ \ \ \ \},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}evoMeta"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}mutationRate"{}:0.03,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}mutationMagnitude"{}:0.05,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}structuralMutable"{}:true,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ "{}persistence"{}:0.85}
+\DoxyCodeLine{\ \ \ \ \ \ \}}
+\DoxyCodeLine{\ \ \ \ \}}
+\DoxyCodeLine{\ \ ],}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ "{}correlatedBlocks"{}:\ [}
+\DoxyCodeLine{\ \ \ \ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}id"{}:0,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}members"{}:["{}spine-\/main"{},"{}organizers[0]"{},"{}organizers[1]"{},"{}attachments[0]"{}],}
+\DoxyCodeLine{\ \ \ \ \ \ "{}mutationCoupling"{}:0.3,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}persistence"{}:0.85}
+\DoxyCodeLine{\ \ \ \ \}}
+\DoxyCodeLine{\ \ ],}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ "{}multiScale"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}macro"{}:["{}spine-\/main"{}],}
+\DoxyCodeLine{\ \ \ \ "{}meso"{}:["{}attachments[0]"{}],}
+\DoxyCodeLine{\ \ \ \ "{}micro"{}:[]}
+\DoxyCodeLine{\ \ \}}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\textcolor{keyword}{namespace\ }phenolab\ \{}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{using\ }json\ =\ nlohmann::json;}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{comment}{//\ Types\ de\ base}}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }Vec3\ \{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ x\ =\ 0.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ y\ =\ 0.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ z\ =\ 0.0;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ to\_json(json\&\ j,\ Vec3\ \textcolor{keyword}{const}\&\ v)\ \{}
+\DoxyCodeLine{\ \ \ \ j\ =\ json::array(\{v.x,\ v.y,\ v.z\});}
+\DoxyCodeLine{\}}
+\DoxyCodeLine{\textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ from\_json(json\ \textcolor{keyword}{const}\&\ j,\ Vec3\&\ v)\ \{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.is\_array()\ \&\&\ j.size()\ >=\ 3)\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ v.x\ =\ j[0].get<\textcolor{keywordtype}{double}>();}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ v.y\ =\ j[1].get<\textcolor{keywordtype}{double}>();}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ v.z\ =\ j[2].get<\textcolor{keywordtype}{double}>();}
+\DoxyCodeLine{\ \ \ \ \}}
+\DoxyCodeLine{\}}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{using\ }Color\ =\ Vec3;\ \textcolor{comment}{//\ RGB\ dans\ [0,1]}}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{comment}{//\ Meta}}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }Meta\ \{}
+\DoxyCodeLine{\ \ \ \ std::string\ id;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{int}\ generation\ =\ 0;}
+\DoxyCodeLine{\ \ \ \ std::vector<std::string>\ lineage;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(Meta,\ \textcolor{keywordtype}{id},\ generation,\ lineage)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{comment}{//\ Evolution}}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }Heritability\ \{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ parameterWeight\ =\ 1.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ structuralMutationProb\ =\ 0.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ crossoverProb\ =\ 0.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ asexualProb\ =\ 0.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ elitismRate\ =\ 0.0;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(Heritability,\ parameterWeight,\ structuralMutationProb,\ crossoverProb,\ asexualProb,\ elitismRate)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }NumericPerturb\ \{}
+\DoxyCodeLine{\ \ \ \ std::string\ type\ =\ \textcolor{stringliteral}{"{}gaussian"{}};}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ sigmaFactor\ =\ 1.0;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(NumericPerturb,\ type,\ sigmaFactor)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }MutationOperators\ \{}
+\DoxyCodeLine{\ \ \ \ NumericPerturb\ numericPerturb;}
+\DoxyCodeLine{\ \ \ \ NumericPerturb\ vectorPerturb;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ swapProb\ =\ 0.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ duplicateProb\ =\ 0.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ deleteProb\ =\ 0.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ typeMutateProb\ =\ 0.0;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(MutationOperators,\ numericPerturb,\ vectorPerturb,\ swapProb,\ duplicateProb,\ deleteProb,\ typeMutateProb)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }Recombination\ \{}
+\DoxyCodeLine{\ \ \ \ std::string\ method\ =\ \textcolor{stringliteral}{"{}twoPoint"{}};}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ mixingRate\ =\ 0.5;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(Recombination,\ method,\ mixingRate)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }Evolution\ \{}
+\DoxyCodeLine{\ \ \ \ Heritability\ heritability;}
+\DoxyCodeLine{\ \ \ \ MutationOperators\ mutationOperators;}
+\DoxyCodeLine{\ \ \ \ Recombination\ recombination;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(Evolution,\ heritability,\ mutationOperators,\ recombination)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{comment}{//\ Gradients\ globaux}}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }GradientParam\ \{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ value\ =\ 0.5;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ mutationRate\ =\ 0.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ mutationMagnitude\ =\ 0.0;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(GradientParam,\ value,\ mutationRate,\ mutationMagnitude)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }GlobalGradients\ \{}
+\DoxyCodeLine{\ \ \ \ GradientParam\ AP;}
+\DoxyCodeLine{\ \ \ \ GradientParam\ DV;}
+\DoxyCodeLine{\ \ \ \ GradientParam\ LR;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(GlobalGradients,\ AP,\ DV,\ LR)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{comment}{//\ Organizers}}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }Organizer\ \{}
+\DoxyCodeLine{\ \ \ \ std::string\ id;}
+\DoxyCodeLine{\ \ \ \ Vec3\ position;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ radius\ =\ 0.1;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ intensity\ =\ 1.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ falloff\ =\ 1.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ persistence\ =\ 1.0;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(Organizer,\ \textcolor{keywordtype}{id},\ position,\ radius,\ intensity,\ falloff,\ persistence)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{comment}{//\ Spine\ /\ node\ /\ rules}}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }SpineNode\ \{}
+\DoxyCodeLine{\ \ \ \ Vec3\ pos;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ radius\ =\ 0.0;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ to\_json(json\&\ j,\ SpineNode\ \textcolor{keyword}{const}\&\ n)\ \{}
+\DoxyCodeLine{\ \ \ \ j\ =\ json\{\{\textcolor{stringliteral}{"{}pos"{}},\ n.pos\},\ \{\textcolor{stringliteral}{"{}radius"{}},\ n.radius\}\};}
+\DoxyCodeLine{\}}
+\DoxyCodeLine{\textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ from\_json(json\ \textcolor{keyword}{const}\&\ j,\ SpineNode\&\ n)\ \{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}pos"{}}))\ n.pos\ =\ j.at(\textcolor{stringliteral}{"{}pos"{}}).get<Vec3>();}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}radius"{}}))\ n.radius\ =\ j.at(\textcolor{stringliteral}{"{}radius"{}}).get<\textcolor{keywordtype}{double}>();}
+\DoxyCodeLine{\}}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }GrowthRules\ \{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ elongationRate\ =\ 1.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ radiusShrinkRate\ =\ 1.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ curvatureSensitivity\ =\ 0.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ neighborInfluence\ =\ 0.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ branchingProbability\ =\ 0.0;}
+\DoxyCodeLine{\ \ \ \ std::array<double,2>\ branchingAngleRange\ =\ \{0.0,\ 0.0\};}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{bool}\ radialRepetition\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(GrowthRules,\ elongationRate,\ radiusShrinkRate,\ curvatureSensitivity,\ neighborInfluence,\ branchingProbability,\ branchingAngleRange,\ radialRepetition)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }PhysicalConstraints\ \{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ rigidity\ =\ 0.5;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ elasticity\ =\ 0.5;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ maxBendAngle\ =\ 180.0;\ \textcolor{comment}{//\ degrés}}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ maxCompression\ =\ 1.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ breakThreshold\ =\ 1.0;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(PhysicalConstraints,\ rigidity,\ elasticity,\ maxBendAngle,\ maxCompression,\ breakThreshold)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }Appearance\ \{}
+\DoxyCodeLine{\ \ \ \ Color\ color\ =\ \{0.5,0.5,0.5\};}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ roughness\ =\ 0.5;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ metallic\ =\ 0.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ colorVariation\ =\ 0.0;\ \textcolor{comment}{//\ proportionnel}}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(Appearance,\ color,\ roughness,\ metallic,\ colorVariation)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }EvoMeta\ \{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ mutationRate\ =\ 0.01;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ mutationMagnitude\ =\ 0.01;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{bool}\ structuralMutable\ =\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ persistence\ =\ 1.0;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(EvoMeta,\ mutationRate,\ mutationMagnitude,\ structuralMutable,\ persistence)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }Spine\ \{}
+\DoxyCodeLine{\ \ \ \ std::string\ id;}
+\DoxyCodeLine{\ \ \ \ std::vector<SpineNode>\ nodes;}
+\DoxyCodeLine{\ \ \ \ GrowthRules\ growthRules;}
+\DoxyCodeLine{\ \ \ \ PhysicalConstraints\ physicalConstraints;}
+\DoxyCodeLine{\ \ \ \ Appearance\ appearance;}
+\DoxyCodeLine{\ \ \ \ EvoMeta\ evoMeta;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ to\_json(json\&\ j,\ Spine\ \textcolor{keyword}{const}\&\ s)\ \{}
+\DoxyCodeLine{\ \ \ \ j\ =\ json\{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}id"{}},\ s.id\},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}nodes"{}},\ s.nodes\},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}growthRules"{}},\ s.growthRules\},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}physicalConstraints"{}},\ s.physicalConstraints\},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}appearance"{}},\ s.appearance\},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}evoMeta"{}},\ s.evoMeta\}}
+\DoxyCodeLine{\ \ \ \ \};}
+\DoxyCodeLine{\}}
+\DoxyCodeLine{\textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ from\_json(json\ \textcolor{keyword}{const}\&\ j,\ Spine\&\ s)\ \{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}id"{}}))\ s.id\ =\ j.at(\textcolor{stringliteral}{"{}id"{}}).get<std::string>();}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}nodes"{}}))\ s.nodes\ =\ j.at(\textcolor{stringliteral}{"{}nodes"{}}).get<std::vector<SpineNode>>();}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}growthRules"{}}))\ s.growthRules\ =\ j.at(\textcolor{stringliteral}{"{}growthRules"{}}).get<GrowthRules>();}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}physicalConstraints"{}}))\ s.physicalConstraints\ =\ j.at(\textcolor{stringliteral}{"{}physicalConstraints"{}}).get<PhysicalConstraints>();}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}appearance"{}}))\ s.appearance\ =\ j.at(\textcolor{stringliteral}{"{}appearance"{}}).get<Appearance>();}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}evoMeta"{}}))\ s.evoMeta\ =\ j.at(\textcolor{stringliteral}{"{}evoMeta"{}}).get<EvoMeta>();}
+\DoxyCodeLine{\}}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{comment}{//\ Attachments}}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }Attachment\ \{}
+\DoxyCodeLine{\ \ \ \ std::string\ id;}
+\DoxyCodeLine{\ \ \ \ std::string\ type;\ \textcolor{comment}{//\ "{}planar"{}\ |\ "{}cylindrical"{}\ |\ etc.}}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{int}\ parentNode\ =\ -\/1;\ \textcolor{comment}{//\ index\ dans\ spine.nodes}}
+\DoxyCodeLine{\ \ \ \ Vec3\ orientation\ =\ \{1,0,0\};}
+\DoxyCodeLine{\ \ \ \ std::array<double,2>\ size\ =\ \{0.1,\ 0.1\};}
+\DoxyCodeLine{\ \ \ \ PhysicalConstraints\ physicalConstraints;}
+\DoxyCodeLine{\ \ \ \ Appearance\ appearance;}
+\DoxyCodeLine{\ \ \ \ EvoMeta\ evoMeta;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(Attachment,\ \textcolor{keywordtype}{id},\ type,\ parentNode,\ orientation,\ size,\ physicalConstraints,\ appearance,\ evoMeta)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{comment}{//\ Correlated\ blocks}}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }CorrelatedBlock\ \{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id}\ =\ 0;}
+\DoxyCodeLine{\ \ \ \ std::vector<std::string>\ members;\ \textcolor{comment}{//\ références\ textuelles:\ "{}spine-\/main"{},\ "{}organizers[0]"{}\ ...}}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ mutationCoupling\ =\ 0.0;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{double}\ persistence\ =\ 1.0;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(CorrelatedBlock,\ \textcolor{keywordtype}{id},\ members,\ mutationCoupling,\ persistence)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{comment}{//\ MultiScale}}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }MultiScale\ \{}
+\DoxyCodeLine{\ \ \ \ std::vector<std::string>\ macro;}
+\DoxyCodeLine{\ \ \ \ std::vector<std::string>\ meso;}
+\DoxyCodeLine{\ \ \ \ std::vector<std::string>\ micro;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{NLOHMANN\_DEFINE\_TYPE\_NON\_INTRUSIVE(MultiScale,\ macro,\ meso,\ micro)}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{comment}{//\ Genome\ root}}
+\DoxyCodeLine{\textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }Genome\ \{}
+\DoxyCodeLine{\ \ \ \ Meta\ meta;}
+\DoxyCodeLine{\ \ \ \ Evolution\ evolution;}
+\DoxyCodeLine{\ \ \ \ GlobalGradients\ globalGradients;}
+\DoxyCodeLine{\ \ \ \ std::vector<Organizer>\ organizers;}
+\DoxyCodeLine{\ \ \ \ std::vector<Spine>\ spines;}
+\DoxyCodeLine{\ \ \ \ std::vector<Attachment>\ attachments;}
+\DoxyCodeLine{\ \ \ \ std::vector<CorrelatedBlock>\ correlatedBlocks;}
+\DoxyCodeLine{\ \ \ \ MultiScale\ multiScale;}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ to\_json(json\&\ j,\ Genome\ \textcolor{keyword}{const}\&\ g)\ \{}
+\DoxyCodeLine{\ \ \ \ j\ =\ json\{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}meta"{}},\ g.meta\},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}evolution"{}},\ g.evolution\},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}globalGradients"{}},\ g.globalGradients\},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}organizers"{}},\ g.organizers\},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}spines"{}},\ g.spines\},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}attachments"{}},\ g.attachments\},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}correlatedBlocks"{}},\ g.correlatedBlocks\},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}multiScale"{}},\ g.multiScale\}}
+\DoxyCodeLine{\ \ \ \ \};}
+\DoxyCodeLine{\}}
+\DoxyCodeLine{\textcolor{keyword}{inline}\ \textcolor{keywordtype}{void}\ from\_json(json\ \textcolor{keyword}{const}\&\ j,\ Genome\&\ g)\ \{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}meta"{}}))\ g.meta\ =\ j.at(\textcolor{stringliteral}{"{}meta"{}}).get<Meta>();}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}evolution"{}}))\ g.evolution\ =\ j.at(\textcolor{stringliteral}{"{}evolution"{}}).get<Evolution>();}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}globalGradients"{}}))\ g.globalGradients\ =\ j.at(\textcolor{stringliteral}{"{}globalGradients"{}}).get<GlobalGradients>();}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}organizers"{}}))\ g.organizers\ =\ j.at(\textcolor{stringliteral}{"{}organizers"{}}).get<std::vector<Organizer>>();}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}spines"{}}))\ g.spines\ =\ j.at(\textcolor{stringliteral}{"{}spines"{}}).get<std::vector<Spine>>();}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}attachments"{}}))\ g.attachments\ =\ j.at(\textcolor{stringliteral}{"{}attachments"{}}).get<std::vector<Attachment>>();}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}correlatedBlocks"{}}))\ g.correlatedBlocks\ =\ j.at(\textcolor{stringliteral}{"{}correlatedBlocks"{}}).get<std::vector<CorrelatedBlock>>();}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{if}\ (j.contains(\textcolor{stringliteral}{"{}multiScale"{}}))\ g.multiScale\ =\ j.at(\textcolor{stringliteral}{"{}multiScale"{}}).get<MultiScale>();}
+\DoxyCodeLine{\}}
+\DoxyCodeLine{}
+\DoxyCodeLine{\}\ \textcolor{comment}{//\ namespace\ phenolab}}
+
+\end{DoxyCode}
+
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e_autotoc_md24}{}\doxysection{\texorpdfstring{{\bfseries{Détails conceptuels}}}{{\bfseries{Détails conceptuels}}}}\label{md__g_e_n_o_m_e_autotoc_md24}
+\hypertarget{md__g_e_n_o_m_e_autotoc_md25}{}\doxysubsection{\texorpdfstring{{\bfseries{1. Spines}}}{{\bfseries{1. Spines}}}}\label{md__g_e_n_o_m_e_autotoc_md25}
+
+\begin{DoxyItemize}
+\item Constituent le {\bfseries{squelette ou tronc principal}}.
+\item Chaque {\bfseries{node}} définit \+:
+\begin{DoxyItemize}
+\item Position et rayon
+\item Propriétés physiques locales (rigidité, flexibilité, seuil de casse)
+\item Couleur, rugosité et variations naturelles
+\end{DoxyItemize}
+\item {\bfseries{Growth\+Rules}} contrôlent \+:
+\begin{DoxyItemize}
+\item Élancement, rétrécissement, courbure
+\item Probabilité et angle de branching
+\item Influence locale des nodes voisins
+\item Répétition radiale pour appendices multiples
+\end{DoxyItemize}
+\end{DoxyItemize}\hypertarget{md__g_e_n_o_m_e_autotoc_md26}{}\doxysubsection{\texorpdfstring{{\bfseries{2. Attachments}}}{{\bfseries{2. Attachments}}}}\label{md__g_e_n_o_m_e_autotoc_md26}
+
+\begin{DoxyItemize}
+\item Appendices simples \+: planaires ou cylindriques.
+\item Chaque appendice a \+:
+\begin{DoxyItemize}
+\item {\bfseries{Parent\+Node}} → origine sur le spine
+\item Orientation et taille
+\item Contraintes physiques (limite de pli, seuil de rupture)
+\item Apparence (couleur, rugosité)
+\end{DoxyItemize}
+\item Peut évoluer via mutation ou duplication.
+\end{DoxyItemize}\hypertarget{md__g_e_n_o_m_e_autotoc_md27}{}\doxysubsection{\texorpdfstring{{\bfseries{3. Organizers}}}{{\bfseries{3. Organizers}}}}\label{md__g_e_n_o_m_e_autotoc_md27}
+
+\begin{DoxyItemize}
+\item Points d’influence globale sur la morphogenèse.
+\item Contrôlent rayon, orientation, branching des spines et appendices.
+\item Persistence permet cohérence inter-\/générationnelle.
+\end{DoxyItemize}\hypertarget{md__g_e_n_o_m_e_autotoc_md28}{}\doxysubsection{\texorpdfstring{{\bfseries{4. Physical\+Constraints}}}{{\bfseries{4. Physical\+Constraints}}}}\label{md__g_e_n_o_m_e_autotoc_md28}
+
+\begin{DoxyItemize}
+\item Limites locales par node/appendice \+:
+\begin{DoxyItemize}
+\item rigidité, élasticité
+\item max\+Bend\+Angle → limite de pliabilité
+\item break\+Threshold → seuil de casse
+\end{DoxyItemize}
+\item Permet {\bfseries{simulation réaliste de posture et mouvements}}.
+\end{DoxyItemize}\hypertarget{md__g_e_n_o_m_e_autotoc_md29}{}\doxysubsection{\texorpdfstring{{\bfseries{5. Appearance}}}{{\bfseries{5. Appearance}}}}\label{md__g_e_n_o_m_e_autotoc_md29}
+
+\begin{DoxyItemize}
+\item Couleur, rugosité, métallisation, variation naturelle.
+\item Chaque node/appendice peut avoir sa propre apparence.
+\end{DoxyItemize}\hypertarget{md__g_e_n_o_m_e_autotoc_md30}{}\doxysubsection{\texorpdfstring{{\bfseries{6. Evolution et Mutation}}}{{\bfseries{6. Evolution et Mutation}}}}\label{md__g_e_n_o_m_e_autotoc_md30}
+
+\begin{DoxyItemize}
+\item Mutation paramétrique ou structurelle \+:
+\begin{DoxyItemize}
+\item Modifie node, appendices, spine, growth\+Rules
+\end{DoxyItemize}
+\item Duplication, suppression, swap ou type mutation
+\item Blocs corrélés assurent cohérence morphologique et physique
+\end{DoxyItemize}\hypertarget{md__g_e_n_o_m_e_autotoc_md31}{}\doxysubsection{\texorpdfstring{{\bfseries{7. Multi\+Scale}}}{{\bfseries{7. Multi\+Scale}}}}\label{md__g_e_n_o_m_e_autotoc_md31}
+
+\begin{DoxyItemize}
+\item Macro → corps principal (spines)
+\item Meso → appendices planaires
+\item Micro → inutilisé pour simplification (optionnel pour détails fins)
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e_autotoc_md33}{}\doxysection{\texorpdfstring{{\bfseries{Pourquoi ce système peut générer toutes vos formes}}}{{\bfseries{Pourquoi ce système peut générer toutes vos formes}}}}\label{md__g_e_n_o_m_e_autotoc_md33}
+
+\begin{DoxyEnumerate}
+\item {\bfseries{Volumes simples}} \+: planaires ou cylindriques → suffisent pour algues, poissons, lapins, oiseaux.
+\item {\bfseries{Branching et Spine nodes}} \+: permettent corps fusiforme, membres, nageoires, feuilles.
+\item {\bfseries{Contraintes physiques locales}} \+: chaque appendice ou spine respecte ses limites → réalisme mécanique.
+\item {\bfseries{Appearance}} \+: couleur et texture locales pour diversité visuelle.
+\item {\bfseries{Évolutivité et corrélation}} \+: mutations locales + blocs corrélés → formes émergentes cohérentes.
+\end{DoxyEnumerate}
+
+\DoxyHorRuler{0}
+
+
+💡 {\bfseries{Conclusion}}
+
+Avec ce modèle, vous pouvez \+:
+
+
+\begin{DoxyItemize}
+\item Simuler {\bfseries{évolution émergente}} à partir d’un génome primitif.
+\item Faire apparaître {\bfseries{algues, méduses, poissons, lapins, oiseaux}}.
+\item Garantir {\bfseries{cohérence physique et apparence}}.
+\item Limiter la simulation à des {\bfseries{surfaces planes}} pour performance. 
+\end{DoxyItemize}

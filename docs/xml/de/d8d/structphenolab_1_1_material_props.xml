@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="de/d8d/structphenolab_1_1_material_props" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::MaterialProps</compoundname>
+    <includes refid="d7/d35/_genome_evo_8h" local="no">GenomeEvo.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="de/d8d/structphenolab_1_1_material_props_1a17badb1025a9538341c110482c50e4d4" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::MaterialProps::roughness</definition>
+        <argsstring></argsstring>
+        <name>roughness</name>
+        <qualifiedname>phenolab::MaterialProps::roughness</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="172" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="172" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="de/d8d/structphenolab_1_1_material_props_1a47405c5c19a30c37f6c93055eab2252c" compoundref="d7/d35/_genome_evo_8h" startline="175" endline="175">MaterialProps</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a797eea0b1e464c157db10c25c6b6f01b" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="204" endline="211">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a39fdb109a35c33017713169d46ffbea0" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="214" endline="233">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="de/d8d/structphenolab_1_1_material_props_1ac6f5d2684822bfef1c94ddb7febc24ec" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::MaterialProps::metallic</definition>
+        <argsstring></argsstring>
+        <name>metallic</name>
+        <qualifiedname>phenolab::MaterialProps::metallic</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="173" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="173" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="de/d8d/structphenolab_1_1_material_props_1a47405c5c19a30c37f6c93055eab2252c" compoundref="d7/d35/_genome_evo_8h" startline="175" endline="175">MaterialProps</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a797eea0b1e464c157db10c25c6b6f01b" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="204" endline="211">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a39fdb109a35c33017713169d46ffbea0" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="214" endline="233">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="de/d8d/structphenolab_1_1_material_props_1a47405c5c19a30c37f6c93055eab2252c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::MaterialProps::MaterialProps</definition>
+        <argsstring>()</argsstring>
+        <name>MaterialProps</name>
+        <qualifiedname>phenolab::MaterialProps::MaterialProps</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="175" column="5" bodyfile="src/core/evo/GenomeEvo.h" bodystart="175" bodyend="175"/>
+        <references refid="de/d8d/structphenolab_1_1_material_props_1ac6f5d2684822bfef1c94ddb7febc24ec" compoundref="d7/d35/_genome_evo_8h" startline="173">metallic</references>
+        <references refid="de/d8d/structphenolab_1_1_material_props_1a17badb1025a9538341c110482c50e4d4" compoundref="d7/d35/_genome_evo_8h" startline="172">roughness</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/core/evo/GenomeEvo.h" line="171" column="1" bodyfile="src/core/evo/GenomeEvo.h" bodystart="171" bodyend="176"/>
+    <listofallmembers>
+      <member refid="de/d8d/structphenolab_1_1_material_props_1a47405c5c19a30c37f6c93055eab2252c" prot="public" virt="non-virtual"><scope>phenolab::MaterialProps</scope><name>MaterialProps</name></member>
+      <member refid="de/d8d/structphenolab_1_1_material_props_1ac6f5d2684822bfef1c94ddb7febc24ec" prot="public" virt="non-virtual"><scope>phenolab::MaterialProps</scope><name>metallic</name></member>
+      <member refid="de/d8d/structphenolab_1_1_material_props_1a17badb1025a9538341c110482c50e4d4" prot="public" virt="non-virtual"><scope>phenolab::MaterialProps</scope><name>roughness</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

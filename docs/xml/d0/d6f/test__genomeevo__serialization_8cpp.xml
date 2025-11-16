@@ -1,0 +1,776 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d0/d6f/test__genomeevo__serialization_8cpp" kind="file" language="C++">
+    <compoundname>test_genomeevo_serialization.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="d7/d35/_genome_evo_8h" local="yes">core/evo/GenomeEvo.h</includes>
+    <includes local="no">nlohmann/json.hpp</includes>
+    <incdepgraph>
+      <node id="3">
+        <label>core/evo/GenomeEvo.h</label>
+        <link refid="d7/d35/_genome_evo_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/evo/test_genomeevo_serialization.cpp</label>
+        <link refid="d0/d6f/test__genomeevo__serialization_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+      <node id="6">
+        <label>map</label>
+      </node>
+      <node id="8">
+        <label>nlohmann/json.hpp</label>
+      </node>
+      <node id="7">
+        <label>optional</label>
+      </node>
+      <node id="4">
+        <label>string</label>
+      </node>
+      <node id="5">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" prot="public" static="no">
+        <type>nlohmann::json</type>
+        <definition>using json =  nlohmann::json</definition>
+        <argsstring></argsstring>
+        <name>json</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_serialization.cpp" line="6" column="1" bodyfile="tests/evo/test_genomeevo_serialization.cpp" bodystart="6" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref></type>
+        <definition>GenomeEvo createTestGenome</definition>
+        <argsstring>()</argsstring>
+        <name>createTestGenome</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_serialization.cpp" line="9" column="11" bodyfile="tests/evo/test_genomeevo_serialization.cpp" bodystart="9" bodyend="117"/>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1a4c4e772f914940ed2712a33c3b1dd719" compoundref="d7/d35/_genome_evo_8h" startline="181">phenolab::RenderParams::algorithm</references>
+        <references refid="d5/db1/structphenolab_1_1_axes_1a0552ce9af70a539d93fd2aa2226af35f" compoundref="d7/d35/_genome_evo_8h" startline="48">phenolab::Axes::AP</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1a4200dc9fd4de195e5d7f953309c21b97" compoundref="d7/d35/_genome_evo_8h" startline="20">phenolab::MetaData::author</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1aa3be29c2465f936cdf5f9d9464a474d8" compoundref="d7/d35/_genome_evo_8h" startline="233">phenolab::GenomeEvo::axes</references>
+        <references refid="d7/d05/structphenolab_1_1_polarity_rule_1a880ea4e7ffb887ec587502a895dbd42a" compoundref="d7/d35/_genome_evo_8h" startline="122">phenolab::PolarityRule::axis</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" compoundref="d7/d35/_genome_evo_8h" startline="236">phenolab::GenomeEvo::cellRules</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" compoundref="d7/d35/_genome_evo_8h" startline="183">phenolab::RenderParams::colors</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a5ab65167d73b8c8b839a9978f8876a67" compoundref="d7/d35/_genome_evo_8h" startline="111">phenolab::DifferentiationRule::conditions</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a8b3b3142e0f4b09ad96c2612dfcb526a" compoundref="d7/d35/_genome_evo_8h" startline="142">phenolab::Mechanics::damping</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1aec549020c218dac5ce6b339eac8fa199" compoundref="d7/d35/_genome_evo_8h" startline="21">phenolab::MetaData::date</references>
+        <references refid="d7/d88/structphenolab_1_1_morphogen_def_1af8eeb89ea26c3a643e6f24fd5982e0bb" compoundref="d7/d35/_genome_evo_8h" startline="59">phenolab::MorphogenDef::decay</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1aabc81ea6a5128201ebbc5ae8c595f884" compoundref="d7/d35/_genome_evo_8h" startline="19">phenolab::MetaData::description</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" compoundref="d7/d35/_genome_evo_8h" startline="239">phenolab::GenomeEvo::development</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" compoundref="d7/d35/_genome_evo_8h" startline="131">phenolab::CellRules::differentiation</references>
+        <references refid="d7/d88/structphenolab_1_1_morphogen_def_1a8b8ed9b6ffd416c24d854ab73ef53ed1" compoundref="d7/d35/_genome_evo_8h" startline="58">phenolab::MorphogenDef::diffusion</references>
+        <references refid="d3/d66/structphenolab_1_1_axis_1a37b09b24de7fb82bdde793461e9050dc" compoundref="d7/d35/_genome_evo_8h" startline="42">phenolab::Axis::direction</references>
+        <references refid="d5/db1/structphenolab_1_1_axes_1a9a3b6b8cde17b12ea0054417bbfedc6e" compoundref="d7/d35/_genome_evo_8h" startline="49">phenolab::Axes::DV</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1a72d4b241e522a201cba48867affcc96c" compoundref="d7/d35/_genome_evo_8h" startline="17">phenolab::MetaData::generation</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a607dd8d99123c4e508209f18fb54e3a5" compoundref="d7/d35/_genome_evo_8h" startline="145">phenolab::Mechanics::gravity</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="d3/d3d/structphenolab_1_1_development_1accc6b87948f55aeea4c8a8ded555a9be" compoundref="d7/d35/_genome_evo_8h" startline="215">phenolab::Development::initialCells</references>
+        <references refid="d3/d3d/structphenolab_1_1_development_1a4fb2e219f62b517775adea1586c6f6bd" compoundref="d7/d35/_genome_evo_8h" startline="216">phenolab::Development::initialPosition</references>
+        <references refid="d3/d3d/structphenolab_1_1_development_1abdccffd4663fbcdbf2a0da1d3b50701e" compoundref="d7/d35/_genome_evo_8h" startline="217">phenolab::Development::initialType</references>
+        <references refid="d5/db1/structphenolab_1_1_axes_1ad0b5dbcdb8ca9bbc4b08d0121e03a32e" compoundref="d7/d35/_genome_evo_8h" startline="50">phenolab::Axes::LR</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1a69e8ab0a52a7034e5a489640f5a56469" compoundref="d7/d35/_genome_evo_8h" startline="184">phenolab::RenderParams::materials</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" compoundref="d7/d35/_genome_evo_8h" startline="108">phenolab::DifferentiationRule::max</references>
+        <references refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a0468164d291785986e65f54de8eac4c0" compoundref="d7/d35/_genome_evo_8h" startline="97">phenolab::MorphogenCondition::max</references>
+        <references refid="d0/d1f/structphenolab_1_1_stop_conditions_1a95638ead802cf2dbff7215d71ecfdb40" compoundref="d7/d35/_genome_evo_8h" startline="201">phenolab::StopConditions::maxCells</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1aee58fe1b73fc50185ff577a64a1daf59" compoundref="d7/d35/_genome_evo_8h" startline="89">phenolab::ProliferationRule::maxDivisions</references>
+        <references refid="d3/d3d/structphenolab_1_1_development_1a79b545d6cdc9b65a4277c563e862bf18" compoundref="d7/d35/_genome_evo_8h" startline="213">phenolab::Development::maxSteps</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a311483a167e638bd252ab87ea8aa17c3" compoundref="d7/d35/_genome_evo_8h" startline="146">phenolab::Mechanics::maxVelocity</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" compoundref="d7/d35/_genome_evo_8h" startline="237">phenolab::GenomeEvo::mechanics</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+        <references refid="de/d8d/structphenolab_1_1_material_props_1ac6f5d2684822bfef1c94ddb7febc24ec" compoundref="d7/d35/_genome_evo_8h" startline="173">phenolab::MaterialProps::metallic</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" compoundref="d7/d35/_genome_evo_8h" startline="107">phenolab::DifferentiationRule::min</references>
+        <references refid="d3/dbb/structphenolab_1_1_morphogen_condition_1aa0181be5fe9a0909d62167b25a7f508e" compoundref="d7/d35/_genome_evo_8h" startline="96">phenolab::MorphogenCondition::min</references>
+        <references refid="d0/d1f/structphenolab_1_1_stop_conditions_1a302acc94d0c009a52ea0f0f2e4dd46c1" compoundref="d7/d35/_genome_evo_8h" startline="200">phenolab::StopConditions::minCells</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" compoundref="d7/d35/_genome_evo_8h" startline="106">phenolab::DifferentiationRule::morphogen</references>
+        <references refid="d3/dbb/structphenolab_1_1_morphogen_condition_1ac50a0c7beb2a6504a64b8f44e05d9a9c" compoundref="d7/d35/_genome_evo_8h" startline="95">phenolab::MorphogenCondition::morphogen</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1abea4d0d36aa1a0e13cb97ea6be9d66ee" compoundref="d7/d35/_genome_evo_8h" startline="73">phenolab::Organizer::morphogen</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" compoundref="d7/d35/_genome_evo_8h" startline="86">phenolab::ProliferationRule::morphogen</references>
+        <references refid="d7/d05/structphenolab_1_1_polarity_rule_1a8e12aab7e15470cd28aff6b0027c63ed" compoundref="d7/d35/_genome_evo_8h" startline="124">phenolab::PolarityRule::morphogenGradient</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" compoundref="d7/d35/_genome_evo_8h" startline="234">phenolab::GenomeEvo::morphogens</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" compoundref="d7/d35/_genome_evo_8h" startline="235">phenolab::GenomeEvo::organizers</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1a60dc81224850fffbb515efd687a8aac3" compoundref="d7/d35/_genome_evo_8h" startline="18">phenolab::MetaData::parents</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1ac9b305ac279519591d0ff7de02e16232" compoundref="d7/d35/_genome_evo_8h" startline="132">phenolab::CellRules::polarity</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1a62fa844919479fd968113eaf2117af35" compoundref="d7/d35/_genome_evo_8h" startline="74">phenolab::Organizer::pos</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1abd7bda00fb000893d55a95966501e4e5" compoundref="d7/d35/_genome_evo_8h" startline="113">phenolab::DifferentiationRule::probability</references>
+        <references refid="d7/d88/structphenolab_1_1_morphogen_def_1afafb246ccaf4b82362670b09683e26c9" compoundref="d7/d35/_genome_evo_8h" startline="60">phenolab::MorphogenDef::production</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" compoundref="d7/d35/_genome_evo_8h" startline="130">phenolab::CellRules::proliferation</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1ade52d77584654708bc6ef8913e88f9b2" compoundref="d7/d35/_genome_evo_8h" startline="76">phenolab::Organizer::radius</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1af5022ae5677e3e25aacce5c031b93e64" compoundref="d7/d35/_genome_evo_8h" startline="75">phenolab::Organizer::rate</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" compoundref="d7/d35/_genome_evo_8h" startline="88">phenolab::ProliferationRule::rate</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a2d1fe35ef98708bf78ca029c6a1d51ed" compoundref="d7/d35/_genome_evo_8h" startline="143">phenolab::Mechanics::repulsionRadius</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a1bf0ec7892fd8916307a9c0691041889" compoundref="d7/d35/_genome_evo_8h" startline="144">phenolab::Mechanics::repulsionStrength</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1af58256c2719a9bc4986537b44796e842" compoundref="d7/d35/_genome_evo_8h" startline="140">phenolab::Mechanics::restLength</references>
+        <references refid="de/d8d/structphenolab_1_1_material_props_1a17badb1025a9538341c110482c50e4d4" compoundref="d7/d35/_genome_evo_8h" startline="172">phenolab::MaterialProps::roughness</references>
+        <references refid="d7/d05/structphenolab_1_1_polarity_rule_1a9c15db936a72d687a50523eef781ded0" compoundref="d7/d35/_genome_evo_8h" startline="123">phenolab::PolarityRule::sensitivity</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1acdf48963d1e44c785ffe3d5cd1d93c56a6091f77137cf4570917f3f4d30585bb1" compoundref="d7/d35/_genome_evo_8h" startline="70">phenolab::Organizer::SINK</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1a7dd50209f08ddc876c3fb9cca9bdb074" compoundref="d7/d35/_genome_evo_8h" startline="179">phenolab::RenderParams::skinThickness</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1acdf48963d1e44c785ffe3d5cd1d93c56ae60b4854b44ccfb2d92aa6f035171bb4" compoundref="d7/d35/_genome_evo_8h" startline="70">phenolab::Organizer::SOURCE</references>
+        <references refid="d3/d66/structphenolab_1_1_axis_1a16b2a228213d83d37be144e7ffda94b4" compoundref="d7/d35/_genome_evo_8h" startline="41">phenolab::Axis::source</references>
+        <references refid="d0/d1f/structphenolab_1_1_stop_conditions_1a49669e15ca48c39807121cc84c5b5d3a" compoundref="d7/d35/_genome_evo_8h" startline="202">phenolab::StopConditions::stabilization</references>
+        <references refid="d0/d1f/structphenolab_1_1_stop_conditions_1a3e80cf9df627ccee1c1b57ac02ecbc79" compoundref="d7/d35/_genome_evo_8h" startline="203">phenolab::StopConditions::stabilizationThreshold</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a83453dc49c7121274dae0e70780aefe9" compoundref="d7/d35/_genome_evo_8h" startline="141">phenolab::Mechanics::stiffness</references>
+        <references refid="d3/d3d/structphenolab_1_1_development_1a838af1740a4e739089cab53350e6d0e7" compoundref="d7/d35/_genome_evo_8h" startline="214">phenolab::Development::stopConditions</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" compoundref="d7/d35/_genome_evo_8h" startline="180">phenolab::RenderParams::subdivisions</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" compoundref="d7/d35/_genome_evo_8h" startline="103">phenolab::DifferentiationRule::target</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" compoundref="d7/d35/_genome_evo_8h" startline="87">phenolab::ProliferationRule::threshold</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1af586b4a7488e9aab401ac37912379b13" compoundref="d7/d35/_genome_evo_8h" startline="147">phenolab::Mechanics::timeStep</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1a8b731e3a4f9992cf3a0aecffbc76cf0e" compoundref="d7/d35/_genome_evo_8h" startline="72">phenolab::Organizer::type</references>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a8a45e852bf4e898a29eb19c3dfee9cae" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="169" endline="176">TEST</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1aac2a08e34fcf89ee34fbdf704ad4c632" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="297" endline="306">TEST</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a2e4378a7d124e500ff57d8f4c9822530" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="319" endline="326">TEST</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a721d2d56f585baf8c896430930c81473" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="136" endline="144">TEST</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a3b4d9eae5f0302b53bbf7ee0bbc6ec0a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="147" endline="155">TEST</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1aef3a5c63577162c3b1a313df6e3cad8a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="158" endline="166">TEST</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a59346d954b33366a121aa7f4db6bfc35" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="309" endline="316">TEST</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1aef2bf5526e8f97bf3bfbb4cc959b2164" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="179" endline="210">TEST</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a616e3674ac98bea05b304f09e5e2e411" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="285" endline="294">TEST</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a20466ea6d7fb46d423958b7dbc360051" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="120" endline="133">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d0/d6f/test__genomeevo__serialization_8cpp_1a20466ea6d7fb46d423958b7dbc360051" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoSerialization, ToJsonProducesValidJson)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoSerialization</type>
+        </param>
+        <param>
+          <type>ToJsonProducesValidJson</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_serialization.cpp" line="120" column="1" bodyfile="tests/evo/test_genomeevo_serialization.cpp" bodystart="120" bodyend="133"/>
+        <references refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" compoundref="dc/db0/_genome_evo_8cpp" startline="350" endline="511">phenolab::GenomeEvo::toJson</references>
+      </memberdef>
+      <memberdef kind="function" id="d0/d6f/test__genomeevo__serialization_8cpp_1a721d2d56f585baf8c896430930c81473" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoSerialization, MetaSerialization)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoSerialization</type>
+        </param>
+        <param>
+          <type>MetaSerialization</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_serialization.cpp" line="136" column="1" bodyfile="tests/evo/test_genomeevo_serialization.cpp" bodystart="136" bodyend="144"/>
+        <references refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" compoundref="dc/db0/_genome_evo_8cpp" startline="350" endline="511">phenolab::GenomeEvo::toJson</references>
+      </memberdef>
+      <memberdef kind="function" id="d0/d6f/test__genomeevo__serialization_8cpp_1a3b4d9eae5f0302b53bbf7ee0bbc6ec0a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoSerialization, MorphogensSerialization)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoSerialization</type>
+        </param>
+        <param>
+          <type>MorphogensSerialization</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_serialization.cpp" line="147" column="1" bodyfile="tests/evo/test_genomeevo_serialization.cpp" bodystart="147" bodyend="155"/>
+        <references refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" compoundref="dc/db0/_genome_evo_8cpp" startline="350" endline="511">phenolab::GenomeEvo::toJson</references>
+      </memberdef>
+      <memberdef kind="function" id="d0/d6f/test__genomeevo__serialization_8cpp_1aef3a5c63577162c3b1a313df6e3cad8a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoSerialization, OrganizersSerialization)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoSerialization</type>
+        </param>
+        <param>
+          <type>OrganizersSerialization</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_serialization.cpp" line="158" column="1" bodyfile="tests/evo/test_genomeevo_serialization.cpp" bodystart="158" bodyend="166"/>
+        <references refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" compoundref="dc/db0/_genome_evo_8cpp" startline="350" endline="511">phenolab::GenomeEvo::toJson</references>
+      </memberdef>
+      <memberdef kind="function" id="d0/d6f/test__genomeevo__serialization_8cpp_1a8a45e852bf4e898a29eb19c3dfee9cae" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoSerialization, CellRulesSerialization)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoSerialization</type>
+        </param>
+        <param>
+          <type>CellRulesSerialization</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_serialization.cpp" line="169" column="1" bodyfile="tests/evo/test_genomeevo_serialization.cpp" bodystart="169" bodyend="176"/>
+        <references refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" compoundref="dc/db0/_genome_evo_8cpp" startline="350" endline="511">phenolab::GenomeEvo::toJson</references>
+      </memberdef>
+      <memberdef kind="function" id="d0/d6f/test__genomeevo__serialization_8cpp_1aef2bf5526e8f97bf3bfbb4cc959b2164" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoSerialization, RoundTripComplete)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoSerialization</type>
+        </param>
+        <param>
+          <type>RoundTripComplete</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_serialization.cpp" line="179" column="1" bodyfile="tests/evo/test_genomeevo_serialization.cpp" bodystart="179" bodyend="210"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" compoundref="d7/d35/_genome_evo_8h" startline="236">phenolab::GenomeEvo::cellRules</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" compoundref="d7/d35/_genome_evo_8h" startline="183">phenolab::RenderParams::colors</references>
+        <references refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" compoundref="d7/d35/_genome_evo_8h" startline="239">phenolab::GenomeEvo::development</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" compoundref="d7/d35/_genome_evo_8h" startline="131">phenolab::CellRules::differentiation</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1a72d4b241e522a201cba48867affcc96c" compoundref="d7/d35/_genome_evo_8h" startline="17">phenolab::MetaData::generation</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" compoundref="d7/d35/_genome_evo_8h" startline="237">phenolab::GenomeEvo::mechanics</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" compoundref="d7/d35/_genome_evo_8h" startline="86">phenolab::ProliferationRule::morphogen</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" compoundref="d7/d35/_genome_evo_8h" startline="234">phenolab::GenomeEvo::morphogens</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" compoundref="d7/d35/_genome_evo_8h" startline="235">phenolab::GenomeEvo::organizers</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1a60dc81224850fffbb515efd687a8aac3" compoundref="d7/d35/_genome_evo_8h" startline="18">phenolab::MetaData::parents</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" compoundref="d7/d35/_genome_evo_8h" startline="130">phenolab::CellRules::proliferation</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1af58256c2719a9bc4986537b44796e842" compoundref="d7/d35/_genome_evo_8h" startline="140">phenolab::Mechanics::restLength</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" compoundref="dc/db0/_genome_evo_8cpp" startline="350" endline="511">phenolab::GenomeEvo::toJson</references>
+      </memberdef>
+      <memberdef kind="function" id="d0/d6f/test__genomeevo__serialization_8cpp_1a914b6f4ca2e6271d8aaacca052d537eb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoSerialization, FromJsonMinimal)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoSerialization</type>
+        </param>
+        <param>
+          <type>FromJsonMinimal</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_serialization.cpp" line="213" column="1" bodyfile="tests/evo/test_genomeevo_serialization.cpp" bodystart="213" bodyend="243"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" compoundref="d7/d35/_genome_evo_8h" startline="234">phenolab::GenomeEvo::morphogens</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" compoundref="d7/d35/_genome_evo_8h" startline="235">phenolab::GenomeEvo::organizers</references>
+      </memberdef>
+      <memberdef kind="function" id="d0/d6f/test__genomeevo__serialization_8cpp_1ade239b5180514bf302b241d0889b23c5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoSerialization, OptionalFieldsDefaults)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoSerialization</type>
+        </param>
+        <param>
+          <type>OptionalFieldsDefaults</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_serialization.cpp" line="246" column="1" bodyfile="tests/evo/test_genomeevo_serialization.cpp" bodystart="246" bodyend="282"/>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1aabc81ea6a5128201ebbc5ae8c595f884" compoundref="d7/d35/_genome_evo_8h" startline="19">phenolab::MetaData::description</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" compoundref="d7/d35/_genome_evo_8h" startline="239">phenolab::GenomeEvo::development</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a311483a167e638bd252ab87ea8aa17c3" compoundref="d7/d35/_genome_evo_8h" startline="146">phenolab::Mechanics::maxVelocity</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" compoundref="d7/d35/_genome_evo_8h" startline="237">phenolab::GenomeEvo::mechanics</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1a60dc81224850fffbb515efd687a8aac3" compoundref="d7/d35/_genome_evo_8h" startline="18">phenolab::MetaData::parents</references>
+      </memberdef>
+      <memberdef kind="function" id="d0/d6f/test__genomeevo__serialization_8cpp_1a616e3674ac98bea05b304f09e5e2e411" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoSerialization, SimpleDifferentiationRule)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoSerialization</type>
+        </param>
+        <param>
+          <type>SimpleDifferentiationRule</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_serialization.cpp" line="285" column="1" bodyfile="tests/evo/test_genomeevo_serialization.cpp" bodystart="285" bodyend="294"/>
+        <references refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" compoundref="dc/db0/_genome_evo_8cpp" startline="350" endline="511">phenolab::GenomeEvo::toJson</references>
+      </memberdef>
+      <memberdef kind="function" id="d0/d6f/test__genomeevo__serialization_8cpp_1aac2a08e34fcf89ee34fbdf704ad4c632" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoSerialization, ComplexDifferentiationRule)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoSerialization</type>
+        </param>
+        <param>
+          <type>ComplexDifferentiationRule</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_serialization.cpp" line="297" column="1" bodyfile="tests/evo/test_genomeevo_serialization.cpp" bodystart="297" bodyend="306"/>
+        <references refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" compoundref="dc/db0/_genome_evo_8cpp" startline="350" endline="511">phenolab::GenomeEvo::toJson</references>
+      </memberdef>
+      <memberdef kind="function" id="d0/d6f/test__genomeevo__serialization_8cpp_1a59346d954b33366a121aa7f4db6bfc35" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoSerialization, RestoredGenomeIsValid)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoSerialization</type>
+        </param>
+        <param>
+          <type>RestoredGenomeIsValid</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_serialization.cpp" line="309" column="1" bodyfile="tests/evo/test_genomeevo_serialization.cpp" bodystart="309" bodyend="316"/>
+        <references refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" compoundref="dc/db0/_genome_evo_8cpp" startline="350" endline="511">phenolab::GenomeEvo::toJson</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d0/d6f/test__genomeevo__serialization_8cpp_1a2e4378a7d124e500ff57d8f4c9822530" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoSerialization, JsonDumpAsString)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoSerialization</type>
+        </param>
+        <param>
+          <type>JsonDumpAsString</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_serialization.cpp" line="319" column="1" bodyfile="tests/evo/test_genomeevo_serialization.cpp" bodystart="319" bodyend="326"/>
+        <references refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" compoundref="dc/db0/_genome_evo_8cpp" startline="350" endline="511">phenolab::GenomeEvo::toJson</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d7/d35/_genome_evo_8h" kindref="compound">core/evo/GenomeEvo.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;nlohmann/json.hpp&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref>;</highlight></codeline>
+<codeline lineno="6" refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref><sp/>=<sp/>nlohmann::json;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Helper<sp/>to<sp/>create<sp/>a<sp/>test<sp/>genome</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9" refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" refkind="member"><highlight class="normal"><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" kindref="member">createTestGenome</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;test_serialization&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1a72d4b241e522a201cba48867affcc96c" kindref="member">generation</ref><sp/>=<sp/>5;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1a60dc81224850fffbb515efd687a8aac3" kindref="member">parents</ref><sp/>=<sp/>{</highlight><highlight class="stringliteral">&quot;parent1&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;parent2&quot;</highlight><highlight class="normal">};</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1aabc81ea6a5128201ebbc5ae8c595f884" kindref="member">description</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;Test<sp/>genome<sp/>for<sp/>serialization&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1a4200dc9fd4de195e5d7f953309c21b97" kindref="member">author</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;Test<sp/>Author&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1aec549020c218dac5ce6b339eac8fa199" kindref="member">date</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;2025-11-16&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1aa3be29c2465f936cdf5f9d9464a474d8" kindref="member">axes</ref>.<ref refid="d5/db1/structphenolab_1_1_axes_1a0552ce9af70a539d93fd2aa2226af35f" kindref="member">AP</ref>.<ref refid="d3/d66/structphenolab_1_1_axis_1a16b2a228213d83d37be144e7ffda94b4" kindref="member">source</ref><sp/>=<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0.0f,<sp/>0.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1aa3be29c2465f936cdf5f9d9464a474d8" kindref="member">axes</ref>.<ref refid="d5/db1/structphenolab_1_1_axes_1a0552ce9af70a539d93fd2aa2226af35f" kindref="member">AP</ref>.<ref refid="d3/d66/structphenolab_1_1_axis_1a37b09b24de7fb82bdde793461e9050dc" kindref="member">direction</ref><sp/>=<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0.0f,<sp/>1.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1aa3be29c2465f936cdf5f9d9464a474d8" kindref="member">axes</ref>.<ref refid="d5/db1/structphenolab_1_1_axes_1a9a3b6b8cde17b12ea0054417bbfedc6e" kindref="member">DV</ref>.<ref refid="d3/d66/structphenolab_1_1_axis_1a37b09b24de7fb82bdde793461e9050dc" kindref="member">direction</ref><sp/>=<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0.0f,<sp/>0.0f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1aa3be29c2465f936cdf5f9d9464a474d8" kindref="member">axes</ref>.<ref refid="d5/db1/structphenolab_1_1_axes_1ad0b5dbcdb8ca9bbc4b08d0121e03a32e" kindref="member">LR</ref>.<ref refid="d3/d66/structphenolab_1_1_axis_1a37b09b24de7fb82bdde793461e9050dc" kindref="member">direction</ref><sp/>=<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(1.0f,<sp/>0.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/d88/structphenolab_1_1_morphogen_def" kindref="compound">MorphogenDef</ref><sp/>morphA;</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/>morphA.<ref refid="d7/d88/structphenolab_1_1_morphogen_def_1a8b8ed9b6ffd416c24d854ab73ef53ed1" kindref="member">diffusion</ref><sp/>=<sp/>0.8f;</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/>morphA.<ref refid="d7/d88/structphenolab_1_1_morphogen_def_1af8eeb89ea26c3a643e6f24fd5982e0bb" kindref="member">decay</ref><sp/>=<sp/>0.01f;</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/>morphA.<ref refid="d7/d88/structphenolab_1_1_morphogen_def_1afafb246ccaf4b82362670b09683e26c9" kindref="member">production</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>[</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">]<sp/>=<sp/>morphA;</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/d88/structphenolab_1_1_morphogen_def" kindref="compound">MorphogenDef</ref><sp/>morphB;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/>morphB.<ref refid="d7/d88/structphenolab_1_1_morphogen_def_1a8b8ed9b6ffd416c24d854ab73ef53ed1" kindref="member">diffusion</ref><sp/>=<sp/>0.2f;</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/>morphB.<ref refid="d7/d88/structphenolab_1_1_morphogen_def_1af8eeb89ea26c3a643e6f24fd5982e0bb" kindref="member">decay</ref><sp/>=<sp/>0.05f;</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/>morphB.<ref refid="d7/d88/structphenolab_1_1_morphogen_def_1afafb246ccaf4b82362670b09683e26c9" kindref="member">production</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>[</highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">]<sp/>=<sp/>morphB;</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dc9/structphenolab_1_1_organizer" kindref="compound">Organizer</ref><sp/>org1;</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/>org1.<ref refid="dd/dc9/structphenolab_1_1_organizer_1a8b731e3a4f9992cf3a0aecffbc76cf0e" kindref="member">type</ref><sp/>=<sp/><ref refid="dd/dc9/structphenolab_1_1_organizer_1acdf48963d1e44c785ffe3d5cd1d93c56ae60b4854b44ccfb2d92aa6f035171bb4" kindref="member">Organizer::Type::SOURCE</ref>;</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/>org1.<ref refid="dd/dc9/structphenolab_1_1_organizer_1abea4d0d36aa1a0e13cb97ea6be9d66ee" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>org1.<ref refid="dd/dc9/structphenolab_1_1_organizer_1a62fa844919479fd968113eaf2117af35" kindref="member">pos</ref><sp/>=<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0.0f,<sp/>0.5f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/>org1.<ref refid="dd/dc9/structphenolab_1_1_organizer_1af5022ae5677e3e25aacce5c031b93e64" kindref="member">rate</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/>org1.<ref refid="dd/dc9/structphenolab_1_1_organizer_1ade52d77584654708bc6ef8913e88f9b2" kindref="member">radius</ref><sp/>=<sp/>0.3f;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" kindref="member">organizers</ref>.push_back(org1);</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dc9/structphenolab_1_1_organizer" kindref="compound">Organizer</ref><sp/>org2;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/>org2.<ref refid="dd/dc9/structphenolab_1_1_organizer_1a8b731e3a4f9992cf3a0aecffbc76cf0e" kindref="member">type</ref><sp/>=<sp/><ref refid="dd/dc9/structphenolab_1_1_organizer_1acdf48963d1e44c785ffe3d5cd1d93c56a6091f77137cf4570917f3f4d30585bb1" kindref="member">Organizer::Type::SINK</ref>;</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>org2.<ref refid="dd/dc9/structphenolab_1_1_organizer_1abea4d0d36aa1a0e13cb97ea6be9d66ee" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>org2.<ref refid="dd/dc9/structphenolab_1_1_organizer_1a62fa844919479fd968113eaf2117af35" kindref="member">pos</ref><sp/>=<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0.0f,<sp/>-0.5f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/>org2.<ref refid="dd/dc9/structphenolab_1_1_organizer_1af5022ae5677e3e25aacce5c031b93e64" kindref="member">rate</ref><sp/>=<sp/>0.5f;</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/>org2.<ref refid="dd/dc9/structphenolab_1_1_organizer_1ade52d77584654708bc6ef8913e88f9b2" kindref="member">radius</ref><sp/>=<sp/>0.2f;</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" kindref="member">organizers</ref>.push_back(org2);</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" kindref="member">threshold</ref><sp/>=<sp/>0.3f;</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" kindref="member">rate</ref><sp/>=<sp/>0.05f;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1aee58fe1b73fc50185ff577a64a1daf59" kindref="member">maxDivisions</ref><sp/>=<sp/>8;</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="df/de0/structphenolab_1_1_differentiation_rule" kindref="compound">DifferentiationRule</ref><sp/>rule1;</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/>rule1.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" kindref="member">target</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/>rule1.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/>rule1.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" kindref="member">min</ref><sp/>=<sp/>0.5f;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/>rule1.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" kindref="member">max</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/>rule1.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1abd7bda00fb000893d55a95966501e4e5" kindref="member">probability</ref><sp/>=<sp/>0.8f;</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" kindref="member">differentiation</ref>.push_back(rule1);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="df/de0/structphenolab_1_1_differentiation_rule" kindref="compound">DifferentiationRule</ref><sp/>rule2;</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/>rule2.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" kindref="member">target</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;head_cell&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/dbb/structphenolab_1_1_morphogen_condition" kindref="compound">MorphogenCondition</ref><sp/>cond1;</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>cond1.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1ac50a0c7beb2a6504a64b8f44e05d9a9c" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/>cond1.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1aa0181be5fe9a0909d62167b25a7f508e" kindref="member">min</ref><sp/>=<sp/>0.6f;</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>cond1.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a0468164d291785986e65f54de8eac4c0" kindref="member">max</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>rule2.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a5ab65167d73b8c8b839a9978f8876a67" kindref="member">conditions</ref>.push_back(cond1);</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/dbb/structphenolab_1_1_morphogen_condition" kindref="compound">MorphogenCondition</ref><sp/>cond2;</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/>cond2.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1ac50a0c7beb2a6504a64b8f44e05d9a9c" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/>cond2.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1aa0181be5fe9a0909d62167b25a7f508e" kindref="member">min</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/>cond2.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a0468164d291785986e65f54de8eac4c0" kindref="member">max</ref><sp/>=<sp/>0.2f;</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/>rule2.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a5ab65167d73b8c8b839a9978f8876a67" kindref="member">conditions</ref>.push_back(cond2);</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/>rule2.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1abd7bda00fb000893d55a95966501e4e5" kindref="member">probability</ref><sp/>=<sp/>0.9f;</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" kindref="member">differentiation</ref>.push_back(rule2);</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1ac9b305ac279519591d0ff7de02e16232" kindref="member">polarity</ref>.<ref refid="d7/d05/structphenolab_1_1_polarity_rule_1a880ea4e7ffb887ec587502a895dbd42a" kindref="member">axis</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;AP&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1ac9b305ac279519591d0ff7de02e16232" kindref="member">polarity</ref>.<ref refid="d7/d05/structphenolab_1_1_polarity_rule_1a9c15db936a72d687a50523eef781ded0" kindref="member">sensitivity</ref><sp/>=<sp/>0.8f;</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1ac9b305ac279519591d0ff7de02e16232" kindref="member">polarity</ref>.<ref refid="d7/d05/structphenolab_1_1_polarity_rule_1a8e12aab7e15470cd28aff6b0027c63ed" kindref="member">morphogenGradient</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1af58256c2719a9bc4986537b44796e842" kindref="member">restLength</ref><sp/>=<sp/>0.02f;</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1a83453dc49c7121274dae0e70780aefe9" kindref="member">stiffness</ref><sp/>=<sp/>50.0f;</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1a8b3b3142e0f4b09ad96c2612dfcb526a" kindref="member">damping</ref><sp/>=<sp/>0.9f;</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1a2d1fe35ef98708bf78ca029c6a1d51ed" kindref="member">repulsionRadius</ref><sp/>=<sp/>0.015f;</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1a1bf0ec7892fd8916307a9c0691041889" kindref="member">repulsionStrength</ref><sp/>=<sp/>100.0f;</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1a607dd8d99123c4e508209f18fb54e3a5" kindref="member">gravity</ref><sp/>=<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0.0f,<sp/>-0.01f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1a311483a167e638bd252ab87ea8aa17c3" kindref="member">maxVelocity</ref><sp/>=<sp/>0.1f;</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1af586b4a7488e9aab401ac37912379b13" kindref="member">timeStep</ref><sp/>=<sp/>0.1f;</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1a7dd50209f08ddc876c3fb9cca9bdb074" kindref="member">skinThickness</ref><sp/>=<sp/>0.02f;</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" kindref="member">subdivisions</ref><sp/>=<sp/>12;</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1a4c4e772f914940ed2712a33c3b1dd719" kindref="member">algorithm</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;metaballs&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>[</highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">]<sp/>=<sp/><ref refid="d8/d55/structphenolab_1_1_color" kindref="compound">Color</ref>(0.8f,<sp/>0.8f,<sp/>0.8f);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>[</highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">]<sp/>=<sp/><ref refid="d8/d55/structphenolab_1_1_color" kindref="compound">Color</ref>(0.3f,<sp/>0.6f,<sp/>0.9f);</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>[</highlight><highlight class="stringliteral">&quot;head_cell&quot;</highlight><highlight class="normal">]<sp/>=<sp/><ref refid="d8/d55/structphenolab_1_1_color" kindref="compound">Color</ref>(0.9f,<sp/>0.5f,<sp/>0.2f);</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="de/d8d/structphenolab_1_1_material_props" kindref="compound">MaterialProps</ref><sp/>mat1;</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/>mat1.<ref refid="de/d8d/structphenolab_1_1_material_props_1a17badb1025a9538341c110482c50e4d4" kindref="member">roughness</ref><sp/>=<sp/>0.8f;</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/>mat1.<ref refid="de/d8d/structphenolab_1_1_material_props_1ac6f5d2684822bfef1c94ddb7febc24ec" kindref="member">metallic</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1a69e8ab0a52a7034e5a489640f5a56469" kindref="member">materials</ref>[</highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">]<sp/>=<sp/>mat1;</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/d3d/structphenolab_1_1_development" kindref="compound">Development</ref><sp/>dev;</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/>dev.<ref refid="d3/d3d/structphenolab_1_1_development_1a79b545d6cdc9b65a4277c563e862bf18" kindref="member">maxSteps</ref><sp/>=<sp/>100;</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/>dev.<ref refid="d3/d3d/structphenolab_1_1_development_1a838af1740a4e739089cab53350e6d0e7" kindref="member">stopConditions</ref>.<ref refid="d0/d1f/structphenolab_1_1_stop_conditions_1a302acc94d0c009a52ea0f0f2e4dd46c1" kindref="member">minCells</ref><sp/>=<sp/>10;</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/>dev.<ref refid="d3/d3d/structphenolab_1_1_development_1a838af1740a4e739089cab53350e6d0e7" kindref="member">stopConditions</ref>.<ref refid="d0/d1f/structphenolab_1_1_stop_conditions_1a95638ead802cf2dbff7215d71ecfdb40" kindref="member">maxCells</ref><sp/>=<sp/>1000;</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/>dev.<ref refid="d3/d3d/structphenolab_1_1_development_1a838af1740a4e739089cab53350e6d0e7" kindref="member">stopConditions</ref>.<ref refid="d0/d1f/structphenolab_1_1_stop_conditions_1a49669e15ca48c39807121cc84c5b5d3a" kindref="member">stabilization</ref><sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/>dev.<ref refid="d3/d3d/structphenolab_1_1_development_1a838af1740a4e739089cab53350e6d0e7" kindref="member">stopConditions</ref>.<ref refid="d0/d1f/structphenolab_1_1_stop_conditions_1a3e80cf9df627ccee1c1b57ac02ecbc79" kindref="member">stabilizationThreshold</ref><sp/>=<sp/>0.01f;</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/>dev.<ref refid="d3/d3d/structphenolab_1_1_development_1accc6b87948f55aeea4c8a8ded555a9be" kindref="member">initialCells</ref><sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/>dev.<ref refid="d3/d3d/structphenolab_1_1_development_1a4fb2e219f62b517775adea1586c6f6bd" kindref="member">initialPosition</ref><sp/>=<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0.0f,<sp/>0.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/>dev.<ref refid="d3/d3d/structphenolab_1_1_development_1abdccffd4663fbcdbf2a0da1d3b50701e" kindref="member">initialType</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" kindref="member">development</ref><sp/>=<sp/>dev;</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>genome;</highlight></codeline>
+<codeline lineno="117"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>toJson<sp/>produces<sp/>valid<sp/>JSON</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120" refid="d0/d6f/test__genomeevo__serialization_8cpp_1a20466ea6d7fb46d423958b7dbc360051" refkind="member"><highlight class="normal"><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a20466ea6d7fb46d423958b7dbc360051" kindref="member">TEST</ref>(GenomeEvoSerialization,<sp/>ToJsonProducesValidJson)<sp/>{</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" kindref="member">createTestGenome</ref>();</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref><sp/>j<sp/>=<sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" kindref="member">toJson</ref>();</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(j.is_object());</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(j.contains(</highlight><highlight class="stringliteral">&quot;meta&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(j.contains(</highlight><highlight class="stringliteral">&quot;axes&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(j.contains(</highlight><highlight class="stringliteral">&quot;morphogens&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(j.contains(</highlight><highlight class="stringliteral">&quot;organizers&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(j.contains(</highlight><highlight class="stringliteral">&quot;cellRules&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(j.contains(</highlight><highlight class="stringliteral">&quot;mechanics&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(j.contains(</highlight><highlight class="stringliteral">&quot;render&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(j.contains(</highlight><highlight class="stringliteral">&quot;development&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="133"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Meta<sp/>serialization</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136" refid="d0/d6f/test__genomeevo__serialization_8cpp_1a721d2d56f585baf8c896430930c81473" refkind="member"><highlight class="normal"><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a20466ea6d7fb46d423958b7dbc360051" kindref="member">TEST</ref>(GenomeEvoSerialization,<sp/>MetaSerialization)<sp/>{</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" kindref="member">createTestGenome</ref>();</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref><sp/>j<sp/>=<sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" kindref="member">toJson</ref>();</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(j[</highlight><highlight class="stringliteral">&quot;meta&quot;</highlight><highlight class="normal">][</highlight><highlight class="stringliteral">&quot;id&quot;</highlight><highlight class="normal">],<sp/></highlight><highlight class="stringliteral">&quot;test_serialization&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(j[</highlight><highlight class="stringliteral">&quot;meta&quot;</highlight><highlight class="normal">][</highlight><highlight class="stringliteral">&quot;generation&quot;</highlight><highlight class="normal">],<sp/>5);</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(j[</highlight><highlight class="stringliteral">&quot;meta&quot;</highlight><highlight class="normal">][</highlight><highlight class="stringliteral">&quot;parents&quot;</highlight><highlight class="normal">].size(),<sp/>2);</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(j[</highlight><highlight class="stringliteral">&quot;meta&quot;</highlight><highlight class="normal">][</highlight><highlight class="stringliteral">&quot;description&quot;</highlight><highlight class="normal">],<sp/></highlight><highlight class="stringliteral">&quot;Test<sp/>genome<sp/>for<sp/>serialization&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="144"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Morphogens<sp/>serialization</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147" refid="d0/d6f/test__genomeevo__serialization_8cpp_1a3b4d9eae5f0302b53bbf7ee0bbc6ec0a" refkind="member"><highlight class="normal"><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a20466ea6d7fb46d423958b7dbc360051" kindref="member">TEST</ref>(GenomeEvoSerialization,<sp/>MorphogensSerialization)<sp/>{</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" kindref="member">createTestGenome</ref>();</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref><sp/>j<sp/>=<sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" kindref="member">toJson</ref>();</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(j[</highlight><highlight class="stringliteral">&quot;morphogens&quot;</highlight><highlight class="normal">].contains(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(j[</highlight><highlight class="stringliteral">&quot;morphogens&quot;</highlight><highlight class="normal">].contains(</highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(j[</highlight><highlight class="stringliteral">&quot;morphogens&quot;</highlight><highlight class="normal">][</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">][</highlight><highlight class="stringliteral">&quot;diffusion&quot;</highlight><highlight class="normal">],<sp/>0.8f);</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(j[</highlight><highlight class="stringliteral">&quot;morphogens&quot;</highlight><highlight class="normal">][</highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">][</highlight><highlight class="stringliteral">&quot;decay&quot;</highlight><highlight class="normal">],<sp/>0.05f);</highlight></codeline>
+<codeline lineno="155"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Organizers<sp/>serialization</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="158" refid="d0/d6f/test__genomeevo__serialization_8cpp_1aef3a5c63577162c3b1a313df6e3cad8a" refkind="member"><highlight class="normal"><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a20466ea6d7fb46d423958b7dbc360051" kindref="member">TEST</ref>(GenomeEvoSerialization,<sp/>OrganizersSerialization)<sp/>{</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" kindref="member">createTestGenome</ref>();</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref><sp/>j<sp/>=<sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" kindref="member">toJson</ref>();</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(j[</highlight><highlight class="stringliteral">&quot;organizers&quot;</highlight><highlight class="normal">].size(),<sp/>2);</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(j[</highlight><highlight class="stringliteral">&quot;organizers&quot;</highlight><highlight class="normal">][0][</highlight><highlight class="stringliteral">&quot;type&quot;</highlight><highlight class="normal">],<sp/></highlight><highlight class="stringliteral">&quot;source&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(j[</highlight><highlight class="stringliteral">&quot;organizers&quot;</highlight><highlight class="normal">][1][</highlight><highlight class="stringliteral">&quot;type&quot;</highlight><highlight class="normal">],<sp/></highlight><highlight class="stringliteral">&quot;sink&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(j[</highlight><highlight class="stringliteral">&quot;organizers&quot;</highlight><highlight class="normal">][0][</highlight><highlight class="stringliteral">&quot;morphogen&quot;</highlight><highlight class="normal">],<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="166"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>CellRules<sp/>serialization</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="169" refid="d0/d6f/test__genomeevo__serialization_8cpp_1a8a45e852bf4e898a29eb19c3dfee9cae" refkind="member"><highlight class="normal"><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a20466ea6d7fb46d423958b7dbc360051" kindref="member">TEST</ref>(GenomeEvoSerialization,<sp/>CellRulesSerialization)<sp/>{</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" kindref="member">createTestGenome</ref>();</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref><sp/>j<sp/>=<sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" kindref="member">toJson</ref>();</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(j[</highlight><highlight class="stringliteral">&quot;cellRules&quot;</highlight><highlight class="normal">][</highlight><highlight class="stringliteral">&quot;proliferation&quot;</highlight><highlight class="normal">][</highlight><highlight class="stringliteral">&quot;morphogen&quot;</highlight><highlight class="normal">],<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(j[</highlight><highlight class="stringliteral">&quot;cellRules&quot;</highlight><highlight class="normal">][</highlight><highlight class="stringliteral">&quot;differentiation&quot;</highlight><highlight class="normal">].size(),<sp/>2);</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(j[</highlight><highlight class="stringliteral">&quot;cellRules&quot;</highlight><highlight class="normal">][</highlight><highlight class="stringliteral">&quot;polarity&quot;</highlight><highlight class="normal">][</highlight><highlight class="stringliteral">&quot;axis&quot;</highlight><highlight class="normal">],<sp/></highlight><highlight class="stringliteral">&quot;AP&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="176"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Round-trip<sp/>serialization<sp/>(toJson<sp/>-&gt;<sp/>fromJson)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="179" refid="d0/d6f/test__genomeevo__serialization_8cpp_1aef2bf5526e8f97bf3bfbb4cc959b2164" refkind="member"><highlight class="normal"><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a20466ea6d7fb46d423958b7dbc360051" kindref="member">TEST</ref>(GenomeEvoSerialization,<sp/>RoundTripComplete)<sp/>{</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>original<sp/>=<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" kindref="member">createTestGenome</ref>();</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref><sp/>j<sp/>=<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" kindref="member">toJson</ref>();</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>restored<sp/>=<sp/><ref refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" kindref="member">GenomeEvo::fromJson</ref>(j);</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Meta</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref>,<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref>);</highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1a72d4b241e522a201cba48867affcc96c" kindref="member">generation</ref>,<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1a72d4b241e522a201cba48867affcc96c" kindref="member">generation</ref>);</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1a60dc81224850fffbb515efd687a8aac3" kindref="member">parents</ref>.size(),<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1a60dc81224850fffbb515efd687a8aac3" kindref="member">parents</ref>.size());</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Morphogens</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>.size(),<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>.size());</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>[</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">].diffusion,<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>[</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">].diffusion);</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Organizers</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" kindref="member">organizers</ref>.size(),<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" kindref="member">organizers</ref>.size());</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" kindref="member">organizers</ref>[0].type,<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" kindref="member">organizers</ref>[0].type);</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Cell<sp/>Rules</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" kindref="member">morphogen</ref>,<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" kindref="member">morphogen</ref>);</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" kindref="member">differentiation</ref>.size(),<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" kindref="member">differentiation</ref>.size());</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Mechanics</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1af58256c2719a9bc4986537b44796e842" kindref="member">restLength</ref>,<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1af58256c2719a9bc4986537b44796e842" kindref="member">restLength</ref>);</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Render</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>.size(),<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>.size());</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Development</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" kindref="member">development</ref>.has_value());</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" kindref="member">development</ref>-&gt;maxSteps,<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" kindref="member">development</ref>-&gt;maxSteps);</highlight></codeline>
+<codeline lineno="210"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"></highlight></codeline>
+<codeline lineno="212"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>fromJson<sp/>with<sp/>minimal<sp/>JSON</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="213" refid="d0/d6f/test__genomeevo__serialization_8cpp_1a914b6f4ca2e6271d8aaacca052d537eb" refkind="member"><highlight class="normal"><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a20466ea6d7fb46d423958b7dbc360051" kindref="member">TEST</ref>(GenomeEvoSerialization,<sp/>FromJsonMinimal)<sp/>{</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref><sp/>j<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;meta&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;id&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;minimal&quot;</highlight><highlight class="normal">},<sp/>{</highlight><highlight class="stringliteral">&quot;generation&quot;</highlight><highlight class="normal">,<sp/>0}}},</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;axes&quot;</highlight><highlight class="normal">,<sp/>{</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;AP&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;direction&quot;</highlight><highlight class="normal">,<sp/>{0,<sp/>1,<sp/>0}}}},</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;DV&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;direction&quot;</highlight><highlight class="normal">,<sp/>{0,<sp/>0,<sp/>1}}}},</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;LR&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;direction&quot;</highlight><highlight class="normal">,<sp/>{1,<sp/>0,<sp/>0}}}}</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}},</highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;morphogens&quot;</highlight><highlight class="normal">,<sp/>{</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;diffusion&quot;</highlight><highlight class="normal">,<sp/>0.5},<sp/>{</highlight><highlight class="stringliteral">&quot;decay&quot;</highlight><highlight class="normal">,<sp/>0.02}}}</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}},</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;organizers&quot;</highlight><highlight class="normal">,<sp/>json::array()},</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;cellRules&quot;</highlight><highlight class="normal">,<sp/>{</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;proliferation&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;morphogen&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">},<sp/>{</highlight><highlight class="stringliteral">&quot;threshold&quot;</highlight><highlight class="normal">,<sp/>0.3},<sp/>{</highlight><highlight class="stringliteral">&quot;rate&quot;</highlight><highlight class="normal">,<sp/>0.05}}},</highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;polarity&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;axis&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;AP&quot;</highlight><highlight class="normal">},<sp/>{</highlight><highlight class="stringliteral">&quot;sensitivity&quot;</highlight><highlight class="normal">,<sp/>0.8}}}</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}},</highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;mechanics&quot;</highlight><highlight class="normal">,<sp/>{</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;restLength&quot;</highlight><highlight class="normal">,<sp/>0.02},<sp/>{</highlight><highlight class="stringliteral">&quot;stiffness&quot;</highlight><highlight class="normal">,<sp/>50.0},<sp/>{</highlight><highlight class="stringliteral">&quot;damping&quot;</highlight><highlight class="normal">,<sp/>0.9}</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}},</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;render&quot;</highlight><highlight class="normal">,<sp/>{</highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;skinThickness&quot;</highlight><highlight class="normal">,<sp/>0.02},<sp/>{</highlight><highlight class="stringliteral">&quot;subdivisions&quot;</highlight><highlight class="normal">,<sp/>12},</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;colors&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">,<sp/>{0.8,<sp/>0.8,<sp/>0.8}}}}</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}}</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" kindref="member">GenomeEvo::fromJson</ref>(j);</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref>,<sp/></highlight><highlight class="stringliteral">&quot;minimal&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>.size(),<sp/>1);</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" kindref="member">organizers</ref>.size(),<sp/>0);</highlight></codeline>
+<codeline lineno="243"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"></highlight></codeline>
+<codeline lineno="245"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Optional<sp/>fields<sp/>have<sp/>defaults</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="246" refid="d0/d6f/test__genomeevo__serialization_8cpp_1ade239b5180514bf302b241d0889b23c5" refkind="member"><highlight class="normal"><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a20466ea6d7fb46d423958b7dbc360051" kindref="member">TEST</ref>(GenomeEvoSerialization,<sp/>OptionalFieldsDefaults)<sp/>{</highlight></codeline>
+<codeline lineno="247"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref><sp/>j<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;meta&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;id&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">},<sp/>{</highlight><highlight class="stringliteral">&quot;generation&quot;</highlight><highlight class="normal">,<sp/>0}}},</highlight></codeline>
+<codeline lineno="249"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;axes&quot;</highlight><highlight class="normal">,<sp/>{</highlight></codeline>
+<codeline lineno="250"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;AP&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;direction&quot;</highlight><highlight class="normal">,<sp/>{0,<sp/>1,<sp/>0}}}},</highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;DV&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;direction&quot;</highlight><highlight class="normal">,<sp/>{0,<sp/>0,<sp/>1}}}},</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;LR&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;direction&quot;</highlight><highlight class="normal">,<sp/>{1,<sp/>0,<sp/>0}}}}</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}},</highlight></codeline>
+<codeline lineno="254"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;morphogens&quot;</highlight><highlight class="normal">,<sp/>{</highlight></codeline>
+<codeline lineno="255"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;diffusion&quot;</highlight><highlight class="normal">,<sp/>0.5},<sp/>{</highlight><highlight class="stringliteral">&quot;decay&quot;</highlight><highlight class="normal">,<sp/>0.02}}}</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}},</highlight></codeline>
+<codeline lineno="257"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;organizers&quot;</highlight><highlight class="normal">,<sp/>json::array()},</highlight></codeline>
+<codeline lineno="258"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;cellRules&quot;</highlight><highlight class="normal">,<sp/>{</highlight></codeline>
+<codeline lineno="259"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;proliferation&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;morphogen&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">},<sp/>{</highlight><highlight class="stringliteral">&quot;threshold&quot;</highlight><highlight class="normal">,<sp/>0.3},<sp/>{</highlight><highlight class="stringliteral">&quot;rate&quot;</highlight><highlight class="normal">,<sp/>0.05}}},</highlight></codeline>
+<codeline lineno="260"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;polarity&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;axis&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;AP&quot;</highlight><highlight class="normal">},<sp/>{</highlight><highlight class="stringliteral">&quot;sensitivity&quot;</highlight><highlight class="normal">,<sp/>0.8}}}</highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}},</highlight></codeline>
+<codeline lineno="262"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;mechanics&quot;</highlight><highlight class="normal">,<sp/>{</highlight></codeline>
+<codeline lineno="263"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;restLength&quot;</highlight><highlight class="normal">,<sp/>0.02},<sp/>{</highlight><highlight class="stringliteral">&quot;stiffness&quot;</highlight><highlight class="normal">,<sp/>50.0},<sp/>{</highlight><highlight class="stringliteral">&quot;damping&quot;</highlight><highlight class="normal">,<sp/>0.9}</highlight></codeline>
+<codeline lineno="264"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}},</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;render&quot;</highlight><highlight class="normal">,<sp/>{</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;skinThickness&quot;</highlight><highlight class="normal">,<sp/>0.02},<sp/>{</highlight><highlight class="stringliteral">&quot;subdivisions&quot;</highlight><highlight class="normal">,<sp/>12},</highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;colors&quot;</highlight><highlight class="normal">,<sp/>{{</highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">,<sp/>{0.8,<sp/>0.8,<sp/>0.8}}}}</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}}</highlight></codeline>
+<codeline lineno="269"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="270"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="271"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" kindref="member">GenomeEvo::fromJson</ref>(j);</highlight></codeline>
+<codeline lineno="272"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="273"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Meta<sp/>optional<sp/>fields</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="274"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1a60dc81224850fffbb515efd687a8aac3" kindref="member">parents</ref>.empty());</highlight></codeline>
+<codeline lineno="275"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1aabc81ea6a5128201ebbc5ae8c595f884" kindref="member">description</ref>.empty());</highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="277"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Development<sp/>optional</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="278"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" kindref="member">development</ref>.has_value());</highlight></codeline>
+<codeline lineno="279"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="280"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Mechanics<sp/>optional<sp/>fields</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="281"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1a311483a167e638bd252ab87ea8aa17c3" kindref="member">maxVelocity</ref>,<sp/>1.0f);<sp/><sp/></highlight><highlight class="comment">//<sp/>Default</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="282"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"></highlight></codeline>
+<codeline lineno="284"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Differentiation<sp/>rules<sp/>serialization<sp/>(simple)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="285" refid="d0/d6f/test__genomeevo__serialization_8cpp_1a616e3674ac98bea05b304f09e5e2e411" refkind="member"><highlight class="normal"><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a20466ea6d7fb46d423958b7dbc360051" kindref="member">TEST</ref>(GenomeEvoSerialization,<sp/>SimpleDifferentiationRule)<sp/>{</highlight></codeline>
+<codeline lineno="286"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" kindref="member">createTestGenome</ref>();</highlight></codeline>
+<codeline lineno="287"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref><sp/>j<sp/>=<sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" kindref="member">toJson</ref>();</highlight></codeline>
+<codeline lineno="288"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="289"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>diffRule<sp/>=<sp/>j[</highlight><highlight class="stringliteral">&quot;cellRules&quot;</highlight><highlight class="normal">][</highlight><highlight class="stringliteral">&quot;differentiation&quot;</highlight><highlight class="normal">][0];</highlight></codeline>
+<codeline lineno="290"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(diffRule[</highlight><highlight class="stringliteral">&quot;target&quot;</highlight><highlight class="normal">],<sp/></highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="291"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(diffRule[</highlight><highlight class="stringliteral">&quot;morphogen&quot;</highlight><highlight class="normal">],<sp/></highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="292"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(diffRule[</highlight><highlight class="stringliteral">&quot;min&quot;</highlight><highlight class="normal">],<sp/>0.5f);</highlight></codeline>
+<codeline lineno="293"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(diffRule[</highlight><highlight class="stringliteral">&quot;max&quot;</highlight><highlight class="normal">],<sp/>1.0f);</highlight></codeline>
+<codeline lineno="294"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="295"><highlight class="normal"></highlight></codeline>
+<codeline lineno="296"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Differentiation<sp/>rules<sp/>serialization<sp/>(complex)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="297" refid="d0/d6f/test__genomeevo__serialization_8cpp_1aac2a08e34fcf89ee34fbdf704ad4c632" refkind="member"><highlight class="normal"><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a20466ea6d7fb46d423958b7dbc360051" kindref="member">TEST</ref>(GenomeEvoSerialization,<sp/>ComplexDifferentiationRule)<sp/>{</highlight></codeline>
+<codeline lineno="298"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" kindref="member">createTestGenome</ref>();</highlight></codeline>
+<codeline lineno="299"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref><sp/>j<sp/>=<sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" kindref="member">toJson</ref>();</highlight></codeline>
+<codeline lineno="300"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="301"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>diffRule<sp/>=<sp/>j[</highlight><highlight class="stringliteral">&quot;cellRules&quot;</highlight><highlight class="normal">][</highlight><highlight class="stringliteral">&quot;differentiation&quot;</highlight><highlight class="normal">][1];</highlight></codeline>
+<codeline lineno="302"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(diffRule[</highlight><highlight class="stringliteral">&quot;target&quot;</highlight><highlight class="normal">],<sp/></highlight><highlight class="stringliteral">&quot;head_cell&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="303"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(diffRule.contains(</highlight><highlight class="stringliteral">&quot;conditions&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="304"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(diffRule[</highlight><highlight class="stringliteral">&quot;conditions&quot;</highlight><highlight class="normal">].size(),<sp/>2);</highlight></codeline>
+<codeline lineno="305"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(diffRule[</highlight><highlight class="stringliteral">&quot;conditions&quot;</highlight><highlight class="normal">][0][</highlight><highlight class="stringliteral">&quot;morphogen&quot;</highlight><highlight class="normal">],<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="306"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="307"><highlight class="normal"></highlight></codeline>
+<codeline lineno="308"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Restored<sp/>genome<sp/>is<sp/>valid</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="309" refid="d0/d6f/test__genomeevo__serialization_8cpp_1a59346d954b33366a121aa7f4db6bfc35" refkind="member"><highlight class="normal"><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a20466ea6d7fb46d423958b7dbc360051" kindref="member">TEST</ref>(GenomeEvoSerialization,<sp/>RestoredGenomeIsValid)<sp/>{</highlight></codeline>
+<codeline lineno="310"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>original<sp/>=<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" kindref="member">createTestGenome</ref>();</highlight></codeline>
+<codeline lineno="311"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref><sp/>j<sp/>=<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" kindref="member">toJson</ref>();</highlight></codeline>
+<codeline lineno="312"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>restored<sp/>=<sp/><ref refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" kindref="member">GenomeEvo::fromJson</ref>(j);</highlight></codeline>
+<codeline lineno="313"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="314"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="315"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg))<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Error:<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="316"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="317"><highlight class="normal"></highlight></codeline>
+<codeline lineno="318"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>JSON<sp/>can<sp/>be<sp/>dumped<sp/>as<sp/>string</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="319" refid="d0/d6f/test__genomeevo__serialization_8cpp_1a2e4378a7d124e500ff57d8f4c9822530" refkind="member"><highlight class="normal"><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a20466ea6d7fb46d423958b7dbc360051" kindref="member">TEST</ref>(GenomeEvoSerialization,<sp/>JsonDumpAsString)<sp/>{</highlight></codeline>
+<codeline lineno="320"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" kindref="member">createTestGenome</ref>();</highlight></codeline>
+<codeline lineno="321"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref><sp/>j<sp/>=<sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" kindref="member">toJson</ref>();</highlight></codeline>
+<codeline lineno="322"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="323"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>jsonStr<sp/>=<sp/>j.dump(2);<sp/><sp/></highlight><highlight class="comment">//<sp/>Pretty<sp/>print<sp/>with<sp/>2<sp/>spaces</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="324"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(jsonStr.length(),<sp/>100);</highlight></codeline>
+<codeline lineno="325"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(jsonStr.find(</highlight><highlight class="stringliteral">&quot;test_serialization&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="326"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/evo/test_genomeevo_serialization.cpp"/>
+  </compounddef>
+</doxygen>

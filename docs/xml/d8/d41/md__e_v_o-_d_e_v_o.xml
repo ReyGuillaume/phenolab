@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d8/d41/md__e_v_o-_d_e_v_o" kind="page">
+    <compoundname>md__e_v_o-_d_e_v_o</compoundname>
+    <title>PhenoLab — Système Evo-Devo</title>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><anchor id="d8/d41/md__e_v_o-_d_e_v_o_1autotoc_md29"/></para>
+<sect1 id="d8/d41/md__e_v_o-_d_e_v_o_1autotoc_md30">
+<title>1. Introduction</title><para><ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref> adopte désormais un <bold>système Evo-Devo</bold> pour générer des créatures biologiquement réalistes. Contrairement au modèle précédent &quot;assemblage de segments&quot;, Evo-Devo simule le <bold>développement embryonnaire</bold> à partir d’un génome, en appliquant des règles morphogénétiques et des interactions cellulaires.</para>
+<para>Ce document décrit :</para>
+<para><itemizedlist>
+<listitem><para>La structure de données du nouveau système.</para>
+</listitem><listitem><para>Les concepts clés Evo-Devo.</para>
+</listitem><listitem><para>Les algorithmes de développement utilisés.</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect1>
+<sect1 id="d8/d41/md__e_v_o-_d_e_v_o_1autotoc_md32">
+<title>2. Concepts clés</title><sect2 id="d8/d41/md__e_v_o-_d_e_v_o_1autotoc_md33">
+<title>2.1 Génome Evo-Devo (<computeroutput>GenomeEvo</computeroutput>)</title><para>Le génome Evo-Devo contient <bold>toutes les informations nécessaires pour générer un organisme</bold> :</para>
+<para><itemizedlist>
+<listitem><para><bold>Morphogènes</bold> : substances diffusant dans l’embryon, influençant la différenciation des cellules.</para>
+</listitem><listitem><para><bold>Organisateurs</bold> : points ou régions qui émettent des morphogènes et coordonnent le développement.</para>
+</listitem><listitem><para><bold>Règles de différenciation</bold> : logiques qui dictent comment les cellules changent de type en fonction des morphogènes.</para>
+</listitem><listitem><para><bold>Paramètres évolutifs</bold> : taux de division, diffusion, taille des cellules, contraintes biologiques.</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Structure simplifiée :</bold></para>
+<para><programlisting filename=".cpp"><codeline><highlight class="keyword">struct<sp/></highlight><highlight class="normal">GenomeEvo<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;MorphogenRule&gt;<sp/>morphogens;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;Organizer&gt;<sp/>organizers;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;DifferentiationRule&gt;<sp/>differentiationRules;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>EvolutionParams<sp/>evolutionParams;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+</programlisting></para>
+<para><hruler/>
+</para>
+</sect2>
+<sect2 id="d8/d41/md__e_v_o-_d_e_v_o_1autotoc_md35">
+<title>2.2 Embryon (<computeroutput>Embryo</computeroutput>)</title><para>L’embryon est une <bold>grille de cellules</bold> ou une structure cellulaire dynamique qui évolue dans le temps :</para>
+<para><itemizedlist>
+<listitem><para>Chaque cellule est représentée par la classe <computeroutput>Cell</computeroutput> avec :<itemizedlist>
+<listitem><para>Type cellulaire</para>
+</listitem><listitem><para>État génétique</para>
+</listitem><listitem><para>Récepteurs pour morphogènes</para>
+</listitem></itemizedlist>
+</para>
+</listitem><listitem><para>L’embryon applique les morphogènes et les règles du génome pour se développer étape par étape.</para>
+</listitem></itemizedlist>
+</para>
+<para><programlisting filename=".cpp"><codeline><highlight class="keyword">struct<sp/></highlight><highlight class="normal">Cell<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>CellType<sp/>type;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Vector3<sp/>position;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::map&lt;MorphogenType,<sp/>float&gt;<sp/>receptors;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+</programlisting></para>
+<para><hruler/>
+</para>
+</sect2>
+<sect2 id="d8/d41/md__e_v_o-_d_e_v_o_1autotoc_md37">
+<title>2.3 Morphogènes</title><para><itemizedlist>
+<listitem><para>Les morphogènes sont des substances chimiques diffusant à travers l’embryon.</para>
+</listitem><listitem><para>Ils influencent la <bold>différenciation et la croissance</bold> des cellules.</para>
+</listitem><listitem><para>Chaque morphogène a des propriétés :<itemizedlist>
+<listitem><para>Taux de diffusion</para>
+</listitem><listitem><para>Dégradation</para>
+</listitem><listitem><para>Concentration initiale</para>
+</listitem><listitem><para>Influence sur les types cellulaires</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+<sect2 id="d8/d41/md__e_v_o-_d_e_v_o_1autotoc_md39">
+<title>2.4 Développeur Evo-Devo (<computeroutput>DeveloperEvo</computeroutput>)</title><para><computeroutput>DeveloperEvo</computeroutput> est le moteur qui transforme un <computeroutput>GenomeEvo</computeroutput> en <computeroutput>Phenotype</computeroutput> :</para>
+<para><orderedlist>
+<listitem><para>Initialisation de l’embryon avec une ou plusieurs cellules initiales.</para>
+</listitem><listitem><para>Boucle de développement :<itemizedlist>
+<listitem><para>Diffusion des morphogènes</para>
+</listitem><listitem><para>Division et différenciation des cellules selon les règles</para>
+</listitem><listitem><para>Application des contraintes biologiques</para>
+</listitem></itemizedlist>
+</para>
+</listitem><listitem><para>Transformation finale de la structure cellulaire en <bold>géométrie 3D</bold> (<computeroutput>Phenotype</computeroutput>) pour le rendu.</para>
+</listitem></orderedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+</sect1>
+<sect1 id="d8/d41/md__e_v_o-_d_e_v_o_1autotoc_md41">
+<title>3. Algorithmes clés</title><sect2 id="d8/d41/md__e_v_o-_d_e_v_o_1autotoc_md42">
+<title>3.1 Diffusion de morphogènes</title><para><itemizedlist>
+<listitem><para>La concentration d’un morphogène <computeroutput>M</computeroutput> dans une cellule <computeroutput>c</computeroutput> à l’itération <computeroutput>t+1</computeroutput> est :</para>
+</listitem></itemizedlist>
+</para>
+<para>[ M_c^{t+1} = M_c^t + D \sum_{n \in voisins(c)} (M_n^t - M_c^t) - \lambda M_c^t ]</para>
+<para>où :</para>
+<para><itemizedlist>
+<listitem><para><computeroutput>D</computeroutput> = coefficient de diffusion</para>
+</listitem><listitem><para><computeroutput>λ</computeroutput> = taux de dégradation</para>
+</listitem><listitem><para><computeroutput>voisins(c)</computeroutput> = cellules voisines de <computeroutput>c</computeroutput></para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+<sect2 id="d8/d41/md__e_v_o-_d_e_v_o_1autotoc_md44">
+<title>3.2 Division et différenciation des cellules</title><para><orderedlist>
+<listitem><para>Chaque cellule évalue les morphogènes présents.</para>
+</listitem><listitem><para>Si les conditions de division sont remplies → la cellule se divise.</para>
+</listitem><listitem><para>La nouvelle cellule peut changer de type selon une <bold>table de différenciation</bold> définie dans le génome.</para>
+</listitem></orderedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+<sect2 id="d8/d41/md__e_v_o-_d_e_v_o_1autotoc_md46">
+<title>3.3 Génération de la géométrie 3D</title><para><itemizedlist>
+<listitem><para>Une fois le développement terminé, chaque cellule ou groupe de cellules est converti en <bold>mesh 3D</bold>.</para>
+</listitem><listitem><para>Les règles Evo-Devo permettent d’obtenir :<itemizedlist>
+<listitem><para>Branches</para>
+</listitem><listitem><para>Appendices</para>
+</listitem><listitem><para>Formes organiques naturelles</para>
+</listitem></itemizedlist>
+</para>
+</listitem><listitem><para>Le résultat est stocké dans <computeroutput>Phenotype</computeroutput> pour être rendu avec OpenGL via <computeroutput>MeshBuilder</computeroutput> et <computeroutput>GLMesh</computeroutput>.</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+</sect1>
+<sect1 id="d8/d41/md__e_v_o-_d_e_v_o_1autotoc_md48">
+<title>4. Pipeline global</title><para><programlisting filename=".text"><codeline><highlight class="normal">GenomeEvo<sp/>(JSON)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>│</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>▼</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>Embryo<sp/>initial</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>│</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>▼</highlight></codeline>
+<codeline><highlight class="normal"><sp/>DeveloperEvo<sp/>(diffusion,<sp/>division,<sp/>différenciation)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>│</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>▼</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>Phenotype<sp/>(vertices,<sp/>couleurs,<sp/>normals)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>│</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>▼</highlight></codeline>
+<codeline><highlight class="normal"><sp/>MeshBuilder<sp/>→<sp/>GLMesh<sp/>→<sp/>Viewport3D</highlight></codeline>
+</programlisting></para>
+<para><hruler/>
+</para>
+</sect1>
+<sect1 id="d8/d41/md__e_v_o-_d_e_v_o_1autotoc_md50">
+<title>5. Avantages du système Evo-Devo</title><para><itemizedlist>
+<listitem><para>Créatures <bold>biologiquement cohérentes</bold> et variées.</para>
+</listitem><listitem><para>Évolution plus réaliste via mutations sur morphogènes et règles de différenciation.</para>
+</listitem><listitem><para>Possibilité d’implémenter <bold>interactions développementales complexes</bold> (patterning, asymétrie, appendices dynamiques). </para>
+</listitem></itemizedlist>
+</para>
+</sect1>
+    </detaileddescription>
+    <location file="EVO-DEVO.md"/>
+  </compounddef>
+</doxygen>

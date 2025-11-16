@@ -1,0 +1,13 @@
+<map id="phenolab::Shader::loadFromFile" name="phenolab::Shader::loadFromFile">
+<area shape="rect" id="Node000001" title="Load and compile shader from files." alt="" coords="5,92,211,118"/>
+<area shape="rect" id="Node000002" href="$dc/d31/classphenolab_1_1_shader.html#a0909ba5cc0060df3bd7506bf3dcb1e15" title="Load and compile shader from source code strings." alt="" coords="259,55,443,96"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,90,246,88,241,89,212,95"/>
+<area shape="rect" id="Node000006" href="$dc/d31/classphenolab_1_1_shader.html#ae4c3712c26eb07f317954065ac5fe287" title="Read file content into string." alt="" coords="263,120,439,146"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="211,114,250,121,245,121,211,119"/>
+<area shape="rect" id="Node000003" href="$dc/d31/classphenolab_1_1_shader.html#a00b6beb4d360aa0165209385b784321f" title="Clean up shader program." alt="" coords="503,5,678,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="438,52,516,36,521,35,439,57"/>
+<area shape="rect" id="Node000004" href="$dc/d31/classphenolab_1_1_shader.html#a42b541a249fbfa33c6a05bffe335e5b0" title="Compile a shader from source." alt="" coords="503,55,678,96"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="443,73,490,75,485,76,444,78"/>
+<area shape="rect" id="Node000005" href="$dc/d31/classphenolab_1_1_shader.html#a0816efb242dede11e0140f46419fc2e5" title="Link vertex and fragment shaders into program." alt="" coords="491,120,690,146"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="439,94,521,116,516,116,439,99"/>
+</map>

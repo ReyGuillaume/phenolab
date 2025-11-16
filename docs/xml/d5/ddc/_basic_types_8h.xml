@@ -1,0 +1,302 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d5/ddc/_basic_types_8h" kind="file" language="C++">
+    <compoundname>BasicTypes.h</compoundname>
+    <includes local="no">array</includes>
+    <includes local="no">cmath</includes>
+    <includedby refid="db/df6/_phenotype_8h" local="yes">src/core/Phenotype.h</includedby>
+    <includedby refid="d2/df3/test__meshbuilder_8cpp" local="yes">tests/renderer/test_meshbuilder.cpp</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>src/core/BasicTypes.h</label>
+        <link refid="d5/ddc/_basic_types_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>array</label>
+      </node>
+      <node id="3">
+        <label>cmath</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="4">
+        <label>src/biology/MeshGenerator.cpp</label>
+        <link refid="d4/d71/_mesh_generator_8cpp"/>
+      </node>
+      <node id="3">
+        <label>src/biology/MeshGenerator.h</label>
+        <link refid="d4/d0d/_mesh_generator_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/core/BasicTypes.h</label>
+        <link refid="d5/ddc/_basic_types_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>src/core/Phenotype.cpp</label>
+        <link refid="d0/dcd/_phenotype_8cpp"/>
+      </node>
+      <node id="2">
+        <label>src/core/Phenotype.h</label>
+        <link refid="db/df6/_phenotype_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>src/core/evo/DeveloperEvo.cpp</label>
+        <link refid="d3/dc2/_developer_evo_8cpp"/>
+      </node>
+      <node id="12">
+        <label>src/core/evo/DeveloperEvo.h</label>
+        <link refid="d3/dce/_developer_evo_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>src/main.cpp</label>
+        <link refid="df/d0a/main_8cpp"/>
+      </node>
+      <node id="18">
+        <label>src/renderer/MeshBuilder.cpp</label>
+        <link refid="d7/d17/_mesh_builder_8cpp"/>
+      </node>
+      <node id="17">
+        <label>src/renderer/MeshBuilder.h</label>
+        <link refid="d2/d01/_mesh_builder_8h"/>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>src/ui/EditorPanel.cpp</label>
+        <link refid="d9/d64/_editor_panel_8cpp"/>
+      </node>
+      <node id="5">
+        <label>src/ui/SimulationController.cpp</label>
+        <link refid="de/d1d/_simulation_controller_8cpp"/>
+      </node>
+      <node id="27">
+        <label>src/ui/SimulationController.h</label>
+        <link refid="d7/db7/_simulation_controller_8h"/>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>src/ui/Viewport3D.cpp</label>
+        <link refid="d0/db8/_viewport3_d_8cpp"/>
+      </node>
+      <node id="20">
+        <label>src/ui/Viewport3D.h</label>
+        <link refid="db/da7/_viewport3_d_8h"/>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>tests/biology/test_meshgenerator_colors.cpp</label>
+        <link refid="d3/d80/test__meshgenerator__colors_8cpp"/>
+      </node>
+      <node id="7">
+        <label>tests/biology/test_meshgenerator_complex.cpp</label>
+        <link refid="d2/d24/test__meshgenerator__complex_8cpp"/>
+      </node>
+      <node id="8">
+        <label>tests/biology/test_meshgenerator_normals.cpp</label>
+        <link refid="dd/dc9/test__meshgenerator__normals_8cpp"/>
+      </node>
+      <node id="9">
+        <label>tests/biology/test_meshgenerator_simple.cpp</label>
+        <link refid="dc/da8/test__meshgenerator__simple_8cpp"/>
+      </node>
+      <node id="10">
+        <label>tests/biology/test_phenotype_integration.cpp</label>
+        <link refid="d3/d6e/test__phenotype__integration_8cpp"/>
+      </node>
+      <node id="29">
+        <label>tests/core/test_phenotype.cpp</label>
+        <link refid="de/de9/test__phenotype_8cpp"/>
+      </node>
+      <node id="14">
+        <label>tests/evo/test_developerevo_errors.cpp</label>
+        <link refid="d3/d8e/test__developerevo__errors_8cpp"/>
+      </node>
+      <node id="15">
+        <label>tests/evo/test_developerevo_init.cpp</label>
+        <link refid="d0/d60/test__developerevo__init_8cpp"/>
+      </node>
+      <node id="16">
+        <label>tests/evo/test_developerevo_simulation.cpp</label>
+        <link refid="d1/de4/test__developerevo__simulation_8cpp"/>
+      </node>
+      <node id="22">
+        <label>tests/renderer/test_camera_imgui_integration.cpp</label>
+        <link refid="d0/d10/test__camera__imgui__integration_8cpp"/>
+      </node>
+      <node id="26">
+        <label>tests/renderer/test_meshbuilder.cpp</label>
+        <link refid="d2/df3/test__meshbuilder_8cpp"/>
+      </node>
+      <node id="23">
+        <label>tests/renderer/test_mvp_matrices.cpp</label>
+        <link refid="da/d79/test__mvp__matrices_8cpp"/>
+      </node>
+      <node id="24">
+        <label>tests/renderer/test_picking.cpp</label>
+        <link refid="df/d04/test__picking_8cpp"/>
+      </node>
+      <node id="25">
+        <label>tests/ui/test_viewport3d.cpp</label>
+        <link refid="d4/d28/test__viewport3d_8cpp"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="d6/d8b/struct_pheno_lab_1_1_vec3" prot="public">PhenoLab::Vec3</innerclass>
+    <innerclass refid="df/d03/struct_pheno_lab_1_1_color" prot="public">PhenoLab::Color</innerclass>
+    <innernamespace refid="d3/df1/namespace_pheno_lab">PhenoLab</innernamespace>
+    <briefdescription>
+<para>Types de base pour <ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref> (Phase 1.1 - Migration Evo-Devo). </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Ce fichier remplace les types extraits de l&apos;ancien GenomeTypes.h Il contient uniquement les structures de base nécessaires au système. </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;array&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;cmath&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14" refid="d3/df1/namespace_pheno_lab" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref><sp/>{</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19" refid="d6/d8b/struct_pheno_lab_1_1_vec3" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref><sp/>{</highlight></codeline>
+<codeline lineno="20" refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref>,<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref>,<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref>;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="22" refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref>()<sp/>:<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref>(0.0),<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref>(0.0),<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref>(0.0)<sp/>{}</highlight></codeline>
+<codeline lineno="23" refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a8fd15979821b988c230782f31137b4e6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a8fd15979821b988c230782f31137b4e6" kindref="member">Vec3</ref>(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>x_,<sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>y_,<sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>z_)<sp/>:<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref>(x_),<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref>(y_),<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref>(z_)<sp/>{}</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="25" refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a6561078aba0f22994b3008d619b69d06" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a6561078aba0f22994b3008d619b69d06" kindref="member">operator+</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref>&amp;<sp/>other)</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref>(<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref><sp/>+<sp/>other.<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref>,<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref><sp/>+<sp/>other.<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref>,<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref><sp/>+<sp/>other.<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref>);</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="29" refid="d6/d8b/struct_pheno_lab_1_1_vec3_1af5695fb8516fcfd0d84a510cb0859e27" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1af5695fb8516fcfd0d84a510cb0859e27" kindref="member">operator-</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref>&amp;<sp/>other)</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref>(<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref><sp/>-<sp/>other.<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref>,<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref><sp/>-<sp/>other.<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref>,<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref><sp/>-<sp/>other.<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref>);</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="33" refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a567bbb0eaf9c395a4995e2bee81767af" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a567bbb0eaf9c395a4995e2bee81767af" kindref="member">operator*</ref>(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>scalar)</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref>(<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref><sp/>*<sp/>scalar,<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref><sp/>*<sp/>scalar,<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref><sp/>*<sp/>scalar);</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="37" refid="d6/d8b/struct_pheno_lab_1_1_vec3_1addf699a426789bef17b47525e5081045" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1addf699a426789bef17b47525e5081045" kindref="member">operator/</ref>(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>scalar)</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref>(<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref><sp/>/<sp/>scalar,<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref><sp/>/<sp/>scalar,<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref><sp/>/<sp/>scalar);</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="41" refid="d6/d8b/struct_pheno_lab_1_1_vec3_1abdf213d6439378d5569275d2f88a79e9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1abdf213d6439378d5569275d2f88a79e9" kindref="member">dot</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref>&amp;<sp/>other)</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref><sp/>*<sp/>other.<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref><sp/>+<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref><sp/>*<sp/>other.<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref><sp/>+<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref><sp/>*<sp/>other.<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref>;</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="45" refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a52ebd5ba93360c804b3e3dc6c139be04" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a52ebd5ba93360c804b3e3dc6c139be04" kindref="member">cross</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref>&amp;<sp/>other)</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref>(</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref><sp/>*<sp/>other.<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref><sp/>-<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref><sp/>*<sp/>other.<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref>,</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref><sp/>*<sp/>other.<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref><sp/>-<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref><sp/>*<sp/>other.<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref>,</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref><sp/>*<sp/>other.<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref><sp/>-<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref><sp/>*<sp/>other.<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>);</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="53" refid="d6/d8b/struct_pheno_lab_1_1_vec3_1ad8880be715c11c3a2ef1749a72f38ae6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1ad8880be715c11c3a2ef1749a72f38ae6" kindref="member">length</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>std::sqrt(<ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref><sp/>*<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" kindref="member">x</ref><sp/>+<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref><sp/>*<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" kindref="member">y</ref><sp/>+<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref><sp/>*<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" kindref="member">z</ref>);</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="57" refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a9bd407e93bf109e612d83dc589a9d763" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a9bd407e93bf109e612d83dc589a9d763" kindref="member">normalized</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>len<sp/>=<sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1ad8880be715c11c3a2ef1749a72f38ae6" kindref="member">length</ref>();</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(len<sp/>&gt;<sp/>1e-10)<sp/>{</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>*</highlight><highlight class="keyword">this</highlight><highlight class="normal"><sp/>/<sp/>len;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref>(0,<sp/>0,<sp/>0);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="64"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="df/d03/struct_pheno_lab_1_1_color" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="df/d03/struct_pheno_lab_1_1_color_1af7134c52dd9019593797cc2b484db9c1" kindref="member">Color</ref><sp/>{</highlight></codeline>
+<codeline lineno="70" refid="df/d03/struct_pheno_lab_1_1_color_1aa3f45730f56557375757284cded3fba7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="df/d03/struct_pheno_lab_1_1_color_1a2a75146d1100e8e2c951ad092788fbd2" kindref="member">r</ref>,<sp/><ref refid="df/d03/struct_pheno_lab_1_1_color_1a405527c850fb3da4fd8f89115ce01237" kindref="member">g</ref>,<sp/><ref refid="df/d03/struct_pheno_lab_1_1_color_1aa3f45730f56557375757284cded3fba7" kindref="member">b</ref>;</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="72" refid="df/d03/struct_pheno_lab_1_1_color_1af7134c52dd9019593797cc2b484db9c1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="df/d03/struct_pheno_lab_1_1_color_1af7134c52dd9019593797cc2b484db9c1" kindref="member">Color</ref>()<sp/>:<sp/><ref refid="df/d03/struct_pheno_lab_1_1_color_1a2a75146d1100e8e2c951ad092788fbd2" kindref="member">r</ref>(1.0f),<sp/><ref refid="df/d03/struct_pheno_lab_1_1_color_1a405527c850fb3da4fd8f89115ce01237" kindref="member">g</ref>(1.0f),<sp/><ref refid="df/d03/struct_pheno_lab_1_1_color_1aa3f45730f56557375757284cded3fba7" kindref="member">b</ref>(1.0f)<sp/>{}</highlight></codeline>
+<codeline lineno="73" refid="df/d03/struct_pheno_lab_1_1_color_1a07e057ab12f93f72f5f96ff5b0e69200" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="df/d03/struct_pheno_lab_1_1_color_1a07e057ab12f93f72f5f96ff5b0e69200" kindref="member">Color</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>r_,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>g_,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>b_)<sp/>:<sp/><ref refid="df/d03/struct_pheno_lab_1_1_color_1a2a75146d1100e8e2c951ad092788fbd2" kindref="member">r</ref>(r_),<sp/><ref refid="df/d03/struct_pheno_lab_1_1_color_1a405527c850fb3da4fd8f89115ce01237" kindref="member">g</ref>(g_),<sp/><ref refid="df/d03/struct_pheno_lab_1_1_color_1aa3f45730f56557375757284cded3fba7" kindref="member">b</ref>(b_)<sp/>{}</highlight></codeline>
+<codeline lineno="74"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>PhenoLab</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/core/BasicTypes.h"/>
+  </compounddef>
+</doxygen>

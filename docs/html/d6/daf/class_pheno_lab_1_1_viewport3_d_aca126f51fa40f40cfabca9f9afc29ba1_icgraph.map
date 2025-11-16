@@ -1,0 +1,9 @@
+<map id="PhenoLab::Viewport3D::createFramebuffer" name="PhenoLab::Viewport3D::createFramebuffer">
+<area shape="rect" id="Node000001" title="Créer ou recréer le framebuffer." alt="" coords="306,39,461,79"/>
+<area shape="rect" id="Node000002" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a95a16102164f013ca5bf54dd5617a15d" title="Afficher le viewport dans ImGui." alt="" coords="103,5,258,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="288,44,259,41,259,36,293,44"/>
+<area shape="rect" id="Node000004" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a623cf4e71a1fda059829516308c20e53" title=" " alt="" coords="103,71,258,111"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="293,73,259,81,258,76,288,74"/>
+<area shape="rect" id="Node000003" href="$df/d0a/main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,13,55,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="85,27,56,28,54,23,89,24"/>
+</map>

@@ -1,0 +1,832 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d5/d66/classphenolab_1_1_cell" kind="class" language="C++" prot="public">
+    <compoundname>phenolab::Cell</compoundname>
+    <includes refid="dd/dcf/_cell_8h" local="no">Cell.h</includes>
+    <sectiondef kind="public-type">
+      <memberdef kind="enum" id="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>Type</name>
+        <qualifiedname>phenolab::Cell::Type</qualifiedname>
+        <enumvalue id="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71a2295e0750a84297532f2a8197bb76b5e" prot="public">
+          <name>STEM</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71a33218b23cede607509b55804c1a8348b" prot="public">
+          <name>DIFFERENTIATED</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="21" column="5" bodyfile="src/biology/Cell.h" bodystart="21" bodyend="24"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="d5/d66/classphenolab_1_1_cell_1a81e0ad35be1d2446a1e458af37f7f2d9" prot="private" static="yes" mutable="no">
+        <type>int</type>
+        <definition>int phenolab::Cell::nextId_</definition>
+        <argsstring></argsstring>
+        <name>nextId_</name>
+        <qualifiedname>phenolab::Cell::nextId_</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="64" column="16" bodyfile="src/biology/Cell.h" bodystart="64" bodyend="-1"/>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" compoundref="dd/ddd/_cell_8cpp" startline="14" endline="22">Cell</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1afec6beeefd42ab3589f5bb4e43941a84" compoundref="dd/ddd/_cell_8cpp" startline="24" endline="32">Cell</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="d5/d66/classphenolab_1_1_cell_1ad8bb49c0cdfcb8bbba7557fa7710f845" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int phenolab::Cell::id_</definition>
+        <argsstring></argsstring>
+        <name>id_</name>
+        <qualifiedname>phenolab::Cell::id_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="66" column="9" bodyfile="src/biology/Cell.h" bodystart="66" bodyend="-1"/>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" compoundref="dd/ddd/_cell_8cpp" startline="14" endline="22">Cell</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1afec6beeefd42ab3589f5bb4e43941a84" compoundref="dd/ddd/_cell_8cpp" startline="24" endline="32">Cell</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a93310b45ccd9eb662c06f47eeb6f4bbf" compoundref="dd/dcf/_cell_8h" startline="38" endline="38">getId</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" prot="private" static="no" mutable="no">
+        <type><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref></type>
+        <definition>Vec3 phenolab::Cell::position_</definition>
+        <argsstring></argsstring>
+        <name>position_</name>
+        <qualifiedname>phenolab::Cell::position_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="67" column="10" bodyfile="src/biology/Cell.h" bodystart="67" bodyend="-1"/>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" compoundref="dd/ddd/_cell_8cpp" startline="14" endline="22">Cell</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1afec6beeefd42ab3589f5bb4e43941a84" compoundref="dd/ddd/_cell_8cpp" startline="24" endline="32">Cell</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ae3fe29b7fa6ea999770031bbf29eaa79" compoundref="dd/ddd/_cell_8cpp" startline="115" endline="137">divide</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a9b2bdabadefcc8a2e85d544199693af6" compoundref="dd/dcf/_cell_8h" startline="31" endline="31">getPosition</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1acc7ce15a73d281d280217b28693d7325" compoundref="dd/dcf/_cell_8h" startline="41" endline="41">setPosition</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ac4988d9071a05e98e8c0d5642cd3402b" compoundref="dd/ddd/_cell_8cpp" startline="145" endline="159">updatePosition</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/d66/classphenolab_1_1_cell_1a34a6d7185da3c6df9753dc7c9fe2f5c7" prot="private" static="no" mutable="no">
+        <type><ref refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71" kindref="member">Type</ref></type>
+        <definition>Type phenolab::Cell::type_</definition>
+        <argsstring></argsstring>
+        <name>type_</name>
+        <qualifiedname>phenolab::Cell::type_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="68" column="10" bodyfile="src/biology/Cell.h" bodystart="68" bodyend="-1"/>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" compoundref="dd/ddd/_cell_8cpp" startline="14" endline="22">Cell</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1afec6beeefd42ab3589f5bb4e43941a84" compoundref="dd/ddd/_cell_8cpp" startline="24" endline="32">Cell</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a2363c921bfe25695f9c74a2c34a7c9e4" compoundref="dd/ddd/_cell_8cpp" startline="103" endline="109">differentiate</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a4cf0274e23531b6bb05c4ac729a37cc0" compoundref="dd/dcf/_cell_8h" startline="32" endline="32">getType</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/d66/classphenolab_1_1_cell_1a7c1774c2dbece6426ba2c827e17a50a1" prot="private" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string phenolab::Cell::typeString_</definition>
+        <argsstring></argsstring>
+        <name>typeString_</name>
+        <qualifiedname>phenolab::Cell::typeString_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="69" column="17" bodyfile="src/biology/Cell.h" bodystart="69" bodyend="-1"/>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" compoundref="dd/ddd/_cell_8cpp" startline="14" endline="22">Cell</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1afec6beeefd42ab3589f5bb4e43941a84" compoundref="dd/ddd/_cell_8cpp" startline="24" endline="32">Cell</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a2363c921bfe25695f9c74a2c34a7c9e4" compoundref="dd/ddd/_cell_8cpp" startline="103" endline="109">differentiate</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ae3fe29b7fa6ea999770031bbf29eaa79" compoundref="dd/ddd/_cell_8cpp" startline="115" endline="137">divide</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ab3cb51b4a59fa7491bbcd7c98c59fc57" compoundref="dd/dcf/_cell_8h" startline="33" endline="33">getTypeString</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" compoundref="dd/ddd/_cell_8cpp" startline="69" endline="101">shouldDifferentiate</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/d66/classphenolab_1_1_cell_1af329b11904eec1b2fd3d98807f7b9dc3" prot="private" static="no" mutable="no">
+        <type>std::map&lt; std::string, bool &gt;</type>
+        <definition>std::map&lt;std::string, bool&gt; phenolab::Cell::geneticState_</definition>
+        <argsstring></argsstring>
+        <name>geneticState_</name>
+        <qualifiedname>phenolab::Cell::geneticState_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="72" column="14" bodyfile="src/biology/Cell.h" bodystart="72" bodyend="-1"/>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a2363c921bfe25695f9c74a2c34a7c9e4" compoundref="dd/ddd/_cell_8cpp" startline="103" endline="109">differentiate</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ae3fe29b7fa6ea999770031bbf29eaa79" compoundref="dd/ddd/_cell_8cpp" startline="115" endline="137">divide</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a1778892a297de7003b3ba8af4a2d0f72" compoundref="dd/dcf/_cell_8h" startline="34" endline="34">getGeneticState</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ab2fe13554cf23c7a7742f916cde45ee9" compoundref="dd/ddd/_cell_8cpp" startline="42" endline="44">setGeneActive</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/d66/classphenolab_1_1_cell_1a5d6d7be42a990f3ad5187dc1278a9e00" prot="private" static="no" mutable="no">
+        <type>std::map&lt; std::string, float &gt;</type>
+        <definition>std::map&lt;std::string, float&gt; phenolab::Cell::morphogenReceptors_</definition>
+        <argsstring></argsstring>
+        <name>morphogenReceptors_</name>
+        <qualifiedname>phenolab::Cell::morphogenReceptors_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="75" column="14" bodyfile="src/biology/Cell.h" bodystart="75" bodyend="-1"/>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ab4ff372af32765d1b06634b29427ce62" compoundref="dd/ddd/_cell_8cpp" startline="50" endline="67">canDivide</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ae3fe29b7fa6ea999770031bbf29eaa79" compoundref="dd/ddd/_cell_8cpp" startline="115" endline="137">divide</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ab0cbe8c13f925aa9823658a8faa1c35c" compoundref="dd/dcf/_cell_8h" startline="35" endline="35">getMorphogenReceptors</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" compoundref="dd/ddd/_cell_8cpp" startline="38" endline="40">setMorphogenConcentration</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" compoundref="dd/ddd/_cell_8cpp" startline="69" endline="101">shouldDifferentiate</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/d66/classphenolab_1_1_cell_1ac0a13febc00ac15f6dd5d2a588bfb120" prot="private" static="no" mutable="no">
+        <type><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref></type>
+        <definition>Vec3 phenolab::Cell::velocity_</definition>
+        <argsstring></argsstring>
+        <name>velocity_</name>
+        <qualifiedname>phenolab::Cell::velocity_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="78" column="10" bodyfile="src/biology/Cell.h" bodystart="78" bodyend="-1"/>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" compoundref="dd/ddd/_cell_8cpp" startline="14" endline="22">Cell</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1afec6beeefd42ab3589f5bb4e43941a84" compoundref="dd/ddd/_cell_8cpp" startline="24" endline="32">Cell</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1aaf633e107ab73084dea314778bb46480" compoundref="dd/dcf/_cell_8h" startline="36" endline="36">getVelocity</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a322a9989c927d55fd4300f306b730354" compoundref="dd/dcf/_cell_8h" startline="42" endline="42">setVelocity</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ac4988d9071a05e98e8c0d5642cd3402b" compoundref="dd/ddd/_cell_8cpp" startline="145" endline="159">updatePosition</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/d66/classphenolab_1_1_cell_1a52aaee2e8be3e43e074d6369fc472e59" prot="private" static="no" mutable="no">
+        <type><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref></type>
+        <definition>Vec3 phenolab::Cell::accumulatedForce_</definition>
+        <argsstring></argsstring>
+        <name>accumulatedForce_</name>
+        <qualifiedname>phenolab::Cell::accumulatedForce_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="79" column="10" bodyfile="src/biology/Cell.h" bodystart="79" bodyend="-1"/>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ae2a361d123f30d957120cd61692e81b9" compoundref="dd/ddd/_cell_8cpp" startline="139" endline="143">applyForce</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" compoundref="dd/ddd/_cell_8cpp" startline="14" endline="22">Cell</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1afec6beeefd42ab3589f5bb4e43941a84" compoundref="dd/ddd/_cell_8cpp" startline="24" endline="32">Cell</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ac4988d9071a05e98e8c0d5642cd3402b" compoundref="dd/ddd/_cell_8cpp" startline="145" endline="159">updatePosition</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/d66/classphenolab_1_1_cell_1a663df6cf32e1886f62cbad45d6386d2e" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Cell::age_</definition>
+        <argsstring></argsstring>
+        <name>age_</name>
+        <qualifiedname>phenolab::Cell::age_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="80" column="11" bodyfile="src/biology/Cell.h" bodystart="80" bodyend="-1"/>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" compoundref="dd/ddd/_cell_8cpp" startline="14" endline="22">Cell</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1afec6beeefd42ab3589f5bb4e43941a84" compoundref="dd/ddd/_cell_8cpp" startline="24" endline="32">Cell</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1aadda4b7401e1e8d9805ae5668adc58d2" compoundref="dd/dcf/_cell_8h" startline="37" endline="37">getAge</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a6f62a7923ed059b9408f4eb8d05adaf6" compoundref="dd/ddd/_cell_8cpp" startline="161" endline="163">incrementAge</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/d66/classphenolab_1_1_cell_1a66b4583dbaef07a62215cbd4eceeaa54" prot="private" static="no" mutable="no">
+        <type>std::vector&lt; std::weak_ptr&lt; <ref refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" kindref="member">Cell</ref> &gt; &gt;</type>
+        <definition>std::vector&lt;std::weak_ptr&lt;Cell&gt; &gt; phenolab::Cell::neighbors_</definition>
+        <argsstring></argsstring>
+        <name>neighbors_</name>
+        <qualifiedname>phenolab::Cell::neighbors_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="83" column="17" bodyfile="src/biology/Cell.h" bodystart="83" bodyend="-1"/>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a66bce62d1371005bf29e8424b3d4cbf2" compoundref="dd/ddd/_cell_8cpp" startline="169" endline="179">addNeighbor</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a50515b6b589dbbb5fe48cd29254ef51e" compoundref="dd/ddd/_cell_8cpp" startline="194" endline="202">clearDeadNeighbors</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1add48b6b522f3cd53ffd87415586f2d25" compoundref="dd/dcf/_cell_8h" startline="60" endline="60">getNeighbors</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a215f716a7b15f3f105e7c25cd9b7c2b4" compoundref="dd/ddd/_cell_8cpp" startline="181" endline="192">removeNeighbor</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::Cell::Cell</definition>
+        <argsstring>()</argsstring>
+        <name>Cell</name>
+        <qualifiedname>phenolab::Cell::Cell</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="27" column="5" bodyfile="src/biology/Cell.cpp" bodystart="14" bodyend="22"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a52aaee2e8be3e43e074d6369fc472e59" compoundref="dd/dcf/_cell_8h" startline="79">accumulatedForce_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a663df6cf32e1886f62cbad45d6386d2e" compoundref="dd/dcf/_cell_8h" startline="80">age_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ad8bb49c0cdfcb8bbba7557fa7710f845" compoundref="dd/dcf/_cell_8h" startline="66">id_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a81e0ad35be1d2446a1e458af37f7f2d9" compoundref="dd/dcf/_cell_8h" startline="64">nextId_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" compoundref="dd/dcf/_cell_8h" startline="67">position_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a34a6d7185da3c6df9753dc7c9fe2f5c7" compoundref="dd/dcf/_cell_8h" startline="68">type_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a7c1774c2dbece6426ba2c827e17a50a1" compoundref="dd/dcf/_cell_8h" startline="69">typeString_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ac0a13febc00ac15f6dd5d2a588bfb120" compoundref="dd/dcf/_cell_8h" startline="78">velocity_</references>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ae3fe29b7fa6ea999770031bbf29eaa79" compoundref="dd/ddd/_cell_8cpp" startline="115" endline="137">divide</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1afec6beeefd42ab3589f5bb4e43941a84" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::Cell::Cell</definition>
+        <argsstring>(const Vec3 &amp;position, const std::string &amp;cellType=&quot;stem&quot;)</argsstring>
+        <name>Cell</name>
+        <qualifiedname>phenolab::Cell::Cell</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>position</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>cellType</declname>
+          <defval>&quot;stem&quot;</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="28" column="5" bodyfile="src/biology/Cell.cpp" bodystart="24" bodyend="32"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a52aaee2e8be3e43e074d6369fc472e59" compoundref="dd/dcf/_cell_8h" startline="79">accumulatedForce_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a663df6cf32e1886f62cbad45d6386d2e" compoundref="dd/dcf/_cell_8h" startline="80">age_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ad8bb49c0cdfcb8bbba7557fa7710f845" compoundref="dd/dcf/_cell_8h" startline="66">id_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a81e0ad35be1d2446a1e458af37f7f2d9" compoundref="dd/dcf/_cell_8h" startline="64">nextId_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" compoundref="dd/dcf/_cell_8h" startline="67">position_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a34a6d7185da3c6df9753dc7c9fe2f5c7" compoundref="dd/dcf/_cell_8h" startline="68">type_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a7c1774c2dbece6426ba2c827e17a50a1" compoundref="dd/dcf/_cell_8h" startline="69">typeString_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ac0a13febc00ac15f6dd5d2a588bfb120" compoundref="dd/dcf/_cell_8h" startline="78">velocity_</references>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1a9b2bdabadefcc8a2e85d544199693af6" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+        <definition>const Vec3 &amp; phenolab::Cell::getPosition</definition>
+        <argsstring>() const</argsstring>
+        <name>getPosition</name>
+        <qualifiedname>phenolab::Cell::getPosition</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="31" column="16" bodyfile="src/biology/Cell.h" bodystart="31" bodyend="31"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" compoundref="dd/dcf/_cell_8h" startline="67">position_</references>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1abf179fb6d939663c5e56bd6263fa3228" compoundref="d2/dfd/_embryo_8cpp" startline="347" endline="349">phenolab::Embryo::getNeighbors</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a216e0deb5bf4f08a75edd8d831f1cbc9" compoundref="dc/dad/test__cell_8cpp" startline="22" endline="30">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" compoundref="dc/dad/test__cell_8cpp" startline="11" endline="20">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1afd9656edb9867f6ed20fd511f1b8cc00" compoundref="dc/dad/test__cell_8cpp" startline="259" endline="269">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1a4cf0274e23531b6bb05c4ac729a37cc0" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71" kindref="member">Type</ref></type>
+        <definition>Type phenolab::Cell::getType</definition>
+        <argsstring>() const</argsstring>
+        <name>getType</name>
+        <qualifiedname>phenolab::Cell::getType</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="32" column="10" bodyfile="src/biology/Cell.h" bodystart="32" bodyend="32"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a34a6d7185da3c6df9753dc7c9fe2f5c7" compoundref="dd/dcf/_cell_8h" startline="68">type_</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a2b3d22d64e2ea5cf5538872339042b64" compoundref="dc/dad/test__cell_8cpp" startline="32" endline="38">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" compoundref="dc/dad/test__cell_8cpp" startline="11" endline="20">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a946331c3bc64eacc422292903b7d09cd" compoundref="dc/dad/test__cell_8cpp" startline="227" endline="236">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1ab3cb51b4a59fa7491bbcd7c98c59fc57" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::string &amp;</type>
+        <definition>const std::string &amp; phenolab::Cell::getTypeString</definition>
+        <argsstring>() const</argsstring>
+        <name>getTypeString</name>
+        <qualifiedname>phenolab::Cell::getTypeString</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="33" column="23" bodyfile="src/biology/Cell.h" bodystart="33" bodyend="33"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a7c1774c2dbece6426ba2c827e17a50a1" compoundref="dd/dcf/_cell_8h" startline="69">typeString_</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a2b3d22d64e2ea5cf5538872339042b64" compoundref="dc/dad/test__cell_8cpp" startline="32" endline="38">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a216e0deb5bf4f08a75edd8d831f1cbc9" compoundref="dc/dad/test__cell_8cpp" startline="22" endline="30">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" compoundref="dc/dad/test__cell_8cpp" startline="11" endline="20">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a946331c3bc64eacc422292903b7d09cd" compoundref="dc/dad/test__cell_8cpp" startline="227" endline="236">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1a1778892a297de7003b3ba8af4a2d0f72" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::map&lt; std::string, bool &gt; &amp;</type>
+        <definition>const std::map&lt; std::string, bool &gt; &amp; phenolab::Cell::getGeneticState</definition>
+        <argsstring>() const</argsstring>
+        <name>getGeneticState</name>
+        <qualifiedname>phenolab::Cell::getGeneticState</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="34" column="20" bodyfile="src/biology/Cell.h" bodystart="34" bodyend="34"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1af329b11904eec1b2fd3d98807f7b9dc3" compoundref="dd/dcf/_cell_8h" startline="72">geneticState_</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a946331c3bc64eacc422292903b7d09cd" compoundref="dc/dad/test__cell_8cpp" startline="227" endline="236">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a509225669d44c124a31150592cb6d573" compoundref="dc/dad/test__cell_8cpp" startline="65" endline="74">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1ab0cbe8c13f925aa9823658a8faa1c35c" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::map&lt; std::string, float &gt; &amp;</type>
+        <definition>const std::map&lt; std::string, float &gt; &amp; phenolab::Cell::getMorphogenReceptors</definition>
+        <argsstring>() const</argsstring>
+        <name>getMorphogenReceptors</name>
+        <qualifiedname>phenolab::Cell::getMorphogenReceptors</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="35" column="20" bodyfile="src/biology/Cell.h" bodystart="35" bodyend="35"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a5d6d7be42a990f3ad5187dc1278a9e00" compoundref="dd/dcf/_cell_8h" startline="75">morphogenReceptors_</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1ae51585da14f809afb573d7658646c1c5" compoundref="dc/dad/test__cell_8cpp" startline="54" endline="63">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1aaf633e107ab73084dea314778bb46480" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+        <definition>const Vec3 &amp; phenolab::Cell::getVelocity</definition>
+        <argsstring>() const</argsstring>
+        <name>getVelocity</name>
+        <qualifiedname>phenolab::Cell::getVelocity</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="36" column="16" bodyfile="src/biology/Cell.h" bodystart="36" bodyend="36"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ac0a13febc00ac15f6dd5d2a588bfb120" compoundref="dd/dcf/_cell_8h" startline="78">velocity_</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a70fc4a1fd371f29ab771c58044ed16bc" compoundref="dc/dad/test__cell_8cpp" startline="242" endline="257">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1aadda4b7401e1e8d9805ae5668adc58d2" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>float</type>
+        <definition>float phenolab::Cell::getAge</definition>
+        <argsstring>() const</argsstring>
+        <name>getAge</name>
+        <qualifiedname>phenolab::Cell::getAge</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="37" column="11" bodyfile="src/biology/Cell.h" bodystart="37" bodyend="37"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a663df6cf32e1886f62cbad45d6386d2e" compoundref="dd/dcf/_cell_8h" startline="80">age_</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" compoundref="dc/dad/test__cell_8cpp" startline="11" endline="20">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a57e2e0065380db5b4895bf0b36fb958f" compoundref="dc/dad/test__cell_8cpp" startline="271" endline="280">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1a93310b45ccd9eb662c06f47eeb6f4bbf" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int phenolab::Cell::getId</definition>
+        <argsstring>() const</argsstring>
+        <name>getId</name>
+        <qualifiedname>phenolab::Cell::getId</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="38" column="9" bodyfile="src/biology/Cell.h" bodystart="38" bodyend="38"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ad8bb49c0cdfcb8bbba7557fa7710f845" compoundref="dd/dcf/_cell_8h" startline="66">id_</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a4779fbe1e8870404a0234eb0edf7f8ae" compoundref="dc/dad/test__cell_8cpp" startline="40" endline="48">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1acc7ce15a73d281d280217b28693d7325" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Cell::setPosition</definition>
+        <argsstring>(const Vec3 &amp;pos)</argsstring>
+        <name>setPosition</name>
+        <qualifiedname>phenolab::Cell::setPosition</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>pos</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="41" column="10" bodyfile="src/biology/Cell.h" bodystart="41" bodyend="41"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" compoundref="dd/dcf/_cell_8h" startline="67">position_</references>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1a322a9989c927d55fd4300f306b730354" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Cell::setVelocity</definition>
+        <argsstring>(const Vec3 &amp;vel)</argsstring>
+        <name>setVelocity</name>
+        <qualifiedname>phenolab::Cell::setVelocity</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>vel</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="42" column="10" bodyfile="src/biology/Cell.h" bodystart="42" bodyend="42"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ac0a13febc00ac15f6dd5d2a588bfb120" compoundref="dd/dcf/_cell_8h" startline="78">velocity_</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1afd9656edb9867f6ed20fd511f1b8cc00" compoundref="dc/dad/test__cell_8cpp" startline="259" endline="269">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Cell::setMorphogenConcentration</definition>
+        <argsstring>(const std::string &amp;morphogenName, float concentration)</argsstring>
+        <name>setMorphogenConcentration</name>
+        <qualifiedname>phenolab::Cell::setMorphogenConcentration</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>morphogenName</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>concentration</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="43" column="10" bodyfile="src/biology/Cell.cpp" bodystart="38" bodyend="40"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a5d6d7be42a990f3ad5187dc1278a9e00" compoundref="dd/dcf/_cell_8h" startline="75">morphogenReceptors_</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a4cfa2802ea8ce29f2bcde36bee6e3d64" compoundref="dc/dad/test__cell_8cpp" startline="80" endline="90">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a9a3d3aa2c5116a75bf66647f050b860b" compoundref="dc/dad/test__cell_8cpp" startline="105" endline="116">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a4ae794efb03069c04a0a6341c7d92d4a" compoundref="dc/dad/test__cell_8cpp" startline="92" endline="103">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1ae51585da14f809afb573d7658646c1c5" compoundref="dc/dad/test__cell_8cpp" startline="54" endline="63">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1aef95bb6c375548caf91625b1c7f518ed" compoundref="dc/dad/test__cell_8cpp" startline="181" endline="202">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1aa84b189902146d5da88cf6761b42b52d" compoundref="dc/dad/test__cell_8cpp" startline="142" endline="153">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a023a9acaa99e13770cab6e11af5ba889" compoundref="dc/dad/test__cell_8cpp" startline="155" endline="166">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a0e2010987f89510ff89d9281f3bb9b10" compoundref="dc/dad/test__cell_8cpp" startline="204" endline="225">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a3c9e5edd81aa04e2b04f9a0c91fe3d07" compoundref="dc/dad/test__cell_8cpp" startline="168" endline="179">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1ab2fe13554cf23c7a7742f916cde45ee9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Cell::setGeneActive</definition>
+        <argsstring>(const std::string &amp;geneName, bool active)</argsstring>
+        <name>setGeneActive</name>
+        <qualifiedname>phenolab::Cell::setGeneActive</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>geneName</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>active</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="44" column="10" bodyfile="src/biology/Cell.cpp" bodystart="42" bodyend="44"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1af329b11904eec1b2fd3d98807f7b9dc3" compoundref="dd/dcf/_cell_8h" startline="72">geneticState_</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a509225669d44c124a31150592cb6d573" compoundref="dc/dad/test__cell_8cpp" startline="65" endline="74">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1ab4ff372af32765d1b06634b29427ce62" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::Cell::canDivide</definition>
+        <argsstring>(const ProliferationRule *rule) const</argsstring>
+        <name>canDivide</name>
+        <qualifiedname>phenolab::Cell::canDivide</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d0e/structphenolab_1_1_proliferation_rule" kindref="compound">ProliferationRule</ref> *</type>
+          <declname>rule</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="47" column="10" bodyfile="src/biology/Cell.cpp" bodystart="50" bodyend="67"/>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" compoundref="d7/d35/_genome_evo_8h" startline="86">phenolab::ProliferationRule::morphogen</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a5d6d7be42a990f3ad5187dc1278a9e00" compoundref="dd/dcf/_cell_8h" startline="75">morphogenReceptors_</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a4cfa2802ea8ce29f2bcde36bee6e3d64" compoundref="dc/dad/test__cell_8cpp" startline="80" endline="90">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a9a3d3aa2c5116a75bf66647f050b860b" compoundref="dc/dad/test__cell_8cpp" startline="105" endline="116">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a4ae794efb03069c04a0a6341c7d92d4a" compoundref="dc/dad/test__cell_8cpp" startline="92" endline="103">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::Cell::shouldDifferentiate</definition>
+        <argsstring>(const DifferentiationRule &amp;rule) const</argsstring>
+        <name>shouldDifferentiate</name>
+        <qualifiedname>phenolab::Cell::shouldDifferentiate</qualifiedname>
+        <param>
+          <type>const <ref refid="df/de0/structphenolab_1_1_differentiation_rule" kindref="compound">DifferentiationRule</ref> &amp;</type>
+          <declname>rule</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="48" column="10" bodyfile="src/biology/Cell.cpp" bodystart="69" bodyend="101"/>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a5ab65167d73b8c8b839a9978f8876a67" compoundref="d7/d35/_genome_evo_8h" startline="111">phenolab::DifferentiationRule::conditions</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a525ea2499b71196425ac1dc319c5d81b" compoundref="d7/d35/_genome_evo_8h" startline="118" endline="118">phenolab::DifferentiationRule::isComplexRule</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1acd006e10bfd064e7147be9497b2509c7" compoundref="d7/d35/_genome_evo_8h" startline="117" endline="117">phenolab::DifferentiationRule::isSimpleRule</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" compoundref="d7/d35/_genome_evo_8h" startline="108">phenolab::DifferentiationRule::max</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" compoundref="d7/d35/_genome_evo_8h" startline="107">phenolab::DifferentiationRule::min</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" compoundref="d7/d35/_genome_evo_8h" startline="106">phenolab::DifferentiationRule::morphogen</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a5d6d7be42a990f3ad5187dc1278a9e00" compoundref="dd/dcf/_cell_8h" startline="75">morphogenReceptors_</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" compoundref="d7/d35/_genome_evo_8h" startline="103">phenolab::DifferentiationRule::target</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a7c1774c2dbece6426ba2c827e17a50a1" compoundref="dd/dcf/_cell_8h" startline="69">typeString_</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1aef95bb6c375548caf91625b1c7f518ed" compoundref="dc/dad/test__cell_8cpp" startline="181" endline="202">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1aa84b189902146d5da88cf6761b42b52d" compoundref="dc/dad/test__cell_8cpp" startline="142" endline="153">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a023a9acaa99e13770cab6e11af5ba889" compoundref="dc/dad/test__cell_8cpp" startline="155" endline="166">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a0e2010987f89510ff89d9281f3bb9b10" compoundref="dc/dad/test__cell_8cpp" startline="204" endline="225">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a3c9e5edd81aa04e2b04f9a0c91fe3d07" compoundref="dc/dad/test__cell_8cpp" startline="168" endline="179">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1ae3fe29b7fa6ea999770031bbf29eaa79" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::shared_ptr&lt; <ref refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" kindref="member">Cell</ref> &gt;</type>
+        <definition>std::shared_ptr&lt; Cell &gt; phenolab::Cell::divide</definition>
+        <argsstring>(const Vec3 &amp;direction)</argsstring>
+        <name>divide</name>
+        <qualifiedname>phenolab::Cell::divide</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>direction</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="51" column="21" bodyfile="src/biology/Cell.cpp" bodystart="115" bodyend="137"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a66bce62d1371005bf29e8424b3d4cbf2" compoundref="dd/ddd/_cell_8cpp" startline="169" endline="179">addNeighbor</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" compoundref="dd/ddd/_cell_8cpp" startline="14" endline="22">Cell</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1af329b11904eec1b2fd3d98807f7b9dc3" compoundref="dd/dcf/_cell_8h" startline="72">geneticState_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a5d6d7be42a990f3ad5187dc1278a9e00" compoundref="dd/dcf/_cell_8h" startline="75">morphogenReceptors_</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a441381bb8a123af3e04d0bdbeec5adf1" compoundref="dc/db0/_genome_evo_8cpp" startline="16" endline="20">phenolab::Vec3::normalized</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" compoundref="dd/dcf/_cell_8h" startline="67">position_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a7c1774c2dbece6426ba2c827e17a50a1" compoundref="dd/dcf/_cell_8h" startline="69">typeString_</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1a2363c921bfe25695f9c74a2c34a7c9e4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Cell::differentiate</definition>
+        <argsstring>(const std::string &amp;newType)</argsstring>
+        <name>differentiate</name>
+        <qualifiedname>phenolab::Cell::differentiate</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>newType</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="52" column="10" bodyfile="src/biology/Cell.cpp" bodystart="103" bodyend="109"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71a33218b23cede607509b55804c1a8348b" compoundref="dd/dcf/_cell_8h" startline="23">DIFFERENTIATED</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1af329b11904eec1b2fd3d98807f7b9dc3" compoundref="dd/dcf/_cell_8h" startline="72">geneticState_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a34a6d7185da3c6df9753dc7c9fe2f5c7" compoundref="dd/dcf/_cell_8h" startline="68">type_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a7c1774c2dbece6426ba2c827e17a50a1" compoundref="dd/dcf/_cell_8h" startline="69">typeString_</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a946331c3bc64eacc422292903b7d09cd" compoundref="dc/dad/test__cell_8cpp" startline="227" endline="236">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1ae2a361d123f30d957120cd61692e81b9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Cell::applyForce</definition>
+        <argsstring>(const Vec3 &amp;force)</argsstring>
+        <name>applyForce</name>
+        <qualifiedname>phenolab::Cell::applyForce</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>force</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="53" column="10" bodyfile="src/biology/Cell.cpp" bodystart="139" bodyend="143"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a52aaee2e8be3e43e074d6369fc472e59" compoundref="dd/dcf/_cell_8h" startline="79">accumulatedForce_</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a70fc4a1fd371f29ab771c58044ed16bc" compoundref="dc/dad/test__cell_8cpp" startline="242" endline="257">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1ac4988d9071a05e98e8c0d5642cd3402b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Cell::updatePosition</definition>
+        <argsstring>(float deltaTime)</argsstring>
+        <name>updatePosition</name>
+        <qualifiedname>phenolab::Cell::updatePosition</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>deltaTime</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="54" column="10" bodyfile="src/biology/Cell.cpp" bodystart="145" bodyend="159"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a52aaee2e8be3e43e074d6369fc472e59" compoundref="dd/dcf/_cell_8h" startline="79">accumulatedForce_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" compoundref="dd/dcf/_cell_8h" startline="67">position_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ac0a13febc00ac15f6dd5d2a588bfb120" compoundref="dd/dcf/_cell_8h" startline="78">velocity_</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a70fc4a1fd371f29ab771c58044ed16bc" compoundref="dc/dad/test__cell_8cpp" startline="242" endline="257">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1afd9656edb9867f6ed20fd511f1b8cc00" compoundref="dc/dad/test__cell_8cpp" startline="259" endline="269">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1a6f62a7923ed059b9408f4eb8d05adaf6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Cell::incrementAge</definition>
+        <argsstring>(float deltaTime)</argsstring>
+        <name>incrementAge</name>
+        <qualifiedname>phenolab::Cell::incrementAge</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>deltaTime</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="55" column="10" bodyfile="src/biology/Cell.cpp" bodystart="161" bodyend="163"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a663df6cf32e1886f62cbad45d6386d2e" compoundref="dd/dcf/_cell_8h" startline="80">age_</references>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a57e2e0065380db5b4895bf0b36fb958f" compoundref="dc/dad/test__cell_8cpp" startline="271" endline="280">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1a66bce62d1371005bf29e8424b3d4cbf2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Cell::addNeighbor</definition>
+        <argsstring>(std::shared_ptr&lt; Cell &gt; neighbor)</argsstring>
+        <name>addNeighbor</name>
+        <qualifiedname>phenolab::Cell::addNeighbor</qualifiedname>
+        <param>
+          <type>std::shared_ptr&lt; <ref refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" kindref="member">Cell</ref> &gt;</type>
+          <declname>neighbor</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="58" column="10" bodyfile="src/biology/Cell.cpp" bodystart="169" bodyend="179"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a66b4583dbaef07a62215cbd4eceeaa54" compoundref="dd/dcf/_cell_8h" startline="83">neighbors_</references>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ae3fe29b7fa6ea999770031bbf29eaa79" compoundref="dd/ddd/_cell_8cpp" startline="115" endline="137">divide</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1a215f716a7b15f3f105e7c25cd9b7c2b4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Cell::removeNeighbor</definition>
+        <argsstring>(int neighborId)</argsstring>
+        <name>removeNeighbor</name>
+        <qualifiedname>phenolab::Cell::removeNeighbor</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>neighborId</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="59" column="10" bodyfile="src/biology/Cell.cpp" bodystart="181" bodyend="192"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a66b4583dbaef07a62215cbd4eceeaa54" compoundref="dd/dcf/_cell_8h" startline="83">neighbors_</references>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1add48b6b522f3cd53ffd87415586f2d25" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::vector&lt; std::weak_ptr&lt; <ref refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" kindref="member">Cell</ref> &gt; &gt; &amp;</type>
+        <definition>const std::vector&lt; std::weak_ptr&lt; Cell &gt; &gt; &amp; phenolab::Cell::getNeighbors</definition>
+        <argsstring>() const</argsstring>
+        <name>getNeighbors</name>
+        <qualifiedname>phenolab::Cell::getNeighbors</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="60" column="23" bodyfile="src/biology/Cell.h" bodystart="60" bodyend="60"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a66b4583dbaef07a62215cbd4eceeaa54" compoundref="dd/dcf/_cell_8h" startline="83">neighbors_</references>
+      </memberdef>
+      <memberdef kind="function" id="d5/d66/classphenolab_1_1_cell_1a50515b6b589dbbb5fe48cd29254ef51e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Cell::clearDeadNeighbors</definition>
+        <argsstring>()</argsstring>
+        <name>clearDeadNeighbors</name>
+        <qualifiedname>phenolab::Cell::clearDeadNeighbors</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/Cell.h" line="61" column="10" bodyfile="src/biology/Cell.cpp" bodystart="194" bodyend="202"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a50515b6b589dbbb5fe48cd29254ef51e" compoundref="dd/ddd/_cell_8cpp" startline="194" endline="202">clearDeadNeighbors</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a66b4583dbaef07a62215cbd4eceeaa54" compoundref="dd/dcf/_cell_8h" startline="83">neighbors_</references>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1a50515b6b589dbbb5fe48cd29254ef51e" compoundref="dd/ddd/_cell_8cpp" startline="194" endline="202">clearDeadNeighbors</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>phenolab::Cell</label>
+        <link refid="d5/d66/classphenolab_1_1_cell"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>accumulatedForce_</edgelabel>
+          <edgelabel>position_</edgelabel>
+          <edgelabel>velocity_</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>phenolab::Vec3</label>
+        <link refid="d1/d74/structphenolab_1_1_vec3"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/biology/Cell.h" line="18" column="1" bodyfile="src/biology/Cell.h" bodystart="18" bodyend="84"/>
+    <listofallmembers>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a52aaee2e8be3e43e074d6369fc472e59" prot="private" virt="non-virtual"><scope>phenolab::Cell</scope><name>accumulatedForce_</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a66bce62d1371005bf29e8424b3d4cbf2" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>addNeighbor</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a663df6cf32e1886f62cbad45d6386d2e" prot="private" virt="non-virtual"><scope>phenolab::Cell</scope><name>age_</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1ae2a361d123f30d957120cd61692e81b9" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>applyForce</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1ab4ff372af32765d1b06634b29427ce62" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>canDivide</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a43ba4812da4c3dd62a811da8876be061" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>Cell</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1afec6beeefd42ab3589f5bb4e43941a84" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>Cell</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a50515b6b589dbbb5fe48cd29254ef51e" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>clearDeadNeighbors</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a2363c921bfe25695f9c74a2c34a7c9e4" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>differentiate</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1ae3fe29b7fa6ea999770031bbf29eaa79" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>divide</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1af329b11904eec1b2fd3d98807f7b9dc3" prot="private" virt="non-virtual"><scope>phenolab::Cell</scope><name>geneticState_</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1aadda4b7401e1e8d9805ae5668adc58d2" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>getAge</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a1778892a297de7003b3ba8af4a2d0f72" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>getGeneticState</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a93310b45ccd9eb662c06f47eeb6f4bbf" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>getId</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1ab0cbe8c13f925aa9823658a8faa1c35c" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>getMorphogenReceptors</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1add48b6b522f3cd53ffd87415586f2d25" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>getNeighbors</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a9b2bdabadefcc8a2e85d544199693af6" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>getPosition</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a4cf0274e23531b6bb05c4ac729a37cc0" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>getType</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1ab3cb51b4a59fa7491bbcd7c98c59fc57" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>getTypeString</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1aaf633e107ab73084dea314778bb46480" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>getVelocity</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1ad8bb49c0cdfcb8bbba7557fa7710f845" prot="private" virt="non-virtual"><scope>phenolab::Cell</scope><name>id_</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a6f62a7923ed059b9408f4eb8d05adaf6" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>incrementAge</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a5d6d7be42a990f3ad5187dc1278a9e00" prot="private" virt="non-virtual"><scope>phenolab::Cell</scope><name>morphogenReceptors_</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a66b4583dbaef07a62215cbd4eceeaa54" prot="private" virt="non-virtual"><scope>phenolab::Cell</scope><name>neighbors_</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a81e0ad35be1d2446a1e458af37f7f2d9" prot="private" virt="non-virtual"><scope>phenolab::Cell</scope><name>nextId_</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a214dd0b5b05517430d0bcf79012b7aed" prot="private" virt="non-virtual"><scope>phenolab::Cell</scope><name>position_</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a215f716a7b15f3f105e7c25cd9b7c2b4" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>removeNeighbor</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1ab2fe13554cf23c7a7742f916cde45ee9" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>setGeneActive</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>setMorphogenConcentration</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1acc7ce15a73d281d280217b28693d7325" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>setPosition</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a322a9989c927d55fd4300f306b730354" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>setVelocity</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>shouldDifferentiate</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>Type</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a34a6d7185da3c6df9753dc7c9fe2f5c7" prot="private" virt="non-virtual"><scope>phenolab::Cell</scope><name>type_</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1a7c1774c2dbece6426ba2c827e17a50a1" prot="private" virt="non-virtual"><scope>phenolab::Cell</scope><name>typeString_</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1ac4988d9071a05e98e8c0d5642cd3402b" prot="public" virt="non-virtual"><scope>phenolab::Cell</scope><name>updatePosition</name></member>
+      <member refid="d5/d66/classphenolab_1_1_cell_1ac0a13febc00ac15f6dd5d2a588bfb120" prot="private" virt="non-virtual"><scope>phenolab::Cell</scope><name>velocity_</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

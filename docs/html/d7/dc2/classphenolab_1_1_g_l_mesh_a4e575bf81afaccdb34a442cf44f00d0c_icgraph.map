@@ -1,0 +1,13 @@
+<map id="phenolab::GLMesh::setupVertexAttributes" name="phenolab::GLMesh::setupVertexAttributes">
+<area shape="rect" id="Node000001" title="Configure les vertex attributes (layout)." alt="" coords="465,72,673,113"/>
+<area shape="rect" id="Node000002" href="$d7/dc2/classphenolab_1_1_g_l_mesh.html#a6e97e7f78725be9b9ee3fd54d7dacf90" title="Upload les données vers le GPU." alt="" coords="241,80,417,106"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="447,93,418,95,417,90,452,93"/>
+<area shape="rect" id="Node000003" href="$d7/dc2/classphenolab_1_1_g_l_mesh.html#aed9477eb46c4ebb433135f27a5bf1d44" title="Constructeur avec données de géométrie." alt="" coords="5,5,193,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="278,75,192,45,156,34,155,29,193,40,283,73"/>
+<area shape="rect" id="Node000004" href="$d3/d78/test__glmesh_8cpp.html#aada4fb16d0b342d697c8f74b87ff6ef4" title=" " alt="" coords="64,55,134,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="223,83,134,74,134,69,228,80"/>
+<area shape="rect" id="Node000005" href="$d3/d78/test__glmesh_8cpp.html#a9fea1216a9079525ee4e98a58222feb4" title=" " alt="" coords="64,104,134,130"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="223,105,135,116,134,111,228,102"/>
+<area shape="rect" id="Node000006" href="$d3/d78/test__glmesh_8cpp.html#aec677495772a1fc09b8c56a141bdd8d5" title=" " alt="" coords="64,153,134,179"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="282,111,193,145,135,161,134,155,192,140,277,112"/>
+</map>

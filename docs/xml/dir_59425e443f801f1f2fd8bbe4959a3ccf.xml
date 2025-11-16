@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dir_59425e443f801f1f2fd8bbe4959a3ccf" kind="dir">
+    <compoundname>tests</compoundname>
+    <innerdir refid="dir_ef32c55acd672c690e1e77a783c47828">tests/biology</innerdir>
+    <innerdir refid="dir_7aaa9be0db659c034f76fbd23c494013">tests/core</innerdir>
+    <innerdir refid="dir_5ea447006a9ab7267e1b1568431495ad">tests/evo</innerdir>
+    <innerdir refid="dir_c9daffaeef75679631294fffd54307f5">tests/renderer</innerdir>
+    <innerdir refid="dir_b1d118617c35d7fad2506d546c18da0d">tests/ui</innerdir>
+    <innerdir refid="dir_6dafa9711c96c4bba3e711ab3391dd4f">tests/utils</innerdir>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="tests/"/>
+  </compounddef>
+</doxygen>

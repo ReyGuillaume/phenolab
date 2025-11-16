@@ -1,0 +1,676 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d8/d47/test__genomeevo__parser_8cpp" kind="file" language="C++">
+    <compoundname>test_genomeevo_parser.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="d4/de0/_genome_evo_parser_8h" local="yes">core/evo/GenomeEvoParser.h</includes>
+    <includes local="no">fstream</includes>
+    <incdepgraph>
+      <node id="4">
+        <label>GenomeEvo.h</label>
+        <link refid="d7/d35/_genome_evo_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>core/evo/GenomeEvoParser.h</label>
+        <link refid="d4/de0/_genome_evo_parser_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/evo/test_genomeevo_parser.cpp</label>
+        <link refid="d8/d47/test__genomeevo__parser_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>fstream</label>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+      <node id="7">
+        <label>map</label>
+      </node>
+      <node id="9">
+        <label>nlohmann/json.hpp</label>
+      </node>
+      <node id="8">
+        <label>optional</label>
+      </node>
+      <node id="10">
+        <label>stdexcept</label>
+      </node>
+      <node id="5">
+        <label>string</label>
+      </node>
+      <node id="6">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, ParseLucaEvoJson)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>ParseLucaEvoJson</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="8" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="8" bodyend="19"/>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1a72d4b241e522a201cba48867affcc96c" compoundref="d7/d35/_genome_evo_8h" startline="17">phenolab::MetaData::generation</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="11" endline="29">phenolab::GenomeEvoParser::parseFile</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1a1fabe9a313739e80b367b7a4b1c69781" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, LucaEvoHasMorphogens)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>LucaEvoHasMorphogens</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="22" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="22" bodyend="27"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" compoundref="d7/d35/_genome_evo_8h" startline="234">phenolab::GenomeEvo::morphogens</references>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="11" endline="29">phenolab::GenomeEvoParser::parseFile</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1a7a74dac833dc4e6277394819b67a5397" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, LucaEvoHasOrganizers)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>LucaEvoHasOrganizers</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="30" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="30" bodyend="34"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" compoundref="d7/d35/_genome_evo_8h" startline="235">phenolab::GenomeEvo::organizers</references>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="11" endline="29">phenolab::GenomeEvoParser::parseFile</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1a5dbfcc8d2caaadc07645f3eab060e985" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, LucaEvoHasCellRules)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>LucaEvoHasCellRules</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="37" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="37" bodyend="42"/>
+        <references refid="d7/d05/structphenolab_1_1_polarity_rule_1a880ea4e7ffb887ec587502a895dbd42a" compoundref="d7/d35/_genome_evo_8h" startline="122">phenolab::PolarityRule::axis</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" compoundref="d7/d35/_genome_evo_8h" startline="236">phenolab::GenomeEvo::cellRules</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" compoundref="d7/d35/_genome_evo_8h" startline="86">phenolab::ProliferationRule::morphogen</references>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="11" endline="29">phenolab::GenomeEvoParser::parseFile</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1ac9b305ac279519591d0ff7de02e16232" compoundref="d7/d35/_genome_evo_8h" startline="132">phenolab::CellRules::polarity</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" compoundref="d7/d35/_genome_evo_8h" startline="130">phenolab::CellRules::proliferation</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1a500445bd8e5211c86babe8fe6a93ed46" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, LucaEvoHasRenderParams)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>LucaEvoHasRenderParams</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="45" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="45" bodyend="50"/>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" compoundref="d7/d35/_genome_evo_8h" startline="183">phenolab::RenderParams::colors</references>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="11" endline="29">phenolab::GenomeEvoParser::parseFile</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1a8d3c61498ed1d3a165b20bcab9364ffe" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, LucaEvoIsValid)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>LucaEvoIsValid</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="53" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="53" bodyend="58"/>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="11" endline="29">phenolab::GenomeEvoParser::parseFile</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1afa7ee39579b27cf47482aefd5cb5ae21" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, ValidationResult)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>ValidationResult</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="61" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="61" bodyend="67"/>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="11" endline="29">phenolab::GenomeEvoParser::parseFile</references>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a103fe96b1e71042f6cc0470af3941e4c" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="89" endline="94">phenolab::GenomeEvoParser::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1ad2f1b7d04b0dfdf05a94a343b43a24bf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, ParseFromString)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>ParseFromString</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="70" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="70" bodyend="79"/>
+      </memberdef>
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1ae47f6ff11af98a5a92a2bae64dd5a205" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, InvalidJsonThrows)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>InvalidJsonThrows</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="82" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="82" bodyend="88"/>
+      </memberdef>
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1a08d12fd044574d9b8655f9183fa2299f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, MissingRequiredFieldThrows)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>MissingRequiredFieldThrows</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="91" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="91" bodyend="97"/>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="31" endline="40">phenolab::GenomeEvoParser::parseString</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1afd1cf93e764fe5ecd6ff653acc63f87d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, InvalidMorphogenReferenceThrows)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>InvalidMorphogenReferenceThrows</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="100" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="100" bodyend="106"/>
+      </memberdef>
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1a097e613df33238b980caa2b8426330e2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, InvalidNumericValueThrows)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>InvalidNumericValueThrows</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="109" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="109" bodyend="115"/>
+      </memberdef>
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1af06edb98bc4e5fb2eea5dfa07e96e4c5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, FileNotFoundThrows)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>FileNotFoundThrows</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="118" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="118" bodyend="122"/>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="31" endline="40">phenolab::GenomeEvoParser::parseString</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1a47ed7d00c98980488c6958fbe9e84390" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, ParseOldLucaJson)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>ParseOldLucaJson</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="125" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="125" bodyend="145"/>
+      </memberdef>
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1a786747abb5a4af1281c10ea63665fbd8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, RoundTripThroughParser)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>RoundTripThroughParser</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="148" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="148" bodyend="164"/>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="31" endline="40">phenolab::GenomeEvoParser::parseString</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/d47/test__genomeevo__parser_8cpp_1a97bca5983635eb252f6b0f2c0cd508f1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoParser, ErrorMessageIsUseful)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref></type>
+        </param>
+        <param>
+          <type>ErrorMessageIsUseful</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_parser.cpp" line="167" column="1" bodyfile="tests/evo/test_genomeevo_parser.cpp" bodystart="167" bodyend="177"/>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="31" endline="40">phenolab::GenomeEvoParser::parseString</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d4/de0/_genome_evo_parser_8h" kindref="compound">core/evo/GenomeEvoParser.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;fstream&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref>;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Parse<sp/>luca_evo.json</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8" refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" refkind="member"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>ParseLucaEvoJson)<sp/>{</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>filepath<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;../examples/luca_evo.json&quot;</highlight><highlight class="normal">;<sp/><sp/></highlight><highlight class="comment">//<sp/>Relative<sp/>to<sp/>build/tests/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"><sp/><sp/><sp/><sp/>ASSERT_NO_THROW({</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" kindref="member">GenomeEvoParser::parseFile</ref>(filepath);</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/>})<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Failed<sp/>to<sp/>parse<sp/>luca_evo.json&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Verify<sp/>basic<sp/>structure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref>,<sp/></highlight><highlight class="stringliteral">&quot;luca_v1&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1a72d4b241e522a201cba48867affcc96c" kindref="member">generation</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="19"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>luca_evo.json<sp/>has<sp/>morphogens</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="d8/d47/test__genomeevo__parser_8cpp_1a1fabe9a313739e80b367b7a4b1c69781" refkind="member"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>LucaEvoHasMorphogens)<sp/>{</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" kindref="member">GenomeEvoParser::parseFile</ref>(</highlight><highlight class="stringliteral">&quot;../examples/luca_evo.json&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>.size(),<sp/>0);</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>.find(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">)<sp/>!=<sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>.end());</highlight></codeline>
+<codeline lineno="27"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>luca_evo.json<sp/>has<sp/>organizers</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="d8/d47/test__genomeevo__parser_8cpp_1a7a74dac833dc4e6277394819b67a5397" refkind="member"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>LucaEvoHasOrganizers)<sp/>{</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" kindref="member">GenomeEvoParser::parseFile</ref>(</highlight><highlight class="stringliteral">&quot;../examples/luca_evo.json&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" kindref="member">organizers</ref>.size(),<sp/>0);</highlight></codeline>
+<codeline lineno="34"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>luca_evo.json<sp/>has<sp/>cell<sp/>rules</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="d8/d47/test__genomeevo__parser_8cpp_1a5dbfcc8d2caaadc07645f3eab060e985" refkind="member"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>LucaEvoHasCellRules)<sp/>{</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" kindref="member">GenomeEvoParser::parseFile</ref>(</highlight><highlight class="stringliteral">&quot;../examples/luca_evo.json&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" kindref="member">morphogen</ref>.empty());</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1ac9b305ac279519591d0ff7de02e16232" kindref="member">polarity</ref>.<ref refid="d7/d05/structphenolab_1_1_polarity_rule_1a880ea4e7ffb887ec587502a895dbd42a" kindref="member">axis</ref>,<sp/></highlight><highlight class="stringliteral">&quot;AP&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="42"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>luca_evo.json<sp/>has<sp/>render<sp/>params</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="d8/d47/test__genomeevo__parser_8cpp_1a500445bd8e5211c86babe8fe6a93ed46" refkind="member"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>LucaEvoHasRenderParams)<sp/>{</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" kindref="member">GenomeEvoParser::parseFile</ref>(</highlight><highlight class="stringliteral">&quot;../examples/luca_evo.json&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>.size(),<sp/>0);</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>.find(</highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">)<sp/>!=<sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>.end());</highlight></codeline>
+<codeline lineno="50"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>luca_evo.json<sp/>is<sp/>valid</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="d8/d47/test__genomeevo__parser_8cpp_1a8d3c61498ed1d3a165b20bcab9364ffe" refkind="member"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>LucaEvoIsValid)<sp/>{</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" kindref="member">GenomeEvoParser::parseFile</ref>(</highlight><highlight class="stringliteral">&quot;../examples/luca_evo.json&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg))<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Validation<sp/>error:<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="58"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Parser<sp/>validation<sp/>result</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="d8/d47/test__genomeevo__parser_8cpp_1afa7ee39579b27cf47482aefd5cb5ae21" refkind="member"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>ValidationResult)<sp/>{</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" kindref="member">GenomeEvoParser::parseFile</ref>(</highlight><highlight class="stringliteral">&quot;../examples/luca_evo.json&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>result<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a103fe96b1e71042f6cc0470af3941e4c" kindref="member">GenomeEvoParser::validate</ref>(genome);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(result.valid);</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(result.errorMessage.empty());</highlight></codeline>
+<codeline lineno="67"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Parse<sp/>from<sp/>string</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70" refid="d8/d47/test__genomeevo__parser_8cpp_1ad2f1b7d04b0dfdf05a94a343b43a24bf" refkind="member"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>ParseFromString)<sp/>{</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>jsonStr<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({</highlight></codeline>
+<codeline lineno="72"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;meta&quot;:<sp/>{&quot;id&quot;:<sp/>&quot;test&quot;,<sp/>&quot;generation&quot;:<sp/>0},</highlight></codeline>
+<codeline lineno="73"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;axes&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="74"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;AP&quot;:<sp/>{&quot;direction&quot;:<sp/>[0,<sp/>1,<sp/>0]},</highlight></codeline>
+<codeline lineno="75"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;DV&quot;:<sp/>{&quot;direction&quot;:<sp/>[0,<sp/>0,<sp/>1]},</highlight></codeline>
+<codeline lineno="76"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;LR&quot;:<sp/>{&quot;direction&quot;:<sp/>[1,<sp/>0,<sp/>0]}</highlight></codeline>
+<codeline lineno="77"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="78"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;morphogens&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="79"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;A&quot;:<sp/>{&quot;diffusion&quot;:<sp/>0.5,<sp/>&quot;decay&quot;:<sp/>0.02}</highlight></codeline>
+<codeline lineno="80"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="81"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;organizers&quot;:<sp/>[],</highlight></codeline>
+<codeline lineno="82" refid="d8/d47/test__genomeevo__parser_8cpp_1ae47f6ff11af98a5a92a2bae64dd5a205" refkind="member"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;cellRules&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="83"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;proliferation&quot;:<sp/>{&quot;morphogen&quot;:<sp/>&quot;A&quot;,<sp/>&quot;threshold&quot;:<sp/>0.3,<sp/>&quot;rate&quot;:<sp/>0.05},</highlight></codeline>
+<codeline lineno="84"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;polarity&quot;:<sp/>{&quot;axis&quot;:<sp/>&quot;AP&quot;,<sp/>&quot;sensitivity&quot;:<sp/>0.8}</highlight></codeline>
+<codeline lineno="85"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="86"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;mechanics&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="87"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;restLength&quot;:<sp/>0.02,<sp/>&quot;stiffness&quot;:<sp/>50.0,<sp/>&quot;damping&quot;:<sp/>0.9</highlight></codeline>
+<codeline lineno="88"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="89"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;render&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="90"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;skinThickness&quot;:<sp/>0.02,<sp/>&quot;subdivisions&quot;:<sp/>12,</highlight></codeline>
+<codeline lineno="91" refid="d8/d47/test__genomeevo__parser_8cpp_1a08d12fd044574d9b8655f9183fa2299f" refkind="member"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;colors&quot;:<sp/>{&quot;stem&quot;:<sp/>[0.8,<sp/>0.8,<sp/>0.8]}</highlight></codeline>
+<codeline lineno="92"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="93"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>})&quot;;</highlight></codeline>
+<codeline lineno="94"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="95"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="96"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>ASSERT_NO_THROW({</highlight></codeline>
+<codeline lineno="97"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" kindref="member">GenomeEvoParser::parseString</ref>(jsonStr);</highlight></codeline>
+<codeline lineno="98"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="99"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="100" refid="d8/d47/test__genomeevo__parser_8cpp_1afd1cf93e764fe5ecd6ff653acc63f87d" refkind="member"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>EXPECT_EQ(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref>,<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="101"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Invalid<sp/>JSON<sp/>throws<sp/>exception</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>InvalidJsonThrows)<sp/>{</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>invalidJson<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;{invalid<sp/>json}&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_THROW({</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" kindref="member">GenomeEvoParser::parseString</ref>(invalidJson);</highlight></codeline>
+<codeline lineno="109" refid="d8/d47/test__genomeevo__parser_8cpp_1a097e613df33238b980caa2b8426330e2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>},<sp/><ref refid="d6/d8f/classphenolab_1_1_genome_evo_parse_exception" kindref="compound">GenomeEvoParseException</ref>);</highlight></codeline>
+<codeline lineno="110"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Missing<sp/>required<sp/>field<sp/>throws<sp/>exception</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>MissingRequiredFieldThrows)<sp/>{</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>jsonStr<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({</highlight></codeline>
+<codeline lineno="115"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;meta&quot;:<sp/>{&quot;id&quot;:<sp/>&quot;test&quot;,<sp/>&quot;generation&quot;:<sp/>0}</highlight></codeline>
+<codeline lineno="116"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>})&quot;;</highlight></codeline>
+<codeline lineno="117"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="118" refid="d8/d47/test__genomeevo__parser_8cpp_1af06edb98bc4e5fb2eea5dfa07e96e4c5" refkind="member"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>EXPECT_THROW({</highlight></codeline>
+<codeline lineno="119"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" kindref="member">GenomeEvoParser::parseString</ref>(jsonStr);</highlight></codeline>
+<codeline lineno="120"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>},<sp/><ref refid="d6/d8f/classphenolab_1_1_genome_evo_parse_exception" kindref="compound">GenomeEvoParseException</ref>);</highlight></codeline>
+<codeline lineno="121"><highlight class="stringliteral">}</highlight></codeline>
+<codeline lineno="122"><highlight class="stringliteral"></highlight></codeline>
+<codeline lineno="123"><highlight class="stringliteral"></highlight><highlight class="comment">//<sp/>Test:<sp/>Invalid<sp/>morphogen<sp/>reference<sp/>throws</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>InvalidMorphogenReferenceThrows)<sp/>{</highlight></codeline>
+<codeline lineno="125" refid="d8/d47/test__genomeevo__parser_8cpp_1a47ed7d00c98980488c6958fbe9e84390" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>jsonStr<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({</highlight></codeline>
+<codeline lineno="126"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;meta&quot;:<sp/>{&quot;id&quot;:<sp/>&quot;test&quot;,<sp/>&quot;generation&quot;:<sp/>0},</highlight></codeline>
+<codeline lineno="127"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;axes&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="128"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;AP&quot;:<sp/>{&quot;direction&quot;:<sp/>[0,<sp/>1,<sp/>0]},</highlight></codeline>
+<codeline lineno="129"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;DV&quot;:<sp/>{&quot;direction&quot;:<sp/>[0,<sp/>0,<sp/>1]},</highlight></codeline>
+<codeline lineno="130"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;LR&quot;:<sp/>{&quot;direction&quot;:<sp/>[1,<sp/>0,<sp/>0]}</highlight></codeline>
+<codeline lineno="131"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="132"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;morphogens&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="133"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;A&quot;:<sp/>{&quot;diffusion&quot;:<sp/>0.5,<sp/>&quot;decay&quot;:<sp/>0.02}</highlight></codeline>
+<codeline lineno="134"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="135"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;organizers&quot;:<sp/>[</highlight></codeline>
+<codeline lineno="136"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;type&quot;:<sp/>&quot;source&quot;,<sp/>&quot;morphogen&quot;:<sp/>&quot;NonExistent&quot;,<sp/>&quot;pos&quot;:<sp/>[0,<sp/>0,<sp/>0],<sp/>&quot;rate&quot;:<sp/>1.0,<sp/>&quot;radius&quot;:<sp/>0.2}</highlight></codeline>
+<codeline lineno="137"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>],</highlight></codeline>
+<codeline lineno="138"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;cellRules&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="139"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;proliferation&quot;:<sp/>{&quot;morphogen&quot;:<sp/>&quot;A&quot;,<sp/>&quot;threshold&quot;:<sp/>0.3,<sp/>&quot;rate&quot;:<sp/>0.05},</highlight></codeline>
+<codeline lineno="140"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;polarity&quot;:<sp/>{&quot;axis&quot;:<sp/>&quot;AP&quot;,<sp/>&quot;sensitivity&quot;:<sp/>0.8}</highlight></codeline>
+<codeline lineno="141"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="142"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;mechanics&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="143"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;restLength&quot;:<sp/>0.02,<sp/>&quot;stiffness&quot;:<sp/>50.0,<sp/>&quot;damping&quot;:<sp/>0.9</highlight></codeline>
+<codeline lineno="144"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="145"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;render&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="146"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;skinThickness&quot;:<sp/>0.02,<sp/>&quot;subdivisions&quot;:<sp/>12,</highlight></codeline>
+<codeline lineno="147"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;colors&quot;:<sp/>{&quot;stem&quot;:<sp/>[0.8,<sp/>0.8,<sp/>0.8]}</highlight></codeline>
+<codeline lineno="148" refid="d8/d47/test__genomeevo__parser_8cpp_1a786747abb5a4af1281c10ea63665fbd8" refkind="member"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="149"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>})&quot;;</highlight></codeline>
+<codeline lineno="150"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="151"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>EXPECT_THROW({</highlight></codeline>
+<codeline lineno="152"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" kindref="member">GenomeEvoParser::parseString</ref>(jsonStr);</highlight></codeline>
+<codeline lineno="153"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>},<sp/><ref refid="d6/d8f/classphenolab_1_1_genome_evo_parse_exception" kindref="compound">GenomeEvoParseException</ref>);</highlight></codeline>
+<codeline lineno="154"><highlight class="stringliteral">}</highlight></codeline>
+<codeline lineno="155"><highlight class="stringliteral"></highlight></codeline>
+<codeline lineno="156"><highlight class="stringliteral"></highlight><highlight class="comment">//<sp/>Test:<sp/>Invalid<sp/>numeric<sp/>value<sp/>throws</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>InvalidNumericValueThrows)<sp/>{</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>jsonStr<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({</highlight></codeline>
+<codeline lineno="159"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;meta&quot;:<sp/>{&quot;id&quot;:<sp/>&quot;test&quot;,<sp/>&quot;generation&quot;:<sp/>0},</highlight></codeline>
+<codeline lineno="160"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;axes&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="161"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;AP&quot;:<sp/>{&quot;direction&quot;:<sp/>[0,<sp/>1,<sp/>0]},</highlight></codeline>
+<codeline lineno="162"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;DV&quot;:<sp/>{&quot;direction&quot;:<sp/>[0,<sp/>0,<sp/>1]},</highlight></codeline>
+<codeline lineno="163"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;LR&quot;:<sp/>{&quot;direction&quot;:<sp/>[1,<sp/>0,<sp/>0]}</highlight></codeline>
+<codeline lineno="164"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="165"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;morphogens&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="166"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;A&quot;:<sp/>{&quot;diffusion&quot;:<sp/>1.5,<sp/>&quot;decay&quot;:<sp/>0.02}</highlight></codeline>
+<codeline lineno="167" refid="d8/d47/test__genomeevo__parser_8cpp_1a97bca5983635eb252f6b0f2c0cd508f1" refkind="member"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="168"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;organizers&quot;:<sp/>[],</highlight></codeline>
+<codeline lineno="169"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;cellRules&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="170"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;proliferation&quot;:<sp/>{&quot;morphogen&quot;:<sp/>&quot;A&quot;,<sp/>&quot;threshold&quot;:<sp/>0.3,<sp/>&quot;rate&quot;:<sp/>0.05},</highlight></codeline>
+<codeline lineno="171"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;polarity&quot;:<sp/>{&quot;axis&quot;:<sp/>&quot;AP&quot;,<sp/>&quot;sensitivity&quot;:<sp/>0.8}</highlight></codeline>
+<codeline lineno="172"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="173"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;mechanics&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="174"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;restLength&quot;:<sp/>0.02,<sp/>&quot;stiffness&quot;:<sp/>50.0,<sp/>&quot;damping&quot;:<sp/>0.9</highlight></codeline>
+<codeline lineno="175"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="176"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;render&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="177"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;skinThickness&quot;:<sp/>0.02,<sp/>&quot;subdivisions&quot;:<sp/>12,</highlight></codeline>
+<codeline lineno="178"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;colors&quot;:<sp/>{&quot;stem&quot;:<sp/>[0.8,<sp/>0.8,<sp/>0.8]}</highlight></codeline>
+<codeline lineno="179"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="180"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>})&quot;;</highlight></codeline>
+<codeline lineno="181"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="182"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>EXPECT_THROW({</highlight></codeline>
+<codeline lineno="183"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" kindref="member">GenomeEvoParser::parseString</ref>(jsonStr);</highlight></codeline>
+<codeline lineno="184"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>},<sp/><ref refid="d6/d8f/classphenolab_1_1_genome_evo_parse_exception" kindref="compound">GenomeEvoParseException</ref>);</highlight></codeline>
+<codeline lineno="185"><highlight class="stringliteral">}</highlight></codeline>
+<codeline lineno="186"><highlight class="stringliteral"></highlight></codeline>
+<codeline lineno="187"><highlight class="stringliteral"></highlight><highlight class="comment">//<sp/>Test:<sp/>File<sp/>not<sp/>found<sp/>throws<sp/>exception</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>FileNotFoundThrows)<sp/>{</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_THROW({</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" kindref="member">GenomeEvoParser::parseFile</ref>(</highlight><highlight class="stringliteral">&quot;nonexistent_file.json&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/>},<sp/><ref refid="d6/d8f/classphenolab_1_1_genome_evo_parse_exception" kindref="compound">GenomeEvoParseException</ref>);</highlight></codeline>
+<codeline lineno="192"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"></highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Parse<sp/>and<sp/>validate<sp/>luca.json<sp/>(old<sp/>format<sp/>-<sp/>should<sp/>work<sp/>for<sp/>now)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>ParseOldLucaJson)<sp/>{</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>This<sp/>test<sp/>verifies<sp/>we<sp/>can<sp/>handle<sp/>the<sp/>old<sp/>luca.json<sp/>format</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>(though<sp/>it<sp/>may<sp/>not<sp/>be<sp/>fully<sp/>Evo-Devo<sp/>compliant)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>filepath<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;../examples/luca.json&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Check<sp/>if<sp/>file<sp/>exists</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/>std::ifstream<sp/>file(filepath);</highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!file.good())<sp/>{</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>GTEST_SKIP()<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;examples/luca.json<sp/>not<sp/>found&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Try<sp/>to<sp/>parse<sp/>-<sp/>may<sp/>throw<sp/>if<sp/>old<sp/>format<sp/>is<sp/>incompatible</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" kindref="member">GenomeEvoParser::parseFile</ref>(filepath);</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>If<sp/>it<sp/>parses,<sp/>verify<sp/>basic<sp/>structure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref>.empty());</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d6/d8f/classphenolab_1_1_genome_evo_parse_exception" kindref="compound">GenomeEvoParseException</ref>&amp;<sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Expected<sp/>if<sp/>old<sp/>format<sp/>is<sp/>incompatible</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>EXPECT_NE(std::string(e.what()).find(</highlight><highlight class="stringliteral">&quot;meta&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="215"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"></highlight></codeline>
+<codeline lineno="217"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Round-trip<sp/>through<sp/>parser</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>RoundTripThroughParser)<sp/>{</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>original<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a792f018d0046ef13c51bd1ba4dad48e6" kindref="member">GenomeEvoParser::parseFile</ref>(</highlight><highlight class="stringliteral">&quot;../examples/luca_evo.json&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Serialize<sp/>to<sp/>JSON</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/>j<sp/>=<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a340de8902dbaff932e6e847d32dbed99" kindref="member">toJson</ref>();</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Parse<sp/>back</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>restored<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1af1895f962cf38e130c33197a82d17cc5" kindref="member">GenomeEvoParser::parse</ref>(j);</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Should<sp/>be<sp/>valid</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg))<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Error:<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="231"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Should<sp/>have<sp/>same<sp/>structure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="232"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref>,<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref>);</highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(restored.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>.size(),<sp/>original.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>.size());</highlight></codeline>
+<codeline lineno="234"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"></highlight></codeline>
+<codeline lineno="236"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Error<sp/>message<sp/>contains<sp/>useful<sp/>information</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><ref refid="d8/d47/test__genomeevo__parser_8cpp_1af2dfeb4db5f6c34c8fb9b27fbc35781f" kindref="member">TEST</ref>(<ref refid="d6/d45/classphenolab_1_1_genome_evo_parser" kindref="compound">GenomeEvoParser</ref>,<sp/>ErrorMessageIsUseful)<sp/>{</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>jsonStr<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({</highlight></codeline>
+<codeline lineno="239"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;meta&quot;:<sp/>{&quot;id&quot;:<sp/>&quot;&quot;,<sp/>&quot;generation&quot;:<sp/>0},</highlight></codeline>
+<codeline lineno="240"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;axes&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="241"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;AP&quot;:<sp/>{&quot;direction&quot;:<sp/>[0,<sp/>1,<sp/>0]},</highlight></codeline>
+<codeline lineno="242"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;DV&quot;:<sp/>{&quot;direction&quot;:<sp/>[0,<sp/>0,<sp/>1]},</highlight></codeline>
+<codeline lineno="243"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;LR&quot;:<sp/>{&quot;direction&quot;:<sp/>[1,<sp/>0,<sp/>0]}</highlight></codeline>
+<codeline lineno="244"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="245"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;morphogens&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="246"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;A&quot;:<sp/>{&quot;diffusion&quot;:<sp/>0.5,<sp/>&quot;decay&quot;:<sp/>0.02}</highlight></codeline>
+<codeline lineno="247"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="248"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;organizers&quot;:<sp/>[],</highlight></codeline>
+<codeline lineno="249"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;cellRules&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="250"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;proliferation&quot;:<sp/>{&quot;morphogen&quot;:<sp/>&quot;A&quot;,<sp/>&quot;threshold&quot;:<sp/>0.3,<sp/>&quot;rate&quot;:<sp/>0.05},</highlight></codeline>
+<codeline lineno="251"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;polarity&quot;:<sp/>{&quot;axis&quot;:<sp/>&quot;AP&quot;,<sp/>&quot;sensitivity&quot;:<sp/>0.8}</highlight></codeline>
+<codeline lineno="252"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="253"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;mechanics&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="254"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;restLength&quot;:<sp/>0.02,<sp/>&quot;stiffness&quot;:<sp/>50.0,<sp/>&quot;damping&quot;:<sp/>0.9</highlight></codeline>
+<codeline lineno="255"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="256"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;render&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="257"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;skinThickness&quot;:<sp/>0.02,<sp/>&quot;subdivisions&quot;:<sp/>12,</highlight></codeline>
+<codeline lineno="258"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;colors&quot;:<sp/>{&quot;stem&quot;:<sp/>[0.8,<sp/>0.8,<sp/>0.8]}</highlight></codeline>
+<codeline lineno="259"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="260"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>})&quot;;</highlight></codeline>
+<codeline lineno="261"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="262"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="263"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" kindref="member">GenomeEvoParser::parseString</ref>(jsonStr);</highlight></codeline>
+<codeline lineno="264"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>FAIL()<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Expected<sp/>GenomeEvoParseException&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d6/d8f/classphenolab_1_1_genome_evo_parse_exception" kindref="compound">GenomeEvoParseException</ref>&amp;<sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::string<sp/>msg<sp/>=<sp/>e.what();</highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>EXPECT_NE(msg.find(</highlight><highlight class="stringliteral">&quot;id&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="269"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/evo/test_genomeevo_parser.cpp"/>
+  </compounddef>
+</doxygen>

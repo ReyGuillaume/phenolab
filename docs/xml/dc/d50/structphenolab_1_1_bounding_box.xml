@@ -1,0 +1,329 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dc/d50/structphenolab_1_1_bounding_box" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::BoundingBox</compoundname>
+    <includes refid="d2/d01/_mesh_builder_8h" local="no">MeshBuilder.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::BoundingBox::minX</definition>
+        <argsstring></argsstring>
+        <name>minX</name>
+        <qualifiedname>phenolab::BoundingBox::minX</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="20" column="11" bodyfile="src/renderer/MeshBuilder.h" bodystart="20" bodyend="-1"/>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a83408c1bcb010aa983bc2b978e4c35af" compoundref="d2/d01/_mesh_builder_8h" startline="23" endline="30">BoundingBox</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a30d64c438be1a11c83f77a3eeedddcdb" compoundref="d2/d01/_mesh_builder_8h" startline="35" endline="42">extend</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">PhenoLab::SimulationController::generateMesh</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1aed798942d8c247edad11a18e821d7653" compoundref="d2/d01/_mesh_builder_8h" startline="47" endline="51">getCenter</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1ae9ca02569b5a845e49498f27945e268d" compoundref="d2/d01/_mesh_builder_8h" startline="68" endline="70">isValid</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a33794cbe4d0597658693ab8cc0582bf6" compoundref="d7/d17/_mesh_builder_8cpp" startline="230" endline="256">phenolab::MeshBuilder::logStatistics</referencedby>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" compoundref="d0/db8/_viewport3_d_8cpp" startline="382" endline="407">PhenoLab::Viewport3D::setGeneratedMesh</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a1e2d94c0a0256b551af43a8b649f0fc0" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="15" endline="39">TEST</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1ac80010fbaae63427e9033922f788b2e1" compoundref="d2/df3/test__meshbuilder_8cpp" startline="207" endline="246">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a8f8ceb4a2348fac9d0644fa360e27bc8" compoundref="d4/d28/test__viewport3d_8cpp" startline="200" endline="230">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a9b07e9e906875ac93c02cd745fafa512" compoundref="d4/d28/test__viewport3d_8cpp" startline="174" endline="195">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1ae6d44c39c13bac8eeaa0908bca488e43" compoundref="d4/d28/test__viewport3d_8cpp" startline="235" endline="269">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a50a8cd802ac95aa9fe6a84fdae275d1c" compoundref="d4/d28/test__viewport3d_8cpp" startline="150" endline="169">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::BoundingBox::minY</definition>
+        <argsstring></argsstring>
+        <name>minY</name>
+        <qualifiedname>phenolab::BoundingBox::minY</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="20" column="16" bodyfile="src/renderer/MeshBuilder.h" bodystart="20" bodyend="-1"/>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a83408c1bcb010aa983bc2b978e4c35af" compoundref="d2/d01/_mesh_builder_8h" startline="23" endline="30">BoundingBox</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a30d64c438be1a11c83f77a3eeedddcdb" compoundref="d2/d01/_mesh_builder_8h" startline="35" endline="42">extend</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">PhenoLab::SimulationController::generateMesh</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1aed798942d8c247edad11a18e821d7653" compoundref="d2/d01/_mesh_builder_8h" startline="47" endline="51">getCenter</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1ae9ca02569b5a845e49498f27945e268d" compoundref="d2/d01/_mesh_builder_8h" startline="68" endline="70">isValid</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a33794cbe4d0597658693ab8cc0582bf6" compoundref="d7/d17/_mesh_builder_8cpp" startline="230" endline="256">phenolab::MeshBuilder::logStatistics</referencedby>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" compoundref="d0/db8/_viewport3_d_8cpp" startline="382" endline="407">PhenoLab::Viewport3D::setGeneratedMesh</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a1e2d94c0a0256b551af43a8b649f0fc0" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="15" endline="39">TEST</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1ac80010fbaae63427e9033922f788b2e1" compoundref="d2/df3/test__meshbuilder_8cpp" startline="207" endline="246">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a8f8ceb4a2348fac9d0644fa360e27bc8" compoundref="d4/d28/test__viewport3d_8cpp" startline="200" endline="230">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a9b07e9e906875ac93c02cd745fafa512" compoundref="d4/d28/test__viewport3d_8cpp" startline="174" endline="195">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1ae6d44c39c13bac8eeaa0908bca488e43" compoundref="d4/d28/test__viewport3d_8cpp" startline="235" endline="269">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a50a8cd802ac95aa9fe6a84fdae275d1c" compoundref="d4/d28/test__viewport3d_8cpp" startline="150" endline="169">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::BoundingBox::minZ</definition>
+        <argsstring></argsstring>
+        <name>minZ</name>
+        <qualifiedname>phenolab::BoundingBox::minZ</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="20" column="21" bodyfile="src/renderer/MeshBuilder.h" bodystart="20" bodyend="-1"/>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a83408c1bcb010aa983bc2b978e4c35af" compoundref="d2/d01/_mesh_builder_8h" startline="23" endline="30">BoundingBox</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a30d64c438be1a11c83f77a3eeedddcdb" compoundref="d2/d01/_mesh_builder_8h" startline="35" endline="42">extend</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">PhenoLab::SimulationController::generateMesh</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1aed798942d8c247edad11a18e821d7653" compoundref="d2/d01/_mesh_builder_8h" startline="47" endline="51">getCenter</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1ae9ca02569b5a845e49498f27945e268d" compoundref="d2/d01/_mesh_builder_8h" startline="68" endline="70">isValid</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a33794cbe4d0597658693ab8cc0582bf6" compoundref="d7/d17/_mesh_builder_8cpp" startline="230" endline="256">phenolab::MeshBuilder::logStatistics</referencedby>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" compoundref="d0/db8/_viewport3_d_8cpp" startline="382" endline="407">PhenoLab::Viewport3D::setGeneratedMesh</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a1e2d94c0a0256b551af43a8b649f0fc0" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="15" endline="39">TEST</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1ac80010fbaae63427e9033922f788b2e1" compoundref="d2/df3/test__meshbuilder_8cpp" startline="207" endline="246">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a8f8ceb4a2348fac9d0644fa360e27bc8" compoundref="d4/d28/test__viewport3d_8cpp" startline="200" endline="230">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a9b07e9e906875ac93c02cd745fafa512" compoundref="d4/d28/test__viewport3d_8cpp" startline="174" endline="195">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1ae6d44c39c13bac8eeaa0908bca488e43" compoundref="d4/d28/test__viewport3d_8cpp" startline="235" endline="269">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a50a8cd802ac95aa9fe6a84fdae275d1c" compoundref="d4/d28/test__viewport3d_8cpp" startline="150" endline="169">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::BoundingBox::maxX</definition>
+        <argsstring></argsstring>
+        <name>maxX</name>
+        <qualifiedname>phenolab::BoundingBox::maxX</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="21" column="11" bodyfile="src/renderer/MeshBuilder.h" bodystart="21" bodyend="-1"/>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a83408c1bcb010aa983bc2b978e4c35af" compoundref="d2/d01/_mesh_builder_8h" startline="23" endline="30">BoundingBox</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a30d64c438be1a11c83f77a3eeedddcdb" compoundref="d2/d01/_mesh_builder_8h" startline="35" endline="42">extend</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">PhenoLab::SimulationController::generateMesh</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1aed798942d8c247edad11a18e821d7653" compoundref="d2/d01/_mesh_builder_8h" startline="47" endline="51">getCenter</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a348063d700b4de632241a7cd3295e519" compoundref="d2/d01/_mesh_builder_8h" startline="56" endline="63">getRadius</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1ae9ca02569b5a845e49498f27945e268d" compoundref="d2/d01/_mesh_builder_8h" startline="68" endline="70">isValid</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a33794cbe4d0597658693ab8cc0582bf6" compoundref="d7/d17/_mesh_builder_8cpp" startline="230" endline="256">phenolab::MeshBuilder::logStatistics</referencedby>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" compoundref="d0/db8/_viewport3_d_8cpp" startline="382" endline="407">PhenoLab::Viewport3D::setGeneratedMesh</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a1e2d94c0a0256b551af43a8b649f0fc0" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="15" endline="39">TEST</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1ac80010fbaae63427e9033922f788b2e1" compoundref="d2/df3/test__meshbuilder_8cpp" startline="207" endline="246">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a8f8ceb4a2348fac9d0644fa360e27bc8" compoundref="d4/d28/test__viewport3d_8cpp" startline="200" endline="230">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a9b07e9e906875ac93c02cd745fafa512" compoundref="d4/d28/test__viewport3d_8cpp" startline="174" endline="195">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1ae6d44c39c13bac8eeaa0908bca488e43" compoundref="d4/d28/test__viewport3d_8cpp" startline="235" endline="269">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a50a8cd802ac95aa9fe6a84fdae275d1c" compoundref="d4/d28/test__viewport3d_8cpp" startline="150" endline="169">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::BoundingBox::maxY</definition>
+        <argsstring></argsstring>
+        <name>maxY</name>
+        <qualifiedname>phenolab::BoundingBox::maxY</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="21" column="16" bodyfile="src/renderer/MeshBuilder.h" bodystart="21" bodyend="-1"/>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a83408c1bcb010aa983bc2b978e4c35af" compoundref="d2/d01/_mesh_builder_8h" startline="23" endline="30">BoundingBox</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a30d64c438be1a11c83f77a3eeedddcdb" compoundref="d2/d01/_mesh_builder_8h" startline="35" endline="42">extend</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">PhenoLab::SimulationController::generateMesh</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1aed798942d8c247edad11a18e821d7653" compoundref="d2/d01/_mesh_builder_8h" startline="47" endline="51">getCenter</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a348063d700b4de632241a7cd3295e519" compoundref="d2/d01/_mesh_builder_8h" startline="56" endline="63">getRadius</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1ae9ca02569b5a845e49498f27945e268d" compoundref="d2/d01/_mesh_builder_8h" startline="68" endline="70">isValid</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a33794cbe4d0597658693ab8cc0582bf6" compoundref="d7/d17/_mesh_builder_8cpp" startline="230" endline="256">phenolab::MeshBuilder::logStatistics</referencedby>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" compoundref="d0/db8/_viewport3_d_8cpp" startline="382" endline="407">PhenoLab::Viewport3D::setGeneratedMesh</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a1e2d94c0a0256b551af43a8b649f0fc0" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="15" endline="39">TEST</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1ac80010fbaae63427e9033922f788b2e1" compoundref="d2/df3/test__meshbuilder_8cpp" startline="207" endline="246">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a8f8ceb4a2348fac9d0644fa360e27bc8" compoundref="d4/d28/test__viewport3d_8cpp" startline="200" endline="230">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a9b07e9e906875ac93c02cd745fafa512" compoundref="d4/d28/test__viewport3d_8cpp" startline="174" endline="195">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1ae6d44c39c13bac8eeaa0908bca488e43" compoundref="d4/d28/test__viewport3d_8cpp" startline="235" endline="269">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a50a8cd802ac95aa9fe6a84fdae275d1c" compoundref="d4/d28/test__viewport3d_8cpp" startline="150" endline="169">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::BoundingBox::maxZ</definition>
+        <argsstring></argsstring>
+        <name>maxZ</name>
+        <qualifiedname>phenolab::BoundingBox::maxZ</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="21" column="21" bodyfile="src/renderer/MeshBuilder.h" bodystart="21" bodyend="-1"/>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a83408c1bcb010aa983bc2b978e4c35af" compoundref="d2/d01/_mesh_builder_8h" startline="23" endline="30">BoundingBox</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a30d64c438be1a11c83f77a3eeedddcdb" compoundref="d2/d01/_mesh_builder_8h" startline="35" endline="42">extend</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">PhenoLab::SimulationController::generateMesh</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1aed798942d8c247edad11a18e821d7653" compoundref="d2/d01/_mesh_builder_8h" startline="47" endline="51">getCenter</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a348063d700b4de632241a7cd3295e519" compoundref="d2/d01/_mesh_builder_8h" startline="56" endline="63">getRadius</referencedby>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1ae9ca02569b5a845e49498f27945e268d" compoundref="d2/d01/_mesh_builder_8h" startline="68" endline="70">isValid</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a33794cbe4d0597658693ab8cc0582bf6" compoundref="d7/d17/_mesh_builder_8cpp" startline="230" endline="256">phenolab::MeshBuilder::logStatistics</referencedby>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" compoundref="d0/db8/_viewport3_d_8cpp" startline="382" endline="407">PhenoLab::Viewport3D::setGeneratedMesh</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a1e2d94c0a0256b551af43a8b649f0fc0" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="15" endline="39">TEST</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1ac80010fbaae63427e9033922f788b2e1" compoundref="d2/df3/test__meshbuilder_8cpp" startline="207" endline="246">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a8f8ceb4a2348fac9d0644fa360e27bc8" compoundref="d4/d28/test__viewport3d_8cpp" startline="200" endline="230">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a9b07e9e906875ac93c02cd745fafa512" compoundref="d4/d28/test__viewport3d_8cpp" startline="174" endline="195">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1ae6d44c39c13bac8eeaa0908bca488e43" compoundref="d4/d28/test__viewport3d_8cpp" startline="235" endline="269">TEST_F</referencedby>
+        <referencedby refid="d4/d28/test__viewport3d_8cpp_1a50a8cd802ac95aa9fe6a84fdae275d1c" compoundref="d4/d28/test__viewport3d_8cpp" startline="150" endline="169">TEST_F</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="dc/d50/structphenolab_1_1_bounding_box_1a83408c1bcb010aa983bc2b978e4c35af" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::BoundingBox::BoundingBox</definition>
+        <argsstring>()</argsstring>
+        <name>BoundingBox</name>
+        <qualifiedname>phenolab::BoundingBox::BoundingBox</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="23" column="5" bodyfile="src/renderer/MeshBuilder.h" bodystart="23" bodyend="30"/>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" compoundref="d2/d01/_mesh_builder_8h" startline="21">maxX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" compoundref="d2/d01/_mesh_builder_8h" startline="21">maxY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" compoundref="d2/d01/_mesh_builder_8h" startline="21">maxZ</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" compoundref="d2/d01/_mesh_builder_8h" startline="20">minX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" compoundref="d2/d01/_mesh_builder_8h" startline="20">minY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" compoundref="d2/d01/_mesh_builder_8h" startline="20">minZ</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d50/structphenolab_1_1_bounding_box_1a30d64c438be1a11c83f77a3eeedddcdb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::BoundingBox::extend</definition>
+        <argsstring>(float x, float y, float z)</argsstring>
+        <name>extend</name>
+        <qualifiedname>phenolab::BoundingBox::extend</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>z</declname>
+        </param>
+        <briefdescription>
+<para>Étend la bounding box pour inclure un point. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="35" column="10" bodyfile="src/renderer/MeshBuilder.h" bodystart="35" bodyend="42"/>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" compoundref="d2/d01/_mesh_builder_8h" startline="21">maxX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" compoundref="d2/d01/_mesh_builder_8h" startline="21">maxY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" compoundref="d2/d01/_mesh_builder_8h" startline="21">maxZ</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" compoundref="d2/d01/_mesh_builder_8h" startline="20">minX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" compoundref="d2/d01/_mesh_builder_8h" startline="20">minY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" compoundref="d2/d01/_mesh_builder_8h" startline="20">minZ</references>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a8887055ad31702596b809f65e8ce9ee1" compoundref="d7/d17/_mesh_builder_8cpp" startline="101" endline="114">phenolab::MeshBuilder::calculateBoundingBox</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dc/d50/structphenolab_1_1_bounding_box_1aed798942d8c247edad11a18e821d7653" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::BoundingBox::getCenter</definition>
+        <argsstring>(float &amp;x, float &amp;y, float &amp;z) const</argsstring>
+        <name>getCenter</name>
+        <qualifiedname>phenolab::BoundingBox::getCenter</qualifiedname>
+        <param>
+          <type>float &amp;</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>float &amp;</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>float &amp;</type>
+          <declname>z</declname>
+        </param>
+        <briefdescription>
+<para>Calcule le centre de la bounding box. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="47" column="10" bodyfile="src/renderer/MeshBuilder.h" bodystart="47" bodyend="51"/>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" compoundref="d2/d01/_mesh_builder_8h" startline="21">maxX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" compoundref="d2/d01/_mesh_builder_8h" startline="21">maxY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" compoundref="d2/d01/_mesh_builder_8h" startline="21">maxZ</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" compoundref="d2/d01/_mesh_builder_8h" startline="20">minX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" compoundref="d2/d01/_mesh_builder_8h" startline="20">minY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" compoundref="d2/d01/_mesh_builder_8h" startline="20">minZ</references>
+        <referencedby refid="dc/d50/structphenolab_1_1_bounding_box_1a348063d700b4de632241a7cd3295e519" compoundref="d2/d01/_mesh_builder_8h" startline="56" endline="63">getRadius</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a33794cbe4d0597658693ab8cc0582bf6" compoundref="d7/d17/_mesh_builder_8cpp" startline="230" endline="256">phenolab::MeshBuilder::logStatistics</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1ac80010fbaae63427e9033922f788b2e1" compoundref="d2/df3/test__meshbuilder_8cpp" startline="207" endline="246">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dc/d50/structphenolab_1_1_bounding_box_1a348063d700b4de632241a7cd3295e519" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>float</type>
+        <definition>float phenolab::BoundingBox::getRadius</definition>
+        <argsstring>() const</argsstring>
+        <name>getRadius</name>
+        <qualifiedname>phenolab::BoundingBox::getRadius</qualifiedname>
+        <briefdescription>
+<para>Calcule le rayon (distance du centre au coin le plus éloigné). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="56" column="11" bodyfile="src/renderer/MeshBuilder.h" bodystart="56" bodyend="63"/>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aed798942d8c247edad11a18e821d7653" compoundref="d2/d01/_mesh_builder_8h" startline="47" endline="51">getCenter</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" compoundref="d2/d01/_mesh_builder_8h" startline="21">maxX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" compoundref="d2/d01/_mesh_builder_8h" startline="21">maxY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" compoundref="d2/d01/_mesh_builder_8h" startline="21">maxZ</references>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a33794cbe4d0597658693ab8cc0582bf6" compoundref="d7/d17/_mesh_builder_8cpp" startline="230" endline="256">phenolab::MeshBuilder::logStatistics</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1ac80010fbaae63427e9033922f788b2e1" compoundref="d2/df3/test__meshbuilder_8cpp" startline="207" endline="246">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dc/d50/structphenolab_1_1_bounding_box_1ae9ca02569b5a845e49498f27945e268d" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::BoundingBox::isValid</definition>
+        <argsstring>() const</argsstring>
+        <name>isValid</name>
+        <qualifiedname>phenolab::BoundingBox::isValid</qualifiedname>
+        <briefdescription>
+<para>Vérifie si la bounding box est valide (contient au moins un point). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="68" column="10" bodyfile="src/renderer/MeshBuilder.h" bodystart="68" bodyend="70"/>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" compoundref="d2/d01/_mesh_builder_8h" startline="21">maxX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" compoundref="d2/d01/_mesh_builder_8h" startline="21">maxY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" compoundref="d2/d01/_mesh_builder_8h" startline="21">maxZ</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" compoundref="d2/d01/_mesh_builder_8h" startline="20">minX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" compoundref="d2/d01/_mesh_builder_8h" startline="20">minY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" compoundref="d2/d01/_mesh_builder_8h" startline="20">minZ</references>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a33794cbe4d0597658693ab8cc0582bf6" compoundref="d7/d17/_mesh_builder_8cpp" startline="230" endline="256">phenolab::MeshBuilder::logStatistics</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1ac80010fbaae63427e9033922f788b2e1" compoundref="d2/df3/test__meshbuilder_8cpp" startline="207" endline="246">TEST_F</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Structure représentant une bounding box (AABB). </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/renderer/MeshBuilder.h" line="19" column="1" bodyfile="src/renderer/MeshBuilder.h" bodystart="19" bodyend="71"/>
+    <listofallmembers>
+      <member refid="dc/d50/structphenolab_1_1_bounding_box_1a83408c1bcb010aa983bc2b978e4c35af" prot="public" virt="non-virtual"><scope>phenolab::BoundingBox</scope><name>BoundingBox</name></member>
+      <member refid="dc/d50/structphenolab_1_1_bounding_box_1a30d64c438be1a11c83f77a3eeedddcdb" prot="public" virt="non-virtual"><scope>phenolab::BoundingBox</scope><name>extend</name></member>
+      <member refid="dc/d50/structphenolab_1_1_bounding_box_1aed798942d8c247edad11a18e821d7653" prot="public" virt="non-virtual"><scope>phenolab::BoundingBox</scope><name>getCenter</name></member>
+      <member refid="dc/d50/structphenolab_1_1_bounding_box_1a348063d700b4de632241a7cd3295e519" prot="public" virt="non-virtual"><scope>phenolab::BoundingBox</scope><name>getRadius</name></member>
+      <member refid="dc/d50/structphenolab_1_1_bounding_box_1ae9ca02569b5a845e49498f27945e268d" prot="public" virt="non-virtual"><scope>phenolab::BoundingBox</scope><name>isValid</name></member>
+      <member refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" prot="public" virt="non-virtual"><scope>phenolab::BoundingBox</scope><name>maxX</name></member>
+      <member refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" prot="public" virt="non-virtual"><scope>phenolab::BoundingBox</scope><name>maxY</name></member>
+      <member refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" prot="public" virt="non-virtual"><scope>phenolab::BoundingBox</scope><name>maxZ</name></member>
+      <member refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" prot="public" virt="non-virtual"><scope>phenolab::BoundingBox</scope><name>minX</name></member>
+      <member refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" prot="public" virt="non-virtual"><scope>phenolab::BoundingBox</scope><name>minY</name></member>
+      <member refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" prot="public" virt="non-virtual"><scope>phenolab::BoundingBox</scope><name>minZ</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

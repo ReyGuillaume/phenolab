@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="db/d81/test__build_8cpp" kind="file" language="C++">
+    <compoundname>test_build.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>tests/utils/test_build.cpp</label>
+        <link refid="db/d81/test__build_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="db/d81/test__build_8cpp_1a97f377544ef2de76f32f760b92988e9d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(BuildTest, CompilationSuccess)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>BuildTest</type>
+        </param>
+        <param>
+          <type>CompilationSuccess</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/utils/test_build.cpp" line="5" column="1" bodyfile="tests/utils/test_build.cpp" bodystart="5" bodyend="7"/>
+      </memberdef>
+      <memberdef kind="function" id="db/d81/test__build_8cpp_1a212622d6f4b9fdb6f247767b41a95ebe" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(BuildTest, IncludesAccessible)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>BuildTest</type>
+        </param>
+        <param>
+          <type>IncludesAccessible</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/utils/test_build.cpp" line="10" column="1" bodyfile="tests/utils/test_build.cpp" bodystart="10" bodyend="13"/>
+      </memberdef>
+      <memberdef kind="function" id="db/d81/test__build_8cpp_1a299c92862ee304d70a6dcabe3bd8a013" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(BuildTest, BasicSanity)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>BuildTest</type>
+        </param>
+        <param>
+          <type>BasicSanity</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/utils/test_build.cpp" line="16" column="1" bodyfile="tests/utils/test_build.cpp" bodystart="16" bodyend="20"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">//<sp/>test_build.cpp<sp/>-<sp/>Tests<sp/>de<sp/>validation<sp/>du<sp/>build<sp/>system<sp/>(Phase<sp/>0.2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>que<sp/>la<sp/>compilation<sp/>fonctionne</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5" refid="db/d81/test__build_8cpp_1a97f377544ef2de76f32f760b92988e9d" refkind="member"><highlight class="normal"><ref refid="db/d81/test__build_8cpp_1a97f377544ef2de76f32f760b92988e9d" kindref="member">TEST</ref>(BuildTest,<sp/>CompilationSuccess)<sp/>{</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="7"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>que<sp/>les<sp/>includes<sp/>sont<sp/>accessibles</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10" refid="db/d81/test__build_8cpp_1a212622d6f4b9fdb6f247767b41a95ebe" refkind="member"><highlight class="normal"><ref refid="db/d81/test__build_8cpp_1a97f377544ef2de76f32f760b92988e9d" kindref="member">TEST</ref>(BuildTest,<sp/>IncludesAccessible)<sp/>{</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Si<sp/>ce<sp/>fichier<sp/>compile,<sp/>les<sp/>includes<sp/>fonctionnent</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"><sp/><sp/><sp/><sp/>SUCCEED();</highlight></codeline>
+<codeline lineno="13"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>sanité<sp/>basique</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="db/d81/test__build_8cpp_1a299c92862ee304d70a6dcabe3bd8a013" refkind="member"><highlight class="normal"><ref refid="db/d81/test__build_8cpp_1a97f377544ef2de76f32f760b92988e9d" kindref="member">TEST</ref>(BuildTest,<sp/>BasicSanity)<sp/>{</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>expected<sp/>=<sp/>42;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>actual<sp/>=<sp/>42;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(expected,<sp/>actual);</highlight></codeline>
+<codeline lineno="20"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/utils/test_build.cpp"/>
+  </compounddef>
+</doxygen>

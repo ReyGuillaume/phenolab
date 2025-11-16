@@ -1,0 +1,5 @@
+<map id="PhenoLab::SimulationController::setState" name="PhenoLab::SimulationController::setState">
+<area shape="rect" id="Node000001" title="Changer l&#39;état de la simulation." alt="" coords="5,5,210,46"/>
+<area shape="rect" id="Node000002" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#a30723dfb36448da5b6809943106a0990" title="Mettre à jour l&#39;UI avec les informations actuelles." alt="" coords="258,5,462,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,23,245,26,239,26,210,28"/>
+</map>

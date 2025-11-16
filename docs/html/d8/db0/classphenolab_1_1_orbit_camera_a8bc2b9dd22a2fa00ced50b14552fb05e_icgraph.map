@@ -1,0 +1,15 @@
+<map id="phenolab::OrbitCamera::calculateUpVector" name="phenolab::OrbitCamera::calculateUpVector">
+<area shape="rect" id="Node000001" title="Calculate up vector to avoid gimbal lock." alt="" coords="341,98,496,138"/>
+<area shape="rect" id="Node000002" href="$d8/db0/classphenolab_1_1_orbit_camera.html#a9ae4f6ebaeddacdabe350f2aae569342" title="Get view matrix (world to camera space)." alt="" coords="123,58,278,98"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="323,101,279,95,279,90,329,101"/>
+<area shape="rect" id="Node000006" href="$d8/db0/classphenolab_1_1_orbit_camera.html#a23f6cbae5b25114113b61f4abc5b9fce" title="Pan camera (move target in screen space)." alt="" coords="109,133,293,159"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="323,130,294,137,293,132,329,130"/>
+<area shape="rect" id="Node000003" href="$dc/db1/test__orbitcamera_8cpp.html#ad0bfaf41d8c0111e61a94ec645920abb" title=" " alt="" coords="5,5,61,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="125,54,61,31,61,25,129,50"/>
+<area shape="rect" id="Node000004" href="$dc/db1/test__orbitcamera_8cpp.html#a88d29208929336a125f79ae19223d7f6" title=" " alt="" coords="5,55,61,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="106,74,62,72,60,67,110,70"/>
+<area shape="rect" id="Node000005" href="$dc/db1/test__orbitcamera_8cpp.html#a75d45ff75f391a9fd28ad5dee493b51a" title=" " alt="" coords="5,104,61,130"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="106,101,62,113,60,108,110,98"/>
+<area shape="rect" id="Node000007" href="$dc/db1/test__orbitcamera_8cpp.html#a7bbbb6b8ec3abba0f043790eb5822223" title=" " alt="" coords="5,153,61,179"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="91,160,62,166,61,160,96,158"/>
+</map>

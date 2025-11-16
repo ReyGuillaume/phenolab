@@ -1,0 +1,16 @@
+<map id="PhenoLab::EditorPanel::EditorPanel" name="PhenoLab::EditorPanel::EditorPanel">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,71,160,111"/>
+<area shape="rect" id="Node000002" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#ac30f6b695ba9c2d86fdb3af8afa27a75" title="Charger des exemples." alt="" coords="208,71,362,111"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,88,195,90,190,92,160,94"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="247,69,244,61,251,52,264,46,285,44,307,46,321,55,316,55,305,52,285,49,266,51,254,56,250,62,251,71"/>
+<area shape="rect" id="Node000003" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a92e6fa80b96b72b4888104aaf40c97a4" title=" " alt="" coords="612,5,767,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="360,68,410,56,506,41,600,33,595,34,507,47,410,62,361,73"/>
+<area shape="rect" id="Node000004" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a4846f10aa8f33f176c3bfb7f72dbb4d3" title="Charger un fichier JSON dans l&#39;éditeur." alt="" coords="410,71,564,111"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="362,88,397,91,392,91,362,94"/>
+<area shape="rect" id="Node000005" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a70c1a13389dffd78e0dea9142ca039c8" title=" " alt="" coords="612,136,767,177"/>
+<area shape="poly" id="edge8_Node000002_Node000005" title=" " alt="" coords="361,109,410,120,507,135,600,149,595,149,506,141,410,126,360,115"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="552,68,607,52,612,51,553,73"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="553,109,612,131,607,130,552,114"/>
+<area shape="rect" id="Node000006" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a708f5d06a9aa5f48bb772a44f19dcd16" title="Afficher un message d&#39;erreur avec ligne optionnelle." alt="" coords="612,71,767,111"/>
+<area shape="poly" id="edge7_Node000004_Node000006" title=" " alt="" coords="564,88,600,91,594,91,565,94"/>
+</map>

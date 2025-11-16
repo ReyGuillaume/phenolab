@@ -1,0 +1,184 @@
+\chapter{🧪 Pheno\+Lab }
+\hypertarget{md__r_e_a_d_m_e}{}\label{md__r_e_a_d_m_e}\index{🧪 PhenoLab@{🧪 PhenoLab}}
+\label{md__r_e_a_d_m_e_autotoc_md83}%
+\Hypertarget{md__r_e_a_d_m_e_autotoc_md83}%
+
+
+{\bfseries{Pheno\+Lab}} est un prototype expérimental permettant de générer des organismes 3D à partir d’un {\bfseries{génome abstrait}}. L’objectif est de tester et valider la structure de données génomique, en visualisant immédiatement le phénotype correspondant dans un environnement interactif.
+
+\DoxyHorRuler{0}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md85}{}\doxysection{\texorpdfstring{Objectif}{Objectif}}\label{md__r_e_a_d_m_e_autotoc_md85}
+
+\begin{DoxyItemize}
+\item Permettre de {\bfseries{saisir un génome}} sous forme textuelle ou JSON.
+\item Générer {\bfseries{un organisme 3D correspondant}} à ce génome.
+\item Observer comment le {\bfseries{génome influence la forme, la couleur et la structure}}.
+\item Tester {\bfseries{la stabilité générationnelle et l’évolutivité}} du génome.
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md87}{}\doxysection{\texorpdfstring{Fonctionnalités}{Fonctionnalités}}\label{md__r_e_a_d_m_e_autotoc_md87}
+
+\begin{DoxyEnumerate}
+\item {\bfseries{Interface en deux panneaux}}
+\begin{DoxyItemize}
+\item Saisie ou édition du génome.
+\item Visualisation 3D interactive de l’organisme.
+\end{DoxyItemize}
+\item {\bfseries{Bouton “\+Générer”}}
+\begin{DoxyItemize}
+\item Transforme le texte du génome en un {\bfseries{phénotype polygonal 3D}}.
+\item Affiche l’organisme dans le visualiseur 3D.
+\end{DoxyItemize}
+\item {\bfseries{Visualisation en temps réel}}
+\begin{DoxyItemize}
+\item Rotation, zoom et translation de l’organisme.
+\item Couleurs, échelle et forme dérivées directement du génome.
+\end{DoxyItemize}
+\item {\bfseries{Support génome abstrait}}
+\begin{DoxyItemize}
+\item Gènes neutres et modulables.
+\item Mutations et blocs corrélés pour tester la stabilité morphologique.
+\end{DoxyItemize}
+\end{DoxyEnumerate}
+
+\DoxyHorRuler{0}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md89}{}\doxysection{\texorpdfstring{Structure du génome}{Structure du génome}}\label{md__r_e_a_d_m_e_autotoc_md89}
+Le génome est composé de {\bfseries{gènes abstraits}} et de {\bfseries{blocs corrélés}}.
+
+Voir \doxysectlink{md__g_e_n_o_m_e}{Réflexions sur la structure du génome}{0}
+
+\DoxyHorRuler{0}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md91}{}\doxysection{\texorpdfstring{Technologie}{Technologie}}\label{md__r_e_a_d_m_e_autotoc_md91}
+
+\begin{DoxyItemize}
+\item {\bfseries{C++}} pour la logique.
+\item {\bfseries{Open\+GL}} pour le rendu 3D interactif.
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md93}{}\doxysection{\texorpdfstring{Organisation du projet}{Organisation du projet}}\label{md__r_e_a_d_m_e_autotoc_md93}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{PhenoLab/}
+\DoxyCodeLine{│}
+\DoxyCodeLine{├─\ src/}
+\DoxyCodeLine{│\ \ \ ├─\ Genome.h\ \ \ \ \ \ \ \ \ \ \#\ Définition\ des\ gènes\ et\ blocs\ corrélés}
+\DoxyCodeLine{│\ \ \ ├─\ Phenotype.h\ \ \ \ \ \ \ \#\ Structure\ du\ phénotype\ 3D}
+\DoxyCodeLine{│\ \ \ ├─\ Developer.h\ \ \ \ \ \ \ \#\ Algorithmes\ de\ développement}
+\DoxyCodeLine{│\ \ \ └─\ Renderer.cpp\ \ \ \ \ \ \#\ Rendu\ 3D\ OpenGL/WebGL}
+\DoxyCodeLine{│}
+\DoxyCodeLine{├─\ examples/}
+\DoxyCodeLine{│\ \ \ ├─\ Laminaria.json\ \ \ \ \#\ Génome\ exemple\ :\ algue\ laminaire}
+\DoxyCodeLine{│\ \ \ └─\ Jellyfish.json\ \ \ \ \#\ Génome\ exemple\ :\ méduse}
+\DoxyCodeLine{│}
+\DoxyCodeLine{├─\ assets/\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \#\ Meshes,\ textures\ et\ shaders}
+\DoxyCodeLine{│}
+\DoxyCodeLine{└─\ README.md}
+
+\end{DoxyCode}
+
+
+\DoxyHorRuler{0}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md95}{}\doxysection{\texorpdfstring{Usage}{Usage}}\label{md__r_e_a_d_m_e_autotoc_md95}
+
+\begin{DoxyEnumerate}
+\item {\bfseries{Lancer l’application}}.
+\item {\bfseries{Coller ou écrire un génome}} dans le panneau de gauche.
+\item Cliquer sur {\bfseries{“\+Générer”}}.
+\item Explorer l’organisme dans la vue 3D.
+\item Modifier le génome pour observer {\bfseries{l’effet des gènes}} sur le phénotype.
+\end{DoxyEnumerate}
+
+\DoxyHorRuler{0}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md97}{}\doxysection{\texorpdfstring{Objectifs expérimentaux}{Objectifs expérimentaux}}\label{md__r_e_a_d_m_e_autotoc_md97}
+
+\begin{DoxyItemize}
+\item Valider {\bfseries{l’utilisabilité du génome abstrait}} pour générer des organismes 3D.
+\item Vérifier la {\bfseries{stabilité morphologique}} entre parents et enfants.
+\item Expérimenter avec {\bfseries{différentes règles de développement}} et mutations.
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md99}{}\doxysection{\texorpdfstring{Pipeline}{Pipeline}}\label{md__r_e_a_d_m_e_autotoc_md99}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ┌───────────────────────────────────────────┐}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Interface\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ \ (éditeur\ JSON\ +\ bouton\ Générer)\ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ └───────────────────────────────────────────┘}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ▼}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ┌───────────────────────────────────────────┐}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ \ \ \ Lecture\ /\ Parsing\ du\ Génome\ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ (JSON\ →\ Structures\ C++\ internes)\ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ └───────────────────────────────────────────┘}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ┌──────────────────────┼──────────────────────────────┐}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ▼\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ▼\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ▼}
+\DoxyCodeLine{\ \ ┌──────────────────────────┐\ \ \ ┌──────────────────────────┐\ \ \ ┌──────────────────────────┐}
+\DoxyCodeLine{\ \ │\ \ Paramètres\ d’Évolution\ \ │\ \ \ │\ \ \ \ \ Organisateurs\ \ \ \ \ \ \ \ │\ \ \ │\ \ \ \ \ Gradients\ Globaux\ \ \ \ │}
+\DoxyCodeLine{\ \ │\ \ mutation\ /\ crossover\ \ \ \ │\ \ \ │\ \ \ \ influence\ morpho\ \ \ \ \ \ │\ \ \ │\ AP\ /\ DV\ /\ LR\ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ └──────────────────────────┘\ \ \ └──────────────────────────┘\ \ \ └──────────────────────────┘}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ └──────────────┬───────┴──────────────┬───────────────┘}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ▼\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ▼}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ┌────────────────────────────────────────────┐}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ \ \ \ \ Développeur\ (Developer.cpp)\ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ Transforme\ le\ génome\ →\ phénotype\ brut\ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ └────────────────────────────────────────────┘}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ ┌─────────────────────┼───────────────────────────┐}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ ▼\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ▼\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ▼}
+\DoxyCodeLine{┌───────────────────────┐\ ┌─────────────────────────┐\ ┌───────────────────────────┐}
+\DoxyCodeLine{│\ \ Spine\ Builder\ \ \ \ \ \ \ \ │\ │\ \ Attachment\ Builder\ \ \ \ \ │\ │\ \ \ Influence\ des\ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{│\ -\/\ interpolation\ nodes\ │\ │\ -\/\ géométrie\ planaire\ \ \ \ │\ │\ \ \ organisateurs\ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{│\ -\/\ radius,\ curvature\ \ \ │\ │\ -\/\ orientation\ /\ parent\ \ │\ │\ -\/\ orientation\ /\ branching\ │}
+\DoxyCodeLine{│\ -\/\ règles\ de\ croissance│\ │\ -\/\ contraintes\ locales\ \ \ │\ │\ -\/\ modulation\ du\ radius\ \ \ \ │}
+\DoxyCodeLine{└───────────────────────┘\ └─────────────────────────┘\ └───────────────────────────┘}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ └──────────────┬──────┴──────────────┬────────────┘}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ▼\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ▼}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ ┌────────────────────────────────────────────────┐}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ \ \ \ Phénotype\ Structuré\ (Phenotype.h)\ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ -\/\ spines\ extrudés\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ -\/\ appendices\ générés\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ -\/\ contraintes\ physiques\ appliquées\ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ -\/\ couleurs\ et\ matériaux\ définis\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ └────────────────────────────────────────────────┘}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ▼}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ ┌────────────────────────────────────────────────┐}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ \ \ \ Générateur\ de\ Géométrie\ (Mesh\ Builder)\ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ -\/\ triangulation\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ -\/\ normals\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ -\/\ buffers\ GPU\ (VBO\ /\ VAO\ /\ EBO)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ -\/\ optimisation\ mesh\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ └────────────────────────────────────────────────┘}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ▼}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ ┌────────────────────────────────────────────────┐}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Renderer\ OpenGL\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ -\/\ shaders\ (Phong/Blinn-\/Phong)\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ -\/\ matrices\ modèle/vue/projection\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ -\/\ gestion\ lumière\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ -\/\ viewport\ 3D\ interactif\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ └────────────────────────────────────────────────┘}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ▼}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ┌───────────────────────────────────┐}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ \ \ \ Visualisation\ 3D\ Temps\ Réel\ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ rotation\ ·\ zoom\ ·\ translation\ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ │\ couleur\ /\ texture\ /\ structure\ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ └───────────────────────────────────┘}
+
+\end{DoxyCode}
+
+
+Pheno\+Lab est un outil {\bfseries{expérimental et modulable}}, pensé pour explorer la {\bfseries{relation entre génome abstrait et morphologie 3D}}.\hypertarget{md__r_e_a_d_m_e_autotoc_md100}{}\doxysection{\texorpdfstring{Contributeurs}{Contributeurs}}\label{md__r_e_a_d_m_e_autotoc_md100}
+
+\begin{DoxyItemize}
+\item Guillaume Rey 
+\end{DoxyItemize}

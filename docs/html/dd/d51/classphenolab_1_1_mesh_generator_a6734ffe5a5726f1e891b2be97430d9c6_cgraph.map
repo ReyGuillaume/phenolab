@@ -1,0 +1,46 @@
+<map id="phenolab::MeshGenerator::generateFromEmbryo" name="phenolab::MeshGenerator::generateFromEmbryo">
+<area shape="rect" id="Node000001" title="Génère un Phenotype à partir d&#39;un embryon développé" alt="" coords="5,480,176,521"/>
+<area shape="rect" id="Node000002" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a638edeaee4def437f47e344b7b499006" title="Génère un mesh par enveloppe convexe Plus rapide mais moins organique." alt="" coords="224,451,398,491"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="175,487,210,483,206,486,177,491"/>
+<area shape="rect" id="Node000003" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a8d74983b5bf0ad40e3e1e4f3fe38ae70" title="Génère un mesh par metaballs/marching cubes Crée une surface organique fluide autour des cellules." alt="" coords="446,480,616,521"/>
+<area shape="poly" id="edge22_Node000001_Node000003" title=" " alt="" coords="175,500,224,500,398,500,433,502,428,504,398,506,224,506,177,505"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="397,480,433,486,428,488,399,485"/>
+<area shape="rect" id="Node000004" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a460ae495b54ba3686303960789681d23" title="Ajoute un mesh au phénotype." alt="" coords="702,136,851,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="533,478,544,421,567,343,584,301,605,260,631,221,663,188,690,173,686,176,666,192,635,225,610,263,588,303,572,345,549,423,538,481"/>
+<area shape="rect" id="Node000009" href="$dd/d51/classphenolab_1_1_mesh_generator.html#aad8c064eb801f1479a248291d4085371" title="Calcule la bounding box de toutes les cellules." alt="" coords="691,201,862,242"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="536,478,550,432,575,371,613,308,636,279,663,253,680,244,675,248,666,257,640,282,617,311,580,374,555,434,540,481"/>
+<area shape="rect" id="Node000010" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a66abfe9153dd2cbfca6dafeefcf8a444" title="Calcule les normales des vertices par interpolation." alt="" coords="691,267,862,307"/>
+<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="540,478,558,444,585,400,620,356,663,318,679,311,675,314,666,322,624,360,590,404,563,446,544,481"/>
+<area shape="rect" id="Node000012" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a198ecac190b23e1d373b2e5022339c66" title="Calcule la valeur du champ métaball à une position donnée." alt="" coords="691,332,862,373"/>
+<area shape="poly" id="edge11_Node000003_Node000012" title=" " alt="" coords="549,477,598,430,629,405,663,383,680,378,675,380,666,388,632,410,601,434,553,482"/>
+<area shape="rect" id="Node000013" href="$d5/dda/classphenolab_1_1_embryo.html#adec5b5dd64cd69549a5a32fbc731e63e" title=" " alt="" coords="689,397,864,438"/>
+<area shape="poly" id="edge12_Node000003_Node000013" title=" " alt="" coords="582,477,663,447,688,442,683,444,665,452,585,482"/>
+<area shape="rect" id="Node000014" href="$d5/dda/classphenolab_1_1_embryo.html#a1b28745c0bcffb1825857ff8645d03d0" title=" " alt="" coords="685,462,868,488"/>
+<area shape="poly" id="edge13_Node000003_Node000014" title=" " alt="" coords="616,489,673,485,668,487,617,494"/>
+<area shape="rect" id="Node000015" href="$d5/dda/classphenolab_1_1_embryo.html#ace63ddc45a604b22cd03d10cab53270a" title=" " alt="" coords="665,512,888,537"/>
+<area shape="poly" id="edge14_Node000003_Node000015" title=" " alt="" coords="616,506,652,511,647,513,617,511"/>
+<area shape="rect" id="Node000016" href="$d5/dda/classphenolab_1_1_embryo.html#a0b257ab451f849a0722d3637952d7202" title=" " alt="" coords="664,561,889,586"/>
+<area shape="poly" id="edge15_Node000003_Node000016" title=" " alt="" coords="583,519,665,547,694,557,689,557,664,552,583,524"/>
+<area shape="rect" id="Node000017" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a86879ee43392f2fa0d44e25178e86c85" title="Calcule la couleur interpolée à une position donnée Basé sur les cellules proches et leurs types." alt="" coords="691,611,862,651"/>
+<area shape="poly" id="edge16_Node000003_Node000017" title=" " alt="" coords="556,519,605,558,666,597,680,605,674,605,663,601,602,563,555,524"/>
+<area shape="rect" id="Node000019" href="$dd/d51/classphenolab_1_1_mesh_generator.html#ac09d018e2c20457eda9877ed4a8c632b" title="Effectue le marching cubes sur un cube de la grille." alt="" coords="691,676,862,717"/>
+<area shape="poly" id="edge18_Node000003_Node000019" title=" " alt="" coords="545,519,592,589,626,628,666,661,680,671,675,670,663,665,623,632,588,592,543,524"/>
+<area shape="rect" id="Node000021" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a0bd2e78c095993c522ca3b068d90e484" title="Supprime les vertices dupliqués." alt="" coords="689,741,864,782"/>
+<area shape="poly" id="edge20_Node000003_Node000021" title=" " alt="" coords="540,519,557,563,583,619,619,677,641,703,666,726,678,736,672,735,663,730,637,707,615,680,578,622,552,566,538,524"/>
+<area shape="rect" id="Node000022" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a1485557799c6f3d9b31dd1cda42df8dd" title=" " alt="" coords="699,807,854,847"/>
+<area shape="poly" id="edge21_Node000003_Node000022" title=" " alt="" coords="537,519,550,575,574,648,591,687,611,725,637,761,666,792,687,808,682,807,663,796,632,764,607,728,586,690,569,650,545,576,535,524"/>
+<area shape="rect" id="Node000005" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a149a42bbed767ff5e5f6e6598347d0d3" title=" " alt="" coords="947,5,1096,46"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="806,134,865,96,935,57,952,51,948,54,938,61,868,101,810,138"/>
+<area shape="rect" id="Node000006" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#aa1dfe37db0927bd92f4a366ecaca7e3e" title=" " alt="" coords="947,71,1096,111"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="850,134,935,113,930,116,852,139"/>
+<area shape="rect" id="Node000007" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a6166ada05f67bddfd2d0e3541e5bba53" title=" " alt="" coords="947,136,1096,177"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="851,154,934,155,929,157,852,159"/>
+<area shape="rect" id="Node000008" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a41fa15b2235ffd9ad138ad3e2e72f2b4" title=" " alt="" coords="947,201,1096,242"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="851,173,935,197,930,199,852,179"/>
+<area shape="rect" id="Node000011" href="$dd/d51/classphenolab_1_1_mesh_generator.html#aaa9c223703b32d9eebc490c1f2c192f9" title="Calcule la normale d&#39;un triangle." alt="" coords="937,267,1107,307"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="861,284,924,286,919,288,863,290"/>
+<area shape="rect" id="Node000018" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a291277a1be45986efcfbb0e4a66f14f4" title="Obtient la couleur d&#39;un type de cellule depuis le génome." alt="" coords="937,611,1107,651"/>
+<area shape="poly" id="edge17_Node000017_Node000018" title=" " alt="" coords="862,628,924,631,919,631,862,634"/>
+<area shape="rect" id="Node000020" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a3d0168a817acd11a5bd663e1eced89ac" title=" " alt="" coords="937,676,1107,717"/>
+<area shape="poly" id="edge19_Node000019_Node000020" title=" " alt="" coords="862,694,924,696,919,697,862,699"/>
+</map>

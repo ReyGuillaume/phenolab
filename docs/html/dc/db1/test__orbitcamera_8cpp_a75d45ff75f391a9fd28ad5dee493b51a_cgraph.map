@@ -1,0 +1,12 @@
+<map id="TEST" name="TEST">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,70,61,96"/>
+<area shape="rect" id="Node000002" href="$d8/db0/classphenolab_1_1_orbit_camera.html#a4723cee89f9ecdd573e067b06449bf37" title="Get camera position in world space." alt="" coords="312,5,467,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="59,67,108,48,205,31,299,26,294,28,205,37,109,54,61,72"/>
+<area shape="rect" id="Node000003" href="$d8/db0/classphenolab_1_1_orbit_camera.html#a9ae4f6ebaeddacdabe350f2aae569342" title="Get view matrix (world to camera space)." alt="" coords="109,63,264,103"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="61,80,96,81,91,85,62,86"/>
+<area shape="rect" id="Node000005" href="$dc/db1/test__orbitcamera_8cpp.html#a97a10a8a67bb8039cc34fbe71ec5c135" title=" " alt="" coords="125,128,248,153"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="62,93,110,113,131,122,125,122,108,117,61,98"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="260,60,303,50,298,52,261,65"/>
+<area shape="rect" id="Node000004" href="$d8/db0/classphenolab_1_1_orbit_camera.html#a8bc2b9dd22a2fa00ced50b14552fb05e" title="Calculate up vector to avoid gimbal lock." alt="" coords="312,71,467,111"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="264,83,299,87,294,88,264,89"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="phenolab::BoundingBox::getRadius" name="phenolab::BoundingBox::getRadius">
+<area shape="rect" id="Node000001" title="Calcule le rayon (distance du centre au coin le plus éloigné)." alt="" coords="5,5,164,46"/>
+<area shape="rect" id="Node000002" href="$dc/d50/structphenolab_1_1_bounding_box.html#aed798942d8c247edad11a18e821d7653" title="Calcule le centre de la bounding box." alt="" coords="212,5,370,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,23,199,25,193,26,164,28"/>
+</map>

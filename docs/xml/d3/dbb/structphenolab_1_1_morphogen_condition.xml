@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d3/dbb/structphenolab_1_1_morphogen_condition" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::MorphogenCondition</compoundname>
+    <includes refid="d7/d35/_genome_evo_8h" local="no">GenomeEvo.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d3/dbb/structphenolab_1_1_morphogen_condition_1ac50a0c7beb2a6504a64b8f44e05d9a9c" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string phenolab::MorphogenCondition::morphogen</definition>
+        <argsstring></argsstring>
+        <name>morphogen</name>
+        <qualifiedname>phenolab::MorphogenCondition::morphogen</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="95" column="17" bodyfile="src/core/evo/GenomeEvo.h" bodystart="95" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1aef95bb6c375548caf91625b1c7f518ed" compoundref="dc/dad/test__cell_8cpp" startline="181" endline="202">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a0e2010987f89510ff89d9281f3bb9b10" compoundref="dc/dad/test__cell_8cpp" startline="204" endline="225">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1afcf3597db0ebf8bebe3d0e028e595860" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="119" endline="142">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a0a2c5210659561dc326434e8c8a075be" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="124" endline="142">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d3/dbb/structphenolab_1_1_morphogen_condition_1aa0181be5fe9a0909d62167b25a7f508e" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::MorphogenCondition::min</definition>
+        <argsstring></argsstring>
+        <name>min</name>
+        <qualifiedname>phenolab::MorphogenCondition::min</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="96" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="96" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a72993a61b07b72e0009fc994b4233b87" compoundref="d7/d35/_genome_evo_8h" startline="99" endline="99">MorphogenCondition</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1aef95bb6c375548caf91625b1c7f518ed" compoundref="dc/dad/test__cell_8cpp" startline="181" endline="202">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a0e2010987f89510ff89d9281f3bb9b10" compoundref="dc/dad/test__cell_8cpp" startline="204" endline="225">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1afcf3597db0ebf8bebe3d0e028e595860" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="119" endline="142">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a0a2c5210659561dc326434e8c8a075be" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="124" endline="142">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d3/dbb/structphenolab_1_1_morphogen_condition_1a0468164d291785986e65f54de8eac4c0" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::MorphogenCondition::max</definition>
+        <argsstring></argsstring>
+        <name>max</name>
+        <qualifiedname>phenolab::MorphogenCondition::max</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="97" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="97" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a72993a61b07b72e0009fc994b4233b87" compoundref="d7/d35/_genome_evo_8h" startline="99" endline="99">MorphogenCondition</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1aef95bb6c375548caf91625b1c7f518ed" compoundref="dc/dad/test__cell_8cpp" startline="181" endline="202">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a0e2010987f89510ff89d9281f3bb9b10" compoundref="dc/dad/test__cell_8cpp" startline="204" endline="225">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1afcf3597db0ebf8bebe3d0e028e595860" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="119" endline="142">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a0a2c5210659561dc326434e8c8a075be" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="124" endline="142">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d3/dbb/structphenolab_1_1_morphogen_condition_1a72993a61b07b72e0009fc994b4233b87" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::MorphogenCondition::MorphogenCondition</definition>
+        <argsstring>()</argsstring>
+        <name>MorphogenCondition</name>
+        <qualifiedname>phenolab::MorphogenCondition::MorphogenCondition</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="99" column="5" bodyfile="src/core/evo/GenomeEvo.h" bodystart="99" bodyend="99"/>
+        <references refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a0468164d291785986e65f54de8eac4c0" compoundref="d7/d35/_genome_evo_8h" startline="97">max</references>
+        <references refid="d3/dbb/structphenolab_1_1_morphogen_condition_1aa0181be5fe9a0909d62167b25a7f508e" compoundref="d7/d35/_genome_evo_8h" startline="96">min</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/core/evo/GenomeEvo.h" line="94" column="1" bodyfile="src/core/evo/GenomeEvo.h" bodystart="94" bodyend="100"/>
+    <listofallmembers>
+      <member refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a0468164d291785986e65f54de8eac4c0" prot="public" virt="non-virtual"><scope>phenolab::MorphogenCondition</scope><name>max</name></member>
+      <member refid="d3/dbb/structphenolab_1_1_morphogen_condition_1aa0181be5fe9a0909d62167b25a7f508e" prot="public" virt="non-virtual"><scope>phenolab::MorphogenCondition</scope><name>min</name></member>
+      <member refid="d3/dbb/structphenolab_1_1_morphogen_condition_1ac50a0c7beb2a6504a64b8f44e05d9a9c" prot="public" virt="non-virtual"><scope>phenolab::MorphogenCondition</scope><name>morphogen</name></member>
+      <member refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a72993a61b07b72e0009fc994b4233b87" prot="public" virt="non-virtual"><scope>phenolab::MorphogenCondition</scope><name>MorphogenCondition</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

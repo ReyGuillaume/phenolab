@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d0/dcd/_phenotype_8cpp" kind="file" language="C++">
+    <compoundname>Phenotype.cpp</compoundname>
+    <includes refid="db/df6/_phenotype_8h" local="yes">core/Phenotype.h</includes>
+    <incdepgraph>
+      <node id="3">
+        <label>core/BasicTypes.h</label>
+        <link refid="d5/ddc/_basic_types_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/core/Phenotype.cpp</label>
+        <link refid="d0/dcd/_phenotype_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>core/Phenotype.h</label>
+        <link refid="db/df6/_phenotype_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>array</label>
+      </node>
+      <node id="5">
+        <label>cmath</label>
+      </node>
+      <node id="7">
+        <label>cstdint</label>
+      </node>
+      <node id="6">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <innernamespace refid="d3/df1/namespace_pheno_lab">PhenoLab</innernamespace>
+    <briefdescription>
+<para>Implémentation de la classe Phenotype (Phase 4.1). </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="db/df6/_phenotype_8h" kindref="compound">core/Phenotype.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref><sp/>{</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10" refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a460ae495b54ba3686303960789681d23" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a460ae495b54ba3686303960789681d23" kindref="member">Phenotype::addMesh</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::vector&lt;Vec3&gt;&amp;<sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a41fa15b2235ffd9ad138ad3e2e72f2b4" kindref="member">vertices</ref>,</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::vector&lt;Vec3&gt;&amp;<sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a6166ada05f67bddfd2d0e3541e5bba53" kindref="member">normals</ref>,</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::vector&lt;Color&gt;&amp;<sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a149a42bbed767ff5e5f6e6598347d0d3" kindref="member">colors</ref>,</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::vector&lt;uint32_t&gt;&amp;<sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1aa1dfe37db0927bd92f4a366ecaca7e3e" kindref="member">indices</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Offset<sp/>pour<sp/>les<sp/>indices<sp/>(basé<sp/>sur<sp/>le<sp/>nombre<sp/>actuel<sp/>de<sp/>vertices)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>indexOffset<sp/>=<sp/></highlight><highlight class="keyword">static_cast&lt;</highlight><highlight class="normal">uint32_t</highlight><highlight class="keyword">&gt;</highlight><highlight class="normal">(<ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1add4041910e66a1470b47d63ef1f546ad" kindref="member">vertices_</ref>.size());</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Ajouter<sp/>les<sp/>vertices</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1add4041910e66a1470b47d63ef1f546ad" kindref="member">vertices_</ref>.insert(<ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1add4041910e66a1470b47d63ef1f546ad" kindref="member">vertices_</ref>.end(),<sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a41fa15b2235ffd9ad138ad3e2e72f2b4" kindref="member">vertices</ref>.begin(),<sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a41fa15b2235ffd9ad138ad3e2e72f2b4" kindref="member">vertices</ref>.end());</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Ajouter<sp/>les<sp/>normales</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ab2c6b6fcffd64fa71c0c6200792a4836" kindref="member">normals_</ref>.insert(<ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ab2c6b6fcffd64fa71c0c6200792a4836" kindref="member">normals_</ref>.end(),<sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a6166ada05f67bddfd2d0e3541e5bba53" kindref="member">normals</ref>.begin(),<sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a6166ada05f67bddfd2d0e3541e5bba53" kindref="member">normals</ref>.end());</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Ajouter<sp/>les<sp/>couleurs</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ad865376a0e2699aa23075f5d9f755bcb" kindref="member">colors_</ref>.insert(<ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ad865376a0e2699aa23075f5d9f755bcb" kindref="member">colors_</ref>.end(),<sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a149a42bbed767ff5e5f6e6598347d0d3" kindref="member">colors</ref>.begin(),<sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a149a42bbed767ff5e5f6e6598347d0d3" kindref="member">colors</ref>.end());</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Ajouter<sp/>les<sp/>indices<sp/>avec<sp/>offset</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(uint32_t<sp/>index<sp/>:<sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1aa1dfe37db0927bd92f4a366ecaca7e3e" kindref="member">indices</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9ff0e11c1c8b29cfca586be48fc93004" kindref="member">indices_</ref>.push_back(index<sp/>+<sp/>indexOffset);</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="30"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a1b461ab7976f2395b1808a41eed21f82" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a1b461ab7976f2395b1808a41eed21f82" kindref="member">Phenotype::clear</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1add4041910e66a1470b47d63ef1f546ad" kindref="member">vertices_</ref>.clear();</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ab2c6b6fcffd64fa71c0c6200792a4836" kindref="member">normals_</ref>.clear();</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ad865376a0e2699aa23075f5d9f755bcb" kindref="member">colors_</ref>.clear();</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9ff0e11c1c8b29cfca586be48fc93004" kindref="member">indices_</ref>.clear();</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ac41e34d60b3651cb72c2ee52846be015" kindref="member">roughness_</ref>.clear();</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1acb0a527f1fae0288a3809601627f9b79" kindref="member">metallic_</ref>.clear();</highlight></codeline>
+<codeline lineno="39"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>PhenoLab</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/core/Phenotype.cpp"/>
+  </compounddef>
+</doxygen>

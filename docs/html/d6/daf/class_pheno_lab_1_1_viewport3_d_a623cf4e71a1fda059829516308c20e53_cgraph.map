@@ -1,0 +1,11 @@
+<map id="PhenoLab::Viewport3D::Viewport3D" name="PhenoLab::Viewport3D::Viewport3D">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,71,161,111"/>
+<area shape="rect" id="Node000002" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#aca126f51fa40f40cfabca9f9afc29ba1" title="Créer ou recréer le framebuffer." alt="" coords="222,5,377,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,68,218,50,213,52,154,73"/>
+<area shape="rect" id="Node000004" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#ac2cf13c868e6816f3767452b6c9356f8" title="Initialiser les shaders et géométrie de test." alt="" coords="209,71,390,111"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="160,88,195,90,190,92,161,94"/>
+<area shape="rect" id="Node000005" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#ac46ed332897b3be32ed1f5fa6326b7c9" title="Configurer les callbacks InputManager → OrbitCamera." alt="" coords="222,136,377,177"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="153,109,218,130,213,132,152,115"/>
+<area shape="rect" id="Node000003" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#aeae475ae41a1d81d4b39f62616fa2424" title="Détruire le framebuffer." alt="" coords="438,5,593,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="377,23,425,25,420,26,378,28"/>
+</map>

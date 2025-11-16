@@ -1,0 +1,19 @@
+<map id="phenolab::InputManager::operator=" name="phenolab::InputManager::operator=">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,169,166,210"/>
+<area shape="rect" id="Node000002" href="$de/d32/classphenolab_1_1_input_manager.html#a29c077c56310ff0e0631b686df41ea48" title="Constructor." alt="" coords="214,5,374,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,167,147,114,178,84,212,57,224,52,220,55,215,61,182,88,151,117,105,171"/>
+<area shape="rect" id="Node000003" href="$de/d32/classphenolab_1_1_input_manager.html#a56772446ad69504b2a006770325eb0c8" title="Handle mouse button press." alt="" coords="214,71,374,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="124,167,213,122,229,116,225,120,215,127,127,171"/>
+<area shape="rect" id="Node000005" href="$de/d32/classphenolab_1_1_input_manager.html#a5bce5c9f88c0ce8c7850b075da2dd70d" title="Handle mouse button release." alt="" coords="214,136,374,177"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="165,174,200,170,196,173,167,179"/>
+<area shape="rect" id="Node000006" href="$de/d32/classphenolab_1_1_input_manager.html#a93e0a2f33978d7546f7943e72f94120e" title="Handle mouse motion." alt="" coords="214,201,374,242"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="165,199,200,206,196,208,166,205"/>
+<area shape="rect" id="Node000007" href="$de/d32/classphenolab_1_1_input_manager.html#a3ae89b32b22b009b0b9a28316d5791cf" title="Handle mouse scroll." alt="" coords="214,267,374,307"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="127,208,215,251,231,260,225,260,213,256,126,213"/>
+<area shape="rect" id="Node000008" href="$de/d32/classphenolab_1_1_input_manager.html#a3d720fc40aaf162a5d97c1fb93c80fc3" title="Set viewport focus state." alt="" coords="214,332,374,373"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="104,208,151,262,182,291,215,317,225,325,220,324,212,321,178,295,148,265,102,213"/>
+<area shape="rect" id="Node000004" href="$de/d32/classphenolab_1_1_input_manager.html#a6ce210f50a3f959982f454e20624c86f" title="Update control mode based on button states." alt="" coords="422,136,582,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="361,109,423,130,418,131,361,115"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="373,154,409,156,404,157,375,159"/>
+<area shape="poly" id="edge9_Node000008_Node000004" title=" " alt="" coords="353,329,372,317,406,287,435,253,479,192,484,189,439,256,409,291,376,321,355,334"/>
+</map>

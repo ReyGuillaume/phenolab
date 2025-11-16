@@ -1,0 +1,1300 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d4/d22/class_pheno_lab_1_1_simulation_controller" kind="class" language="C++" prot="public">
+    <compoundname>PhenoLab::SimulationController</compoundname>
+    <includes refid="d7/db7/_simulation_controller_8h" local="no">SimulationController.h</includes>
+    <sectiondef kind="public-type">
+      <memberdef kind="enum" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>State</name>
+        <qualifiedname>PhenoLab::SimulationController::State</qualifiedname>
+        <enumvalue id="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0ae599161956d626eda4cb0a5ffb85271c" prot="public">
+          <name>Idle</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0a16bfbf9c462762cf1cba4134ec53c504" prot="public">
+          <name>Loading</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0ac423b2af9f3f373c6576a8512645da9b" prot="public">
+          <name>Validating</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0a144d67164a93c6035d50ae99dd61cf5d" prot="public">
+          <name>Developing</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0ae99180abf47a8b3a856e0bcb2656990a" prot="public">
+          <name>Paused</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0a07ca5050e697392c9ed47e6453f1453f" prot="public">
+          <name>Completed</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0a902b0d55fddef6f8d651fe1035b7d4bd" prot="public">
+          <name>Error</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>États de la simulation. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="33" column="5" bodyfile="src/ui/SimulationController.h" bodystart="33" bodyend="41"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a5c71caf4ade8e7f640bd26e3d286c3a5" prot="private" static="no" mutable="no">
+        <type><ref refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0" kindref="member">State</ref></type>
+        <definition>State PhenoLab::SimulationController::m_state</definition>
+        <argsstring></argsstring>
+        <name>m_state</name>
+        <qualifiedname>PhenoLab::SimulationController::m_state</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="219" column="11" bodyfile="src/ui/SimulationController.h" bodystart="219" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a88ec1c25d1f9823b9be6161c1bca56dd" compoundref="d7/db7/_simulation_controller_8h" startline="130" endline="130">getState</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a29adb7480d1e741deca98ea0c18a94a6" compoundref="d7/db7/_simulation_controller_8h" startline="140" endline="142">isSimulating</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1adbe570e1377969b37d3824dc98cbefea" compoundref="de/d1d/_simulation_controller_8cpp" startline="240" endline="245">pause</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1aaeb3b326d4371daab1139d4a5156b547" compoundref="de/d1d/_simulation_controller_8cpp" startline="247" endline="252">resume</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a079464cbd3b909562d6cc4ed3c457ed0" compoundref="de/d1d/_simulation_controller_8cpp" startline="308" endline="320">setState</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a06756a0ee832a98186b4256d6aebe7ae" compoundref="de/d1d/_simulation_controller_8cpp" startline="19" endline="31">SimulationController</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4eed301766e0376c241370a47cf51963" compoundref="de/d1d/_simulation_controller_8cpp" startline="473" endline="501">update</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a30723dfb36448da5b6809943106a0990" compoundref="de/d1d/_simulation_controller_8cpp" startline="340" endline="365">updateUI</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1acca0c02af04e31a9993807ef544e7b82" prot="private" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string PhenoLab::SimulationController::m_errorMessage</definition>
+        <argsstring></argsstring>
+        <name>m_errorMessage</name>
+        <qualifiedname>PhenoLab::SimulationController::m_errorMessage</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="220" column="17" bodyfile="src/ui/SimulationController.h" bodystart="220" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ab4bc9519629b557168c5955430f9baf1" compoundref="d7/db7/_simulation_controller_8h" startline="135" endline="135">getErrorMessage</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a12cba7891a4d3dca1aef000164477c65" compoundref="de/d1d/_simulation_controller_8cpp" startline="322" endline="338">setError</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4048bfc36ee81a42ac65c8b3e1a4ce6b" prot="private" static="no" mutable="no">
+        <type><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref> *</type>
+        <definition>EditorPanel* PhenoLab::SimulationController::m_editorPanel</definition>
+        <argsstring></argsstring>
+        <name>m_editorPanel</name>
+        <qualifiedname>PhenoLab::SimulationController::m_editorPanel</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="223" column="17" bodyfile="src/ui/SimulationController.h" bodystart="223" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a1ff6164f79dda5b099dc0f0f3b5baccd" compoundref="de/d1d/_simulation_controller_8cpp" startline="105" endline="138">generateEmbryo</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a576904682125ee84ee886ca86d47f827" compoundref="de/d1d/_simulation_controller_8cpp" startline="41" endline="43">setEditorPanel</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a12cba7891a4d3dca1aef000164477c65" compoundref="de/d1d/_simulation_controller_8cpp" startline="322" endline="338">setError</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a06756a0ee832a98186b4256d6aebe7ae" compoundref="de/d1d/_simulation_controller_8cpp" startline="19" endline="31">SimulationController</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac20c23f084cc6ddbc8905bea37af59a9" compoundref="de/d1d/_simulation_controller_8cpp" startline="180" endline="238">stepDevelopment</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a30723dfb36448da5b6809943106a0990" compoundref="de/d1d/_simulation_controller_8cpp" startline="340" endline="365">updateUI</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1addb7a2107939a08bac246ec283a982e3" prot="private" static="no" mutable="no">
+        <type><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref> *</type>
+        <definition>Viewport3D* PhenoLab::SimulationController::m_viewport3D</definition>
+        <argsstring></argsstring>
+        <name>m_viewport3D</name>
+        <qualifiedname>PhenoLab::SimulationController::m_viewport3D</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="224" column="16" bodyfile="src/ui/SimulationController.h" bodystart="224" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a1ff6164f79dda5b099dc0f0f3b5baccd" compoundref="de/d1d/_simulation_controller_8cpp" startline="105" endline="138">generateEmbryo</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">generateMesh</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac0da41004bdaa569f8ffc4f2a094a275" compoundref="de/d1d/_simulation_controller_8cpp" startline="45" endline="47">setViewport3D</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a06756a0ee832a98186b4256d6aebe7ae" compoundref="de/d1d/_simulation_controller_8cpp" startline="19" endline="31">SimulationController</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a66bf1e3bc2973604fdcdfbb2d5b56b27" prot="private" static="no" mutable="no">
+        <type>std::unique_ptr&lt; <ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">phenolab::GenomeEvo</ref> &gt;</type>
+        <definition>std::unique_ptr&lt;phenolab::GenomeEvo&gt; PhenoLab::SimulationController::m_currentGenome</definition>
+        <argsstring></argsstring>
+        <name>m_currentGenome</name>
+        <qualifiedname>PhenoLab::SimulationController::m_currentGenome</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="227" column="21" bodyfile="src/ui/SimulationController.h" bodystart="227" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a2a09830ae124db53064b054ac35ee410" compoundref="de/d1d/_simulation_controller_8cpp" startline="270" endline="285">exportGenome</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a1ff6164f79dda5b099dc0f0f3b5baccd" compoundref="de/d1d/_simulation_controller_8cpp" startline="105" endline="138">generateEmbryo</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">generateMesh</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ab7ae6fc58858ed0919e903f9811b5d50" compoundref="d7/db7/_simulation_controller_8h" startline="147" endline="147">getGenome</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afa61ba9ca3992f346e4b087cc02de28d" compoundref="de/d1d/_simulation_controller_8cpp" startline="53" endline="81">loadGenome</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1acc66a2ae64329101fec3b0c0786458bb" compoundref="de/d1d/_simulation_controller_8cpp" startline="140" endline="178">startDevelopment</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a3f65a47eb035da6576b817c7f8dbdfbd" compoundref="de/d1d/_simulation_controller_8cpp" startline="83" endline="103">validateGenome</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a0a4667fbbca71b707660efc157fa51c0" prot="private" static="no" mutable="no">
+        <type>std::unique_ptr&lt; <ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">phenolab::Embryo</ref> &gt;</type>
+        <definition>std::unique_ptr&lt;phenolab::Embryo&gt; PhenoLab::SimulationController::m_currentEmbryo</definition>
+        <argsstring></argsstring>
+        <name>m_currentEmbryo</name>
+        <qualifiedname>PhenoLab::SimulationController::m_currentEmbryo</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="228" column="21" bodyfile="src/ui/SimulationController.h" bodystart="228" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a1ff6164f79dda5b099dc0f0f3b5baccd" compoundref="de/d1d/_simulation_controller_8cpp" startline="105" endline="138">generateEmbryo</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">generateMesh</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1adb8c548a7ed3346661fb64ad4bad7c2d" compoundref="d7/db7/_simulation_controller_8h" startline="152" endline="152">getEmbryo</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afa61ba9ca3992f346e4b087cc02de28d" compoundref="de/d1d/_simulation_controller_8cpp" startline="53" endline="81">loadGenome</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a25d47497825b4c06efcfb01d640a0453" compoundref="de/d1d/_simulation_controller_8cpp" startline="254" endline="264">reset</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1acc66a2ae64329101fec3b0c0786458bb" compoundref="de/d1d/_simulation_controller_8cpp" startline="140" endline="178">startDevelopment</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac20c23f084cc6ddbc8905bea37af59a9" compoundref="de/d1d/_simulation_controller_8cpp" startline="180" endline="238">stepDevelopment</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1ab8a076bcfbfe56e0e5be407dd275b905" prot="private" static="no" mutable="no">
+        <type>std::unique_ptr&lt; <ref refid="db/dc7/classphenolab_1_1_developer_evo" kindref="compound">phenolab::DeveloperEvo</ref> &gt;</type>
+        <definition>std::unique_ptr&lt;phenolab::DeveloperEvo&gt; PhenoLab::SimulationController::m_currentDeveloper</definition>
+        <argsstring></argsstring>
+        <name>m_currentDeveloper</name>
+        <qualifiedname>PhenoLab::SimulationController::m_currentDeveloper</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="229" column="21" bodyfile="src/ui/SimulationController.h" bodystart="229" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afa61ba9ca3992f346e4b087cc02de28d" compoundref="de/d1d/_simulation_controller_8cpp" startline="53" endline="81">loadGenome</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a25d47497825b4c06efcfb01d640a0453" compoundref="de/d1d/_simulation_controller_8cpp" startline="254" endline="264">reset</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1acc66a2ae64329101fec3b0c0786458bb" compoundref="de/d1d/_simulation_controller_8cpp" startline="140" endline="178">startDevelopment</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4516558f72763f495690f37c3887dc3b" prot="private" static="no" mutable="no">
+        <type>std::unique_ptr&lt; <ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref> &gt;</type>
+        <definition>std::unique_ptr&lt;PhenoLab::Phenotype&gt; PhenoLab::SimulationController::m_currentPhenotype</definition>
+        <argsstring></argsstring>
+        <name>m_currentPhenotype</name>
+        <qualifiedname>PhenoLab::SimulationController::m_currentPhenotype</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="230" column="21" bodyfile="src/ui/SimulationController.h" bodystart="230" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afa073818a212cda7ae671723ba0a9175" compoundref="de/d1d/_simulation_controller_8cpp" startline="287" endline="302">exportPhenotype</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">generateMesh</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afa61ba9ca3992f346e4b087cc02de28d" compoundref="de/d1d/_simulation_controller_8cpp" startline="53" endline="81">loadGenome</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a25d47497825b4c06efcfb01d640a0453" compoundref="de/d1d/_simulation_controller_8cpp" startline="254" endline="264">reset</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1ae10385093b79bf11558370841ef95248" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int PhenoLab::SimulationController::m_maxSteps</definition>
+        <argsstring></argsstring>
+        <name>m_maxSteps</name>
+        <qualifiedname>PhenoLab::SimulationController::m_maxSteps</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="233" column="9" bodyfile="src/ui/SimulationController.h" bodystart="233" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a06756a0ee832a98186b4256d6aebe7ae" compoundref="de/d1d/_simulation_controller_8cpp" startline="19" endline="31">SimulationController</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1acc66a2ae64329101fec3b0c0786458bb" compoundref="de/d1d/_simulation_controller_8cpp" startline="140" endline="178">startDevelopment</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac20c23f084cc6ddbc8905bea37af59a9" compoundref="de/d1d/_simulation_controller_8cpp" startline="180" endline="238">stepDevelopment</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac7592389fe0793b3db549f07bf3d924b" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool PhenoLab::SimulationController::m_stepByStep</definition>
+        <argsstring></argsstring>
+        <name>m_stepByStep</name>
+        <qualifiedname>PhenoLab::SimulationController::m_stepByStep</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="234" column="10" bodyfile="src/ui/SimulationController.h" bodystart="234" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a06756a0ee832a98186b4256d6aebe7ae" compoundref="de/d1d/_simulation_controller_8cpp" startline="19" endline="31">SimulationController</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1acc66a2ae64329101fec3b0c0786458bb" compoundref="de/d1d/_simulation_controller_8cpp" startline="140" endline="178">startDevelopment</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac20c23f084cc6ddbc8905bea37af59a9" compoundref="de/d1d/_simulation_controller_8cpp" startline="180" endline="238">stepDevelopment</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a3ba8f3cbf77e616531687c5c966984a3" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int PhenoLab::SimulationController::m_currentStep</definition>
+        <argsstring></argsstring>
+        <name>m_currentStep</name>
+        <qualifiedname>PhenoLab::SimulationController::m_currentStep</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="235" column="9" bodyfile="src/ui/SimulationController.h" bodystart="235" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a1ff6164f79dda5b099dc0f0f3b5baccd" compoundref="de/d1d/_simulation_controller_8cpp" startline="105" endline="138">generateEmbryo</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a25d47497825b4c06efcfb01d640a0453" compoundref="de/d1d/_simulation_controller_8cpp" startline="254" endline="264">reset</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a06756a0ee832a98186b4256d6aebe7ae" compoundref="de/d1d/_simulation_controller_8cpp" startline="19" endline="31">SimulationController</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1acc66a2ae64329101fec3b0c0786458bb" compoundref="de/d1d/_simulation_controller_8cpp" startline="140" endline="178">startDevelopment</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac20c23f084cc6ddbc8905bea37af59a9" compoundref="de/d1d/_simulation_controller_8cpp" startline="180" endline="238">stepDevelopment</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4eed301766e0376c241370a47cf51963" compoundref="de/d1d/_simulation_controller_8cpp" startline="473" endline="501">update</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac756b941c3bed46e6c4904fa7baa895a" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float PhenoLab::SimulationController::m_developmentSpeed</definition>
+        <argsstring></argsstring>
+        <name>m_developmentSpeed</name>
+        <qualifiedname>PhenoLab::SimulationController::m_developmentSpeed</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="238" column="11" bodyfile="src/ui/SimulationController.h" bodystart="238" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1aee85ef4bf74d0fc87035cf5d90a1c5ae" compoundref="d7/db7/_simulation_controller_8h" startline="123" endline="123">getDevelopmentSpeed</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ae6adc359b730da83ce693b9224a61bbb" compoundref="de/d1d/_simulation_controller_8cpp" startline="503" endline="505">setDevelopmentSpeed</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a06756a0ee832a98186b4256d6aebe7ae" compoundref="de/d1d/_simulation_controller_8cpp" startline="19" endline="31">SimulationController</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4eed301766e0376c241370a47cf51963" compoundref="de/d1d/_simulation_controller_8cpp" startline="473" endline="501">update</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1af4a2feb1e1b93a59ef70302e89bb22f8" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float PhenoLab::SimulationController::m_timeSinceLastStep</definition>
+        <argsstring></argsstring>
+        <name>m_timeSinceLastStep</name>
+        <qualifiedname>PhenoLab::SimulationController::m_timeSinceLastStep</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="239" column="11" bodyfile="src/ui/SimulationController.h" bodystart="239" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a06756a0ee832a98186b4256d6aebe7ae" compoundref="de/d1d/_simulation_controller_8cpp" startline="19" endline="31">SimulationController</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1acc66a2ae64329101fec3b0c0786458bb" compoundref="de/d1d/_simulation_controller_8cpp" startline="140" endline="178">startDevelopment</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4eed301766e0376c241370a47cf51963" compoundref="de/d1d/_simulation_controller_8cpp" startline="473" endline="501">update</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1af4fdbc6fa9db9f0f99a8a82f52ba6810" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool PhenoLab::SimulationController::m_autoRunning</definition>
+        <argsstring></argsstring>
+        <name>m_autoRunning</name>
+        <qualifiedname>PhenoLab::SimulationController::m_autoRunning</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="240" column="10" bodyfile="src/ui/SimulationController.h" bodystart="240" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a06756a0ee832a98186b4256d6aebe7ae" compoundref="de/d1d/_simulation_controller_8cpp" startline="19" endline="31">SimulationController</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1acc66a2ae64329101fec3b0c0786458bb" compoundref="de/d1d/_simulation_controller_8cpp" startline="140" endline="178">startDevelopment</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4eed301766e0376c241370a47cf51963" compoundref="de/d1d/_simulation_controller_8cpp" startline="473" endline="501">update</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a16ba4de0c086090ae4d6b1338bcac3b9" prot="private" static="no" mutable="no">
+        <type>std::function&lt; void(<ref refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0" kindref="member">State</ref>)&gt;</type>
+        <definition>std::function&lt;void(State)&gt; PhenoLab::SimulationController::m_stateChangeCallback</definition>
+        <argsstring></argsstring>
+        <name>m_stateChangeCallback</name>
+        <qualifiedname>PhenoLab::SimulationController::m_stateChangeCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="243" column="19" bodyfile="src/ui/SimulationController.h" bodystart="243" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a079464cbd3b909562d6cc4ed3c457ed0" compoundref="de/d1d/_simulation_controller_8cpp" startline="308" endline="320">setState</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a0b94a4b31f3b43f800f38ce6de63b42f" compoundref="d7/db7/_simulation_controller_8h" startline="159" endline="161">setStateChangeCallback</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1adec47282b73ac68224184035c25eb9ac" prot="private" static="no" mutable="no">
+        <type>std::function&lt; void(int, int)&gt;</type>
+        <definition>std::function&lt;void(int, int)&gt; PhenoLab::SimulationController::m_progressCallback</definition>
+        <argsstring></argsstring>
+        <name>m_progressCallback</name>
+        <qualifiedname>PhenoLab::SimulationController::m_progressCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="244" column="19" bodyfile="src/ui/SimulationController.h" bodystart="244" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a64fbddd1e6705550befcdf3a37b38733" compoundref="d7/db7/_simulation_controller_8h" startline="166" endline="168">setProgressCallback</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac20c23f084cc6ddbc8905bea37af59a9" compoundref="de/d1d/_simulation_controller_8cpp" startline="180" endline="238">stepDevelopment</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1aace0f06dbd156cd60c820131376c3fa3" prot="private" static="no" mutable="no">
+        <type>std::function&lt; void(const std::string &amp;)&gt;</type>
+        <definition>std::function&lt;void(const std::string&amp;)&gt; PhenoLab::SimulationController::m_errorCallback</definition>
+        <argsstring></argsstring>
+        <name>m_errorCallback</name>
+        <qualifiedname>PhenoLab::SimulationController::m_errorCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="245" column="19" bodyfile="src/ui/SimulationController.h" bodystart="245" bodyend="-1"/>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a12cba7891a4d3dca1aef000164477c65" compoundref="de/d1d/_simulation_controller_8cpp" startline="322" endline="338">setError</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1aaed810d1bf1d092c97d8abf6008108d8" compoundref="d7/db7/_simulation_controller_8h" startline="173" endline="175">setErrorCallback</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a06756a0ee832a98186b4256d6aebe7ae" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>PhenoLab::SimulationController::SimulationController</definition>
+        <argsstring>()</argsstring>
+        <name>SimulationController</name>
+        <qualifiedname>PhenoLab::SimulationController::SimulationController</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="43" column="5" bodyfile="src/ui/SimulationController.cpp" bodystart="19" bodyend="31"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1af4fdbc6fa9db9f0f99a8a82f52ba6810" compoundref="d7/db7/_simulation_controller_8h" startline="240">m_autoRunning</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a3ba8f3cbf77e616531687c5c966984a3" compoundref="d7/db7/_simulation_controller_8h" startline="235">m_currentStep</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac756b941c3bed46e6c4904fa7baa895a" compoundref="d7/db7/_simulation_controller_8h" startline="238">m_developmentSpeed</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4048bfc36ee81a42ac65c8b3e1a4ce6b" compoundref="d7/db7/_simulation_controller_8h" startline="223">m_editorPanel</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ae10385093b79bf11558370841ef95248" compoundref="d7/db7/_simulation_controller_8h" startline="233">m_maxSteps</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a5c71caf4ade8e7f640bd26e3d286c3a5" compoundref="d7/db7/_simulation_controller_8h" startline="219">m_state</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac7592389fe0793b3db549f07bf3d924b" compoundref="d7/db7/_simulation_controller_8h" startline="234">m_stepByStep</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1af4a2feb1e1b93a59ef70302e89bb22f8" compoundref="d7/db7/_simulation_controller_8h" startline="239">m_timeSinceLastStep</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1addb7a2107939a08bac246ec283a982e3" compoundref="d7/db7/_simulation_controller_8h" startline="224">m_viewport3D</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac275a8b912b2a4b484ddf8665cb59316" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>PhenoLab::SimulationController::~SimulationController</definition>
+        <argsstring>()</argsstring>
+        <name>~SimulationController</name>
+        <qualifiedname>PhenoLab::SimulationController::~SimulationController</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="44" column="5" bodyfile="src/ui/SimulationController.cpp" bodystart="33" bodyend="35"/>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a576904682125ee84ee886ca86d47f827" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::SimulationController::setEditorPanel</definition>
+        <argsstring>(EditorPanel *panel)</argsstring>
+        <name>setEditorPanel</name>
+        <qualifiedname>PhenoLab::SimulationController::setEditorPanel</qualifiedname>
+        <param>
+          <type><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref> *</type>
+          <declname>panel</declname>
+        </param>
+        <briefdescription>
+<para>Connecter l&apos;<ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="51" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="41" bodyend="43"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4048bfc36ee81a42ac65c8b3e1a4ce6b" compoundref="d7/db7/_simulation_controller_8h" startline="223">m_editorPanel</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac0da41004bdaa569f8ffc4f2a094a275" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::SimulationController::setViewport3D</definition>
+        <argsstring>(Viewport3D *viewport)</argsstring>
+        <name>setViewport3D</name>
+        <qualifiedname>PhenoLab::SimulationController::setViewport3D</qualifiedname>
+        <param>
+          <type><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref> *</type>
+          <declname>viewport</declname>
+        </param>
+        <briefdescription>
+<para>Connecter le <ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="56" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="45" bodyend="47"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1addb7a2107939a08bac246ec283a982e3" compoundref="d7/db7/_simulation_controller_8h" startline="224">m_viewport3D</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1afa61ba9ca3992f346e4b087cc02de28d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool PhenoLab::SimulationController::loadGenome</definition>
+        <argsstring>(const std::string &amp;jsonContent)</argsstring>
+        <name>loadGenome</name>
+        <qualifiedname>PhenoLab::SimulationController::loadGenome</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>jsonContent</declname>
+        </param>
+        <briefdescription>
+<para>Charger un génome depuis JSON. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>jsonContent</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Contenu JSON du génome </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true si chargement réussi </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="65" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="53" bodyend="81"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0ae599161956d626eda4cb0a5ffb85271c" compoundref="d7/db7/_simulation_controller_8h" startline="34">Idle</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0a16bfbf9c462762cf1cba4134ec53c504" compoundref="d7/db7/_simulation_controller_8h" startline="35">Loading</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ab8a076bcfbfe56e0e5be407dd275b905" compoundref="d7/db7/_simulation_controller_8h" startline="229">m_currentDeveloper</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a0a4667fbbca71b707660efc157fa51c0" compoundref="d7/db7/_simulation_controller_8h" startline="228">m_currentEmbryo</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a66bf1e3bc2973604fdcdfbb2d5b56b27" compoundref="d7/db7/_simulation_controller_8h" startline="227">m_currentGenome</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4516558f72763f495690f37c3887dc3b" compoundref="d7/db7/_simulation_controller_8h" startline="230">m_currentPhenotype</references>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="31" endline="40">phenolab::GenomeEvoParser::parseString</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a12cba7891a4d3dca1aef000164477c65" compoundref="de/d1d/_simulation_controller_8cpp" startline="322" endline="338">setError</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a079464cbd3b909562d6cc4ed3c457ed0" compoundref="de/d1d/_simulation_controller_8cpp" startline="308" endline="320">setState</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a30723dfb36448da5b6809943106a0990" compoundref="de/d1d/_simulation_controller_8cpp" startline="340" endline="365">updateUI</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a3f65a47eb035da6576b817c7f8dbdfbd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool PhenoLab::SimulationController::validateGenome</definition>
+        <argsstring>()</argsstring>
+        <name>validateGenome</name>
+        <qualifiedname>PhenoLab::SimulationController::validateGenome</qualifiedname>
+        <briefdescription>
+<para>Valider le génome actuel. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>true si validation réussie </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="71" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="83" bodyend="103"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0ae599161956d626eda4cb0a5ffb85271c" compoundref="d7/db7/_simulation_controller_8h" startline="34">Idle</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a66bf1e3bc2973604fdcdfbb2d5b56b27" compoundref="d7/db7/_simulation_controller_8h" startline="227">m_currentGenome</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a12cba7891a4d3dca1aef000164477c65" compoundref="de/d1d/_simulation_controller_8cpp" startline="322" endline="338">setError</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a079464cbd3b909562d6cc4ed3c457ed0" compoundref="de/d1d/_simulation_controller_8cpp" startline="308" endline="320">setState</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0ac423b2af9f3f373c6576a8512645da9b" compoundref="d7/db7/_simulation_controller_8h" startline="36">Validating</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a1ff6164f79dda5b099dc0f0f3b5baccd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool PhenoLab::SimulationController::generateEmbryo</definition>
+        <argsstring>()</argsstring>
+        <name>generateEmbryo</name>
+        <qualifiedname>PhenoLab::SimulationController::generateEmbryo</qualifiedname>
+        <briefdescription>
+<para>Générer l&apos;embryon initial depuis le génome. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>true si génération réussie </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="77" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="105" bodyend="138"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a0a4667fbbca71b707660efc157fa51c0" compoundref="d7/db7/_simulation_controller_8h" startline="228">m_currentEmbryo</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a66bf1e3bc2973604fdcdfbb2d5b56b27" compoundref="d7/db7/_simulation_controller_8h" startline="227">m_currentGenome</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a3ba8f3cbf77e616531687c5c966984a3" compoundref="d7/db7/_simulation_controller_8h" startline="235">m_currentStep</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4048bfc36ee81a42ac65c8b3e1a4ce6b" compoundref="d7/db7/_simulation_controller_8h" startline="223">m_editorPanel</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1addb7a2107939a08bac246ec283a982e3" compoundref="d7/db7/_simulation_controller_8h" startline="224">m_viewport3D</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a12cba7891a4d3dca1aef000164477c65" compoundref="de/d1d/_simulation_controller_8cpp" startline="322" endline="338">setError</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1acc66a2ae64329101fec3b0c0786458bb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool PhenoLab::SimulationController::startDevelopment</definition>
+        <argsstring>(int maxSteps=100, bool stepByStep=false)</argsstring>
+        <name>startDevelopment</name>
+        <qualifiedname>PhenoLab::SimulationController::startDevelopment</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>maxSteps</declname>
+          <defval>100</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>stepByStep</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+<para>Démarrer le développement. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>maxSteps</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nombre maximum d&apos;étapes (-1 = illimité) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>stepByStep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>true pour mode pas-à-pas </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true si démarrage réussi </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="85" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="140" bodyend="178"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0a144d67164a93c6035d50ae99dd61cf5d" compoundref="d7/db7/_simulation_controller_8h" startline="37">Developing</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1af4fdbc6fa9db9f0f99a8a82f52ba6810" compoundref="d7/db7/_simulation_controller_8h" startline="240">m_autoRunning</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ab8a076bcfbfe56e0e5be407dd275b905" compoundref="d7/db7/_simulation_controller_8h" startline="229">m_currentDeveloper</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a0a4667fbbca71b707660efc157fa51c0" compoundref="d7/db7/_simulation_controller_8h" startline="228">m_currentEmbryo</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a66bf1e3bc2973604fdcdfbb2d5b56b27" compoundref="d7/db7/_simulation_controller_8h" startline="227">m_currentGenome</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a3ba8f3cbf77e616531687c5c966984a3" compoundref="d7/db7/_simulation_controller_8h" startline="235">m_currentStep</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ae10385093b79bf11558370841ef95248" compoundref="d7/db7/_simulation_controller_8h" startline="233">m_maxSteps</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac7592389fe0793b3db549f07bf3d924b" compoundref="d7/db7/_simulation_controller_8h" startline="234">m_stepByStep</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1af4a2feb1e1b93a59ef70302e89bb22f8" compoundref="d7/db7/_simulation_controller_8h" startline="239">m_timeSinceLastStep</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a12cba7891a4d3dca1aef000164477c65" compoundref="de/d1d/_simulation_controller_8cpp" startline="322" endline="338">setError</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a079464cbd3b909562d6cc4ed3c457ed0" compoundref="de/d1d/_simulation_controller_8cpp" startline="308" endline="320">setState</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac20c23f084cc6ddbc8905bea37af59a9" compoundref="de/d1d/_simulation_controller_8cpp" startline="180" endline="238">stepDevelopment</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac20c23f084cc6ddbc8905bea37af59a9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool PhenoLab::SimulationController::stepDevelopment</definition>
+        <argsstring>()</argsstring>
+        <name>stepDevelopment</name>
+        <qualifiedname>PhenoLab::SimulationController::stepDevelopment</qualifiedname>
+        <briefdescription>
+<para>Exécuter une étape de développement (mode step-by-step). </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>true si étape réussie </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="91" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="180" bodyend="238"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da07ca5050e697392c9ed47e6453f1453f" compoundref="d2/d21/_editor_panel_8h" startline="44">PhenoLab::EditorPanel::Completed</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0a07ca5050e697392c9ed47e6453f1453f" compoundref="d7/db7/_simulation_controller_8h" startline="39">Completed</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">generateMesh</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a0a4667fbbca71b707660efc157fa51c0" compoundref="d7/db7/_simulation_controller_8h" startline="228">m_currentEmbryo</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a3ba8f3cbf77e616531687c5c966984a3" compoundref="d7/db7/_simulation_controller_8h" startline="235">m_currentStep</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4048bfc36ee81a42ac65c8b3e1a4ce6b" compoundref="d7/db7/_simulation_controller_8h" startline="223">m_editorPanel</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ae10385093b79bf11558370841ef95248" compoundref="d7/db7/_simulation_controller_8h" startline="233">m_maxSteps</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1adec47282b73ac68224184035c25eb9ac" compoundref="d7/db7/_simulation_controller_8h" startline="244">m_progressCallback</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac7592389fe0793b3db549f07bf3d924b" compoundref="d7/db7/_simulation_controller_8h" startline="234">m_stepByStep</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a12cba7891a4d3dca1aef000164477c65" compoundref="de/d1d/_simulation_controller_8cpp" startline="322" endline="338">setError</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a079464cbd3b909562d6cc4ed3c457ed0" compoundref="de/d1d/_simulation_controller_8cpp" startline="308" endline="320">setState</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1acc66a2ae64329101fec3b0c0786458bb" compoundref="de/d1d/_simulation_controller_8cpp" startline="140" endline="178">startDevelopment</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4eed301766e0376c241370a47cf51963" compoundref="de/d1d/_simulation_controller_8cpp" startline="473" endline="501">update</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1adbe570e1377969b37d3824dc98cbefea" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::SimulationController::pause</definition>
+        <argsstring>()</argsstring>
+        <name>pause</name>
+        <qualifiedname>PhenoLab::SimulationController::pause</qualifiedname>
+        <briefdescription>
+<para>Mettre en pause le développement. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="96" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="240" bodyend="245"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0a144d67164a93c6035d50ae99dd61cf5d" compoundref="d7/db7/_simulation_controller_8h" startline="37">Developing</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a5c71caf4ade8e7f640bd26e3d286c3a5" compoundref="d7/db7/_simulation_controller_8h" startline="219">m_state</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0ae99180abf47a8b3a856e0bcb2656990a" compoundref="d7/db7/_simulation_controller_8h" startline="38">Paused</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a079464cbd3b909562d6cc4ed3c457ed0" compoundref="de/d1d/_simulation_controller_8cpp" startline="308" endline="320">setState</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1aaeb3b326d4371daab1139d4a5156b547" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::SimulationController::resume</definition>
+        <argsstring>()</argsstring>
+        <name>resume</name>
+        <qualifiedname>PhenoLab::SimulationController::resume</qualifiedname>
+        <briefdescription>
+<para>Reprendre le développement. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="101" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="247" bodyend="252"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0a144d67164a93c6035d50ae99dd61cf5d" compoundref="d7/db7/_simulation_controller_8h" startline="37">Developing</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a5c71caf4ade8e7f640bd26e3d286c3a5" compoundref="d7/db7/_simulation_controller_8h" startline="219">m_state</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0ae99180abf47a8b3a856e0bcb2656990a" compoundref="d7/db7/_simulation_controller_8h" startline="38">Paused</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a079464cbd3b909562d6cc4ed3c457ed0" compoundref="de/d1d/_simulation_controller_8cpp" startline="308" endline="320">setState</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a25d47497825b4c06efcfb01d640a0453" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::SimulationController::reset</definition>
+        <argsstring>()</argsstring>
+        <name>reset</name>
+        <qualifiedname>PhenoLab::SimulationController::reset</qualifiedname>
+        <briefdescription>
+<para>Réinitialiser la simulation. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="106" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="254" bodyend="264"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0ae599161956d626eda4cb0a5ffb85271c" compoundref="d7/db7/_simulation_controller_8h" startline="34">Idle</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ab8a076bcfbfe56e0e5be407dd275b905" compoundref="d7/db7/_simulation_controller_8h" startline="229">m_currentDeveloper</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a0a4667fbbca71b707660efc157fa51c0" compoundref="d7/db7/_simulation_controller_8h" startline="228">m_currentEmbryo</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4516558f72763f495690f37c3887dc3b" compoundref="d7/db7/_simulation_controller_8h" startline="230">m_currentPhenotype</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a3ba8f3cbf77e616531687c5c966984a3" compoundref="d7/db7/_simulation_controller_8h" startline="235">m_currentStep</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a079464cbd3b909562d6cc4ed3c457ed0" compoundref="de/d1d/_simulation_controller_8cpp" startline="308" endline="320">setState</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a30723dfb36448da5b6809943106a0990" compoundref="de/d1d/_simulation_controller_8cpp" startline="340" endline="365">updateUI</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4eed301766e0376c241370a47cf51963" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::SimulationController::update</definition>
+        <argsstring>(float deltaTime)</argsstring>
+        <name>update</name>
+        <qualifiedname>PhenoLab::SimulationController::update</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>deltaTime</declname>
+        </param>
+        <briefdescription>
+<para>Mettre à jour le développement automatique (appelé chaque frame). </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>deltaTime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Temps écoulé depuis la dernière frame (secondes) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="112" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="473" bodyend="501"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0a144d67164a93c6035d50ae99dd61cf5d" compoundref="d7/db7/_simulation_controller_8h" startline="37">Developing</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">generateMesh</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1af4fdbc6fa9db9f0f99a8a82f52ba6810" compoundref="d7/db7/_simulation_controller_8h" startline="240">m_autoRunning</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a3ba8f3cbf77e616531687c5c966984a3" compoundref="d7/db7/_simulation_controller_8h" startline="235">m_currentStep</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac756b941c3bed46e6c4904fa7baa895a" compoundref="d7/db7/_simulation_controller_8h" startline="238">m_developmentSpeed</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a5c71caf4ade8e7f640bd26e3d286c3a5" compoundref="d7/db7/_simulation_controller_8h" startline="219">m_state</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1af4a2feb1e1b93a59ef70302e89bb22f8" compoundref="d7/db7/_simulation_controller_8h" startline="239">m_timeSinceLastStep</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac20c23f084cc6ddbc8905bea37af59a9" compoundref="de/d1d/_simulation_controller_8cpp" startline="180" endline="238">stepDevelopment</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1ae6adc359b730da83ce693b9224a61bbb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::SimulationController::setDevelopmentSpeed</definition>
+        <argsstring>(float stepsPerSecond)</argsstring>
+        <name>setDevelopmentSpeed</name>
+        <qualifiedname>PhenoLab::SimulationController::setDevelopmentSpeed</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>stepsPerSecond</declname>
+        </param>
+        <briefdescription>
+<para>Définir la vitesse de développement automatique. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>stepsPerSecond</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nombre de steps par seconde </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="118" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="503" bodyend="505"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac756b941c3bed46e6c4904fa7baa895a" compoundref="d7/db7/_simulation_controller_8h" startline="238">m_developmentSpeed</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1aee85ef4bf74d0fc87035cf5d90a1c5ae" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>float</type>
+        <definition>float PhenoLab::SimulationController::getDevelopmentSpeed</definition>
+        <argsstring>() const</argsstring>
+        <name>getDevelopmentSpeed</name>
+        <qualifiedname>PhenoLab::SimulationController::getDevelopmentSpeed</qualifiedname>
+        <briefdescription>
+<para>Obtenir la vitesse de développement actuelle. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="123" column="11" bodyfile="src/ui/SimulationController.h" bodystart="123" bodyend="123"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac756b941c3bed46e6c4904fa7baa895a" compoundref="d7/db7/_simulation_controller_8h" startline="238">m_developmentSpeed</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a88ec1c25d1f9823b9be6161c1bca56dd" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0" kindref="member">State</ref></type>
+        <definition>State PhenoLab::SimulationController::getState</definition>
+        <argsstring>() const</argsstring>
+        <name>getState</name>
+        <qualifiedname>PhenoLab::SimulationController::getState</qualifiedname>
+        <briefdescription>
+<para>Obtenir l&apos;état actuel. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="130" column="11" bodyfile="src/ui/SimulationController.h" bodystart="130" bodyend="130"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a5c71caf4ade8e7f640bd26e3d286c3a5" compoundref="d7/db7/_simulation_controller_8h" startline="219">m_state</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1ab4bc9519629b557168c5955430f9baf1" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::string &amp;</type>
+        <definition>const std::string &amp; PhenoLab::SimulationController::getErrorMessage</definition>
+        <argsstring>() const</argsstring>
+        <name>getErrorMessage</name>
+        <qualifiedname>PhenoLab::SimulationController::getErrorMessage</qualifiedname>
+        <briefdescription>
+<para>Obtenir le message d&apos;erreur actuel. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="135" column="23" bodyfile="src/ui/SimulationController.h" bodystart="135" bodyend="135"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1acca0c02af04e31a9993807ef544e7b82" compoundref="d7/db7/_simulation_controller_8h" startline="220">m_errorMessage</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a29adb7480d1e741deca98ea0c18a94a6" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool PhenoLab::SimulationController::isSimulating</definition>
+        <argsstring>() const</argsstring>
+        <name>isSimulating</name>
+        <qualifiedname>PhenoLab::SimulationController::isSimulating</qualifiedname>
+        <briefdescription>
+<para>Vérifier si une simulation est en cours. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="140" column="10" bodyfile="src/ui/SimulationController.h" bodystart="140" bodyend="142"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0a144d67164a93c6035d50ae99dd61cf5d" compoundref="d7/db7/_simulation_controller_8h" startline="37">Developing</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a5c71caf4ade8e7f640bd26e3d286c3a5" compoundref="d7/db7/_simulation_controller_8h" startline="219">m_state</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0ae99180abf47a8b3a856e0bcb2656990a" compoundref="d7/db7/_simulation_controller_8h" startline="38">Paused</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1ab7ae6fc58858ed0919e903f9811b5d50" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const <ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">phenolab::GenomeEvo</ref> *</type>
+        <definition>const phenolab::GenomeEvo * PhenoLab::SimulationController::getGenome</definition>
+        <argsstring>() const</argsstring>
+        <name>getGenome</name>
+        <qualifiedname>PhenoLab::SimulationController::getGenome</qualifiedname>
+        <briefdescription>
+<para>Obtenir le génome actuel. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="147" column="31" bodyfile="src/ui/SimulationController.h" bodystart="147" bodyend="147"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a66bf1e3bc2973604fdcdfbb2d5b56b27" compoundref="d7/db7/_simulation_controller_8h" startline="227">m_currentGenome</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1adb8c548a7ed3346661fb64ad4bad7c2d" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const <ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">phenolab::Embryo</ref> *</type>
+        <definition>const phenolab::Embryo * PhenoLab::SimulationController::getEmbryo</definition>
+        <argsstring>() const</argsstring>
+        <name>getEmbryo</name>
+        <qualifiedname>PhenoLab::SimulationController::getEmbryo</qualifiedname>
+        <briefdescription>
+<para>Obtenir l&apos;embryon actuel. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="152" column="28" bodyfile="src/ui/SimulationController.h" bodystart="152" bodyend="152"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a0a4667fbbca71b707660efc157fa51c0" compoundref="d7/db7/_simulation_controller_8h" startline="228">m_currentEmbryo</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a0b94a4b31f3b43f800f38ce6de63b42f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::SimulationController::setStateChangeCallback</definition>
+        <argsstring>(std::function&lt; void(State)&gt; callback)</argsstring>
+        <name>setStateChangeCallback</name>
+        <qualifiedname>PhenoLab::SimulationController::setStateChangeCallback</qualifiedname>
+        <param>
+          <type>std::function&lt; void(<ref refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0" kindref="member">State</ref>)&gt;</type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+<para>Définir callback de changement d&apos;état. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="159" column="10" bodyfile="src/ui/SimulationController.h" bodystart="159" bodyend="161"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a16ba4de0c086090ae4d6b1338bcac3b9" compoundref="d7/db7/_simulation_controller_8h" startline="243">m_stateChangeCallback</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a64fbddd1e6705550befcdf3a37b38733" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::SimulationController::setProgressCallback</definition>
+        <argsstring>(std::function&lt; void(int currentStep, int totalSteps)&gt; callback)</argsstring>
+        <name>setProgressCallback</name>
+        <qualifiedname>PhenoLab::SimulationController::setProgressCallback</qualifiedname>
+        <param>
+          <type>std::function&lt; void(int currentStep, int totalSteps)&gt;</type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+<para>Définir callback de progression du développement. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="166" column="10" bodyfile="src/ui/SimulationController.h" bodystart="166" bodyend="168"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1adec47282b73ac68224184035c25eb9ac" compoundref="d7/db7/_simulation_controller_8h" startline="244">m_progressCallback</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1aaed810d1bf1d092c97d8abf6008108d8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::SimulationController::setErrorCallback</definition>
+        <argsstring>(std::function&lt; void(const std::string &amp;)&gt; callback)</argsstring>
+        <name>setErrorCallback</name>
+        <qualifiedname>PhenoLab::SimulationController::setErrorCallback</qualifiedname>
+        <param>
+          <type>std::function&lt; void(const std::string &amp;)&gt;</type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+<para>Définir callback d&apos;erreur. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="173" column="10" bodyfile="src/ui/SimulationController.h" bodystart="173" bodyend="175"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1aace0f06dbd156cd60c820131376c3fa3" compoundref="d7/db7/_simulation_controller_8h" startline="245">m_errorCallback</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a2a09830ae124db53064b054ac35ee410" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool PhenoLab::SimulationController::exportGenome</definition>
+        <argsstring>(const std::string &amp;filePath)</argsstring>
+        <name>exportGenome</name>
+        <qualifiedname>PhenoLab::SimulationController::exportGenome</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>filePath</declname>
+        </param>
+        <briefdescription>
+<para>Exporter le génome actuel en JSON. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>filePath</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Chemin du fichier de destination </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true si export réussi </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="184" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="270" bodyend="285"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a66bf1e3bc2973604fdcdfbb2d5b56b27" compoundref="d7/db7/_simulation_controller_8h" startline="227">m_currentGenome</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a12cba7891a4d3dca1aef000164477c65" compoundref="de/d1d/_simulation_controller_8cpp" startline="322" endline="338">setError</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1afa073818a212cda7ae671723ba0a9175" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool PhenoLab::SimulationController::exportPhenotype</definition>
+        <argsstring>(const std::string &amp;filePath)</argsstring>
+        <name>exportPhenotype</name>
+        <qualifiedname>PhenoLab::SimulationController::exportPhenotype</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>filePath</declname>
+        </param>
+        <briefdescription>
+<para>Exporter le phénotype en mesh. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>filePath</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Chemin du fichier de destination (.obj) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true si export réussi </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="191" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="287" bodyend="302"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4516558f72763f495690f37c3887dc3b" compoundref="d7/db7/_simulation_controller_8h" startline="230">m_currentPhenotype</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a12cba7891a4d3dca1aef000164477c65" compoundref="de/d1d/_simulation_controller_8cpp" startline="322" endline="338">setError</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a079464cbd3b909562d6cc4ed3c457ed0" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::SimulationController::setState</definition>
+        <argsstring>(State newState)</argsstring>
+        <name>setState</name>
+        <qualifiedname>PhenoLab::SimulationController::setState</qualifiedname>
+        <param>
+          <type><ref refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0" kindref="member">State</ref></type>
+          <declname>newState</declname>
+        </param>
+        <briefdescription>
+<para>Changer l&apos;état de la simulation. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="199" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="308" bodyend="320"/>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a5c71caf4ade8e7f640bd26e3d286c3a5" compoundref="d7/db7/_simulation_controller_8h" startline="219">m_state</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a16ba4de0c086090ae4d6b1338bcac3b9" compoundref="d7/db7/_simulation_controller_8h" startline="243">m_stateChangeCallback</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a30723dfb36448da5b6809943106a0990" compoundref="de/d1d/_simulation_controller_8cpp" startline="340" endline="365">updateUI</references>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afa61ba9ca3992f346e4b087cc02de28d" compoundref="de/d1d/_simulation_controller_8cpp" startline="53" endline="81">loadGenome</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1adbe570e1377969b37d3824dc98cbefea" compoundref="de/d1d/_simulation_controller_8cpp" startline="240" endline="245">pause</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a25d47497825b4c06efcfb01d640a0453" compoundref="de/d1d/_simulation_controller_8cpp" startline="254" endline="264">reset</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1aaeb3b326d4371daab1139d4a5156b547" compoundref="de/d1d/_simulation_controller_8cpp" startline="247" endline="252">resume</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a12cba7891a4d3dca1aef000164477c65" compoundref="de/d1d/_simulation_controller_8cpp" startline="322" endline="338">setError</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1acc66a2ae64329101fec3b0c0786458bb" compoundref="de/d1d/_simulation_controller_8cpp" startline="140" endline="178">startDevelopment</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac20c23f084cc6ddbc8905bea37af59a9" compoundref="de/d1d/_simulation_controller_8cpp" startline="180" endline="238">stepDevelopment</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a3f65a47eb035da6576b817c7f8dbdfbd" compoundref="de/d1d/_simulation_controller_8cpp" startline="83" endline="103">validateGenome</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a12cba7891a4d3dca1aef000164477c65" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::SimulationController::setError</definition>
+        <argsstring>(const std::string &amp;message)</argsstring>
+        <name>setError</name>
+        <qualifiedname>PhenoLab::SimulationController::setError</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>message</declname>
+        </param>
+        <briefdescription>
+<para>Définir un message d&apos;erreur et passer en état Error. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="204" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="322" bodyend="338"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da902b0d55fddef6f8d651fe1035b7d4bd" compoundref="d2/d21/_editor_panel_8h" startline="45">PhenoLab::EditorPanel::Error</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0a902b0d55fddef6f8d651fe1035b7d4bd" compoundref="d7/db7/_simulation_controller_8h" startline="40">Error</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4048bfc36ee81a42ac65c8b3e1a4ce6b" compoundref="d7/db7/_simulation_controller_8h" startline="223">m_editorPanel</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1aace0f06dbd156cd60c820131376c3fa3" compoundref="d7/db7/_simulation_controller_8h" startline="245">m_errorCallback</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1acca0c02af04e31a9993807ef544e7b82" compoundref="d7/db7/_simulation_controller_8h" startline="220">m_errorMessage</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a079464cbd3b909562d6cc4ed3c457ed0" compoundref="de/d1d/_simulation_controller_8cpp" startline="308" endline="320">setState</references>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a2a09830ae124db53064b054ac35ee410" compoundref="de/d1d/_simulation_controller_8cpp" startline="270" endline="285">exportGenome</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afa073818a212cda7ae671723ba0a9175" compoundref="de/d1d/_simulation_controller_8cpp" startline="287" endline="302">exportPhenotype</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a1ff6164f79dda5b099dc0f0f3b5baccd" compoundref="de/d1d/_simulation_controller_8cpp" startline="105" endline="138">generateEmbryo</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afa61ba9ca3992f346e4b087cc02de28d" compoundref="de/d1d/_simulation_controller_8cpp" startline="53" endline="81">loadGenome</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1acc66a2ae64329101fec3b0c0786458bb" compoundref="de/d1d/_simulation_controller_8cpp" startline="140" endline="178">startDevelopment</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac20c23f084cc6ddbc8905bea37af59a9" compoundref="de/d1d/_simulation_controller_8cpp" startline="180" endline="238">stepDevelopment</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a3f65a47eb035da6576b817c7f8dbdfbd" compoundref="de/d1d/_simulation_controller_8cpp" startline="83" endline="103">validateGenome</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a30723dfb36448da5b6809943106a0990" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::SimulationController::updateUI</definition>
+        <argsstring>()</argsstring>
+        <name>updateUI</name>
+        <qualifiedname>PhenoLab::SimulationController::updateUI</qualifiedname>
+        <briefdescription>
+<para>Mettre à jour l&apos;UI avec les informations actuelles. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="209" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="340" bodyend="365"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da07ca5050e697392c9ed47e6453f1453f" compoundref="d2/d21/_editor_panel_8h" startline="44">PhenoLab::EditorPanel::Completed</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0a07ca5050e697392c9ed47e6453f1453f" compoundref="d7/db7/_simulation_controller_8h" startline="39">Completed</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da144d67164a93c6035d50ae99dd61cf5d" compoundref="d2/d21/_editor_panel_8h" startline="42">PhenoLab::EditorPanel::Developing</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0a144d67164a93c6035d50ae99dd61cf5d" compoundref="d7/db7/_simulation_controller_8h" startline="37">Developing</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da902b0d55fddef6f8d651fe1035b7d4bd" compoundref="d2/d21/_editor_panel_8h" startline="45">PhenoLab::EditorPanel::Error</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0a902b0d55fddef6f8d651fe1035b7d4bd" compoundref="d7/db7/_simulation_controller_8h" startline="40">Error</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae599161956d626eda4cb0a5ffb85271c" compoundref="d2/d21/_editor_panel_8h" startline="39">PhenoLab::EditorPanel::Idle</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0ae599161956d626eda4cb0a5ffb85271c" compoundref="d7/db7/_simulation_controller_8h" startline="34">Idle</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4048bfc36ee81a42ac65c8b3e1a4ce6b" compoundref="d7/db7/_simulation_controller_8h" startline="223">m_editorPanel</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a5c71caf4ade8e7f640bd26e3d286c3a5" compoundref="d7/db7/_simulation_controller_8h" startline="219">m_state</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0ae99180abf47a8b3a856e0bcb2656990a" compoundref="d7/db7/_simulation_controller_8h" startline="38">Paused</references>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afa61ba9ca3992f346e4b087cc02de28d" compoundref="de/d1d/_simulation_controller_8cpp" startline="53" endline="81">loadGenome</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a25d47497825b4c06efcfb01d640a0453" compoundref="de/d1d/_simulation_controller_8cpp" startline="254" endline="264">reset</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a079464cbd3b909562d6cc4ed3c457ed0" compoundref="de/d1d/_simulation_controller_8cpp" startline="308" endline="320">setState</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool PhenoLab::SimulationController::generateMesh</definition>
+        <argsstring>()</argsstring>
+        <name>generateMesh</name>
+        <qualifiedname>PhenoLab::SimulationController::generateMesh</qualifiedname>
+        <briefdescription>
+<para>Générer le mesh à partir de l&apos;embryon. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/SimulationController.h" line="214" column="10" bodyfile="src/ui/SimulationController.cpp" bodystart="367" bodyend="467"/>
+        <references refid="db/d56/structphenolab_1_1_vertex_1a199a95cd76bac1fc3018bf524d447f7b" compoundref="dc/d5e/_g_l_mesh_8h" startline="21">phenolab::Vertex::color</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a149a42bbed767ff5e5f6e6598347d0d3" compoundref="db/df6/_phenotype_8h" startline="60" endline="60">PhenoLab::Phenotype::colors</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1a6734ffe5a5726f1e891b2be97430d9c6" compoundref="d4/d71/_mesh_generator_8cpp" startline="18" endline="33">phenolab::MeshGenerator::generateFromEmbryo</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1aa1dfe37db0927bd92f4a366ecaca7e3e" compoundref="db/df6/_phenotype_8h" startline="61" endline="61">PhenoLab::Phenotype::indices</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a0a4667fbbca71b707660efc157fa51c0" compoundref="d7/db7/_simulation_controller_8h" startline="228">m_currentEmbryo</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a66bf1e3bc2973604fdcdfbb2d5b56b27" compoundref="d7/db7/_simulation_controller_8h" startline="227">m_currentGenome</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4516558f72763f495690f37c3887dc3b" compoundref="d7/db7/_simulation_controller_8h" startline="230">m_currentPhenotype</references>
+        <references refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1addb7a2107939a08bac246ec283a982e3" compoundref="d7/db7/_simulation_controller_8h" startline="224">m_viewport3D</references>
+        <references refid="db/d56/structphenolab_1_1_vertex_1a0a47e5c0eac609105d8a328917736ed6" compoundref="dc/d5e/_g_l_mesh_8h" startline="22">phenolab::Vertex::material</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxZ</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9306d1d4c1b3cfb32b2aac63711bbf4e" compoundref="db/df6/_phenotype_8h" startline="71" endline="71">PhenoLab::Phenotype::metallic</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minZ</references>
+        <references refid="db/d56/structphenolab_1_1_vertex_1ad298fd61e793b03ee7b722cfcad61dfe" compoundref="dc/d5e/_g_l_mesh_8h" startline="20">phenolab::Vertex::normal</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a6166ada05f67bddfd2d0e3541e5bba53" compoundref="db/df6/_phenotype_8h" startline="59" endline="59">PhenoLab::Phenotype::normals</references>
+        <references refid="db/d56/structphenolab_1_1_vertex_1a97541e04a072ec9a8416082cfa516d4a" compoundref="dc/d5e/_g_l_mesh_8h" startline="19">phenolab::Vertex::position</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a994ced2d75b5ee1bd92908a3017ff505" compoundref="db/df6/_phenotype_8h" startline="70" endline="70">PhenoLab::Phenotype::roughness</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a41fa15b2235ffd9ad138ad3e2e72f2b4" compoundref="db/df6/_phenotype_8h" startline="58" endline="58">PhenoLab::Phenotype::vertices</references>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac20c23f084cc6ddbc8905bea37af59a9" compoundref="de/d1d/_simulation_controller_8cpp" startline="180" endline="238">stepDevelopment</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4eed301766e0376c241370a47cf51963" compoundref="de/d1d/_simulation_controller_8cpp" startline="473" endline="501">update</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Contrôleur de simulation Evo-Devo. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Gère le cycle complet : GenomeEvo → DeveloperEvo → Embryo → <ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">Phenotype</ref> → Rendu Coordonne <ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref> et <ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref>, gère les états et erreurs. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="2">
+        <label>PhenoLab::EditorPanel</label>
+        <link refid="da/dab/class_pheno_lab_1_1_editor_panel"/>
+        <childnode refid="1" relation="usage">
+          <edgelabel>m_simulationController</edgelabel>
+        </childnode>
+      </node>
+      <node id="1">
+        <label>PhenoLab::SimulationController</label>
+        <link refid="d4/d22/class_pheno_lab_1_1_simulation_controller"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>m_editorPanel</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>m_viewport3D</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>PhenoLab::Viewport3D</label>
+        <link refid="d6/daf/class_pheno_lab_1_1_viewport3_d"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>m_currentMeshBBox</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>m_embryo</edgelabel>
+        </childnode>
+      </node>
+      <node id="8">
+        <label>phenolab::Axes</label>
+        <link refid="d5/db1/structphenolab_1_1_axes"/>
+        <childnode refid="9" relation="usage">
+          <edgelabel>AP</edgelabel>
+          <edgelabel>DV</edgelabel>
+          <edgelabel>LR</edgelabel>
+        </childnode>
+      </node>
+      <node id="9">
+        <label>phenolab::Axis</label>
+        <link refid="d3/d66/structphenolab_1_1_axis"/>
+        <childnode refid="10" relation="usage">
+          <edgelabel>direction</edgelabel>
+          <edgelabel>source</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>phenolab::BoundingBox</label>
+        <link refid="dc/d50/structphenolab_1_1_bounding_box"/>
+      </node>
+      <node id="11">
+        <label>phenolab::CellRules</label>
+        <link refid="d9/d32/structphenolab_1_1_cell_rules"/>
+        <childnode refid="12" relation="usage">
+          <edgelabel>proliferation</edgelabel>
+        </childnode>
+        <childnode refid="13" relation="usage">
+          <edgelabel>polarity</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>phenolab::Embryo</label>
+        <link refid="d5/dda/classphenolab_1_1_embryo"/>
+        <childnode refid="6" relation="usage">
+          <edgelabel>genome_</edgelabel>
+        </childnode>
+      </node>
+      <node id="6">
+        <label>phenolab::GenomeEvo</label>
+        <link refid="db/d31/classphenolab_1_1_genome_evo"/>
+        <childnode refid="7" relation="usage">
+          <edgelabel>meta</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>axes</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>cellRules</edgelabel>
+        </childnode>
+        <childnode refid="14" relation="usage">
+          <edgelabel>mechanics</edgelabel>
+        </childnode>
+        <childnode refid="15" relation="usage">
+          <edgelabel>render</edgelabel>
+        </childnode>
+      </node>
+      <node id="14">
+        <label>phenolab::Mechanics</label>
+        <link refid="d4/dd8/structphenolab_1_1_mechanics"/>
+        <childnode refid="10" relation="usage">
+          <edgelabel>gravity</edgelabel>
+        </childnode>
+      </node>
+      <node id="7">
+        <label>phenolab::MetaData</label>
+        <link refid="d7/db7/structphenolab_1_1_meta_data"/>
+      </node>
+      <node id="13">
+        <label>phenolab::PolarityRule</label>
+        <link refid="d7/d05/structphenolab_1_1_polarity_rule"/>
+      </node>
+      <node id="12">
+        <label>phenolab::ProliferationRule</label>
+        <link refid="d1/d0e/structphenolab_1_1_proliferation_rule"/>
+      </node>
+      <node id="15">
+        <label>phenolab::RenderParams</label>
+        <link refid="d3/dc0/structphenolab_1_1_render_params"/>
+      </node>
+      <node id="10">
+        <label>phenolab::Vec3</label>
+        <link refid="d1/d74/structphenolab_1_1_vec3"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/ui/SimulationController.h" line="28" column="1" bodyfile="src/ui/SimulationController.h" bodystart="28" bodyend="246"/>
+    <listofallmembers>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a2a09830ae124db53064b054ac35ee410" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>exportGenome</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afa073818a212cda7ae671723ba0a9175" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>exportPhenotype</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a1ff6164f79dda5b099dc0f0f3b5baccd" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>generateEmbryo</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>generateMesh</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1aee85ef4bf74d0fc87035cf5d90a1c5ae" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>getDevelopmentSpeed</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1adb8c548a7ed3346661fb64ad4bad7c2d" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>getEmbryo</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ab4bc9519629b557168c5955430f9baf1" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>getErrorMessage</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ab7ae6fc58858ed0919e903f9811b5d50" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>getGenome</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a88ec1c25d1f9823b9be6161c1bca56dd" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>getState</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a29adb7480d1e741deca98ea0c18a94a6" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>isSimulating</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afa61ba9ca3992f346e4b087cc02de28d" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>loadGenome</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1af4fdbc6fa9db9f0f99a8a82f52ba6810" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_autoRunning</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ab8a076bcfbfe56e0e5be407dd275b905" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_currentDeveloper</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a0a4667fbbca71b707660efc157fa51c0" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_currentEmbryo</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a66bf1e3bc2973604fdcdfbb2d5b56b27" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_currentGenome</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4516558f72763f495690f37c3887dc3b" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_currentPhenotype</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a3ba8f3cbf77e616531687c5c966984a3" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_currentStep</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac756b941c3bed46e6c4904fa7baa895a" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_developmentSpeed</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4048bfc36ee81a42ac65c8b3e1a4ce6b" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_editorPanel</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1aace0f06dbd156cd60c820131376c3fa3" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_errorCallback</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1acca0c02af04e31a9993807ef544e7b82" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_errorMessage</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ae10385093b79bf11558370841ef95248" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_maxSteps</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1adec47282b73ac68224184035c25eb9ac" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_progressCallback</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a5c71caf4ade8e7f640bd26e3d286c3a5" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_state</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a16ba4de0c086090ae4d6b1338bcac3b9" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_stateChangeCallback</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac7592389fe0793b3db549f07bf3d924b" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_stepByStep</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1af4a2feb1e1b93a59ef70302e89bb22f8" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_timeSinceLastStep</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1addb7a2107939a08bac246ec283a982e3" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>m_viewport3D</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1adbe570e1377969b37d3824dc98cbefea" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>pause</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a25d47497825b4c06efcfb01d640a0453" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>reset</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1aaeb3b326d4371daab1139d4a5156b547" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>resume</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ae6adc359b730da83ce693b9224a61bbb" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>setDevelopmentSpeed</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a576904682125ee84ee886ca86d47f827" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>setEditorPanel</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a12cba7891a4d3dca1aef000164477c65" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>setError</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1aaed810d1bf1d092c97d8abf6008108d8" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>setErrorCallback</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a64fbddd1e6705550befcdf3a37b38733" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>setProgressCallback</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a079464cbd3b909562d6cc4ed3c457ed0" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>setState</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a0b94a4b31f3b43f800f38ce6de63b42f" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>setStateChangeCallback</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac0da41004bdaa569f8ffc4f2a094a275" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>setViewport3D</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a06756a0ee832a98186b4256d6aebe7ae" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>SimulationController</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1acc66a2ae64329101fec3b0c0786458bb" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>startDevelopment</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1afdfc82a311e7900d75f28fad3c9c9cb0" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>State</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac20c23f084cc6ddbc8905bea37af59a9" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>stepDevelopment</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a4eed301766e0376c241370a47cf51963" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>update</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a30723dfb36448da5b6809943106a0990" prot="private" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>updateUI</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a3f65a47eb035da6576b817c7f8dbdfbd" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>validateGenome</name></member>
+      <member refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1ac275a8b912b2a4b484ddf8665cb59316" prot="public" virt="non-virtual"><scope>PhenoLab::SimulationController</scope><name>~SimulationController</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

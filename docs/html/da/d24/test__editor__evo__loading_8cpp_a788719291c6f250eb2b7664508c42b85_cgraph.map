@@ -1,0 +1,11 @@
+<map id="TEST" name="TEST">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,78,61,104"/>
+<area shape="rect" id="Node000002" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a4846f10aa8f33f176c3bfb7f72dbb4d3" title="Charger un fichier JSON dans l&#39;éditeur." alt="" coords="109,71,263,111"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="60,88,95,89,91,93,62,94"/>
+<area shape="rect" id="Node000003" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a92e6fa80b96b72b4888104aaf40c97a4" title=" " alt="" coords="311,5,465,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="250,68,311,50,306,52,252,73"/>
+<area shape="rect" id="Node000004" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a70c1a13389dffd78e0dea9142ca039c8" title=" " alt="" coords="311,71,465,111"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="263,88,298,91,293,91,264,94"/>
+<area shape="rect" id="Node000005" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a708f5d06a9aa5f48bb772a44f19dcd16" title="Afficher un message d&#39;erreur avec ligne optionnelle." alt="" coords="311,136,465,177"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="251,109,311,131,306,131,251,114"/>
+</map>

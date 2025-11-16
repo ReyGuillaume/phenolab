@@ -1,0 +1,7 @@
+<map id="phenolab::Cell::shouldDifferentiate" name="phenolab::Cell::shouldDifferentiate">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,46,227,72"/>
+<area shape="rect" id="Node000002" href="$df/de0/structphenolab_1_1_differentiation_rule.html#a525ea2499b71196425ac1dc319c5d81b" title=" " alt="" coords="275,5,437,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,43,262,38,257,40,214,48"/>
+<area shape="rect" id="Node000003" href="$df/de0/structphenolab_1_1_differentiation_rule.html#acd006e10bfd064e7147be9497b2509c7" title=" " alt="" coords="275,71,437,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="217,70,262,78,257,78,217,75"/>
+</map>

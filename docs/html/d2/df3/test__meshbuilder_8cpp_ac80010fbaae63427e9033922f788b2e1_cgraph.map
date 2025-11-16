@@ -1,0 +1,25 @@
+<map id="TEST_F" name="TEST_F">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,282,76,308"/>
+<area shape="rect" id="Node000002" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a460ae495b54ba3686303960789681d23" title="Ajoute un mesh au phénotype." alt="" coords="128,136,278,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="50,280,81,244,122,204,153,183,150,187,125,208,84,248,54,283"/>
+<area shape="rect" id="Node000007" href="$d9/d26/classphenolab_1_1_mesh_builder.html#a8887055ad31702596b809f65e8ce9ee1" title="Calcule la bounding box d&#39;un phenotype." alt="" coords="124,217,282,258"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="75,280,131,261,128,266,78,285"/>
+<area shape="rect" id="Node000009" href="$dc/d50/structphenolab_1_1_bounding_box.html#aed798942d8c247edad11a18e821d7653" title="Calcule le centre de la bounding box." alt="" coords="330,332,488,373"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="76,294,170,302,282,318,321,327,315,328,282,323,169,308,77,300"/>
+<area shape="rect" id="Node000010" href="$dc/d50/structphenolab_1_1_bounding_box.html#a348063d700b4de632241a7cd3295e519" title="Calcule le rayon (distance du centre au coin le plus éloigné)." alt="" coords="124,332,282,373"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="76,305,132,325,127,328,76,310"/>
+<area shape="rect" id="Node000011" href="$dc/d50/structphenolab_1_1_bounding_box.html#ae9ca02569b5a845e49498f27945e268d" title="Vérifie si la bounding box est valide (contient au moins un point)." alt="" coords="124,397,282,438"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="52,306,83,343,125,382,135,390,129,390,122,386,79,347,50,311"/>
+<area shape="rect" id="Node000003" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a149a42bbed767ff5e5f6e6598347d0d3" title=" " alt="" coords="334,5,484,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="226,133,272,96,329,57,343,51,339,55,331,61,275,100,229,137"/>
+<area shape="rect" id="Node000004" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#aa1dfe37db0927bd92f4a366ecaca7e3e" title=" " alt="" coords="334,71,484,111"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="268,133,330,115,326,118,270,138"/>
+<area shape="rect" id="Node000005" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a6166ada05f67bddfd2d0e3541e5bba53" title=" " alt="" coords="334,136,484,177"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="277,154,321,155,316,157,279,159"/>
+<area shape="rect" id="Node000006" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a41fa15b2235ffd9ad138ad3e2e72f2b4" title=" " alt="" coords="334,201,484,242"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="269,175,330,195,325,197,269,180"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="282,229,321,228,316,230,283,234"/>
+<area shape="rect" id="Node000008" href="$dc/d50/structphenolab_1_1_bounding_box.html#a30d64c438be1a11c83f77a3eeedddcdb" title="Étend la bounding box pour inclure un point." alt="" coords="330,267,488,307"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="282,254,317,264,312,265,283,259"/>
+<area shape="poly" id="edge11_Node000010_Node000009" title=" " alt="" coords="282,350,317,352,312,353,283,355"/>
+</map>

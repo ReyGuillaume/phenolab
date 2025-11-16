@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="df/d03/struct_pheno_lab_1_1_color" kind="struct" language="C++" prot="public">
+    <compoundname>PhenoLab::Color</compoundname>
+    <includes refid="d5/ddc/_basic_types_8h" local="no">BasicTypes.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="df/d03/struct_pheno_lab_1_1_color_1a2a75146d1100e8e2c951ad092788fbd2" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float PhenoLab::Color::r</definition>
+        <argsstring></argsstring>
+        <name>r</name>
+        <qualifiedname>PhenoLab::Color::r</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="70" column="11" bodyfile="src/core/BasicTypes.h" bodystart="70" bodyend="-1"/>
+        <referencedby refid="df/d03/struct_pheno_lab_1_1_color_1af7134c52dd9019593797cc2b484db9c1" compoundref="d5/ddc/_basic_types_8h" startline="72" endline="72">Color</referencedby>
+        <referencedby refid="df/d03/struct_pheno_lab_1_1_color_1a07e057ab12f93f72f5f96ff5b0e69200" compoundref="d5/ddc/_basic_types_8h" startline="73" endline="73">Color</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a86879ee43392f2fa0d44e25178e86c85" compoundref="d4/d71/_mesh_generator_8cpp" startline="349" endline="391">phenolab::MeshGenerator::interpolateColor</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="df/d03/struct_pheno_lab_1_1_color_1a405527c850fb3da4fd8f89115ce01237" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float PhenoLab::Color::g</definition>
+        <argsstring></argsstring>
+        <name>g</name>
+        <qualifiedname>PhenoLab::Color::g</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="70" column="13" bodyfile="src/core/BasicTypes.h" bodystart="70" bodyend="-1"/>
+        <referencedby refid="df/d03/struct_pheno_lab_1_1_color_1af7134c52dd9019593797cc2b484db9c1" compoundref="d5/ddc/_basic_types_8h" startline="72" endline="72">Color</referencedby>
+        <referencedby refid="df/d03/struct_pheno_lab_1_1_color_1a07e057ab12f93f72f5f96ff5b0e69200" compoundref="d5/ddc/_basic_types_8h" startline="73" endline="73">Color</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a86879ee43392f2fa0d44e25178e86c85" compoundref="d4/d71/_mesh_generator_8cpp" startline="349" endline="391">phenolab::MeshGenerator::interpolateColor</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="df/d03/struct_pheno_lab_1_1_color_1aa3f45730f56557375757284cded3fba7" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float PhenoLab::Color::b</definition>
+        <argsstring></argsstring>
+        <name>b</name>
+        <qualifiedname>PhenoLab::Color::b</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="70" column="15" bodyfile="src/core/BasicTypes.h" bodystart="70" bodyend="-1"/>
+        <referencedby refid="df/d03/struct_pheno_lab_1_1_color_1af7134c52dd9019593797cc2b484db9c1" compoundref="d5/ddc/_basic_types_8h" startline="72" endline="72">Color</referencedby>
+        <referencedby refid="df/d03/struct_pheno_lab_1_1_color_1a07e057ab12f93f72f5f96ff5b0e69200" compoundref="d5/ddc/_basic_types_8h" startline="73" endline="73">Color</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a86879ee43392f2fa0d44e25178e86c85" compoundref="d4/d71/_mesh_generator_8cpp" startline="349" endline="391">phenolab::MeshGenerator::interpolateColor</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="df/d03/struct_pheno_lab_1_1_color_1af7134c52dd9019593797cc2b484db9c1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>PhenoLab::Color::Color</definition>
+        <argsstring>()</argsstring>
+        <name>Color</name>
+        <qualifiedname>PhenoLab::Color::Color</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="72" column="5" bodyfile="src/core/BasicTypes.h" bodystart="72" bodyend="72"/>
+        <references refid="df/d03/struct_pheno_lab_1_1_color_1aa3f45730f56557375757284cded3fba7" compoundref="d5/ddc/_basic_types_8h" startline="70">b</references>
+        <references refid="df/d03/struct_pheno_lab_1_1_color_1a405527c850fb3da4fd8f89115ce01237" compoundref="d5/ddc/_basic_types_8h" startline="70">g</references>
+        <references refid="df/d03/struct_pheno_lab_1_1_color_1a2a75146d1100e8e2c951ad092788fbd2" compoundref="d5/ddc/_basic_types_8h" startline="70">r</references>
+      </memberdef>
+      <memberdef kind="function" id="df/d03/struct_pheno_lab_1_1_color_1a07e057ab12f93f72f5f96ff5b0e69200" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>PhenoLab::Color::Color</definition>
+        <argsstring>(float r_, float g_, float b_)</argsstring>
+        <name>Color</name>
+        <qualifiedname>PhenoLab::Color::Color</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>r_</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>g_</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>b_</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="73" column="5" bodyfile="src/core/BasicTypes.h" bodystart="73" bodyend="73"/>
+        <references refid="df/d03/struct_pheno_lab_1_1_color_1aa3f45730f56557375757284cded3fba7" compoundref="d5/ddc/_basic_types_8h" startline="70">b</references>
+        <references refid="df/d03/struct_pheno_lab_1_1_color_1a405527c850fb3da4fd8f89115ce01237" compoundref="d5/ddc/_basic_types_8h" startline="70">g</references>
+        <references refid="df/d03/struct_pheno_lab_1_1_color_1a2a75146d1100e8e2c951ad092788fbd2" compoundref="d5/ddc/_basic_types_8h" startline="70">r</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Couleur RGB. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/core/BasicTypes.h" line="69" column="1" bodyfile="src/core/BasicTypes.h" bodystart="69" bodyend="74"/>
+    <listofallmembers>
+      <member refid="df/d03/struct_pheno_lab_1_1_color_1aa3f45730f56557375757284cded3fba7" prot="public" virt="non-virtual"><scope>PhenoLab::Color</scope><name>b</name></member>
+      <member refid="df/d03/struct_pheno_lab_1_1_color_1af7134c52dd9019593797cc2b484db9c1" prot="public" virt="non-virtual"><scope>PhenoLab::Color</scope><name>Color</name></member>
+      <member refid="df/d03/struct_pheno_lab_1_1_color_1a07e057ab12f93f72f5f96ff5b0e69200" prot="public" virt="non-virtual"><scope>PhenoLab::Color</scope><name>Color</name></member>
+      <member refid="df/d03/struct_pheno_lab_1_1_color_1a405527c850fb3da4fd8f89115ce01237" prot="public" virt="non-virtual"><scope>PhenoLab::Color</scope><name>g</name></member>
+      <member refid="df/d03/struct_pheno_lab_1_1_color_1a2a75146d1100e8e2c951ad092788fbd2" prot="public" virt="non-virtual"><scope>PhenoLab::Color</scope><name>r</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

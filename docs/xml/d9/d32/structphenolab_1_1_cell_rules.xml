@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d9/d32/structphenolab_1_1_cell_rules" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::CellRules</compoundname>
+    <includes refid="d7/d35/_genome_evo_8h" local="no">GenomeEvo.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" prot="public" static="no" mutable="no">
+        <type><ref refid="d1/d0e/structphenolab_1_1_proliferation_rule" kindref="compound">ProliferationRule</ref></type>
+        <definition>ProliferationRule phenolab::CellRules::proliferation</definition>
+        <argsstring></argsstring>
+        <name>proliferation</name>
+        <qualifiedname>phenolab::CellRules::proliferation</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="130" column="23" bodyfile="src/core/evo/GenomeEvo.h" bodystart="130" bodyend="-1"/>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1ac25d0e99defe7ea27469ce6c4e5036ed" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="10" endline="48">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1aa8005069875cf20d42e8a53f9251fb1b" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="49" endline="90">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1ad8bca50625ec80ecd314d0a053de6dc2" compoundref="d0/d27/test__embryo__init_8cpp" startline="153" endline="164">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ad252af3a0e68834210934802c4cd6e38" compoundref="d3/d44/test__embryo__step_8cpp" startline="272" endline="319">TEST</referencedby>
+        <referencedby refid="d8/d47/test__genomeevo__parser_8cpp_1a5dbfcc8d2caaadc07645f3eab060e985" compoundref="d8/d47/test__genomeevo__parser_8cpp" startline="37" endline="42">TEST</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1aef2bf5526e8f97bf3bfbb4cc959b2164" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="179" endline="210">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aa4b2f62b267e73ec854b7e4434d376fe" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="157" endline="175">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a3b0e41ad0f34a7220fb4c17d61dadfaf" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="255" endline="279">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1ae535330c96cfce1a944d725c3ebc9de0" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="96" endline="103">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1af106d5096bec7d9c9a1638fd58c5bb96" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="215" endline="222">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a51e3bb8338fc3cf3d6bdcba554287b4d" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="205" endline="212">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="25" endline="76">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; <ref refid="df/de0/structphenolab_1_1_differentiation_rule" kindref="compound">DifferentiationRule</ref> &gt;</type>
+        <definition>std::vector&lt;DifferentiationRule&gt; phenolab::CellRules::differentiation</definition>
+        <argsstring></argsstring>
+        <name>differentiation</name>
+        <qualifiedname>phenolab::CellRules::differentiation</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="131" column="17" bodyfile="src/core/evo/GenomeEvo.h" bodystart="131" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1ab9f86054177771401b6116085b15a0f8" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="92" endline="132">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1ad8bca50625ec80ecd314d0a053de6dc2" compoundref="d0/d27/test__embryo__init_8cpp" startline="153" endline="164">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a5cf298b9ca097b4fb48e45873852933c" compoundref="d3/d44/test__embryo__step_8cpp" startline="325" endline="372">TEST</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1aef2bf5526e8f97bf3bfbb4cc959b2164" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="179" endline="210">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aa4b2f62b267e73ec854b7e4434d376fe" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="157" endline="175">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1afbc870e7e7360895c68257bb92967995" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="225" endline="240">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a6bfe0ac4f6e8c516b7b6791326fc5960" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="243" endline="259">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a7032cda89f67c8a024a6fb8742cc1b10" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="332" endline="348">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a0a2c5210659561dc326434e8c8a075be" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="124" endline="142">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2015cfd701dd2fae6e3fac97cd316387" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="106" endline="121">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d9/d32/structphenolab_1_1_cell_rules_1ac9b305ac279519591d0ff7de02e16232" prot="public" static="no" mutable="no">
+        <type><ref refid="d7/d05/structphenolab_1_1_polarity_rule" kindref="compound">PolarityRule</ref></type>
+        <definition>PolarityRule phenolab::CellRules::polarity</definition>
+        <argsstring></argsstring>
+        <name>polarity</name>
+        <qualifiedname>phenolab::CellRules::polarity</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="132" column="18" bodyfile="src/core/evo/GenomeEvo.h" bodystart="132" bodyend="-1"/>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d8/d47/test__genomeevo__parser_8cpp_1a5dbfcc8d2caaadc07645f3eab060e985" compoundref="d8/d47/test__genomeevo__parser_8cpp" startline="37" endline="42">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aa4b2f62b267e73ec854b7e4434d376fe" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="157" endline="175">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a3b0e41ad0f34a7220fb4c17d61dadfaf" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="255" endline="279">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2cfd42db1bd68e039ca287b0f1dfb7c8" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="145" endline="152">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1aa8eba2be046b57b25fce8873b53c9fb1" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="262" endline="269">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>phenolab::CellRules</label>
+        <link refid="d9/d32/structphenolab_1_1_cell_rules"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>proliferation</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>polarity</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>phenolab::PolarityRule</label>
+        <link refid="d7/d05/structphenolab_1_1_polarity_rule"/>
+      </node>
+      <node id="2">
+        <label>phenolab::ProliferationRule</label>
+        <link refid="d1/d0e/structphenolab_1_1_proliferation_rule"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/core/evo/GenomeEvo.h" line="129" column="1" bodyfile="src/core/evo/GenomeEvo.h" bodystart="129" bodyend="133"/>
+    <listofallmembers>
+      <member refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" prot="public" virt="non-virtual"><scope>phenolab::CellRules</scope><name>differentiation</name></member>
+      <member refid="d9/d32/structphenolab_1_1_cell_rules_1ac9b305ac279519591d0ff7de02e16232" prot="public" virt="non-virtual"><scope>phenolab::CellRules</scope><name>polarity</name></member>
+      <member refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" prot="public" virt="non-virtual"><scope>phenolab::CellRules</scope><name>proliferation</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

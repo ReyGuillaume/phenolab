@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="da/d26/struct_input_manager_test_1_1_rotate_tracker" kind="struct" language="C++" prot="protected">
+    <compoundname>InputManagerTest::RotateTracker</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a7b80bd817ffd74e8d2ed79bb0e19da50" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int InputManagerTest::RotateTracker::callCount</definition>
+        <argsstring></argsstring>
+        <name>callCount</name>
+        <qualifiedname>InputManagerTest::RotateTracker::callCount</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="16" column="13" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="16" bodyend="-1"/>
+        <referencedby refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a6567d898d7f33a7f9b0256defd9e4a83" compoundref="dc/d5f/test__inputmanager_8cpp" startline="19" endline="23">operator()</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a5a25607a0116da8e61d0746dd47c7613" prot="public" static="no" mutable="no">
+        <type>double</type>
+        <definition>double InputManagerTest::RotateTracker::lastAzimuth</definition>
+        <argsstring></argsstring>
+        <name>lastAzimuth</name>
+        <qualifiedname>InputManagerTest::RotateTracker::lastAzimuth</qualifiedname>
+        <initializer>= 0.0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="17" column="16" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="17" bodyend="-1"/>
+        <referencedby refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a6567d898d7f33a7f9b0256defd9e4a83" compoundref="dc/d5f/test__inputmanager_8cpp" startline="19" endline="23">operator()</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a87bda2663b705e851b3ebd9cd0d2cfdf" prot="public" static="no" mutable="no">
+        <type>double</type>
+        <definition>double InputManagerTest::RotateTracker::lastElevation</definition>
+        <argsstring></argsstring>
+        <name>lastElevation</name>
+        <qualifiedname>InputManagerTest::RotateTracker::lastElevation</qualifiedname>
+        <initializer>= 0.0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="18" column="16" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="18" bodyend="-1"/>
+        <referencedby refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a6567d898d7f33a7f9b0256defd9e4a83" compoundref="dc/d5f/test__inputmanager_8cpp" startline="19" endline="23">operator()</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a6567d898d7f33a7f9b0256defd9e4a83" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void InputManagerTest::RotateTracker::operator()</definition>
+        <argsstring>(double azimuth, double elevation)</argsstring>
+        <name>operator()</name>
+        <qualifiedname>InputManagerTest::RotateTracker::operator()</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>azimuth</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>elevation</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="19" column="14" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="19" bodyend="23"/>
+        <references refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a7b80bd817ffd74e8d2ed79bb0e19da50" compoundref="dc/d5f/test__inputmanager_8cpp" startline="16">callCount</references>
+        <references refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a5a25607a0116da8e61d0746dd47c7613" compoundref="dc/d5f/test__inputmanager_8cpp" startline="17">lastAzimuth</references>
+        <references refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a87bda2663b705e851b3ebd9cd0d2cfdf" compoundref="dc/d5f/test__inputmanager_8cpp" startline="18">lastElevation</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="tests/renderer/test_inputmanager.cpp" line="15" column="5" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="15" bodyend="24"/>
+    <listofallmembers>
+      <member refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a7b80bd817ffd74e8d2ed79bb0e19da50" prot="public" virt="non-virtual"><scope>InputManagerTest::RotateTracker</scope><name>callCount</name></member>
+      <member refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a5a25607a0116da8e61d0746dd47c7613" prot="public" virt="non-virtual"><scope>InputManagerTest::RotateTracker</scope><name>lastAzimuth</name></member>
+      <member refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a87bda2663b705e851b3ebd9cd0d2cfdf" prot="public" virt="non-virtual"><scope>InputManagerTest::RotateTracker</scope><name>lastElevation</name></member>
+      <member refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a6567d898d7f33a7f9b0256defd9e4a83" prot="public" virt="non-virtual"><scope>InputManagerTest::RotateTracker</scope><name>operator()</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

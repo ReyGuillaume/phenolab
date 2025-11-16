@@ -1,0 +1,7 @@
+<map id="phenolab::CellRules" name="phenolab::CellRules">
+<area shape="rect" id="Node000001" title=" " alt="" coords="120,102,258,128"/>
+<area shape="rect" id="Node000002" href="$d1/d0e/structphenolab_1_1_proliferation_rule.html" title=" " alt="" coords="5,5,183,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,40,179,101,174,102,115,44"/>
+<area shape="rect" id="Node000003" href="$d7/d05/structphenolab_1_1_polarity_rule.html" title=" " alt="" coords="207,5,360,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="267,42,235,80,206,104,204,99,231,76,262,44"/>
+</map>

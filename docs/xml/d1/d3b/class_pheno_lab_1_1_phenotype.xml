@@ -1,0 +1,710 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d1/d3b/class_pheno_lab_1_1_phenotype" kind="class" language="C++" prot="public">
+    <compoundname>PhenoLab::Phenotype</compoundname>
+    <includes refid="db/df6/_phenotype_8h" local="no">Phenotype.h</includes>
+    <innerclass refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata" prot="public">PhenoLab::Phenotype::EvoDevoMetadata</innerclass>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="d1/d3b/class_pheno_lab_1_1_phenotype_1add4041910e66a1470b47d63ef1f546ad" prot="private" static="no" mutable="no">
+        <type>std::vector&lt; <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">Vec3</ref> &gt;</type>
+        <definition>std::vector&lt;Vec3&gt; PhenoLab::Phenotype::vertices_</definition>
+        <argsstring></argsstring>
+        <name>vertices_</name>
+        <qualifiedname>PhenoLab::Phenotype::vertices_</qualifiedname>
+        <briefdescription>
+<para>Positions des vertices. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="104" column="17" bodyfile="src/core/Phenotype.h" bodystart="104" bodyend="-1"/>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a460ae495b54ba3686303960789681d23" compoundref="d0/dcd/_phenotype_8cpp" startline="10" endline="30">addMesh</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a1b461ab7976f2395b1808a41eed21f82" compoundref="d0/dcd/_phenotype_8cpp" startline="32" endline="39">clear</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a2b54f12bd3dce0b3ff8340d7079dce52" compoundref="db/df6/_phenotype_8h" startline="45" endline="45">vertexCount</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a18c7a17aac974f25f4634cb8d1c647f2" compoundref="db/df6/_phenotype_8h" startline="64" endline="64">vertices</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a41fa15b2235ffd9ad138ad3e2e72f2b4" compoundref="db/df6/_phenotype_8h" startline="58" endline="58">vertices</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d3b/class_pheno_lab_1_1_phenotype_1ab2c6b6fcffd64fa71c0c6200792a4836" prot="private" static="no" mutable="no">
+        <type>std::vector&lt; <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">Vec3</ref> &gt;</type>
+        <definition>std::vector&lt;Vec3&gt; PhenoLab::Phenotype::normals_</definition>
+        <argsstring></argsstring>
+        <name>normals_</name>
+        <qualifiedname>PhenoLab::Phenotype::normals_</qualifiedname>
+        <briefdescription>
+<para>Normales des vertices. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="105" column="17" bodyfile="src/core/Phenotype.h" bodystart="105" bodyend="-1"/>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a460ae495b54ba3686303960789681d23" compoundref="d0/dcd/_phenotype_8cpp" startline="10" endline="30">addMesh</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a1b461ab7976f2395b1808a41eed21f82" compoundref="d0/dcd/_phenotype_8cpp" startline="32" endline="39">clear</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1af02c076fb91077d9aaa929421a5e5616" compoundref="db/df6/_phenotype_8h" startline="65" endline="65">normals</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a6166ada05f67bddfd2d0e3541e5bba53" compoundref="db/df6/_phenotype_8h" startline="59" endline="59">normals</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d3b/class_pheno_lab_1_1_phenotype_1ad865376a0e2699aa23075f5d9f755bcb" prot="private" static="no" mutable="no">
+        <type>std::vector&lt; <ref refid="df/d03/struct_pheno_lab_1_1_color" kindref="compound">Color</ref> &gt;</type>
+        <definition>std::vector&lt;Color&gt; PhenoLab::Phenotype::colors_</definition>
+        <argsstring></argsstring>
+        <name>colors_</name>
+        <qualifiedname>PhenoLab::Phenotype::colors_</qualifiedname>
+        <briefdescription>
+<para>Couleurs RGB des vertices. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="106" column="17" bodyfile="src/core/Phenotype.h" bodystart="106" bodyend="-1"/>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a460ae495b54ba3686303960789681d23" compoundref="d0/dcd/_phenotype_8cpp" startline="10" endline="30">addMesh</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a1b461ab7976f2395b1808a41eed21f82" compoundref="d0/dcd/_phenotype_8cpp" startline="32" endline="39">clear</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a83a510d81b1f0dfae6684e5750da9598" compoundref="db/df6/_phenotype_8h" startline="66" endline="66">colors</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a149a42bbed767ff5e5f6e6598347d0d3" compoundref="db/df6/_phenotype_8h" startline="60" endline="60">colors</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a9ff0e11c1c8b29cfca586be48fc93004" prot="private" static="no" mutable="no">
+        <type>std::vector&lt; uint32_t &gt;</type>
+        <definition>std::vector&lt;uint32_t&gt; PhenoLab::Phenotype::indices_</definition>
+        <argsstring></argsstring>
+        <name>indices_</name>
+        <qualifiedname>PhenoLab::Phenotype::indices_</qualifiedname>
+        <briefdescription>
+<para>Indices des triangles. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="107" column="17" bodyfile="src/core/Phenotype.h" bodystart="107" bodyend="-1"/>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a460ae495b54ba3686303960789681d23" compoundref="d0/dcd/_phenotype_8cpp" startline="10" endline="30">addMesh</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a1b461ab7976f2395b1808a41eed21f82" compoundref="d0/dcd/_phenotype_8cpp" startline="32" endline="39">clear</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a7868e7bca0b3be0a72482a9f0e21400d" compoundref="db/df6/_phenotype_8h" startline="55" endline="55">indexCount</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a7fcf4aa11131bf3dec12374f6c51eb7d" compoundref="db/df6/_phenotype_8h" startline="67" endline="67">indices</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1aa1dfe37db0927bd92f4a366ecaca7e3e" compoundref="db/df6/_phenotype_8h" startline="61" endline="61">indices</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a451a543afcc90a16e90b3dd1d44c2d6e" compoundref="db/df6/_phenotype_8h" startline="50" endline="50">triangleCount</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d3b/class_pheno_lab_1_1_phenotype_1ac41e34d60b3651cb72c2ee52846be015" prot="private" static="no" mutable="no">
+        <type>std::vector&lt; double &gt;</type>
+        <definition>std::vector&lt;double&gt; PhenoLab::Phenotype::roughness_</definition>
+        <argsstring></argsstring>
+        <name>roughness_</name>
+        <qualifiedname>PhenoLab::Phenotype::roughness_</qualifiedname>
+        <briefdescription>
+<para>Rugosité par vertex [0,1]. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="110" column="17" bodyfile="src/core/Phenotype.h" bodystart="110" bodyend="-1"/>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a1b461ab7976f2395b1808a41eed21f82" compoundref="d0/dcd/_phenotype_8cpp" startline="32" endline="39">clear</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1aab35b8748bd942924d1fc47b583f7903" compoundref="db/df6/_phenotype_8h" startline="72" endline="72">roughness</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a994ced2d75b5ee1bd92908a3017ff505" compoundref="db/df6/_phenotype_8h" startline="70" endline="70">roughness</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d3b/class_pheno_lab_1_1_phenotype_1acb0a527f1fae0288a3809601627f9b79" prot="private" static="no" mutable="no">
+        <type>std::vector&lt; double &gt;</type>
+        <definition>std::vector&lt;double&gt; PhenoLab::Phenotype::metallic_</definition>
+        <argsstring></argsstring>
+        <name>metallic_</name>
+        <qualifiedname>PhenoLab::Phenotype::metallic_</qualifiedname>
+        <briefdescription>
+<para>Métallicité par vertex [0,1]. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="111" column="17" bodyfile="src/core/Phenotype.h" bodystart="111" bodyend="-1"/>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a1b461ab7976f2395b1808a41eed21f82" compoundref="d0/dcd/_phenotype_8cpp" startline="32" endline="39">clear</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a4aa9ca67bdf7dce8ecda63e98704ea40" compoundref="db/df6/_phenotype_8h" startline="73" endline="73">metallic</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9306d1d4c1b3cfb32b2aac63711bbf4e" compoundref="db/df6/_phenotype_8h" startline="71" endline="71">metallic</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a33201f5698a9db0f9971cfab82994875" prot="private" static="no" mutable="no">
+        <type><ref refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata" kindref="compound">EvoDevoMetadata</ref></type>
+        <definition>EvoDevoMetadata PhenoLab::Phenotype::evoDevoMetadata_</definition>
+        <argsstring></argsstring>
+        <name>evoDevoMetadata_</name>
+        <qualifiedname>PhenoLab::Phenotype::evoDevoMetadata_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="114" column="21" bodyfile="src/core/Phenotype.h" bodystart="114" bodyend="-1"/>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ac105884dc267eeb599c5201d4b96a8ae" compoundref="db/df6/_phenotype_8h" startline="100" endline="100">getEvoDevoMetadata</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a0f5d5dfc05726df2982c1fc8e0319117" compoundref="db/df6/_phenotype_8h" startline="101" endline="101">hasEvoDevoMetadata</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a1485557799c6f3d9b31dd1cda42df8dd" compoundref="db/df6/_phenotype_8h" startline="99" endline="99">setEvoDevoMetadata</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a9de636b84bb74ff754f4597afdf38a85" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>PhenoLab::Phenotype::Phenotype</definition>
+        <argsstring>()=default</argsstring>
+        <name>Phenotype</name>
+        <qualifiedname>PhenoLab::Phenotype::Phenotype</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="23" column="5"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a149a42bbed767ff5e5f6e6598347d0d3" compoundref="db/df6/_phenotype_8h" startline="60" endline="60">colors</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1aa1dfe37db0927bd92f4a366ecaca7e3e" compoundref="db/df6/_phenotype_8h" startline="61" endline="61">indices</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a6166ada05f67bddfd2d0e3541e5bba53" compoundref="db/df6/_phenotype_8h" startline="59" endline="59">normals</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a41fa15b2235ffd9ad138ad3e2e72f2b4" compoundref="db/df6/_phenotype_8h" startline="58" endline="58">vertices</references>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a460ae495b54ba3686303960789681d23" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::Phenotype::addMesh</definition>
+        <argsstring>(const std::vector&lt; Vec3 &gt; &amp;vertices, const std::vector&lt; Vec3 &gt; &amp;normals, const std::vector&lt; Color &gt; &amp;colors, const std::vector&lt; uint32_t &gt; &amp;indices)</argsstring>
+        <name>addMesh</name>
+        <qualifiedname>PhenoLab::Phenotype::addMesh</qualifiedname>
+        <param>
+          <type>const std::vector&lt; <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">Vec3</ref> &gt; &amp;</type>
+          <declname>vertices</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">Vec3</ref> &gt; &amp;</type>
+          <declname>normals</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; <ref refid="df/d03/struct_pheno_lab_1_1_color" kindref="compound">Color</ref> &gt; &amp;</type>
+          <declname>colors</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; uint32_t &gt; &amp;</type>
+          <declname>indices</declname>
+        </param>
+        <briefdescription>
+<para>Ajoute un mesh au phénotype. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>vertices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Positions des vertices </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>normals</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Normales des vertices </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>colors</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Couleurs des vertices </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>indices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Indices des triangles (relatifs au mesh ajouté) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="32" column="10" bodyfile="src/core/Phenotype.cpp" bodystart="10" bodyend="30"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a149a42bbed767ff5e5f6e6598347d0d3" compoundref="db/df6/_phenotype_8h" startline="60" endline="60">colors</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ad865376a0e2699aa23075f5d9f755bcb" compoundref="db/df6/_phenotype_8h" startline="106">colors_</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1aa1dfe37db0927bd92f4a366ecaca7e3e" compoundref="db/df6/_phenotype_8h" startline="61" endline="61">indices</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9ff0e11c1c8b29cfca586be48fc93004" compoundref="db/df6/_phenotype_8h" startline="107">indices_</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a6166ada05f67bddfd2d0e3541e5bba53" compoundref="db/df6/_phenotype_8h" startline="59" endline="59">normals</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ab2c6b6fcffd64fa71c0c6200792a4836" compoundref="db/df6/_phenotype_8h" startline="105">normals_</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a41fa15b2235ffd9ad138ad3e2e72f2b4" compoundref="db/df6/_phenotype_8h" startline="58" endline="58">vertices</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1add4041910e66a1470b47d63ef1f546ad" compoundref="db/df6/_phenotype_8h" startline="104">vertices_</references>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a56bd4e5cda259bd31f7af3b000a703e8" compoundref="d3/dc2/_developer_evo_8cpp" startline="198" endline="261">phenolab::DeveloperEvo::convertToPhenotype</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a1f009448664ce4def5a9b9c99b6e7ec7" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="160" endline="188">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1adc65977dbc6913aae8f90f01790b55a6" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="133" endline="158">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a24f9c8e338e1f1c2fd88fa2295dcab60" compoundref="de/de9/test__phenotype_8cpp" startline="110" endline="132">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a730a9c22e607ada51316205799356a74" compoundref="de/de9/test__phenotype_8cpp" startline="28" endline="57">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a06ef815910d026892eec7d1ce2ddad3d" compoundref="de/de9/test__phenotype_8cpp" startline="59" endline="90">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a62cd96dc2a0ab07fa33a456913758ab8" compoundref="de/de9/test__phenotype_8cpp" startline="92" endline="108">TEST</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a4d7ed696e1a2e235fb4dc08ea841d641" compoundref="d2/df3/test__meshbuilder_8cpp" startline="61" endline="103">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1ac80010fbaae63427e9033922f788b2e1" compoundref="d2/df3/test__meshbuilder_8cpp" startline="207" endline="246">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1aa01dbddc1e8a7c0fd670a0ce4c4aed47" compoundref="d2/df3/test__meshbuilder_8cpp" startline="106" endline="151">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a57873815d5a657de2bc33cf64108f0fe" compoundref="d2/df3/test__meshbuilder_8cpp" startline="306" endline="346">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a260be4bca0afb24040e7800122c53636" compoundref="d2/df3/test__meshbuilder_8cpp" startline="185" endline="204">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a7206a8ddbb638764cb2dd5ef71233533" compoundref="d2/df3/test__meshbuilder_8cpp" startline="154" endline="182">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a7132455c55ec9cb10ed088d4ef8a2695" compoundref="d2/df3/test__meshbuilder_8cpp" startline="287" endline="303">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a1b461ab7976f2395b1808a41eed21f82" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::Phenotype::clear</definition>
+        <argsstring>()</argsstring>
+        <name>clear</name>
+        <qualifiedname>PhenoLab::Phenotype::clear</qualifiedname>
+        <briefdescription>
+<para>Vide complètement le phénotype. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="40" column="10" bodyfile="src/core/Phenotype.cpp" bodystart="32" bodyend="39"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ad865376a0e2699aa23075f5d9f755bcb" compoundref="db/df6/_phenotype_8h" startline="106">colors_</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9ff0e11c1c8b29cfca586be48fc93004" compoundref="db/df6/_phenotype_8h" startline="107">indices_</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1acb0a527f1fae0288a3809601627f9b79" compoundref="db/df6/_phenotype_8h" startline="111">metallic_</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ab2c6b6fcffd64fa71c0c6200792a4836" compoundref="db/df6/_phenotype_8h" startline="105">normals_</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ac41e34d60b3651cb72c2ee52846be015" compoundref="db/df6/_phenotype_8h" startline="110">roughness_</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1add4041910e66a1470b47d63ef1f546ad" compoundref="db/df6/_phenotype_8h" startline="104">vertices_</references>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1adc65977dbc6913aae8f90f01790b55a6" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="133" endline="158">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a62cd96dc2a0ab07fa33a456913758ab8" compoundref="de/de9/test__phenotype_8cpp" startline="92" endline="108">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a2b54f12bd3dce0b3ff8340d7079dce52" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t PhenoLab::Phenotype::vertexCount</definition>
+        <argsstring>() const</argsstring>
+        <name>vertexCount</name>
+        <qualifiedname>PhenoLab::Phenotype::vertexCount</qualifiedname>
+        <briefdescription>
+<para>Retourne le nombre de vertices. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="45" column="12" bodyfile="src/core/Phenotype.h" bodystart="45" bodyend="45"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1add4041910e66a1470b47d63ef1f546ad" compoundref="db/df6/_phenotype_8h" startline="104">vertices_</references>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="25" endline="76">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1ab7af6b26d5a4198a20af7e58c3edd3cf" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="122" endline="152">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1a9a4e633e4fb1fd288daaf128cfdf3203" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="98" endline="120">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1a861532cc7e8e4ee98f6da8013916fe96" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="78" endline="96">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1aabe83e5c39204c1291cbed39893ee76e" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="13" endline="25">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1a8a445e146a799004df334e8ea27f387c" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="57" endline="87">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1a9715a34d9daf3c854861d297733794fe" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="27" endline="55">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a1f009448664ce4def5a9b9c99b6e7ec7" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="160" endline="188">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1adc65977dbc6913aae8f90f01790b55a6" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="133" endline="158">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a70b89c90343c13aa21faa5cf7c893804" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="104" endline="131">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a1e2d94c0a0256b551af43a8b649f0fc0" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="15" endline="39">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a730a9c22e607ada51316205799356a74" compoundref="de/de9/test__phenotype_8cpp" startline="28" endline="57">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a06ef815910d026892eec7d1ce2ddad3d" compoundref="de/de9/test__phenotype_8cpp" startline="59" endline="90">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a62cd96dc2a0ab07fa33a456913758ab8" compoundref="de/de9/test__phenotype_8cpp" startline="92" endline="108">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a7b2e5a523a363d5a111aa4a98c200016" compoundref="de/de9/test__phenotype_8cpp" startline="20" endline="26">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a451a543afcc90a16e90b3dd1d44c2d6e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t PhenoLab::Phenotype::triangleCount</definition>
+        <argsstring>() const</argsstring>
+        <name>triangleCount</name>
+        <qualifiedname>PhenoLab::Phenotype::triangleCount</qualifiedname>
+        <briefdescription>
+<para>Retourne le nombre de triangles. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="50" column="12" bodyfile="src/core/Phenotype.h" bodystart="50" bodyend="50"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9ff0e11c1c8b29cfca586be48fc93004" compoundref="db/df6/_phenotype_8h" startline="107">indices_</references>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="25" endline="76">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1ab7af6b26d5a4198a20af7e58c3edd3cf" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="122" endline="152">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1aabe83e5c39204c1291cbed39893ee76e" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="13" endline="25">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1a8a445e146a799004df334e8ea27f387c" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="57" endline="87">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1a9715a34d9daf3c854861d297733794fe" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="27" endline="55">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a1f009448664ce4def5a9b9c99b6e7ec7" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="160" endline="188">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1adc65977dbc6913aae8f90f01790b55a6" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="133" endline="158">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a730a9c22e607ada51316205799356a74" compoundref="de/de9/test__phenotype_8cpp" startline="28" endline="57">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a06ef815910d026892eec7d1ce2ddad3d" compoundref="de/de9/test__phenotype_8cpp" startline="59" endline="90">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a62cd96dc2a0ab07fa33a456913758ab8" compoundref="de/de9/test__phenotype_8cpp" startline="92" endline="108">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a7b2e5a523a363d5a111aa4a98c200016" compoundref="de/de9/test__phenotype_8cpp" startline="20" endline="26">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a7868e7bca0b3be0a72482a9f0e21400d" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t PhenoLab::Phenotype::indexCount</definition>
+        <argsstring>() const</argsstring>
+        <name>indexCount</name>
+        <qualifiedname>PhenoLab::Phenotype::indexCount</qualifiedname>
+        <briefdescription>
+<para>Retourne le nombre d&apos;indices. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="55" column="12" bodyfile="src/core/Phenotype.h" bodystart="55" bodyend="55"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9ff0e11c1c8b29cfca586be48fc93004" compoundref="db/df6/_phenotype_8h" startline="107">indices_</references>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a730a9c22e607ada51316205799356a74" compoundref="de/de9/test__phenotype_8cpp" startline="28" endline="57">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a06ef815910d026892eec7d1ce2ddad3d" compoundref="de/de9/test__phenotype_8cpp" startline="59" endline="90">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a62cd96dc2a0ab07fa33a456913758ab8" compoundref="de/de9/test__phenotype_8cpp" startline="92" endline="108">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a7b2e5a523a363d5a111aa4a98c200016" compoundref="de/de9/test__phenotype_8cpp" startline="20" endline="26">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a41fa15b2235ffd9ad138ad3e2e72f2b4" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::vector&lt; <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">Vec3</ref> &gt; &amp;</type>
+        <definition>const std::vector&lt; Vec3 &gt; &amp; PhenoLab::Phenotype::vertices</definition>
+        <argsstring>() const</argsstring>
+        <name>vertices</name>
+        <qualifiedname>PhenoLab::Phenotype::vertices</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="58" column="23" bodyfile="src/core/Phenotype.h" bodystart="58" bodyend="58"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1add4041910e66a1470b47d63ef1f546ad" compoundref="db/df6/_phenotype_8h" startline="104">vertices_</references>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a460ae495b54ba3686303960789681d23" compoundref="d0/dcd/_phenotype_8cpp" startline="10" endline="30">addMesh</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a8887055ad31702596b809f65e8ce9ee1" compoundref="d7/d17/_mesh_builder_8cpp" startline="101" endline="114">phenolab::MeshBuilder::calculateBoundingBox</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a6e5da7f8db798c09bced46c1865464e7" compoundref="d7/d17/_mesh_builder_8cpp" startline="7" endline="75">phenolab::MeshBuilder::convertPhenotypeToVertices</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">PhenoLab::SimulationController::generateMesh</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9de636b84bb74ff754f4597afdf38a85">Phenotype</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1a228354609528fad9f8beac7f904db3a3" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="134" endline="151">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1ac655911e57cdf25e4f1eb14b3127a8ca" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="29" endline="47">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1a2a1b21e169278f3d6defa43439cd6238" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="197" endline="224">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1a3a683c03b5ddedbe7a9863a009cd044e" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="102" endline="159">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1a24729f195fb56e84491754a09886cdf8" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="85" endline="100">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1abfeed0901df0047ca6a51cad9653a69f" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="44" endline="83">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1a8a445e146a799004df334e8ea27f387c" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="57" endline="87">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1a9715a34d9daf3c854861d297733794fe" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="27" endline="55">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a70b89c90343c13aa21faa5cf7c893804" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="104" endline="131">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a7c15bee944915fc67c8c6f2deecd4fb1" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="41" endline="70">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a24f9c8e338e1f1c2fd88fa2295dcab60" compoundref="de/de9/test__phenotype_8cpp" startline="110" endline="132">TEST</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1aab56d1ebfd5c0bc2eba68b064cbedba9" compoundref="d2/df3/test__meshbuilder_8cpp" startline="261" endline="284">TEST_F</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a5c9435e66af29dc5708d0dd417c62094" compoundref="d7/d17/_mesh_builder_8cpp" startline="116" endline="219">phenolab::MeshBuilder::validate</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a6166ada05f67bddfd2d0e3541e5bba53" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::vector&lt; <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">Vec3</ref> &gt; &amp;</type>
+        <definition>const std::vector&lt; Vec3 &gt; &amp; PhenoLab::Phenotype::normals</definition>
+        <argsstring>() const</argsstring>
+        <name>normals</name>
+        <qualifiedname>PhenoLab::Phenotype::normals</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="59" column="23" bodyfile="src/core/Phenotype.h" bodystart="59" bodyend="59"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ab2c6b6fcffd64fa71c0c6200792a4836" compoundref="db/df6/_phenotype_8h" startline="105">normals_</references>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a460ae495b54ba3686303960789681d23" compoundref="d0/dcd/_phenotype_8cpp" startline="10" endline="30">addMesh</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a6e5da7f8db798c09bced46c1865464e7" compoundref="d7/d17/_mesh_builder_8cpp" startline="7" endline="75">phenolab::MeshBuilder::convertPhenotypeToVertices</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">PhenoLab::SimulationController::generateMesh</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9de636b84bb74ff754f4597afdf38a85">Phenotype</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1ab7af6b26d5a4198a20af7e58c3edd3cf" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="122" endline="152">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1aafbdf5ddb1693ee53c3d31f1b7ec3b99" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="14" endline="42">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1a3a683c03b5ddedbe7a9863a009cd044e" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="102" endline="159">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1a24729f195fb56e84491754a09886cdf8" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="85" endline="100">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1abfeed0901df0047ca6a51cad9653a69f" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="44" endline="83">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1a4c019f0ddd12a982a46de4d78ac38350" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="161" endline="179">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1a8a445e146a799004df334e8ea27f387c" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="57" endline="87">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1ab328dc23945c4610382d05432a54efa8" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="122" endline="142">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1a9715a34d9daf3c854861d297733794fe" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="27" endline="55">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a70b89c90343c13aa21faa5cf7c893804" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="104" endline="131">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a7c15bee944915fc67c8c6f2deecd4fb1" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="41" endline="70">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a24f9c8e338e1f1c2fd88fa2295dcab60" compoundref="de/de9/test__phenotype_8cpp" startline="110" endline="132">TEST</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a5c9435e66af29dc5708d0dd417c62094" compoundref="d7/d17/_mesh_builder_8cpp" startline="116" endline="219">phenolab::MeshBuilder::validate</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a149a42bbed767ff5e5f6e6598347d0d3" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::vector&lt; <ref refid="df/d03/struct_pheno_lab_1_1_color" kindref="compound">Color</ref> &gt; &amp;</type>
+        <definition>const std::vector&lt; Color &gt; &amp; PhenoLab::Phenotype::colors</definition>
+        <argsstring>() const</argsstring>
+        <name>colors</name>
+        <qualifiedname>PhenoLab::Phenotype::colors</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="60" column="23" bodyfile="src/core/Phenotype.h" bodystart="60" bodyend="60"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ad865376a0e2699aa23075f5d9f755bcb" compoundref="db/df6/_phenotype_8h" startline="106">colors_</references>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a460ae495b54ba3686303960789681d23" compoundref="d0/dcd/_phenotype_8cpp" startline="10" endline="30">addMesh</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a6e5da7f8db798c09bced46c1865464e7" compoundref="d7/d17/_mesh_builder_8cpp" startline="7" endline="75">phenolab::MeshBuilder::convertPhenotypeToVertices</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">PhenoLab::SimulationController::generateMesh</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9de636b84bb74ff754f4597afdf38a85">Phenotype</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1ac655911e57cdf25e4f1eb14b3127a8ca" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="29" endline="47">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1a2a1b21e169278f3d6defa43439cd6238" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="197" endline="224">TEST</referencedby>
+        <referencedby refid="d3/d80/test__meshgenerator__colors_8cpp_1a2bb263a5e34f77810759843b00f3853e" compoundref="d3/d80/test__meshgenerator__colors_8cpp" startline="84" endline="120">TEST</referencedby>
+        <referencedby refid="d3/d80/test__meshgenerator__colors_8cpp_1a168be2327b01be1de51a4f4b9fe75113" compoundref="d3/d80/test__meshgenerator__colors_8cpp" startline="122" endline="150">TEST</referencedby>
+        <referencedby refid="d3/d80/test__meshgenerator__colors_8cpp_1ac86b34f7fc1e87d62fb4269a05ee2a40" compoundref="d3/d80/test__meshgenerator__colors_8cpp" startline="13" endline="36">TEST</referencedby>
+        <referencedby refid="d3/d80/test__meshgenerator__colors_8cpp_1add448c1bf2fd550382d4bee930d03648" compoundref="d3/d80/test__meshgenerator__colors_8cpp" startline="38" endline="82">TEST</referencedby>
+        <referencedby refid="d3/d80/test__meshgenerator__colors_8cpp_1a2b3532d5acf2fb2f9ee174420bf78529" compoundref="d3/d80/test__meshgenerator__colors_8cpp" startline="152" endline="179">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1a8a445e146a799004df334e8ea27f387c" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="57" endline="87">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1a9715a34d9daf3c854861d297733794fe" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="27" endline="55">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a7c15bee944915fc67c8c6f2deecd4fb1" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="41" endline="70">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a24f9c8e338e1f1c2fd88fa2295dcab60" compoundref="de/de9/test__phenotype_8cpp" startline="110" endline="132">TEST</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a5c9435e66af29dc5708d0dd417c62094" compoundref="d7/d17/_mesh_builder_8cpp" startline="116" endline="219">phenolab::MeshBuilder::validate</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1aa1dfe37db0927bd92f4a366ecaca7e3e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::vector&lt; uint32_t &gt; &amp;</type>
+        <definition>const std::vector&lt; uint32_t &gt; &amp; PhenoLab::Phenotype::indices</definition>
+        <argsstring>() const</argsstring>
+        <name>indices</name>
+        <qualifiedname>PhenoLab::Phenotype::indices</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="61" column="23" bodyfile="src/core/Phenotype.h" bodystart="61" bodyend="61"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9ff0e11c1c8b29cfca586be48fc93004" compoundref="db/df6/_phenotype_8h" startline="107">indices_</references>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a460ae495b54ba3686303960789681d23" compoundref="d0/dcd/_phenotype_8cpp" startline="10" endline="30">addMesh</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a6e5da7f8db798c09bced46c1865464e7" compoundref="d7/d17/_mesh_builder_8cpp" startline="7" endline="75">phenolab::MeshBuilder::convertPhenotypeToVertices</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">PhenoLab::SimulationController::generateMesh</referencedby>
+        <referencedby refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9de636b84bb74ff754f4597afdf38a85">Phenotype</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1a3a683c03b5ddedbe7a9863a009cd044e" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="102" endline="159">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1a9715a34d9daf3c854861d297733794fe" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="27" endline="55">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a1f009448664ce4def5a9b9c99b6e7ec7" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="160" endline="188">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a7c15bee944915fc67c8c6f2deecd4fb1" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="41" endline="70">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a24f9c8e338e1f1c2fd88fa2295dcab60" compoundref="de/de9/test__phenotype_8cpp" startline="110" endline="132">TEST</referencedby>
+        <referencedby refid="de/de9/test__phenotype_8cpp_1a06ef815910d026892eec7d1ce2ddad3d" compoundref="de/de9/test__phenotype_8cpp" startline="59" endline="90">TEST</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1aab56d1ebfd5c0bc2eba68b064cbedba9" compoundref="d2/df3/test__meshbuilder_8cpp" startline="261" endline="284">TEST_F</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a5c9435e66af29dc5708d0dd417c62094" compoundref="d7/d17/_mesh_builder_8cpp" startline="116" endline="219">phenolab::MeshBuilder::validate</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a18c7a17aac974f25f4634cb8d1c647f2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::vector&lt; <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">Vec3</ref> &gt; &amp;</type>
+        <definition>std::vector&lt; Vec3 &gt; &amp; PhenoLab::Phenotype::vertices</definition>
+        <argsstring>()</argsstring>
+        <name>vertices</name>
+        <qualifiedname>PhenoLab::Phenotype::vertices</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="64" column="17" bodyfile="src/core/Phenotype.h" bodystart="64" bodyend="64"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1add4041910e66a1470b47d63ef1f546ad" compoundref="db/df6/_phenotype_8h" startline="104">vertices_</references>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1af02c076fb91077d9aaa929421a5e5616" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::vector&lt; <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">Vec3</ref> &gt; &amp;</type>
+        <definition>std::vector&lt; Vec3 &gt; &amp; PhenoLab::Phenotype::normals</definition>
+        <argsstring>()</argsstring>
+        <name>normals</name>
+        <qualifiedname>PhenoLab::Phenotype::normals</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="65" column="17" bodyfile="src/core/Phenotype.h" bodystart="65" bodyend="65"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ab2c6b6fcffd64fa71c0c6200792a4836" compoundref="db/df6/_phenotype_8h" startline="105">normals_</references>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a83a510d81b1f0dfae6684e5750da9598" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::vector&lt; <ref refid="df/d03/struct_pheno_lab_1_1_color" kindref="compound">Color</ref> &gt; &amp;</type>
+        <definition>std::vector&lt; Color &gt; &amp; PhenoLab::Phenotype::colors</definition>
+        <argsstring>()</argsstring>
+        <name>colors</name>
+        <qualifiedname>PhenoLab::Phenotype::colors</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="66" column="17" bodyfile="src/core/Phenotype.h" bodystart="66" bodyend="66"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ad865376a0e2699aa23075f5d9f755bcb" compoundref="db/df6/_phenotype_8h" startline="106">colors_</references>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a7fcf4aa11131bf3dec12374f6c51eb7d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::vector&lt; uint32_t &gt; &amp;</type>
+        <definition>std::vector&lt; uint32_t &gt; &amp; PhenoLab::Phenotype::indices</definition>
+        <argsstring>()</argsstring>
+        <name>indices</name>
+        <qualifiedname>PhenoLab::Phenotype::indices</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="67" column="17" bodyfile="src/core/Phenotype.h" bodystart="67" bodyend="67"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9ff0e11c1c8b29cfca586be48fc93004" compoundref="db/df6/_phenotype_8h" startline="107">indices_</references>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a994ced2d75b5ee1bd92908a3017ff505" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::vector&lt; double &gt; &amp;</type>
+        <definition>const std::vector&lt; double &gt; &amp; PhenoLab::Phenotype::roughness</definition>
+        <argsstring>() const</argsstring>
+        <name>roughness</name>
+        <qualifiedname>PhenoLab::Phenotype::roughness</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="70" column="23" bodyfile="src/core/Phenotype.h" bodystart="70" bodyend="70"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ac41e34d60b3651cb72c2ee52846be015" compoundref="db/df6/_phenotype_8h" startline="110">roughness_</references>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a6e5da7f8db798c09bced46c1865464e7" compoundref="d7/d17/_mesh_builder_8cpp" startline="7" endline="75">phenolab::MeshBuilder::convertPhenotypeToVertices</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">PhenoLab::SimulationController::generateMesh</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a4d7ed696e1a2e235fb4dc08ea841d641" compoundref="d2/df3/test__meshbuilder_8cpp" startline="61" endline="103">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1aa01dbddc1e8a7c0fd670a0ce4c4aed47" compoundref="d2/df3/test__meshbuilder_8cpp" startline="106" endline="151">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a57873815d5a657de2bc33cf64108f0fe" compoundref="d2/df3/test__meshbuilder_8cpp" startline="306" endline="346">TEST_F</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a5c9435e66af29dc5708d0dd417c62094" compoundref="d7/d17/_mesh_builder_8cpp" startline="116" endline="219">phenolab::MeshBuilder::validate</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a9306d1d4c1b3cfb32b2aac63711bbf4e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::vector&lt; double &gt; &amp;</type>
+        <definition>const std::vector&lt; double &gt; &amp; PhenoLab::Phenotype::metallic</definition>
+        <argsstring>() const</argsstring>
+        <name>metallic</name>
+        <qualifiedname>PhenoLab::Phenotype::metallic</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="71" column="23" bodyfile="src/core/Phenotype.h" bodystart="71" bodyend="71"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1acb0a527f1fae0288a3809601627f9b79" compoundref="db/df6/_phenotype_8h" startline="111">metallic_</references>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a6e5da7f8db798c09bced46c1865464e7" compoundref="d7/d17/_mesh_builder_8cpp" startline="7" endline="75">phenolab::MeshBuilder::convertPhenotypeToVertices</referencedby>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">PhenoLab::SimulationController::generateMesh</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a4d7ed696e1a2e235fb4dc08ea841d641" compoundref="d2/df3/test__meshbuilder_8cpp" startline="61" endline="103">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1aa01dbddc1e8a7c0fd670a0ce4c4aed47" compoundref="d2/df3/test__meshbuilder_8cpp" startline="106" endline="151">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a57873815d5a657de2bc33cf64108f0fe" compoundref="d2/df3/test__meshbuilder_8cpp" startline="306" endline="346">TEST_F</referencedby>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a5c9435e66af29dc5708d0dd417c62094" compoundref="d7/d17/_mesh_builder_8cpp" startline="116" endline="219">phenolab::MeshBuilder::validate</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1aab35b8748bd942924d1fc47b583f7903" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::vector&lt; double &gt; &amp;</type>
+        <definition>std::vector&lt; double &gt; &amp; PhenoLab::Phenotype::roughness</definition>
+        <argsstring>()</argsstring>
+        <name>roughness</name>
+        <qualifiedname>PhenoLab::Phenotype::roughness</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="72" column="17" bodyfile="src/core/Phenotype.h" bodystart="72" bodyend="72"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ac41e34d60b3651cb72c2ee52846be015" compoundref="db/df6/_phenotype_8h" startline="110">roughness_</references>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a4aa9ca67bdf7dce8ecda63e98704ea40" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::vector&lt; double &gt; &amp;</type>
+        <definition>std::vector&lt; double &gt; &amp; PhenoLab::Phenotype::metallic</definition>
+        <argsstring>()</argsstring>
+        <name>metallic</name>
+        <qualifiedname>PhenoLab::Phenotype::metallic</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="73" column="17" bodyfile="src/core/Phenotype.h" bodystart="73" bodyend="73"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1acb0a527f1fae0288a3809601627f9b79" compoundref="db/df6/_phenotype_8h" startline="111">metallic_</references>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a1485557799c6f3d9b31dd1cda42df8dd" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::Phenotype::setEvoDevoMetadata</definition>
+        <argsstring>(const EvoDevoMetadata &amp;metadata)</argsstring>
+        <name>setEvoDevoMetadata</name>
+        <qualifiedname>PhenoLab::Phenotype::setEvoDevoMetadata</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata" kindref="compound">EvoDevoMetadata</ref> &amp;</type>
+          <declname>metadata</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="99" column="10" bodyfile="src/core/Phenotype.h" bodystart="99" bodyend="99"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a33201f5698a9db0f9971cfab82994875" compoundref="db/df6/_phenotype_8h" startline="114">evoDevoMetadata_</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1ac105884dc267eeb599c5201d4b96a8ae" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const <ref refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata" kindref="compound">EvoDevoMetadata</ref> &amp;</type>
+        <definition>const EvoDevoMetadata &amp; PhenoLab::Phenotype::getEvoDevoMetadata</definition>
+        <argsstring>() const</argsstring>
+        <name>getEvoDevoMetadata</name>
+        <qualifiedname>PhenoLab::Phenotype::getEvoDevoMetadata</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="100" column="27" bodyfile="src/core/Phenotype.h" bodystart="100" bodyend="100"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a33201f5698a9db0f9971cfab82994875" compoundref="db/df6/_phenotype_8h" startline="114">evoDevoMetadata_</references>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1ac1757f8739362e608fd82b8000a91540" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="89" endline="120">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a07bd83c0f671501fb69949a42c31119d" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="72" endline="102">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d1/d3b/class_pheno_lab_1_1_phenotype_1a0f5d5dfc05726df2982c1fc8e0319117" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool PhenoLab::Phenotype::hasEvoDevoMetadata</definition>
+        <argsstring>() const</argsstring>
+        <name>hasEvoDevoMetadata</name>
+        <qualifiedname>PhenoLab::Phenotype::hasEvoDevoMetadata</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="101" column="10" bodyfile="src/core/Phenotype.h" bodystart="101" bodyend="101"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a33201f5698a9db0f9971cfab82994875" compoundref="db/df6/_phenotype_8h" startline="114">evoDevoMetadata_</references>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1ac1757f8739362e608fd82b8000a91540" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="89" endline="120">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a07bd83c0f671501fb69949a42c31119d" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="72" endline="102">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Représente la géométrie 3D d&apos;une créature générée. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Contient tous les vertices, normales, couleurs et indices nécessaires pour le rendu OpenGL. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>PhenoLab::Phenotype</label>
+        <link refid="d1/d3b/class_pheno_lab_1_1_phenotype"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>evoDevoMetadata_</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>PhenoLab::Phenotype::EvoDevoMetadata</label>
+        <link refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/core/Phenotype.h" line="21" column="1" bodyfile="src/core/Phenotype.h" bodystart="21" bodyend="115"/>
+    <listofallmembers>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a460ae495b54ba3686303960789681d23" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>addMesh</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a1b461ab7976f2395b1808a41eed21f82" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>clear</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a149a42bbed767ff5e5f6e6598347d0d3" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>colors</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a83a510d81b1f0dfae6684e5750da9598" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>colors</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ad865376a0e2699aa23075f5d9f755bcb" prot="private" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>colors_</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a33201f5698a9db0f9971cfab82994875" prot="private" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>evoDevoMetadata_</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ac105884dc267eeb599c5201d4b96a8ae" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>getEvoDevoMetadata</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a0f5d5dfc05726df2982c1fc8e0319117" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>hasEvoDevoMetadata</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a7868e7bca0b3be0a72482a9f0e21400d" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>indexCount</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1aa1dfe37db0927bd92f4a366ecaca7e3e" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>indices</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a7fcf4aa11131bf3dec12374f6c51eb7d" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>indices</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9ff0e11c1c8b29cfca586be48fc93004" prot="private" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>indices_</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9306d1d4c1b3cfb32b2aac63711bbf4e" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>metallic</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a4aa9ca67bdf7dce8ecda63e98704ea40" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>metallic</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1acb0a527f1fae0288a3809601627f9b79" prot="private" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>metallic_</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a6166ada05f67bddfd2d0e3541e5bba53" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>normals</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1af02c076fb91077d9aaa929421a5e5616" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>normals</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ab2c6b6fcffd64fa71c0c6200792a4836" prot="private" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>normals_</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9de636b84bb74ff754f4597afdf38a85" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>Phenotype</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a994ced2d75b5ee1bd92908a3017ff505" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>roughness</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1aab35b8748bd942924d1fc47b583f7903" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>roughness</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1ac41e34d60b3651cb72c2ee52846be015" prot="private" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>roughness_</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a1485557799c6f3d9b31dd1cda42df8dd" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>setEvoDevoMetadata</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a451a543afcc90a16e90b3dd1d44c2d6e" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>triangleCount</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a2b54f12bd3dce0b3ff8340d7079dce52" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>vertexCount</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a41fa15b2235ffd9ad138ad3e2e72f2b4" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>vertices</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a18c7a17aac974f25f4634cb8d1c647f2" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>vertices</name></member>
+      <member refid="d1/d3b/class_pheno_lab_1_1_phenotype_1add4041910e66a1470b47d63ef1f546ad" prot="private" virt="non-virtual"><scope>PhenoLab::Phenotype</scope><name>vertices_</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

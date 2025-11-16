@@ -1,0 +1,617 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dc/d5f/test__inputmanager_8cpp" kind="file" language="C++">
+    <compoundname>test_inputmanager.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="da/d09/_input_manager_8h" local="yes">renderer/InputManager.h</includes>
+    <incdepgraph>
+      <node id="3">
+        <label>renderer/InputManager.h</label>
+        <link refid="da/d09/_input_manager_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/renderer/test_inputmanager.cpp</label>
+        <link refid="dc/d5f/test__inputmanager_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>functional</label>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="d2/dd9/class_input_manager_test" prot="public">InputManagerTest</innerclass>
+    <innerclass refid="da/d26/struct_input_manager_test_1_1_rotate_tracker" prot="protected">InputManagerTest::RotateTracker</innerclass>
+    <innerclass refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker" prot="protected">InputManagerTest::ZoomTracker</innerclass>
+    <innerclass refid="d1/da5/struct_input_manager_test_1_1_pan_tracker" prot="protected">InputManagerTest::PanTracker</innerclass>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(InputManagerTest, DefaultConstruction)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref></type>
+        </param>
+        <param>
+          <type>DefaultConstruction</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="48" column="1" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="48" bodyend="54"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" compoundref="da/d09/_input_manager_8h" startline="29">phenolab::InputManager::None</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d5f/test__inputmanager_8cpp_1a2f5402aced993e9fb7e69c449691151a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(InputManagerTest, ViewportFocus)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref></type>
+        </param>
+        <param>
+          <type>ViewportFocus</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="57" column="1" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="57" bodyend="65"/>
+      </memberdef>
+      <memberdef kind="function" id="dc/d5f/test__inputmanager_8cpp_1a5be72e5fe4e08554e6e8d2670651dce0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(InputManagerTest, LeftClickRotateMode)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref></type>
+        </param>
+        <param>
+          <type>LeftClickRotateMode</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="68" column="1" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="68" bodyend="76"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" compoundref="da/d09/_input_manager_8h" startline="20">phenolab::InputManager::Left</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" compoundref="da/d09/_input_manager_8h" startline="29">phenolab::InputManager::None</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da8d2de5368588552fbae54044ac5c7b3d" compoundref="da/d09/_input_manager_8h" startline="30">phenolab::InputManager::Rotate</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d5f/test__inputmanager_8cpp_1a1b40867ae0b32820ef9c0a3268fa4285" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(InputManagerTest, MiddleClickPanMode)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref></type>
+        </param>
+        <param>
+          <type>MiddleClickPanMode</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="79" column="1" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="79" bodyend="87"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847ab1ca34f82e83c52b010f86955f264e05" compoundref="da/d09/_input_manager_8h" startline="21">phenolab::InputManager::Middle</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" compoundref="da/d09/_input_manager_8h" startline="29">phenolab::InputManager::None</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36daf6d4a17b27da35c2d90ce13801f36782" compoundref="da/d09/_input_manager_8h" startline="31">phenolab::InputManager::Pan</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d5f/test__inputmanager_8cpp_1a980fd74cf1818460d2e30b03969e71fc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(InputManagerTest, ShiftLeftClickPanMode)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref></type>
+        </param>
+        <param>
+          <type>ShiftLeftClickPanMode</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="90" column="1" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="90" bodyend="98"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" compoundref="da/d09/_input_manager_8h" startline="20">phenolab::InputManager::Left</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" compoundref="da/d09/_input_manager_8h" startline="29">phenolab::InputManager::None</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36daf6d4a17b27da35c2d90ce13801f36782" compoundref="da/d09/_input_manager_8h" startline="31">phenolab::InputManager::Pan</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d5f/test__inputmanager_8cpp_1ae5c4118f1f2c8eb158db5cf0c72767d6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(InputManagerTest, RotationCallback)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref></type>
+        </param>
+        <param>
+          <type>RotationCallback</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="101" column="1" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="101" bodyend="120"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" compoundref="da/d09/_input_manager_8h" startline="20">phenolab::InputManager::Left</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d5f/test__inputmanager_8cpp_1a6b5dfe0cfe6a651505eda8a6685e9ccb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(InputManagerTest, ZoomCallback)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref></type>
+        </param>
+        <param>
+          <type>ZoomCallback</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="123" column="1" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="123" bodyend="140"/>
+      </memberdef>
+      <memberdef kind="function" id="dc/d5f/test__inputmanager_8cpp_1a39f37a11970c2a02a5d2c5febdb67f97" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(InputManagerTest, PanCallback)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref></type>
+        </param>
+        <param>
+          <type>PanCallback</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="143" column="1" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="143" bodyend="162"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847ab1ca34f82e83c52b010f86955f264e05" compoundref="da/d09/_input_manager_8h" startline="21">phenolab::InputManager::Middle</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d5f/test__inputmanager_8cpp_1ab071c07481a917c1671d158bb71f0310" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(InputManagerTest, InputIgnoredWithoutFocus)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref></type>
+        </param>
+        <param>
+          <type>InputIgnoredWithoutFocus</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="165" column="1" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="165" bodyend="186"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" compoundref="da/d09/_input_manager_8h" startline="20">phenolab::InputManager::Left</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d5f/test__inputmanager_8cpp_1af3fa2fcb8cb8ead8a7e02c02cd84174e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(InputManagerTest, LosingFocusResetsState)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref></type>
+        </param>
+        <param>
+          <type>LosingFocusResetsState</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="189" column="1" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="189" bodyend="199"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" compoundref="da/d09/_input_manager_8h" startline="20">phenolab::InputManager::Left</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" compoundref="da/d09/_input_manager_8h" startline="29">phenolab::InputManager::None</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da8d2de5368588552fbae54044ac5c7b3d" compoundref="da/d09/_input_manager_8h" startline="30">phenolab::InputManager::Rotate</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d5f/test__inputmanager_8cpp_1a69091c027ab1a1b37217c9f8174b56cc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(InputManagerTest, CustomSensitivity)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref></type>
+        </param>
+        <param>
+          <type>CustomSensitivity</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="202" column="1" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="202" bodyend="223"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" compoundref="da/d09/_input_manager_8h" startline="20">phenolab::InputManager::Left</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d5f/test__inputmanager_8cpp_1ac397ab20671008d05ae692333f1edad7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(InputManagerTest, ResetClearsState)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref></type>
+        </param>
+        <param>
+          <type>ResetClearsState</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="226" column="1" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="226" bodyend="243"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" compoundref="da/d09/_input_manager_8h" startline="20">phenolab::InputManager::Left</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" compoundref="da/d09/_input_manager_8h" startline="29">phenolab::InputManager::None</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da8d2de5368588552fbae54044ac5c7b3d" compoundref="da/d09/_input_manager_8h" startline="30">phenolab::InputManager::Rotate</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d5f/test__inputmanager_8cpp_1a624a0dfd3a75dfe7e309e37a64cfc7a0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(InputManagerTest, MoveSemantics)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref></type>
+        </param>
+        <param>
+          <type>MoveSemantics</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="246" column="1" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="246" bodyend="260"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a9f6b6cf56651bff9330fe220ca596ee3" compoundref="da/d09/_input_manager_8h" startline="148" endline="148">phenolab::InputManager::getRotateSensitivity</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1acfc6488f287a362b7e96f68859601524" compoundref="da/d09/_input_manager_8h" startline="100" endline="100">phenolab::InputManager::isViewportFocused</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d5f/test__inputmanager_8cpp_1a6646b8276c12a67bbe81bba0f2ae376e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(InputManagerTest, IntegrationWithOrbitCamera)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref></type>
+        </param>
+        <param>
+          <type>IntegrationWithOrbitCamera</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="263" column="1" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="263" bodyend="285"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" compoundref="da/d09/_input_manager_8h" startline="20">phenolab::InputManager::Left</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="da/d09/_input_manager_8h" kindref="compound">renderer/InputManager.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref>;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6" refid="d2/dd9/class_input_manager_test" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>::testing::Test<sp/>{</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">protected</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="8" refid="d2/dd9/class_input_manager_test_1a0f379cff726fb0cb2199feca18cabc28" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d2/dd9/class_input_manager_test_1a0f379cff726fb0cb2199feca18cabc28" kindref="member">SetUp</ref>()</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d2/dd9/class_input_manager_test_1a66867fa61acb6d54ea31f052df85b6bb" kindref="member">inputManager</ref><sp/>=<sp/>std::make_unique&lt;InputManager&gt;();</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="d2/dd9/class_input_manager_test_1a66867fa61acb6d54ea31f052df85b6bb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::unique_ptr&lt;InputManager&gt;<sp/><ref refid="d2/dd9/class_input_manager_test_1a66867fa61acb6d54ea31f052df85b6bb" kindref="member">inputManager</ref>;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Helper<sp/>callback<sp/>trackers</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="da/d26/struct_input_manager_test_1_1_rotate_tracker" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="da/d26/struct_input_manager_test_1_1_rotate_tracker" kindref="compound">RotateTracker</ref><sp/>{</highlight></codeline>
+<codeline lineno="16" refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a7b80bd817ffd74e8d2ed79bb0e19da50" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a7b80bd817ffd74e8d2ed79bb0e19da50" kindref="member">callCount</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="17" refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a5a25607a0116da8e61d0746dd47c7613" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a5a25607a0116da8e61d0746dd47c7613" kindref="member">lastAzimuth</ref><sp/>=<sp/>0.0;</highlight></codeline>
+<codeline lineno="18" refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a87bda2663b705e851b3ebd9cd0d2cfdf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a87bda2663b705e851b3ebd9cd0d2cfdf" kindref="member">lastElevation</ref><sp/>=<sp/>0.0;</highlight></codeline>
+<codeline lineno="19" refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a6567d898d7f33a7f9b0256defd9e4a83" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a6567d898d7f33a7f9b0256defd9e4a83" kindref="member">operator()</ref>(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>azimuth,<sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>elevation)<sp/>{</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a7b80bd817ffd74e8d2ed79bb0e19da50" kindref="member">callCount</ref>++;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a5a25607a0116da8e61d0746dd47c7613" kindref="member">lastAzimuth</ref><sp/>=<sp/>azimuth;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="da/d26/struct_input_manager_test_1_1_rotate_tracker_1a87bda2663b705e851b3ebd9cd0d2cfdf" kindref="member">lastElevation</ref><sp/>=<sp/>elevation;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker" kindref="compound">ZoomTracker</ref><sp/>{</highlight></codeline>
+<codeline lineno="27" refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1a1d11402aa6f5203e4073f2e6c69e850b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1a1d11402aa6f5203e4073f2e6c69e850b" kindref="member">callCount</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="28" refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1acabf520251d44cbb654731b215dc845c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1acabf520251d44cbb654731b215dc845c" kindref="member">lastDelta</ref><sp/>=<sp/>0.0;</highlight></codeline>
+<codeline lineno="29" refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1a8dac6c8d7cc70edc5a675f145ace223a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1a8dac6c8d7cc70edc5a675f145ace223a" kindref="member">operator()</ref>(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>delta)<sp/>{</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1a1d11402aa6f5203e4073f2e6c69e850b" kindref="member">callCount</ref>++;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1acabf520251d44cbb654731b215dc845c" kindref="member">lastDelta</ref><sp/>=<sp/>delta;</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="d1/da5/struct_input_manager_test_1_1_pan_tracker" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="d1/da5/struct_input_manager_test_1_1_pan_tracker" kindref="compound">PanTracker</ref><sp/>{</highlight></codeline>
+<codeline lineno="36" refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1aebeca96aa8c9b0280beff046ec3b1f6a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1aebeca96aa8c9b0280beff046ec3b1f6a" kindref="member">callCount</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="37" refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1a1625298665e00fab7885561235727733" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1a1625298665e00fab7885561235727733" kindref="member">lastDeltaX</ref><sp/>=<sp/>0.0;</highlight></codeline>
+<codeline lineno="38" refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1a0f0e2537b8144b37bcf030ed064db198" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1a0f0e2537b8144b37bcf030ed064db198" kindref="member">lastDeltaY</ref><sp/>=<sp/>0.0;</highlight></codeline>
+<codeline lineno="39" refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1acee2a205ccb415b855de478f20548573" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1acee2a205ccb415b855de478f20548573" kindref="member">operator()</ref>(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>deltaX,<sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>deltaY)<sp/>{</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1aebeca96aa8c9b0280beff046ec3b1f6a" kindref="member">callCount</ref>++;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1a1625298665e00fab7885561235727733" kindref="member">lastDeltaX</ref><sp/>=<sp/>deltaX;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1a0f0e2537b8144b37bcf030ed064db198" kindref="member">lastDeltaY</ref><sp/>=<sp/>deltaY;</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="45"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>1:<sp/>Default<sp/>construction<sp/>and<sp/>initial<sp/>state</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" refkind="member"><highlight class="normal"><ref refid="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" kindref="member">TEST_F</ref>(<ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref>,<sp/>DefaultConstruction)<sp/>{</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" kindref="member">InputManager::ControlMode::None</ref>);</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(inputManager-&gt;isViewportFocused());</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(inputManager-&gt;getRotateSensitivity(),<sp/>0.5);</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(inputManager-&gt;getZoomSensitivity(),<sp/>0.1);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(inputManager-&gt;getPanSensitivity(),<sp/>0.002);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>2:<sp/>Viewport<sp/>focus<sp/>state</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="dc/d5f/test__inputmanager_8cpp_1a2f5402aced993e9fb7e69c449691151a" refkind="member"><highlight class="normal"><ref refid="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" kindref="member">TEST_F</ref>(<ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref>,<sp/>ViewportFocus)<sp/>{</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(inputManager-&gt;isViewportFocused());</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(inputManager-&gt;isViewportFocused());</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(inputManager-&gt;isViewportFocused());</highlight></codeline>
+<codeline lineno="65"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>3:<sp/>Left<sp/>click<sp/>activates<sp/>rotate<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="dc/d5f/test__inputmanager_8cpp_1a5be72e5fe4e08554e6e8d2670651dce0" refkind="member"><highlight class="normal"><ref refid="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" kindref="member">TEST_F</ref>(<ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref>,<sp/>LeftClickRotateMode)<sp/>{</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonDown(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" kindref="member">InputManager::MouseButton::Left</ref>,<sp/>100.0,<sp/>100.0,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da8d2de5368588552fbae54044ac5c7b3d" kindref="member">InputManager::ControlMode::Rotate</ref>);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonUp(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" kindref="member">InputManager::MouseButton::Left</ref>);</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" kindref="member">InputManager::ControlMode::None</ref>);</highlight></codeline>
+<codeline lineno="76"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>4:<sp/>Middle<sp/>click<sp/>activates<sp/>pan<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="dc/d5f/test__inputmanager_8cpp_1a1b40867ae0b32820ef9c0a3268fa4285" refkind="member"><highlight class="normal"><ref refid="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" kindref="member">TEST_F</ref>(<ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref>,<sp/>MiddleClickPanMode)<sp/>{</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonDown(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847ab1ca34f82e83c52b010f86955f264e05" kindref="member">InputManager::MouseButton::Middle</ref>,<sp/>100.0,<sp/>100.0,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36daf6d4a17b27da35c2d90ce13801f36782" kindref="member">InputManager::ControlMode::Pan</ref>);</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonUp(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847ab1ca34f82e83c52b010f86955f264e05" kindref="member">InputManager::MouseButton::Middle</ref>);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" kindref="member">InputManager::ControlMode::None</ref>);</highlight></codeline>
+<codeline lineno="87"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>5:<sp/>Shift<sp/>+<sp/>Left<sp/>click<sp/>activates<sp/>pan<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90" refid="dc/d5f/test__inputmanager_8cpp_1a980fd74cf1818460d2e30b03969e71fc" refkind="member"><highlight class="normal"><ref refid="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" kindref="member">TEST_F</ref>(<ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref>,<sp/>ShiftLeftClickPanMode)<sp/>{</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonDown(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" kindref="member">InputManager::MouseButton::Left</ref>,<sp/>100.0,<sp/>100.0,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36daf6d4a17b27da35c2d90ce13801f36782" kindref="member">InputManager::ControlMode::Pan</ref>);</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonUp(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" kindref="member">InputManager::MouseButton::Left</ref>);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" kindref="member">InputManager::ControlMode::None</ref>);</highlight></codeline>
+<codeline lineno="98"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>6:<sp/>Rotation<sp/>callback<sp/>triggered<sp/>on<sp/>drag</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101" refid="dc/d5f/test__inputmanager_8cpp_1ae5c4118f1f2c8eb158db5cf0c72767d6" refkind="member"><highlight class="normal"><ref refid="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" kindref="member">TEST_F</ref>(<ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref>,<sp/>RotationCallback)<sp/>{</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/>RotateTracker<sp/>tracker;</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setRotateCallback(std::ref(tracker));</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Start<sp/>rotation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonDown(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" kindref="member">InputManager::MouseButton::Left</ref>,<sp/>100.0,<sp/>100.0,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(tracker.callCount,<sp/>0);<sp/><sp/></highlight><highlight class="comment">//<sp/>No<sp/>movement<sp/>yet</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Drag<sp/>mouse</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>handled<sp/>=<sp/>inputManager-&gt;onMouseMove(150.0,<sp/>80.0);</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(handled);</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(tracker.callCount,<sp/>1);</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>deltaX<sp/>=<sp/>50<sp/>*<sp/>0.5<sp/>=<sp/>25<sp/>degrees<sp/>azimuth</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>deltaY<sp/>=<sp/>-20<sp/>(inverted)<sp/>*<sp/>0.5<sp/>=<sp/>10<sp/>degrees<sp/>elevation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(tracker.lastAzimuth,<sp/>25.0);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(tracker.lastElevation,<sp/>10.0);</highlight></codeline>
+<codeline lineno="120"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>7:<sp/>Zoom<sp/>callback<sp/>triggered<sp/>on<sp/>scroll</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123" refid="dc/d5f/test__inputmanager_8cpp_1a6b5dfe0cfe6a651505eda8a6685e9ccb" refkind="member"><highlight class="normal"><ref refid="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" kindref="member">TEST_F</ref>(<ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref>,<sp/>ZoomCallback)<sp/>{</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/>ZoomTracker<sp/>tracker;</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setZoomCallback(std::ref(tracker));</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Scroll<sp/>up<sp/>(zoom<sp/>in)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>handled<sp/>=<sp/>inputManager-&gt;onMouseScroll(1.0);</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(handled);</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(tracker.callCount,<sp/>1);</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(tracker.lastDelta,<sp/>-0.1);<sp/><sp/></highlight><highlight class="comment">//<sp/>Negative<sp/>for<sp/>zoom<sp/>in</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Scroll<sp/>down<sp/>(zoom<sp/>out)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/>handled<sp/>=<sp/>inputManager-&gt;onMouseScroll(-2.0);</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(handled);</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(tracker.callCount,<sp/>2);</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(tracker.lastDelta,<sp/>0.2);<sp/><sp/></highlight><highlight class="comment">//<sp/>Positive<sp/>for<sp/>zoom<sp/>out</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>8:<sp/>Pan<sp/>callback<sp/>triggered<sp/>on<sp/>middle<sp/>drag</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143" refid="dc/d5f/test__inputmanager_8cpp_1a39f37a11970c2a02a5d2c5febdb67f97" refkind="member"><highlight class="normal"><ref refid="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" kindref="member">TEST_F</ref>(<ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref>,<sp/>PanCallback)<sp/>{</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/>PanTracker<sp/>tracker;</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setPanCallback(std::ref(tracker));</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Start<sp/>pan</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonDown(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847ab1ca34f82e83c52b010f86955f264e05" kindref="member">InputManager::MouseButton::Middle</ref>,<sp/>100.0,<sp/>100.0,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(tracker.callCount,<sp/>0);</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Drag<sp/>mouse</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>handled<sp/>=<sp/>inputManager-&gt;onMouseMove(120.0,<sp/>90.0);</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(handled);</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(tracker.callCount,<sp/>1);</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>deltaX<sp/>=<sp/>20<sp/>*<sp/>0.002<sp/>=<sp/>0.04</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>deltaY<sp/>=<sp/>-10<sp/>*<sp/>0.002<sp/>=<sp/>-0.02</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(tracker.lastDeltaX,<sp/>0.04);</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(tracker.lastDeltaY,<sp/>-0.02);</highlight></codeline>
+<codeline lineno="162"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>9:<sp/>Input<sp/>ignored<sp/>when<sp/>viewport<sp/>not<sp/>focused</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="165" refid="dc/d5f/test__inputmanager_8cpp_1ab071c07481a917c1671d158bb71f0310" refkind="member"><highlight class="normal"><ref refid="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" kindref="member">TEST_F</ref>(<ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref>,<sp/>InputIgnoredWithoutFocus)<sp/>{</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>RotateTracker<sp/>rotateTracker;</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/>ZoomTracker<sp/>zoomTracker;</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/>PanTracker<sp/>panTracker;</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setRotateCallback(std::ref(rotateTracker));</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setZoomCallback(std::ref(zoomTracker));</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setPanCallback(std::ref(panTracker));</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"></highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Try<sp/>rotation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonDown(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" kindref="member">InputManager::MouseButton::Left</ref>,<sp/>100.0,<sp/>100.0,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>handled<sp/>=<sp/>inputManager-&gt;onMouseMove(150.0,<sp/>100.0);</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(handled);</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(rotateTracker.callCount,<sp/>0);</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Try<sp/>zoom</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/>handled<sp/>=<sp/>inputManager-&gt;onMouseScroll(1.0);</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(handled);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(zoomTracker.callCount,<sp/>0);</highlight></codeline>
+<codeline lineno="186"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"></highlight></codeline>
+<codeline lineno="188"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>10:<sp/>Losing<sp/>focus<sp/>resets<sp/>state</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="189" refid="dc/d5f/test__inputmanager_8cpp_1af3fa2fcb8cb8ead8a7e02c02cd84174e" refkind="member"><highlight class="normal"><ref refid="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" kindref="member">TEST_F</ref>(<ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref>,<sp/>LosingFocusResetsState)<sp/>{</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"></highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Start<sp/>rotation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonDown(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" kindref="member">InputManager::MouseButton::Left</ref>,<sp/>100.0,<sp/>100.0,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da8d2de5368588552fbae54044ac5c7b3d" kindref="member">InputManager::ControlMode::Rotate</ref>);</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"></highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Lose<sp/>focus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" kindref="member">InputManager::ControlMode::None</ref>);</highlight></codeline>
+<codeline lineno="199"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>11:<sp/>Custom<sp/>sensitivity<sp/>settings</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="202" refid="dc/d5f/test__inputmanager_8cpp_1a69091c027ab1a1b37217c9f8174b56cc" refkind="member"><highlight class="normal"><ref refid="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" kindref="member">TEST_F</ref>(<ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref>,<sp/>CustomSensitivity)<sp/>{</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"></highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Set<sp/>custom<sp/>sensitivities</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setRotateSensitivity(1.0);</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setZoomSensitivity(0.5);</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setPanSensitivity(0.001);</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"></highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(inputManager-&gt;getRotateSensitivity(),<sp/>1.0);</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(inputManager-&gt;getZoomSensitivity(),<sp/>0.5);</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(inputManager-&gt;getPanSensitivity(),<sp/>0.001);</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"></highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Test<sp/>rotation<sp/>with<sp/>custom<sp/>sensitivity</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/><sp/><sp/>RotateTracker<sp/>tracker;</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setRotateCallback(std::ref(tracker));</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"></highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonDown(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" kindref="member">InputManager::MouseButton::Left</ref>,<sp/>100.0,<sp/>100.0,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseMove(110.0,<sp/>100.0);</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>deltaX<sp/>=<sp/>10<sp/>*<sp/>1.0<sp/>=<sp/>10<sp/>degrees<sp/>(not<sp/>5<sp/>with<sp/>default<sp/>0.5)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(tracker.lastAzimuth,<sp/>10.0);</highlight></codeline>
+<codeline lineno="223"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"></highlight></codeline>
+<codeline lineno="225"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>12:<sp/>Reset<sp/>clears<sp/>all<sp/>state</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="226" refid="dc/d5f/test__inputmanager_8cpp_1ac397ab20671008d05ae692333f1edad7" refkind="member"><highlight class="normal"><ref refid="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" kindref="member">TEST_F</ref>(<ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref>,<sp/>ResetClearsState)<sp/>{</highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"></highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Start<sp/>rotation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonDown(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" kindref="member">InputManager::MouseButton::Left</ref>,<sp/>100.0,<sp/>100.0,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da8d2de5368588552fbae54044ac5c7b3d" kindref="member">InputManager::ControlMode::Rotate</ref>);</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Reset</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;reset();</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" kindref="member">InputManager::ControlMode::None</ref>);</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"></highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Mouse<sp/>move<sp/>should<sp/>not<sp/>trigger<sp/>anything</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/><sp/><sp/>RotateTracker<sp/>tracker;</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setRotateCallback(std::ref(tracker));</highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>handled<sp/>=<sp/>inputManager-&gt;onMouseMove(150.0,<sp/>100.0);</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(handled);</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(tracker.callCount,<sp/>0);</highlight></codeline>
+<codeline lineno="243"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"></highlight></codeline>
+<codeline lineno="245"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>13:<sp/>Move<sp/>semantics</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="246" refid="dc/d5f/test__inputmanager_8cpp_1a624a0dfd3a75dfe7e309e37a64cfc7a0" refkind="member"><highlight class="normal"><ref refid="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" kindref="member">TEST_F</ref>(<ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref>,<sp/>MoveSemantics)<sp/>{</highlight></codeline>
+<codeline lineno="247"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setRotateSensitivity(2.0);</highlight></codeline>
+<codeline lineno="249"><highlight class="normal"></highlight></codeline>
+<codeline lineno="250"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Move<sp/>constructor</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="de/d32/classphenolab_1_1_input_manager" kindref="compound">InputManager</ref><sp/>moved(std::move(*inputManager));</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(moved.<ref refid="de/d32/classphenolab_1_1_input_manager_1acfc6488f287a362b7e96f68859601524" kindref="member">isViewportFocused</ref>());</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(moved.<ref refid="de/d32/classphenolab_1_1_input_manager_1a9f6b6cf56651bff9330fe220ca596ee3" kindref="member">getRotateSensitivity</ref>(),<sp/>2.0);</highlight></codeline>
+<codeline lineno="254"><highlight class="normal"></highlight></codeline>
+<codeline lineno="255"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Move<sp/>assignment</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="256"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="de/d32/classphenolab_1_1_input_manager" kindref="compound">InputManager</ref><sp/>another;</highlight></codeline>
+<codeline lineno="257"><highlight class="normal"><sp/><sp/><sp/><sp/>another<sp/>=<sp/>std::move(moved);</highlight></codeline>
+<codeline lineno="258"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(another.<ref refid="de/d32/classphenolab_1_1_input_manager_1acfc6488f287a362b7e96f68859601524" kindref="member">isViewportFocused</ref>());</highlight></codeline>
+<codeline lineno="259"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(another.<ref refid="de/d32/classphenolab_1_1_input_manager_1a9f6b6cf56651bff9330fe220ca596ee3" kindref="member">getRotateSensitivity</ref>(),<sp/>2.0);</highlight></codeline>
+<codeline lineno="260"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="261"><highlight class="normal"></highlight></codeline>
+<codeline lineno="262"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>14:<sp/>Integration<sp/>test<sp/>with<sp/>OrbitCamera</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="263" refid="dc/d5f/test__inputmanager_8cpp_1a6646b8276c12a67bbe81bba0f2ae376e" refkind="member"><highlight class="normal"><ref refid="dc/d5f/test__inputmanager_8cpp_1a8cb4b484547c19fa846c6175e947dc1d" kindref="member">TEST_F</ref>(<ref refid="d2/dd9/class_input_manager_test" kindref="compound">InputManagerTest</ref>,<sp/>IntegrationWithOrbitCamera)<sp/>{</highlight></codeline>
+<codeline lineno="264"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"></highlight></codeline>
+<codeline lineno="266"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Track<sp/>cumulative<sp/>rotation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>totalAzimuth<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>totalElevation<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline lineno="269"><highlight class="normal"></highlight></codeline>
+<codeline lineno="270"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setRotateCallback([&amp;](</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>deltaAz,<sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>deltaEl)<sp/>{</highlight></codeline>
+<codeline lineno="271"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>totalAzimuth<sp/>+=<sp/>deltaAz;</highlight></codeline>
+<codeline lineno="272"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>totalElevation<sp/>+=<sp/>deltaEl;</highlight></codeline>
+<codeline lineno="273"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="274"><highlight class="normal"></highlight></codeline>
+<codeline lineno="275"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Simulate<sp/>circular<sp/>mouse<sp/>motion</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonDown(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" kindref="member">InputManager::MouseButton::Left</ref>,<sp/>100.0,<sp/>100.0,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="277"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseMove(110.0,<sp/>100.0);<sp/><sp/></highlight><highlight class="comment">//<sp/>Right</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="278"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseMove(110.0,<sp/>90.0);<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Up</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="279"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseMove(100.0,<sp/>90.0);<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Left</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="280"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseMove(100.0,<sp/>100.0);<sp/><sp/></highlight><highlight class="comment">//<sp/>Down</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="281"><highlight class="normal"></highlight></codeline>
+<codeline lineno="282"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Should<sp/>have<sp/>rotated<sp/>in<sp/>a<sp/>square<sp/>pattern</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="283"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(totalAzimuth,<sp/>0.0,<sp/>1.0);<sp/><sp/></highlight><highlight class="comment">//<sp/>Net<sp/>azimuth<sp/>near<sp/>zero</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="284"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(totalElevation,<sp/>0.0,<sp/>1.0);<sp/><sp/></highlight><highlight class="comment">//<sp/>Net<sp/>elevation<sp/>near<sp/>zero</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="285"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/renderer/test_inputmanager.cpp"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d3/df1/namespace_pheno_lab" kind="namespace" language="C++">
+    <compoundname>PhenoLab</compoundname>
+    <innerclass refid="d6/d8b/struct_pheno_lab_1_1_vec3" prot="public">PhenoLab::Vec3</innerclass>
+    <innerclass refid="df/d03/struct_pheno_lab_1_1_color" prot="public">PhenoLab::Color</innerclass>
+    <innerclass refid="d1/d3b/class_pheno_lab_1_1_phenotype" prot="public">PhenoLab::Phenotype</innerclass>
+    <innerclass refid="da/dab/class_pheno_lab_1_1_editor_panel" prot="public">PhenoLab::EditorPanel</innerclass>
+    <innerclass refid="d4/d22/class_pheno_lab_1_1_simulation_controller" prot="public">PhenoLab::SimulationController</innerclass>
+    <innerclass refid="d6/daf/class_pheno_lab_1_1_viewport3_d" prot="public">PhenoLab::Viewport3D</innerclass>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17a" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>ViewportMode</name>
+        <qualifiedname>PhenoLab::ViewportMode</qualifiedname>
+        <enumvalue id="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17aae69d4633f5da1f14c7f5b368b04035d6" prot="public">
+          <name>Organism</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17aa56284b76007b9f31cdec47174c4de6af" prot="public">
+          <name>Cells</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17aa41a3ba6607f5ff2a719601a6b566cba9" prot="public">
+          <name>Morphogens</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17aa61ca8fa7a7c8b4699523bc8773c306d0" prot="public">
+          <name>Axes</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17aa33e42d0f3b166a4c405127e4412fbef2" prot="public">
+          <name>Wireframe</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Modes de visualisation du viewport. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/Viewport3D.h" line="39" column="1" bodyfile="src/ui/Viewport3D.h" bodystart="39" bodyend="45"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/core/BasicTypes.h" line="14" column="1"/>
+  </compounddef>
+</doxygen>

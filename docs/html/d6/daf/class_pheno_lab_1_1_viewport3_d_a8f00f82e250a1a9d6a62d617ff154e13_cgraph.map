@@ -1,0 +1,15 @@
+<map id="PhenoLab::Viewport3D::updateHoverState" name="PhenoLab::Viewport3D::updateHoverState">
+<area shape="rect" id="Node000001" title="Mettre à jour l&#39;état de hover basé sur la position de la souris." alt="" coords="5,27,161,68"/>
+<area shape="rect" id="Node000002" href="$d2/d5e/structphenolab_1_1_ray_hit.html#a5cf60d62c8a896d7afed2409325b08b1" title=" " alt="" coords="209,5,377,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,34,196,31,191,33,162,39"/>
+<area shape="rect" id="Node000003" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a430706c74988bf2f17c5d05a29cbb922" title="Effectuer un test de picking à la position de la souris." alt="" coords="215,55,370,96"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="161,55,202,62,197,64,161,60"/>
+<area shape="rect" id="Node000004" href="$d4/dd7/classphenolab_1_1_ray_caster.html#a0667084dd6f36511a0b43e118b66c9e1" title="Create ray from screen coordinates." alt="" coords="425,22,585,62"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="371,61,412,57,407,58,372,66"/>
+<area shape="rect" id="Node000005" href="$d4/dd7/classphenolab_1_1_ray_caster.html#aa03531721576bb10a3b9875bfa3fa2e4" title="Test ray intersection with mesh." alt="" coords="433,87,577,128"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="371,85,420,94,415,94,371,90"/>
+<area shape="rect" id="Node000006" href="$d3/da0/structphenolab_1_1_ray.html#ac66ac66f1400183d4566583388ae85c2" title="Get point along ray at distance t." alt="" coords="643,65,768,91"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="578,94,625,90,631,89,578,100"/>
+<area shape="rect" id="Node000007" href="$d4/dd7/classphenolab_1_1_ray_caster.html#af430f4eba3976a6b00ad6fbf947d01f9" title="Test ray intersection with a single triangle Uses Möller&#45;Trumbore algorithm." alt="" coords="633,115,778,156"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="578,115,621,123,615,123,578,120"/>
+</map>

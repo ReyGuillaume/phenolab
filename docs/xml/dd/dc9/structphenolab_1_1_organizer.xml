@@ -1,0 +1,224 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dd/dc9/structphenolab_1_1_organizer" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::Organizer</compoundname>
+    <includes refid="d7/d35/_genome_evo_8h" local="no">GenomeEvo.h</includes>
+    <sectiondef kind="public-type">
+      <memberdef kind="enum" id="dd/dc9/structphenolab_1_1_organizer_1acdf48963d1e44c785ffe3d5cd1d93c56" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>Type</name>
+        <qualifiedname>phenolab::Organizer::Type</qualifiedname>
+        <enumvalue id="dd/dc9/structphenolab_1_1_organizer_1acdf48963d1e44c785ffe3d5cd1d93c56ae60b4854b44ccfb2d92aa6f035171bb4" prot="public">
+          <name>SOURCE</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="dd/dc9/structphenolab_1_1_organizer_1acdf48963d1e44c785ffe3d5cd1d93c56a6091f77137cf4570917f3f4d30585bb1" prot="public">
+          <name>SINK</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="70" column="5" bodyfile="src/core/evo/GenomeEvo.h" bodystart="70" bodyend="70"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="dd/dc9/structphenolab_1_1_organizer_1a8b731e3a4f9992cf3a0aecffbc76cf0e" prot="public" static="no" mutable="no">
+        <type><ref refid="dd/dc9/structphenolab_1_1_organizer_1acdf48963d1e44c785ffe3d5cd1d93c56" kindref="member">Type</ref></type>
+        <definition>Type phenolab::Organizer::type</definition>
+        <argsstring></argsstring>
+        <name>type</name>
+        <qualifiedname>phenolab::Organizer::type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="72" column="10" bodyfile="src/core/evo/GenomeEvo.h" bodystart="72" bodyend="-1"/>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="dd/dc9/structphenolab_1_1_organizer_1a90823495b642d5ccd97b4238e5514bb7" compoundref="d7/d35/_genome_evo_8h" startline="78" endline="78">Organizer</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1ac25d0e99defe7ea27469ce6c4e5036ed" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="10" endline="48">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1ab9f86054177771401b6116085b15a0f8" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="92" endline="132">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1aa8005069875cf20d42e8a53f9251fb1b" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="49" endline="90">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a5cf298b9ca097b4fb48e45873852933c" compoundref="d3/d44/test__embryo__step_8cpp" startline="325" endline="372">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ad252af3a0e68834210934802c4cd6e38" compoundref="d3/d44/test__embryo__step_8cpp" startline="272" endline="319">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1aa41b29c3e71c4e75df620be2e302f2e2" compoundref="d3/d44/test__embryo__step_8cpp" startline="228" endline="266">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a6d09697e10502334cd3d5affc5618627" compoundref="d3/d44/test__embryo__step_8cpp" startline="64" endline="107">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae0881f01dd1b282639ccb5a42eca90e5" compoundref="d3/d44/test__embryo__step_8cpp" startline="109" endline="150">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a3b0e41ad0f34a7220fb4c17d61dadfaf" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="255" endline="279">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aa73d522915e407899f0981e1d923e205" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="71" endline="84">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="25" endline="76">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="dd/dc9/structphenolab_1_1_organizer_1abea4d0d36aa1a0e13cb97ea6be9d66ee" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string phenolab::Organizer::morphogen</definition>
+        <argsstring></argsstring>
+        <name>morphogen</name>
+        <qualifiedname>phenolab::Organizer::morphogen</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="73" column="17" bodyfile="src/core/evo/GenomeEvo.h" bodystart="73" bodyend="-1"/>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1ac25d0e99defe7ea27469ce6c4e5036ed" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="10" endline="48">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1ab9f86054177771401b6116085b15a0f8" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="92" endline="132">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1aa8005069875cf20d42e8a53f9251fb1b" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="49" endline="90">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a5cf298b9ca097b4fb48e45873852933c" compoundref="d3/d44/test__embryo__step_8cpp" startline="325" endline="372">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ad252af3a0e68834210934802c4cd6e38" compoundref="d3/d44/test__embryo__step_8cpp" startline="272" endline="319">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1aa41b29c3e71c4e75df620be2e302f2e2" compoundref="d3/d44/test__embryo__step_8cpp" startline="228" endline="266">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a6d09697e10502334cd3d5affc5618627" compoundref="d3/d44/test__embryo__step_8cpp" startline="64" endline="107">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae0881f01dd1b282639ccb5a42eca90e5" compoundref="d3/d44/test__embryo__step_8cpp" startline="109" endline="150">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a3b0e41ad0f34a7220fb4c17d61dadfaf" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="255" endline="279">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aa73d522915e407899f0981e1d923e205" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="71" endline="84">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="25" endline="76">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="dd/dc9/structphenolab_1_1_organizer_1a62fa844919479fd968113eaf2117af35" prot="public" static="no" mutable="no">
+        <type><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref></type>
+        <definition>Vec3 phenolab::Organizer::pos</definition>
+        <argsstring></argsstring>
+        <name>pos</name>
+        <qualifiedname>phenolab::Organizer::pos</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="74" column="10" bodyfile="src/core/evo/GenomeEvo.h" bodystart="74" bodyend="-1"/>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1ac25d0e99defe7ea27469ce6c4e5036ed" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="10" endline="48">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1ab9f86054177771401b6116085b15a0f8" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="92" endline="132">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1aa8005069875cf20d42e8a53f9251fb1b" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="49" endline="90">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a5cf298b9ca097b4fb48e45873852933c" compoundref="d3/d44/test__embryo__step_8cpp" startline="325" endline="372">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ad252af3a0e68834210934802c4cd6e38" compoundref="d3/d44/test__embryo__step_8cpp" startline="272" endline="319">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1aa41b29c3e71c4e75df620be2e302f2e2" compoundref="d3/d44/test__embryo__step_8cpp" startline="228" endline="266">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a6d09697e10502334cd3d5affc5618627" compoundref="d3/d44/test__embryo__step_8cpp" startline="64" endline="107">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae0881f01dd1b282639ccb5a42eca90e5" compoundref="d3/d44/test__embryo__step_8cpp" startline="109" endline="150">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a3b0e41ad0f34a7220fb4c17d61dadfaf" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="255" endline="279">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aa73d522915e407899f0981e1d923e205" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="71" endline="84">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="25" endline="76">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="dd/dc9/structphenolab_1_1_organizer_1af5022ae5677e3e25aacce5c031b93e64" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Organizer::rate</definition>
+        <argsstring></argsstring>
+        <name>rate</name>
+        <qualifiedname>phenolab::Organizer::rate</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="75" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="75" bodyend="-1"/>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="dd/dc9/structphenolab_1_1_organizer_1a90823495b642d5ccd97b4238e5514bb7" compoundref="d7/d35/_genome_evo_8h" startline="78" endline="78">Organizer</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1ac25d0e99defe7ea27469ce6c4e5036ed" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="10" endline="48">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1ab9f86054177771401b6116085b15a0f8" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="92" endline="132">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1aa8005069875cf20d42e8a53f9251fb1b" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="49" endline="90">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a5cf298b9ca097b4fb48e45873852933c" compoundref="d3/d44/test__embryo__step_8cpp" startline="325" endline="372">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ad252af3a0e68834210934802c4cd6e38" compoundref="d3/d44/test__embryo__step_8cpp" startline="272" endline="319">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1aa41b29c3e71c4e75df620be2e302f2e2" compoundref="d3/d44/test__embryo__step_8cpp" startline="228" endline="266">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a6d09697e10502334cd3d5affc5618627" compoundref="d3/d44/test__embryo__step_8cpp" startline="64" endline="107">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae0881f01dd1b282639ccb5a42eca90e5" compoundref="d3/d44/test__embryo__step_8cpp" startline="109" endline="150">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aa73d522915e407899f0981e1d923e205" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="71" endline="84">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="25" endline="76">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="dd/dc9/structphenolab_1_1_organizer_1ade52d77584654708bc6ef8913e88f9b2" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Organizer::radius</definition>
+        <argsstring></argsstring>
+        <name>radius</name>
+        <qualifiedname>phenolab::Organizer::radius</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="76" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="76" bodyend="-1"/>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="dd/dc9/structphenolab_1_1_organizer_1a90823495b642d5ccd97b4238e5514bb7" compoundref="d7/d35/_genome_evo_8h" startline="78" endline="78">Organizer</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1ac25d0e99defe7ea27469ce6c4e5036ed" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="10" endline="48">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1ab9f86054177771401b6116085b15a0f8" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="92" endline="132">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1aa8005069875cf20d42e8a53f9251fb1b" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="49" endline="90">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a5cf298b9ca097b4fb48e45873852933c" compoundref="d3/d44/test__embryo__step_8cpp" startline="325" endline="372">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ad252af3a0e68834210934802c4cd6e38" compoundref="d3/d44/test__embryo__step_8cpp" startline="272" endline="319">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1aa41b29c3e71c4e75df620be2e302f2e2" compoundref="d3/d44/test__embryo__step_8cpp" startline="228" endline="266">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a6d09697e10502334cd3d5affc5618627" compoundref="d3/d44/test__embryo__step_8cpp" startline="64" endline="107">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae0881f01dd1b282639ccb5a42eca90e5" compoundref="d3/d44/test__embryo__step_8cpp" startline="109" endline="150">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aa73d522915e407899f0981e1d923e205" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="71" endline="84">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="25" endline="76">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="dd/dc9/structphenolab_1_1_organizer_1a90823495b642d5ccd97b4238e5514bb7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::Organizer::Organizer</definition>
+        <argsstring>()</argsstring>
+        <name>Organizer</name>
+        <qualifiedname>phenolab::Organizer::Organizer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="78" column="5" bodyfile="src/core/evo/GenomeEvo.h" bodystart="78" bodyend="78"/>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1ade52d77584654708bc6ef8913e88f9b2" compoundref="d7/d35/_genome_evo_8h" startline="76">radius</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1af5022ae5677e3e25aacce5c031b93e64" compoundref="d7/d35/_genome_evo_8h" startline="75">rate</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1a8b731e3a4f9992cf3a0aecffbc76cf0e" compoundref="d7/d35/_genome_evo_8h" startline="72">type</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>phenolab::Organizer</label>
+        <link refid="dd/dc9/structphenolab_1_1_organizer"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>pos</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>phenolab::Vec3</label>
+        <link refid="d1/d74/structphenolab_1_1_vec3"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/core/evo/GenomeEvo.h" line="69" column="1" bodyfile="src/core/evo/GenomeEvo.h" bodystart="69" bodyend="79"/>
+    <listofallmembers>
+      <member refid="dd/dc9/structphenolab_1_1_organizer_1abea4d0d36aa1a0e13cb97ea6be9d66ee" prot="public" virt="non-virtual"><scope>phenolab::Organizer</scope><name>morphogen</name></member>
+      <member refid="dd/dc9/structphenolab_1_1_organizer_1a90823495b642d5ccd97b4238e5514bb7" prot="public" virt="non-virtual"><scope>phenolab::Organizer</scope><name>Organizer</name></member>
+      <member refid="dd/dc9/structphenolab_1_1_organizer_1a62fa844919479fd968113eaf2117af35" prot="public" virt="non-virtual"><scope>phenolab::Organizer</scope><name>pos</name></member>
+      <member refid="dd/dc9/structphenolab_1_1_organizer_1ade52d77584654708bc6ef8913e88f9b2" prot="public" virt="non-virtual"><scope>phenolab::Organizer</scope><name>radius</name></member>
+      <member refid="dd/dc9/structphenolab_1_1_organizer_1af5022ae5677e3e25aacce5c031b93e64" prot="public" virt="non-virtual"><scope>phenolab::Organizer</scope><name>rate</name></member>
+      <member refid="dd/dc9/structphenolab_1_1_organizer_1acdf48963d1e44c785ffe3d5cd1d93c56" prot="public" virt="non-virtual"><scope>phenolab::Organizer</scope><name>Type</name></member>
+      <member refid="dd/dc9/structphenolab_1_1_organizer_1a8b731e3a4f9992cf3a0aecffbc76cf0e" prot="public" virt="non-virtual"><scope>phenolab::Organizer</scope><name>type</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

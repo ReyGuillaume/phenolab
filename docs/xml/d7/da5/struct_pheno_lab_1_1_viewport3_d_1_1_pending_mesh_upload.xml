@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload" kind="struct" language="C++" prot="private">
+    <compoundname>PhenoLab::Viewport3D::PendingMeshUpload</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1ad7a4ccee429ddec2f56eb9d6b79fb2aa" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; <ref refid="db/d56/structphenolab_1_1_vertex" kindref="compound">phenolab::Vertex</ref> &gt;</type>
+        <definition>std::vector&lt;phenolab::Vertex&gt; PhenoLab::Viewport3D::PendingMeshUpload::vertices</definition>
+        <argsstring></argsstring>
+        <name>vertices</name>
+        <qualifiedname>PhenoLab::Viewport3D::PendingMeshUpload::vertices</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/Viewport3D.h" line="359" column="21" bodyfile="src/ui/Viewport3D.h" bodystart="359" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1a1e55928ab88038a6b4b44ae087158e03" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; uint32_t &gt;</type>
+        <definition>std::vector&lt;uint32_t&gt; PhenoLab::Viewport3D::PendingMeshUpload::indices</definition>
+        <argsstring></argsstring>
+        <name>indices</name>
+        <qualifiedname>PhenoLab::Viewport3D::PendingMeshUpload::indices</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/Viewport3D.h" line="360" column="21" bodyfile="src/ui/Viewport3D.h" bodystart="360" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1a17beff8ef6ac48f07051db9f8add7596" prot="public" static="no" mutable="no">
+        <type><ref refid="dc/d50/structphenolab_1_1_bounding_box" kindref="compound">phenolab::BoundingBox</ref></type>
+        <definition>phenolab::BoundingBox PhenoLab::Viewport3D::PendingMeshUpload::bbox</definition>
+        <argsstring></argsstring>
+        <name>bbox</name>
+        <qualifiedname>PhenoLab::Viewport3D::PendingMeshUpload::bbox</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/Viewport3D.h" line="361" column="31" bodyfile="src/ui/Viewport3D.h" bodystart="361" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1aa74ebf676eab3c79910e97d3c389e51c" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool PhenoLab::Viewport3D::PendingMeshUpload::autoFrame</definition>
+        <argsstring></argsstring>
+        <name>autoFrame</name>
+        <qualifiedname>PhenoLab::Viewport3D::PendingMeshUpload::autoFrame</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/Viewport3D.h" line="362" column="14" bodyfile="src/ui/Viewport3D.h" bodystart="362" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>PhenoLab::Viewport3D::PendingMeshUpload</label>
+        <link refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>bbox</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>phenolab::BoundingBox</label>
+        <link refid="dc/d50/structphenolab_1_1_bounding_box"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/ui/Viewport3D.h" line="358" column="5" bodyfile="src/ui/Viewport3D.h" bodystart="358" bodyend="363"/>
+    <listofallmembers>
+      <member refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1aa74ebf676eab3c79910e97d3c389e51c" prot="public" virt="non-virtual"><scope>PhenoLab::Viewport3D::PendingMeshUpload</scope><name>autoFrame</name></member>
+      <member refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1a17beff8ef6ac48f07051db9f8add7596" prot="public" virt="non-virtual"><scope>PhenoLab::Viewport3D::PendingMeshUpload</scope><name>bbox</name></member>
+      <member refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1a1e55928ab88038a6b4b44ae087158e03" prot="public" virt="non-virtual"><scope>PhenoLab::Viewport3D::PendingMeshUpload</scope><name>indices</name></member>
+      <member refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1ad7a4ccee429ddec2f56eb9d6b79fb2aa" prot="public" virt="non-virtual"><scope>PhenoLab::Viewport3D::PendingMeshUpload</scope><name>vertices</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

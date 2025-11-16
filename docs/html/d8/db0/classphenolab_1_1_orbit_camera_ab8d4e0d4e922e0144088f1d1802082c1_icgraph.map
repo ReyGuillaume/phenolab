@@ -1,0 +1,13 @@
+<map id="phenolab::OrbitCamera::getElevation" name="phenolab::OrbitCamera::getElevation">
+<area shape="rect" id="Node000001" title="Get elevation angle in degrees." alt="" coords="109,96,264,137"/>
+<area shape="rect" id="Node000002" href="$dc/db1/test__orbitcamera_8cpp.html#ac7ebe2507f1b22216274fd8012361eb5" title=" " alt="" coords="5,5,61,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,89,54,34,55,29,143,86"/>
+<area shape="rect" id="Node000003" href="$dc/db1/test__orbitcamera_8cpp.html#af48da088d0ad9aaacf539a91ddca9937" title=" " alt="" coords="5,55,61,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="105,93,62,79,61,74,109,90"/>
+<area shape="rect" id="Node000004" href="$dc/db1/test__orbitcamera_8cpp.html#ae099cb01d6040554bcf8b612b1bcb15d" title=" " alt="" coords="5,104,61,130"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="91,119,62,119,60,114,95,115"/>
+<area shape="rect" id="Node000005" href="$dc/db1/test__orbitcamera_8cpp.html#a5c112eed22a9dc79964bb1ac759cab1b" title=" " alt="" coords="5,153,61,179"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="105,144,62,160,60,155,108,140"/>
+<area shape="rect" id="Node000006" href="$dc/db1/test__orbitcamera_8cpp.html#a47a18506ed5774de0206e00750297728" title=" " alt="" coords="5,203,61,228"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="142,148,56,204,53,200,139,144"/>
+</map>

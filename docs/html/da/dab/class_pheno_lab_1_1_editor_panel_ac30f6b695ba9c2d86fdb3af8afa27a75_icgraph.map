@@ -1,0 +1,14 @@
+<map id="PhenoLab::EditorPanel::loadExample" name="PhenoLab::EditorPanel::loadExample">
+<area shape="rect" id="Node000001" title="Charger des exemples." alt="" coords="710,39,864,79"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="818,23,807,20,787,17,768,19,756,24,752,30,753,40,749,36,746,29,753,20,766,14,787,12,809,14,823,23"/>
+<area shape="rect" id="Node000002" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a490054656ee214c25f37d184a08e0efb" title=" " alt="" coords="507,5,662,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="692,44,662,41,662,36,697,44"/>
+<area shape="rect" id="Node000003" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a4af674396b10e1da375b96f07118495a" title=" " alt="" coords="507,71,662,111"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="697,73,662,81,661,76,692,74"/>
+<area shape="rect" id="Node000004" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#ab00138803cd875b5c80933d17a21e503" title="Rendu des différentes sections de l&#39;UI." alt="" coords="305,71,459,111"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="489,91,459,94,459,88,495,91"/>
+<area shape="rect" id="Node000005" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a8d937af8bd0e3cd21b262388207394aa" title="Afficher le panel dans ImGui." alt="" coords="103,71,257,111"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="287,91,257,94,257,88,292,91"/>
+<area shape="rect" id="Node000006" href="$df/d0a/main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,78,55,104"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="85,92,55,94,55,88,90,90"/>
+</map>

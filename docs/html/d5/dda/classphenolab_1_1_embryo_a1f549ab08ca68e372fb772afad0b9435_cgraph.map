@@ -1,0 +1,9 @@
+<map id="phenolab::Embryo::reset" name="phenolab::Embryo::reset">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,13,169,38"/>
+<area shape="rect" id="Node000002" href="$d5/dda/classphenolab_1_1_embryo.html#af5b65c6385e349312c64164480034df0" title=" " alt="" coords="217,13,398,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="169,23,204,25,198,26,169,28"/>
+<area shape="rect" id="Node000003" href="$d5/dda/classphenolab_1_1_embryo.html#a52facc5b78c2783b27284f1cea4906db" title=" " alt="" coords="446,5,619,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="399,23,433,26,427,26,399,28"/>
+<area shape="rect" id="Node000004" href="$d5/dda/classphenolab_1_1_embryo.html#ad99ef353ad50d4e63f126caf5046adcf" title=" " alt="" coords="667,13,851,38"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="620,23,654,26,649,26,620,28"/>
+</map>

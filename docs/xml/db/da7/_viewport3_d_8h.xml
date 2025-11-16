@@ -1,0 +1,445 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="db/da7/_viewport3_d_8h" kind="file" language="C++">
+    <compoundname>Viewport3D.h</compoundname>
+    <includes local="no">GLFW/glfw3.h</includes>
+    <includes local="no">glm/glm.hpp</includes>
+    <includes local="no">memory</includes>
+    <includes local="no">vector</includes>
+    <includes local="no">map</includes>
+    <includes local="no">string</includes>
+    <includes local="no">optional</includes>
+    <includes local="no">cstdint</includes>
+    <includes refid="d2/d01/_mesh_builder_8h" local="yes">renderer/MeshBuilder.h</includes>
+    <includedby refid="df/d0a/main_8cpp" local="yes">src/main.cpp</includedby>
+    <includedby refid="de/d1d/_simulation_controller_8cpp" local="yes">src/ui/SimulationController.cpp</includedby>
+    <includedby refid="d0/db8/_viewport3_d_8cpp" local="yes">src/ui/Viewport3D.cpp</includedby>
+    <includedby refid="d0/d10/test__camera__imgui__integration_8cpp" local="yes">tests/renderer/test_camera_imgui_integration.cpp</includedby>
+    <includedby refid="da/d79/test__mvp__matrices_8cpp" local="yes">tests/renderer/test_mvp_matrices.cpp</includedby>
+    <includedby refid="df/d04/test__picking_8cpp" local="yes">tests/renderer/test_picking.cpp</includedby>
+    <includedby refid="d4/d28/test__viewport3d_8cpp" local="yes">tests/ui/test_viewport3d.cpp</includedby>
+    <incdepgraph>
+      <node id="13">
+        <label>core/BasicTypes.h</label>
+        <link refid="d5/ddc/_basic_types_8h"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>core/Phenotype.h</label>
+        <link refid="db/df6/_phenotype_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>renderer/GLMesh.h</label>
+        <link refid="dc/d5e/_g_l_mesh_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>renderer/MeshBuilder.h</label>
+        <link refid="d2/d01/_mesh_builder_8h"/>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/ui/Viewport3D.h</label>
+        <link refid="db/da7/_viewport3_d_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>GLFW/glfw3.h</label>
+      </node>
+      <node id="14">
+        <label>array</label>
+      </node>
+      <node id="15">
+        <label>cmath</label>
+      </node>
+      <node id="9">
+        <label>cstdint</label>
+      </node>
+      <node id="3">
+        <label>glm/glm.hpp</label>
+      </node>
+      <node id="16">
+        <label>iostream</label>
+      </node>
+      <node id="17">
+        <label>limits</label>
+      </node>
+      <node id="6">
+        <label>map</label>
+      </node>
+      <node id="4">
+        <label>memory</label>
+      </node>
+      <node id="8">
+        <label>optional</label>
+      </node>
+      <node id="7">
+        <label>string</label>
+      </node>
+      <node id="5">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>src/main.cpp</label>
+        <link refid="df/d0a/main_8cpp"/>
+      </node>
+      <node id="3">
+        <label>src/ui/SimulationController.cpp</label>
+        <link refid="de/d1d/_simulation_controller_8cpp"/>
+      </node>
+      <node id="4">
+        <label>src/ui/Viewport3D.cpp</label>
+        <link refid="d0/db8/_viewport3_d_8cpp"/>
+      </node>
+      <node id="1">
+        <label>src/ui/Viewport3D.h</label>
+        <link refid="db/da7/_viewport3_d_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>tests/renderer/test_camera_imgui_integration.cpp</label>
+        <link refid="d0/d10/test__camera__imgui__integration_8cpp"/>
+      </node>
+      <node id="6">
+        <label>tests/renderer/test_mvp_matrices.cpp</label>
+        <link refid="da/d79/test__mvp__matrices_8cpp"/>
+      </node>
+      <node id="7">
+        <label>tests/renderer/test_picking.cpp</label>
+        <link refid="df/d04/test__picking_8cpp"/>
+      </node>
+      <node id="8">
+        <label>tests/ui/test_viewport3d.cpp</label>
+        <link refid="d4/d28/test__viewport3d_8cpp"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="d6/daf/class_pheno_lab_1_1_viewport3_d" prot="public">PhenoLab::Viewport3D</innerclass>
+    <innerclass refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info" prot="public">PhenoLab::Viewport3D::CellPickInfo</innerclass>
+    <innerclass refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload" prot="private">PhenoLab::Viewport3D::PendingMeshUpload</innerclass>
+    <innernamespace refid="df/d73/namespacephenolab">phenolab</innernamespace>
+    <innernamespace refid="d3/df1/namespace_pheno_lab">PhenoLab</innernamespace>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="db/da7/_viewport3_d_8h_1a1ce7c516538704e5b04a99450edc572f" prot="public" static="no">
+        <name>GL_SILENCE_DEPRECATION</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/Viewport3D.h" line="4" column="9" bodyfile="src/ui/Viewport3D.h" bodystart="4" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Define<sp/>GL_SILENCE_DEPRECATION<sp/>before<sp/>including<sp/>OpenGL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4" refid="db/da7/_viewport3_d_8h_1a1ce7c516538704e5b04a99450edc572f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>GL_SILENCE_DEPRECATION</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Include<sp/>GLFW<sp/>which<sp/>will<sp/>include<sp/>OpenGL<sp/>headers</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;GLFW/glfw3.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Include<sp/>OpenGL<sp/>extension<sp/>header<sp/>for<sp/>framebuffer<sp/>functions<sp/>on<sp/>macOS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__APPLE__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#include<sp/>&lt;OpenGL/glext.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;glm/glm.hpp&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;memory&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;vector&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;map&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;string&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;optional&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;cstdint&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d2/d01/_mesh_builder_8h" kindref="compound">renderer/MeshBuilder.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Forward<sp/>declarations</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref><sp/>{</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal">OrbitCamera;</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal">InputManager;</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal">Shader;</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal">GLMesh;</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">RayHit;</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal">Embryo;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal">Cell;</highlight></codeline>
+<codeline lineno="32"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref><sp/>{</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17a" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">enum<sp/>class</highlight><highlight class="normal"><sp/><ref refid="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17a" kindref="member">ViewportMode</ref><sp/>{</highlight></codeline>
+<codeline lineno="40" refid="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17aae69d4633f5da1f14c7f5b368b04035d6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17aae69d4633f5da1f14c7f5b368b04035d6" kindref="member">Organism</ref>,<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Rendu<sp/>final<sp/>avec<sp/>skin</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41" refid="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17aa56284b76007b9f31cdec47174c4de6af" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17aa56284b76007b9f31cdec47174c4de6af" kindref="member">Cells</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Afficher<sp/>cellules<sp/>individuelles<sp/>comme<sp/>sphères</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17aa41a3ba6607f5ff2a719601a6b566cba9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17aa41a3ba6607f5ff2a719601a6b566cba9" kindref="member">Morphogens</ref>,<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Overlay<sp/>de<sp/>concentration<sp/>de<sp/>morphogènes</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17aa61ca8fa7a7c8b4699523bc8773c306d0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17aa61ca8fa7a7c8b4699523bc8773c306d0" kindref="member">Axes</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Afficher<sp/>axes<sp/>AP/DV/LR</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17aa33e42d0f3b166a4c405127e4412fbef2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17aa33e42d0f3b166a4c405127e4412fbef2" kindref="member">Wireframe</ref><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Mode<sp/>wireframe<sp/>(peut<sp/>se<sp/>combiner<sp/>avec<sp/>autres<sp/>modes)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="d6/daf/class_pheno_lab_1_1_viewport3_d" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a623cf4e71a1fda059829516308c20e53" kindref="member">Viewport3D</ref><sp/>{</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="63" refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info_1a408ed936b20f7cb1f6d2fbae32b006c8" kindref="member">CellPickInfo</ref><sp/>{</highlight></codeline>
+<codeline lineno="64" refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info_1ad10bbe4676a4776ab4d6200a57119451" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info_1ad10bbe4676a4776ab4d6200a57119451" kindref="member">cellIndex</ref>;</highlight></codeline>
+<codeline lineno="65" refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info_1ade2b5043a9f7130ddb5be9dafa82185b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::string<sp/><ref refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info_1ade2b5043a9f7130ddb5be9dafa82185b" kindref="member">cellType</ref>;</highlight></codeline>
+<codeline lineno="66" refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info_1a729b0025c08584310d8784372b28c9a2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glm::vec3<sp/><ref refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info_1a729b0025c08584310d8784372b28c9a2" kindref="member">position</ref>;</highlight></codeline>
+<codeline lineno="67" refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info_1a54caaf46dc18124e97979aa779cd6e51" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::map&lt;std::string,<sp/>float&gt;<sp/><ref refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info_1a54caaf46dc18124e97979aa779cd6e51" kindref="member">morphogenConcentrations</ref>;</highlight></codeline>
+<codeline lineno="68" refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info_1a5531fa9336a375e83a8b4b2dec19c368" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::vector&lt;int&gt;<sp/><ref refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info_1a5531fa9336a375e83a8b4b2dec19c368" kindref="member">neighborIndices</ref>;</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="70" refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info_1a408ed936b20f7cb1f6d2fbae32b006c8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info_1a408ed936b20f7cb1f6d2fbae32b006c8" kindref="member">CellPickInfo</ref>()<sp/>:<sp/><ref refid="db/db8/struct_pheno_lab_1_1_viewport3_d_1_1_cell_pick_info_1ad10bbe4676a4776ab4d6200a57119451" kindref="member">cellIndex</ref>(-1)<sp/>{}</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a623cf4e71a1fda059829516308c20e53" kindref="member">Viewport3D</ref>();</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a2f7c3f927d962522d78516a378a66720" kindref="member">~Viewport3D</ref>();</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a95a16102164f013ca5bf54dd5617a15d" kindref="member">render</ref>();</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a6466ca53a7d8403dd5ebbfeca68c5723" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a6466ca53a7d8403dd5ebbfeca68c5723" kindref="member">getWidth</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a60f3a4d29d3b3bd584b78b0e650f9fed" kindref="member">m_width</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab91636b15e556c85ffc1a2d9ed936a73" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab91636b15e556c85ffc1a2d9ed936a73" kindref="member">getHeight</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aed22e8821d915ffe611a061b472133e2" kindref="member">m_height</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a3406d3727981e0f9f220f6787234e68c" kindref="member">setClearColor</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>r,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>g,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>b,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>a<sp/>=<sp/>1.0f);</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a9112f1d0ff40dc00fb1bce6f6a5442fe" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a9112f1d0ff40dc00fb1bce6f6a5442fe" kindref="member">setShowGrid</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>show)<sp/>{<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aef58a2a61ddcb1aeeaaccc65a766bbe3" kindref="member">m_showGrid</ref><sp/>=<sp/>show;<sp/>}</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight></codeline>
+<codeline lineno="104" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a9d2206ad4a5865371a769a96673cb5b5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">phenolab::OrbitCamera</ref>*<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a9d2206ad4a5865371a769a96673cb5b5" kindref="member">getCamera</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a99b023abae4feace912acc1768578294" kindref="member">m_camera</ref>.get();<sp/>}</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aee4639790c29ec8cc5f68743d3193e84" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="de/d32/classphenolab_1_1_input_manager" kindref="compound">phenolab::InputManager</ref>*<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aee4639790c29ec8cc5f68743d3193e84" kindref="member">getInputManager</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a473b0cfc81a8006990cca823d48cd115" kindref="member">m_inputManager</ref>.get();<sp/>}</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="114" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a1d678c46421afc3d1362a1d434a9d1cb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a1d678c46421afc3d1362a1d434a9d1cb" kindref="member">setShowCameraDebug</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>show)<sp/>{<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a1396cf572f8781591fe75b94ea0dfa4b" kindref="member">m_showCameraDebug</ref><sp/>=<sp/>show;<sp/>}</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight></codeline>
+<codeline lineno="119" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ae13de3090769a9562aca7f79f40443d7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ae13de3090769a9562aca7f79f40443d7" kindref="member">isShowingCameraDebug</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a1396cf572f8781591fe75b94ea0dfa4b" kindref="member">m_showCameraDebug</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a583af34364d29d94fdcc67e66d666dc2" kindref="member">handleInput</ref>(GLFWwindow*<sp/>window);</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="130" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a503182d7ba248654089abf5eade997de" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a503182d7ba248654089abf5eade997de" kindref="member">isObjectHovered</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a711208638dea41c11858a55614e3194b" kindref="member">m_hoveredObject</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aee902f7f5b184bc1b3dc7e798d7b268e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aee902f7f5b184bc1b3dc7e798d7b268e" kindref="member">isObjectSelected</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1af954e6d910b94cacdcc10adde211ccd4" kindref="member">m_selectedObject</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight></codeline>
+<codeline lineno="140" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a934e3bc48bfe99270210df75e7941586" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a934e3bc48bfe99270210df75e7941586" kindref="member">deselectObject</ref>()<sp/>{<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1af954e6d910b94cacdcc10adde211ccd4" kindref="member">m_selectedObject</ref><sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;<sp/>}</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d2/d5e/structphenolab_1_1_ray_hit" kindref="compound">phenolab::RayHit</ref><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a430706c74988bf2f17c5d05a29cbb922" kindref="member">performPicking</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>mouseX,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>mouseY);</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" kindref="member">setGeneratedMesh</ref>(<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">phenolab::GLMesh</ref>&amp;&amp;<sp/>mesh,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box" kindref="compound">phenolab::BoundingBox</ref>&amp;<sp/>bbox,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>autoFrame<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a1154ab3af0301d3c41f3151d80919a4c" kindref="member">setGeneratedMeshData</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::vector&lt;phenolab::Vertex&gt;&amp;<sp/>vertices,</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::vector&lt;uint32_t&gt;&amp;<sp/>indices,</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box" kindref="compound">phenolab::BoundingBox</ref>&amp;<sp/>bbox,</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>autoFrame<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight></codeline>
+<codeline lineno="173" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab217174f9ec2778cd990691ba0a13de2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab217174f9ec2778cd990691ba0a13de2" kindref="member">hasGeneratedMesh</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a82a054692e79e9abc3889f8781863781" kindref="member">m_generatedMesh</ref><sp/>!=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;<sp/>}</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a71e0c63d2ef894e3d4cfe39294ede9f2" kindref="member">clearGeneratedMesh</ref>();</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a6431c6b6ccd8569d4020e03171eb5e49" kindref="member">frameMesh</ref>();</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>=====<sp/>FONCTIONNALITÉS<sp/>EVO-DEVO<sp/>(Phase<sp/>3.2)<sp/>=====</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a05aeba9b4544984a4b01a4f5ec9ffdca" kindref="member">setViewportMode</ref>(<ref refid="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17a" kindref="member">ViewportMode</ref><sp/>mode);</highlight></codeline>
+<codeline lineno="191" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a38c9916c9509d50436773e350913947f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17a" kindref="member">ViewportMode</ref><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a38c9916c9509d50436773e350913947f" kindref="member">getViewportMode</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a45ddab098bb1de9cc8fed2b9746ce0d8" kindref="member">m_viewportMode</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a1659c9639bad98f9f8e4a85102c12096" kindref="member">setShowWireframe</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>show);</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a9f657668989309c6c81df4c16e146454" kindref="member">setShowNormals</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>show);</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a255374a26e12ac87a258c03d51f30aac" kindref="member">setShowBoundingBox</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>show);</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a8164afc462e88345e95874153f4897a5" kindref="member">setShowAxes</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>show);</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a7acb2e2de9e3949d46e8457a3ad0b835" kindref="member">setShowEmbryoGrid</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>show);</highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="202" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aabcf13a79cade1ee89349ae8a5784846" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aabcf13a79cade1ee89349ae8a5784846" kindref="member">isShowingWireframe</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ae6b1e5f82643ded3a931da66a3af69db" kindref="member">m_showWireframe</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="203" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aad4c1d01f5eb48cfa774910dcc3fed32" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aad4c1d01f5eb48cfa774910dcc3fed32" kindref="member">isShowingNormals</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a3d21572d80c9da5cfacbdf3223c6d237" kindref="member">m_showNormals</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="204" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ac6add60827bdb9f8c89acc3ae76a7c70" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ac6add60827bdb9f8c89acc3ae76a7c70" kindref="member">isShowingBoundingBox</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1acf74aef5a1f3ba4191d2d9343556e5dc" kindref="member">m_showBoundingBox</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="205" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a725a0d09ab4a9892f1edb448cdc32cb9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a725a0d09ab4a9892f1edb448cdc32cb9" kindref="member">isShowingAxes</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1adefe1fd78c451206be35ad694b5ddd07" kindref="member">m_showAxes</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="206" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab29115f2a29b656d8a5129162e16a888" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab29115f2a29b656d8a5129162e16a888" kindref="member">isShowingEmbryoGrid</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a4e671b22216f5686dda693681912ad53" kindref="member">m_showEmbryoGrid</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a346baf8266f0341c5a4353eaa0a52127" kindref="member">setEmbryo</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">phenolab::Embryo</ref>*<sp/>embryo);</highlight></codeline>
+<codeline lineno="212" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ad82b016828547d75cd02d5bdf1855034" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">phenolab::Embryo</ref>*<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ad82b016828547d75cd02d5bdf1855034" kindref="member">getEmbryo</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1afd50b9d02608ec611f53b8f557512462" kindref="member">m_embryo</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/><sp/><sp/>std::optional&lt;CellPickInfo&gt;<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a47ea2e0fbffe863d70333d3d317b9ca7" kindref="member">pickCell</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>mouseX,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>mouseY);</highlight></codeline>
+<codeline lineno="218" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a3bf8a53213c27bb67b7fd7c47aba28ea" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::optional&lt;CellPickInfo&gt;&amp;<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a3bf8a53213c27bb67b7fd7c47aba28ea" kindref="member">getPickedCellInfo</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a312ebfb90787fa4652b848e37c05fb90" kindref="member">m_pickedCellInfo</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a4777c117f67fd4a63f4d2ee5e340534a" kindref="member">setLightIntensity</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>intensity);</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a2c9499e2c80de5b320595fb66daf1da2" kindref="member">setAmbientLight</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>ambient);</highlight></codeline>
+<codeline lineno="225" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a1e6456a3552246cea3750b36a2b6b3f6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a1e6456a3552246cea3750b36a2b6b3f6" kindref="member">getLightIntensity</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aed0ed8a39c88099a4952e8652c95fdc0" kindref="member">m_lightIntensity</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="226" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a7baca15b13333684632950f9b52b3749" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a7baca15b13333684632950f9b52b3749" kindref="member">getAmbientLight</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1abac668cdd8ec03ad724bad659e215846" kindref="member">m_ambientLight</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="231" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a70a85372b689324c1c684ed7e44adfb5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a70a85372b689324c1c684ed7e44adfb5" kindref="member">setMorphogenToVisualize</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>name)<sp/>{<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a5248372b9b1fb550334ffa14bdd3482f" kindref="member">m_selectedMorphogen</ref><sp/>=<sp/>name;<sp/>}</highlight></codeline>
+<codeline lineno="232" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aa0f5af75b6118f246a97d85a6c340bb7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aa0f5af75b6118f246a97d85a6c340bb7" kindref="member">getSelectedMorphogen</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a5248372b9b1fb550334ffa14bdd3482f" kindref="member">m_selectedMorphogen</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a499ee5fc9bbac37c0f0c19dfa77a3ff6" kindref="member">setMorphogenOpacity</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>opacity);</highlight></codeline>
+<codeline lineno="234" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a832aec5a38092f806da525ff5eb58a6c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a832aec5a38092f806da525ff5eb58a6c" kindref="member">getMorphogenOpacity</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a56b4b26a62fdc61d93ac87a5d6ff03f6" kindref="member">m_morphogenOpacity</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"></highlight></codeline>
+<codeline lineno="236"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aca126f51fa40f40cfabca9f9afc29ba1" kindref="member">createFramebuffer</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>width,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>height);</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"></highlight></codeline>
+<codeline lineno="245"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aeae475ae41a1d81d4b39f62616fa2424" kindref="member">destroyFramebuffer</ref>();</highlight></codeline>
+<codeline lineno="246"><highlight class="normal"></highlight></codeline>
+<codeline lineno="250"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a517cde592b9b93ad2b59dfb3deb49b78" kindref="member">drawGrid</ref>();</highlight></codeline>
+<codeline lineno="251"><highlight class="normal"></highlight></codeline>
+<codeline lineno="255"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a1b2496dd2dc01c2e4d68f85d85634229" kindref="member">drawTestCube</ref>();</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="260"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1afe0ed23e464e62495ac21f5aab968298" kindref="member">drawCells</ref>();</highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="265"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aafafbe5d875b17b7aa59dc3431a3fce6" kindref="member">drawDevelopmentAxes</ref>();</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="270"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a24c2ace5823ce34ce7540a90a7edcca4" kindref="member">drawEmbryoGrid</ref>();</highlight></codeline>
+<codeline lineno="271"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="275"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab01b60d0f39f9130e7f985d1939101ed" kindref="member">drawBoundingBox</ref>();</highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="280"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a32e232a7adfc559b4f3ccbbd55a6bceb" kindref="member">drawNormals</ref>();</highlight></codeline>
+<codeline lineno="281"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="285"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a39f5bec0f81e3d3796e4b91f6d0bd0d7" kindref="member">drawWireframe</ref>();</highlight></codeline>
+<codeline lineno="286"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="290"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ae8d519a0948fe1420adf44fe6f32af74" kindref="member">drawMorphogenHeatmap</ref>();</highlight></codeline>
+<codeline lineno="291"><highlight class="normal"></highlight></codeline>
+<codeline lineno="295"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ad0b0d1844fed754ad513d8588e14b7c8" kindref="member">renderCameraDebugPanel</ref>();</highlight></codeline>
+<codeline lineno="296"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="300"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a7eef24d6f1a1d1e5a487f0a3bbd72900" kindref="member">renderVisualizationControls</ref>();</highlight></codeline>
+<codeline lineno="301"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="305"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a4dd82e4eac589d8ce347aac31c7d7c83" kindref="member">renderCellInfoPanel</ref>();</highlight></codeline>
+<codeline lineno="306"><highlight class="normal"></highlight></codeline>
+<codeline lineno="310"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ac46ed332897b3be32ed1f5fa6326b7c9" kindref="member">setupInputCallbacks</ref>();</highlight></codeline>
+<codeline lineno="311"><highlight class="normal"></highlight></codeline>
+<codeline lineno="315"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ac2cf13c868e6816f3767452b6c9356f8" kindref="member">initializeRenderResources</ref>();</highlight></codeline>
+<codeline lineno="316"><highlight class="normal"></highlight></codeline>
+<codeline lineno="320"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a441a02c8c4fbbb36079c0814a271a88b" kindref="member">updateShaderMatrices</ref>();</highlight></codeline>
+<codeline lineno="321"><highlight class="normal"></highlight></codeline>
+<codeline lineno="325"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a8f00f82e250a1a9d6a62d617ff154e13" kindref="member">updateHoverState</ref>();</highlight></codeline>
+<codeline lineno="326"><highlight class="normal"></highlight></codeline>
+<codeline lineno="327"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Dimensions<sp/>du<sp/>viewport</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="328" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a60f3a4d29d3b3bd584b78b0e650f9fed" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a60f3a4d29d3b3bd584b78b0e650f9fed" kindref="member">m_width</ref>;</highlight></codeline>
+<codeline lineno="329" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aed22e8821d915ffe611a061b472133e2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aed22e8821d915ffe611a061b472133e2" kindref="member">m_height</ref>;</highlight></codeline>
+<codeline lineno="330"><highlight class="normal"></highlight></codeline>
+<codeline lineno="331"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Framebuffer<sp/>OpenGL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="332" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1abe04bcd62b07a34ff34c2416c606f074" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>GLuint<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1abe04bcd62b07a34ff34c2416c606f074" kindref="member">m_framebuffer</ref>;</highlight></codeline>
+<codeline lineno="333" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a6f9ca2adf7a12bdf8ff0da0924e53839" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>GLuint<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a6f9ca2adf7a12bdf8ff0da0924e53839" kindref="member">m_colorTexture</ref>;</highlight></codeline>
+<codeline lineno="334" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a42d8b0257cdd0a7f5b93efaf47d28af6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>GLuint<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a42d8b0257cdd0a7f5b93efaf47d28af6" kindref="member">m_depthRenderbuffer</ref>;</highlight></codeline>
+<codeline lineno="335"><highlight class="normal"></highlight></codeline>
+<codeline lineno="336"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Couleur<sp/>de<sp/>fond</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="337" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a02c50f6b82ca85b96c61057640b5f0c8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec4<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a02c50f6b82ca85b96c61057640b5f0c8" kindref="member">m_clearColor</ref>;</highlight></codeline>
+<codeline lineno="338"><highlight class="normal"></highlight></codeline>
+<codeline lineno="339"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Options<sp/>d&apos;affichage</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="340" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aef58a2a61ddcb1aeeaaccc65a766bbe3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aef58a2a61ddcb1aeeaaccc65a766bbe3" kindref="member">m_showGrid</ref>;</highlight></codeline>
+<codeline lineno="341" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ad53f28bd0c553974faae1faea7a655c5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ad53f28bd0c553974faae1faea7a655c5" kindref="member">m_showTestCube</ref>;</highlight></codeline>
+<codeline lineno="342" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a1396cf572f8781591fe75b94ea0dfa4b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a1396cf572f8781591fe75b94ea0dfa4b" kindref="member">m_showCameraDebug</ref>;</highlight></codeline>
+<codeline lineno="343"><highlight class="normal"></highlight></codeline>
+<codeline lineno="344"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Camera<sp/>et<sp/>input</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="345" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a99b023abae4feace912acc1768578294" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::unique_ptr&lt;phenolab::OrbitCamera&gt;<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a99b023abae4feace912acc1768578294" kindref="member">m_camera</ref>;</highlight></codeline>
+<codeline lineno="346" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a473b0cfc81a8006990cca823d48cd115" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::unique_ptr&lt;phenolab::InputManager&gt;<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a473b0cfc81a8006990cca823d48cd115" kindref="member">m_inputManager</ref>;</highlight></codeline>
+<codeline lineno="347"><highlight class="normal"></highlight></codeline>
+<codeline lineno="348"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>État<sp/>de<sp/>l&apos;input</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="349" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a2482b5c619fe2e72bb3e672e0a2f057f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a2482b5c619fe2e72bb3e672e0a2f057f" kindref="member">m_isHovered</ref>;</highlight></codeline>
+<codeline lineno="350" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ac38e3bd4502916e3535ca846daffb932" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec2<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ac38e3bd4502916e3535ca846daffb932" kindref="member">m_lastMousePos</ref>;</highlight></codeline>
+<codeline lineno="351"><highlight class="normal"></highlight></codeline>
+<codeline lineno="352"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Rendering<sp/>resources</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="353" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a08843ee1b86d7ee3495dd1ea5b78ffa8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::unique_ptr&lt;phenolab::Shader&gt;<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a08843ee1b86d7ee3495dd1ea5b78ffa8" kindref="member">m_shader</ref>;</highlight></codeline>
+<codeline lineno="354" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a32a912078338f8285b4b3f9b45386b76" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::unique_ptr&lt;phenolab::GLMesh&gt;<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a32a912078338f8285b4b3f9b45386b76" kindref="member">m_testCubeMesh</ref>;</highlight></codeline>
+<codeline lineno="355" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a82a054692e79e9abc3889f8781863781" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::unique_ptr&lt;phenolab::GLMesh&gt;<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a82a054692e79e9abc3889f8781863781" kindref="member">m_generatedMesh</ref>;<sp/><sp/></highlight><highlight class="comment">//<sp/>Phase<sp/>7.5:<sp/>Generated<sp/>creature<sp/>mesh</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="356"><highlight class="normal"></highlight></codeline>
+<codeline lineno="357"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Pending<sp/>mesh<sp/>upload<sp/>(deferred<sp/>to<sp/>render<sp/>context)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="358" refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload" kindref="compound">PendingMeshUpload</ref><sp/>{</highlight></codeline>
+<codeline lineno="359" refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1ad7a4ccee429ddec2f56eb9d6b79fb2aa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::vector&lt;phenolab::Vertex&gt;<sp/><ref refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1ad7a4ccee429ddec2f56eb9d6b79fb2aa" kindref="member">vertices</ref>;</highlight></codeline>
+<codeline lineno="360" refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1a1e55928ab88038a6b4b44ae087158e03" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::vector&lt;uint32_t&gt;<sp/><ref refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1a1e55928ab88038a6b4b44ae087158e03" kindref="member">indices</ref>;</highlight></codeline>
+<codeline lineno="361" refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1a17beff8ef6ac48f07051db9f8add7596" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box" kindref="compound">phenolab::BoundingBox</ref><sp/><ref refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1a17beff8ef6ac48f07051db9f8add7596" kindref="member">bbox</ref>;</highlight></codeline>
+<codeline lineno="362" refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1aa74ebf676eab3c79910e97d3c389e51c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d7/da5/struct_pheno_lab_1_1_viewport3_d_1_1_pending_mesh_upload_1aa74ebf676eab3c79910e97d3c389e51c" kindref="member">autoFrame</ref>;</highlight></codeline>
+<codeline lineno="363"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="364" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a963f47b7e2f5d65b10c1de4ada74328f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::unique_ptr&lt;PendingMeshUpload&gt;<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a963f47b7e2f5d65b10c1de4ada74328f" kindref="member">m_pendingMeshUpload</ref>;</highlight></codeline>
+<codeline lineno="365" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a69c613d899b7d52173215908c3557d81" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box" kindref="compound">phenolab::BoundingBox</ref><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a69c613d899b7d52173215908c3557d81" kindref="member">m_currentMeshBBox</ref>;<sp/><sp/></highlight><highlight class="comment">//<sp/>Store<sp/>bbox<sp/>after<sp/>upload</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="366"><highlight class="normal"></highlight></codeline>
+<codeline lineno="367"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Matrices</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="368" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aa54bb7c9cae3ba963c863ef3c32b5014" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aa54bb7c9cae3ba963c863ef3c32b5014" kindref="member">m_modelMatrix</ref>;</highlight></codeline>
+<codeline lineno="369" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ac8aa4ff1795350b6a3b7bf50bdf88624" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ac8aa4ff1795350b6a3b7bf50bdf88624" kindref="member">m_viewMatrix</ref>;</highlight></codeline>
+<codeline lineno="370" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1afb2637d709b8f5bf5bdbfccc5808d24e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1afb2637d709b8f5bf5bdbfccc5808d24e" kindref="member">m_projectionMatrix</ref>;</highlight></codeline>
+<codeline lineno="371"><highlight class="normal"></highlight></codeline>
+<codeline lineno="372"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Picking<sp/>state</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="373" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a711208638dea41c11858a55614e3194b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a711208638dea41c11858a55614e3194b" kindref="member">m_hoveredObject</ref>;<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Object<sp/>under<sp/>mouse<sp/>cursor</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="374" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1af954e6d910b94cacdcc10adde211ccd4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1af954e6d910b94cacdcc10adde211ccd4" kindref="member">m_selectedObject</ref>;<sp/><sp/></highlight><highlight class="comment">//<sp/>Object<sp/>selected<sp/>by<sp/>click</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="375" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a0a2d646d0bbbe23599159286864965b9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec2<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a0a2d646d0bbbe23599159286864965b9" kindref="member">m_currentMousePos</ref>;</highlight></codeline>
+<codeline lineno="376"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="377"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>=====<sp/>EVO-DEVO<sp/>STATE<sp/>(Phase<sp/>3.2)<sp/>=====</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="378"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="379"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Mode<sp/>de<sp/>visualisation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="380" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a45ddab098bb1de9cc8fed2b9746ce0d8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/df1/namespace_pheno_lab_1a73df6727937125dafeef7a0bebaea17a" kindref="member">ViewportMode</ref><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a45ddab098bb1de9cc8fed2b9746ce0d8" kindref="member">m_viewportMode</ref>;</highlight></codeline>
+<codeline lineno="381"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="382"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Options<sp/>de<sp/>rendu</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="383" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ae6b1e5f82643ded3a931da66a3af69db" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ae6b1e5f82643ded3a931da66a3af69db" kindref="member">m_showWireframe</ref>;</highlight></codeline>
+<codeline lineno="384" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a3d21572d80c9da5cfacbdf3223c6d237" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a3d21572d80c9da5cfacbdf3223c6d237" kindref="member">m_showNormals</ref>;</highlight></codeline>
+<codeline lineno="385" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1acf74aef5a1f3ba4191d2d9343556e5dc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1acf74aef5a1f3ba4191d2d9343556e5dc" kindref="member">m_showBoundingBox</ref>;</highlight></codeline>
+<codeline lineno="386" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1adefe1fd78c451206be35ad694b5ddd07" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1adefe1fd78c451206be35ad694b5ddd07" kindref="member">m_showAxes</ref>;</highlight></codeline>
+<codeline lineno="387" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a4e671b22216f5686dda693681912ad53" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a4e671b22216f5686dda693681912ad53" kindref="member">m_showEmbryoGrid</ref>;</highlight></codeline>
+<codeline lineno="388"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="389"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Embryon<sp/>pour<sp/>visualisation<sp/>cellulaire</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="390" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1afd50b9d02608ec611f53b8f557512462" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">phenolab::Embryo</ref>*<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1afd50b9d02608ec611f53b8f557512462" kindref="member">m_embryo</ref>;</highlight></codeline>
+<codeline lineno="391"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="392"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Informations<sp/>de<sp/>picking</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="393" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a312ebfb90787fa4652b848e37c05fb90" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::optional&lt;CellPickInfo&gt;<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a312ebfb90787fa4652b848e37c05fb90" kindref="member">m_pickedCellInfo</ref>;</highlight></codeline>
+<codeline lineno="394"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="395"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Paramètres<sp/>d&apos;éclairage</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="396" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aed0ed8a39c88099a4952e8652c95fdc0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1aed0ed8a39c88099a4952e8652c95fdc0" kindref="member">m_lightIntensity</ref>;</highlight></codeline>
+<codeline lineno="397" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1abac668cdd8ec03ad724bad659e215846" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1abac668cdd8ec03ad724bad659e215846" kindref="member">m_ambientLight</ref>;</highlight></codeline>
+<codeline lineno="398"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="399"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Visualisation<sp/>morphogènes</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="400" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a5248372b9b1fb550334ffa14bdd3482f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a5248372b9b1fb550334ffa14bdd3482f" kindref="member">m_selectedMorphogen</ref>;</highlight></codeline>
+<codeline lineno="401" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a56b4b26a62fdc61d93ac87a5d6ff03f6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a56b4b26a62fdc61d93ac87a5d6ff03f6" kindref="member">m_morphogenOpacity</ref>;</highlight></codeline>
+<codeline lineno="402"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="403"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Meshes<sp/>pour<sp/>visualisation<sp/>cellulaire</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="404" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a1d42e2444f37bacb69cdd35c5ca27706" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::unique_ptr&lt;phenolab::GLMesh&gt;<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a1d42e2444f37bacb69cdd35c5ca27706" kindref="member">m_sphereMesh</ref>;<sp/><sp/></highlight><highlight class="comment">//<sp/>Sphère<sp/>pour<sp/>représenter<sp/>les<sp/>cellules</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="405" refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1abc78c0a4783a3f6e89c0ad50ea1cdee5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::unique_ptr&lt;phenolab::GLMesh&gt;<sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1abc78c0a4783a3f6e89c0ad50ea1cdee5" kindref="member">m_axisMesh</ref>;<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Mesh<sp/>pour<sp/>les<sp/>axes<sp/>de<sp/>développement</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="406"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="407"><highlight class="normal"></highlight></codeline>
+<codeline lineno="408"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>PhenoLab</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/ui/Viewport3D.h"/>
+  </compounddef>
+</doxygen>

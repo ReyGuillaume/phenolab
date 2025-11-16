@@ -1,0 +1,681 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="da/d79/test__mvp__matrices_8cpp" kind="file" language="C++">
+    <compoundname>test_mvp_matrices.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="db/da7/_viewport3_d_8h" local="yes">ui/Viewport3D.h</includes>
+    <includes refid="d5/def/_orbit_camera_8h" local="yes">renderer/OrbitCamera.h</includes>
+    <includes refid="d8/d34/_shader_8h" local="yes">renderer/Shader.h</includes>
+    <includes refid="dc/d5e/_g_l_mesh_8h" local="yes">renderer/GLMesh.h</includes>
+    <includes local="no">GLFW/glfw3.h</includes>
+    <includes local="no">imgui.h</includes>
+    <includes local="no">imgui_impl_glfw.h</includes>
+    <includes local="no">imgui_impl_opengl3.h</includes>
+    <includes local="no">glm/glm.hpp</includes>
+    <includes local="no">glm/gtc/matrix_transform.hpp</includes>
+    <incdepgraph>
+      <node id="15">
+        <label>core/BasicTypes.h</label>
+        <link refid="d5/ddc/_basic_types_8h"/>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>core/Phenotype.h</label>
+        <link refid="db/df6/_phenotype_8h"/>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>renderer/GLMesh.h</label>
+        <link refid="dc/d5e/_g_l_mesh_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>renderer/MeshBuilder.h</label>
+        <link refid="d2/d01/_mesh_builder_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>renderer/OrbitCamera.h</label>
+        <link refid="d5/def/_orbit_camera_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>renderer/Shader.h</label>
+        <link refid="d8/d34/_shader_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ui/Viewport3D.h</label>
+        <link refid="db/da7/_viewport3_d_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/renderer/test_mvp_matrices.cpp</label>
+        <link refid="da/d79/test__mvp__matrices_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>GL/gl.h</label>
+      </node>
+      <node id="4">
+        <label>GLFW/glfw3.h</label>
+      </node>
+      <node id="16">
+        <label>array</label>
+      </node>
+      <node id="17">
+        <label>cmath</label>
+      </node>
+      <node id="11">
+        <label>cstdint</label>
+      </node>
+      <node id="5">
+        <label>glm/glm.hpp</label>
+      </node>
+      <node id="26">
+        <label>glm/gtc/matrix_transform.hpp</label>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+      <node id="23">
+        <label>imgui.h</label>
+      </node>
+      <node id="24">
+        <label>imgui_impl_glfw.h</label>
+      </node>
+      <node id="25">
+        <label>imgui_impl_opengl3.h</label>
+      </node>
+      <node id="18">
+        <label>iostream</label>
+      </node>
+      <node id="19">
+        <label>limits</label>
+      </node>
+      <node id="8">
+        <label>map</label>
+      </node>
+      <node id="6">
+        <label>memory</label>
+      </node>
+      <node id="10">
+        <label>optional</label>
+      </node>
+      <node id="9">
+        <label>string</label>
+      </node>
+      <node id="7">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="d4/d5a/class_m_v_p_matrices_test" prot="public">MVPMatricesTest</innerclass>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="da/d79/test__mvp__matrices_8cpp_1afeb036c9bc6867788576ee74cbad35b6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(MVPMatricesTest, ViewportHasValidCamera)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref></type>
+        </param>
+        <param>
+          <type>ViewportHasValidCamera</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_mvp_matrices.cpp" line="67" column="1" bodyfile="tests/renderer/test_mvp_matrices.cpp" bodystart="67" bodyend="75"/>
+      </memberdef>
+      <memberdef kind="function" id="da/d79/test__mvp__matrices_8cpp_1ab87e2ab2c2975b3523eeb61a836a4d65" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(MVPMatricesTest, ViewMatrixUpdatesWithCamera)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref></type>
+        </param>
+        <param>
+          <type>ViewMatrixUpdatesWithCamera</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_mvp_matrices.cpp" line="78" column="1" bodyfile="tests/renderer/test_mvp_matrices.cpp" bodystart="78" bodyend="106"/>
+      </memberdef>
+      <memberdef kind="function" id="da/d79/test__mvp__matrices_8cpp_1a646e652006b9b12c97a079af8b5f3e08" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(MVPMatricesTest, ProjectionMatrixRespectsAspectRatio)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref></type>
+        </param>
+        <param>
+          <type>ProjectionMatrixRespectsAspectRatio</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_mvp_matrices.cpp" line="109" column="1" bodyfile="tests/renderer/test_mvp_matrices.cpp" bodystart="109" bodyend="130"/>
+      </memberdef>
+      <memberdef kind="function" id="da/d79/test__mvp__matrices_8cpp_1a106f126e623ae4b7e9dcdf3700dcef81" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(MVPMatricesTest, MVPCompositionIsValid)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref></type>
+        </param>
+        <param>
+          <type>MVPCompositionIsValid</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_mvp_matrices.cpp" line="133" column="1" bodyfile="tests/renderer/test_mvp_matrices.cpp" bodystart="133" bodyend="155"/>
+      </memberdef>
+      <memberdef kind="function" id="da/d79/test__mvp__matrices_8cpp_1a8e69492b43d46508a0031d81472f9422" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(MVPMatricesTest, ModelMatrixWithRotation)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref></type>
+        </param>
+        <param>
+          <type>ModelMatrixWithRotation</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_mvp_matrices.cpp" line="158" column="1" bodyfile="tests/renderer/test_mvp_matrices.cpp" bodystart="158" bodyend="171"/>
+      </memberdef>
+      <memberdef kind="function" id="da/d79/test__mvp__matrices_8cpp_1a100e9a401e3ed34e9eece2490988e0e2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(MVPMatricesTest, NormalMatrixCalculation)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref></type>
+        </param>
+        <param>
+          <type>NormalMatrixCalculation</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_mvp_matrices.cpp" line="174" column="1" bodyfile="tests/renderer/test_mvp_matrices.cpp" bodystart="174" bodyend="194"/>
+      </memberdef>
+      <memberdef kind="function" id="da/d79/test__mvp__matrices_8cpp_1a4276d75c052f258b88bd8fae9080409d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(MVPMatricesTest, CameraZoomAffectsProjection)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref></type>
+        </param>
+        <param>
+          <type>CameraZoomAffectsProjection</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_mvp_matrices.cpp" line="197" column="1" bodyfile="tests/renderer/test_mvp_matrices.cpp" bodystart="197" bodyend="217"/>
+      </memberdef>
+      <memberdef kind="function" id="da/d79/test__mvp__matrices_8cpp_1acff1d07511782be434111f13509c5bec" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(MVPMatricesTest, CameraPanAffectsView)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref></type>
+        </param>
+        <param>
+          <type>CameraPanAffectsView</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_mvp_matrices.cpp" line="220" column="1" bodyfile="tests/renderer/test_mvp_matrices.cpp" bodystart="220" bodyend="237"/>
+      </memberdef>
+      <memberdef kind="function" id="da/d79/test__mvp__matrices_8cpp_1a3dee8c50250b45b65883c41989ebca81" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(MVPMatricesTest, ViewportResizeUpdatesAspectRatio)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref></type>
+        </param>
+        <param>
+          <type>ViewportResizeUpdatesAspectRatio</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_mvp_matrices.cpp" line="240" column="1" bodyfile="tests/renderer/test_mvp_matrices.cpp" bodystart="240" bodyend="255"/>
+      </memberdef>
+      <memberdef kind="function" id="da/d79/test__mvp__matrices_8cpp_1a15acd786d4380cbad2a143c33bec8566" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(MVPMatricesTest, CompleteRenderingPipeline)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref></type>
+        </param>
+        <param>
+          <type>CompleteRenderingPipeline</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_mvp_matrices.cpp" line="258" column="1" bodyfile="tests/renderer/test_mvp_matrices.cpp" bodystart="258" bodyend="304"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="db/da7/_viewport3_d_8h" kindref="compound">ui/Viewport3D.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d5/def/_orbit_camera_8h" kindref="compound">renderer/OrbitCamera.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d8/d34/_shader_8h" kindref="compound">renderer/Shader.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="dc/d5e/_g_l_mesh_8h" kindref="compound">renderer/GLMesh.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;GLFW/glfw3.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;imgui.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;imgui_impl_glfw.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;imgui_impl_opengl3.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;glm/glm.hpp&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;glm/gtc/matrix_transform.hpp&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref>;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref>;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="d4/d5a/class_m_v_p_matrices_test" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>::testing::Test<sp/>{</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">protected</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="18" refid="d4/d5a/class_m_v_p_matrices_test_1ac8399d0ada40573533d3271f06ddf2c7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d4/d5a/class_m_v_p_matrices_test_1ac8399d0ada40573533d3271f06ddf2c7" kindref="member">SetUp</ref>()</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Initialize<sp/>GLFW</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!glfwInit())<sp/>{</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>FAIL()<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Failed<sp/>to<sp/>initialize<sp/>GLFW&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Create<sp/>a<sp/>window<sp/>for<sp/>OpenGL<sp/>context</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR,<sp/>3);</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR,<sp/>3);</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_OPENGL_PROFILE,<sp/>GLFW_OPENGL_CORE_PROFILE);</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_OPENGL_FORWARD_COMPAT,<sp/>GL_TRUE);</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_VISIBLE,<sp/>GLFW_FALSE);</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d4/d5a/class_m_v_p_matrices_test_1afad2fdb8af349bb7238e192f9ced0108" kindref="member">window</ref><sp/>=<sp/>glfwCreateWindow(800,<sp/>600,<sp/></highlight><highlight class="stringliteral">&quot;MVP<sp/>Test<sp/>Window&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!<ref refid="d4/d5a/class_m_v_p_matrices_test_1afad2fdb8af349bb7238e192f9ced0108" kindref="member">window</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwTerminate();</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>FAIL()<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Failed<sp/>to<sp/>create<sp/>GLFW<sp/>window&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwMakeContextCurrent(<ref refid="d4/d5a/class_m_v_p_matrices_test_1afad2fdb8af349bb7238e192f9ced0108" kindref="member">window</ref>);</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Initialize<sp/>ImGui</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IMGUI_CHECKVERSION();</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ImGui::CreateContext();</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ImGui_ImplGlfw_InitForOpenGL(<ref refid="d4/d5a/class_m_v_p_matrices_test_1afad2fdb8af349bb7238e192f9ced0108" kindref="member">window</ref>,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ImGui_ImplOpenGL3_Init(</highlight><highlight class="stringliteral">&quot;#version<sp/>330&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Create<sp/>viewport</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d4/d5a/class_m_v_p_matrices_test_1abbc45aaa0778d76e97247d77eec2b722" kindref="member">viewport</ref><sp/>=<sp/>std::make_unique&lt;Viewport3D&gt;();</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="d4/d5a/class_m_v_p_matrices_test_1a446df961ba8766f5ea66ce142875eae7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d4/d5a/class_m_v_p_matrices_test_1a446df961ba8766f5ea66ce142875eae7" kindref="member">TearDown</ref>()</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d4/d5a/class_m_v_p_matrices_test_1abbc45aaa0778d76e97247d77eec2b722" kindref="member">viewport</ref>.reset();</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ImGui_ImplOpenGL3_Shutdown();</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ImGui_ImplGlfw_Shutdown();</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ImGui::DestroyContext();</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="d4/d5a/class_m_v_p_matrices_test_1afad2fdb8af349bb7238e192f9ced0108" kindref="member">window</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwDestroyWindow(<ref refid="d4/d5a/class_m_v_p_matrices_test_1afad2fdb8af349bb7238e192f9ced0108" kindref="member">window</ref>);</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwTerminate();</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62" refid="d4/d5a/class_m_v_p_matrices_test_1afad2fdb8af349bb7238e192f9ced0108" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>GLFWwindow*<sp/><ref refid="d4/d5a/class_m_v_p_matrices_test_1afad2fdb8af349bb7238e192f9ced0108" kindref="member">window</ref><sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="63" refid="d4/d5a/class_m_v_p_matrices_test_1abbc45aaa0778d76e97247d77eec2b722" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::unique_ptr&lt;Viewport3D&gt;<sp/><ref refid="d4/d5a/class_m_v_p_matrices_test_1abbc45aaa0778d76e97247d77eec2b722" kindref="member">viewport</ref>;</highlight></codeline>
+<codeline lineno="64"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>1:<sp/>Viewport<sp/>has<sp/>valid<sp/>camera<sp/>after<sp/>construction</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67" refid="da/d79/test__mvp__matrices_8cpp_1afeb036c9bc6867788576ee74cbad35b6" refkind="member"><highlight class="normal"><ref refid="da/d79/test__mvp__matrices_8cpp_1afeb036c9bc6867788576ee74cbad35b6" kindref="member">TEST_F</ref>(<ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref>,<sp/>ViewportHasValidCamera)<sp/>{</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>camera<sp/>=<sp/>viewport-&gt;getCamera();</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/>ASSERT_NE(camera,<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Camera<sp/>should<sp/>have<sp/>default<sp/>values</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getAzimuth(),<sp/>0.0);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getElevation(),<sp/>30.0);</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getDistance(),<sp/>5.0);</highlight></codeline>
+<codeline lineno="75"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>2:<sp/>View<sp/>matrix<sp/>changes<sp/>when<sp/>camera<sp/>moves</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78" refid="da/d79/test__mvp__matrices_8cpp_1ab87e2ab2c2975b3523eeb61a836a4d65" refkind="member"><highlight class="normal"><ref refid="da/d79/test__mvp__matrices_8cpp_1afeb036c9bc6867788576ee74cbad35b6" kindref="member">TEST_F</ref>(<ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref>,<sp/>ViewMatrixUpdatesWithCamera)<sp/>{</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>camera<sp/>=<sp/>viewport-&gt;getCamera();</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Get<sp/>initial<sp/>view<sp/>matrix</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>viewMatrix1<sp/>=<sp/>camera-&gt;getViewMatrix();</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>position1<sp/>=<sp/>camera-&gt;getPosition();</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Move<sp/>camera</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;setAzimuth(45.0);</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;setElevation(45.0);</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Get<sp/>new<sp/>view<sp/>matrix<sp/>and<sp/>position</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>viewMatrix2<sp/>=<sp/>camera-&gt;getViewMatrix();</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>position2<sp/>=<sp/>camera-&gt;getPosition();</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Matrices<sp/>should<sp/>be<sp/>different</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(viewMatrix1,<sp/>viewMatrix2);</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Camera<sp/>position<sp/>should<sp/>have<sp/>changed</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(position1,<sp/>position2);</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Test<sp/>a<sp/>point<sp/>not<sp/>at<sp/>origin<sp/>(the<sp/>origin<sp/>is<sp/>always<sp/>at<sp/>the<sp/>same<sp/>distance<sp/>from<sp/>camera)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec4<sp/>testPoint(1.0f,<sp/>0.0f,<sp/>0.0f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec4<sp/>pointInView1<sp/>=<sp/>viewMatrix1<sp/>*<sp/>testPoint;</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec4<sp/>pointInView2<sp/>=<sp/>viewMatrix2<sp/>*<sp/>testPoint;</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Point<sp/>should<sp/>be<sp/>at<sp/>different<sp/>positions<sp/>in<sp/>camera<sp/>space</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(pointInView1,<sp/>pointInView2);</highlight></codeline>
+<codeline lineno="106"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>3:<sp/>Projection<sp/>matrix<sp/>respects<sp/>aspect<sp/>ratio</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109" refid="da/d79/test__mvp__matrices_8cpp_1a646e652006b9b12c97a079af8b5f3e08" refkind="member"><highlight class="normal"><ref refid="da/d79/test__mvp__matrices_8cpp_1afeb036c9bc6867788576ee74cbad35b6" kindref="member">TEST_F</ref>(<ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref>,<sp/>ProjectionMatrixRespectsAspectRatio)<sp/>{</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>camera<sp/>=<sp/>viewport-&gt;getCamera();</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Test<sp/>with<sp/>different<sp/>aspect<sp/>ratios</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>aspect1<sp/>=<sp/>1.0f;<sp/><sp/></highlight><highlight class="comment">//<sp/>Square</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>aspect2<sp/>=<sp/>16.0f<sp/>/<sp/>9.0f;<sp/><sp/></highlight><highlight class="comment">//<sp/>Widescreen</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>aspect3<sp/>=<sp/>4.0f<sp/>/<sp/>3.0f;<sp/><sp/></highlight><highlight class="comment">//<sp/>Standard</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>proj1<sp/>=<sp/>camera-&gt;getProjectionMatrix(aspect1);</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>proj2<sp/>=<sp/>camera-&gt;getProjectionMatrix(aspect2);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>proj3<sp/>=<sp/>camera-&gt;getProjectionMatrix(aspect3);</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>All<sp/>projection<sp/>matrices<sp/>should<sp/>be<sp/>different</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(proj1,<sp/>proj2);</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(proj2,<sp/>proj3);</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(proj1,<sp/>proj3);</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Projection<sp/>matrices<sp/>should<sp/>be<sp/>valid<sp/>(non-zero<sp/>determinant)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(glm::determinant(proj1),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(glm::determinant(proj2),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(glm::determinant(proj3),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="130"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>4:<sp/>MVP<sp/>composition<sp/>produces<sp/>valid<sp/>matrix</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133" refid="da/d79/test__mvp__matrices_8cpp_1a106f126e623ae4b7e9dcdf3700dcef81" refkind="member"><highlight class="normal"><ref refid="da/d79/test__mvp__matrices_8cpp_1afeb036c9bc6867788576ee74cbad35b6" kindref="member">TEST_F</ref>(<ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref>,<sp/>MVPCompositionIsValid)<sp/>{</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>camera<sp/>=<sp/>viewport-&gt;getCamera();</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>aspect<sp/>=<sp/></highlight><highlight class="keyword">static_cast&lt;</highlight><highlight class="keywordtype">float</highlight><highlight class="keyword">&gt;</highlight><highlight class="normal">(viewport-&gt;getWidth())<sp/>/<sp/>viewport-&gt;getHeight();</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Get<sp/>matrices</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>model<sp/>=<sp/>glm::mat4(1.0f);<sp/><sp/></highlight><highlight class="comment">//<sp/>Identity</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>view<sp/>=<sp/>camera-&gt;getViewMatrix();</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>projection<sp/>=<sp/>camera-&gt;getProjectionMatrix(aspect);</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Compose<sp/>MVP</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>mvp<sp/>=<sp/>projection<sp/>*<sp/>view<sp/>*<sp/>model;</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>MVP<sp/>should<sp/>be<sp/>valid<sp/>(non-zero<sp/>determinant)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(glm::determinant(mvp),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Transform<sp/>a<sp/>test<sp/>point</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec4<sp/>testPoint(1.0f,<sp/>1.0f,<sp/>1.0f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec4<sp/>transformed<sp/>=<sp/>mvp<sp/>*<sp/>testPoint;</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>W<sp/>component<sp/>should<sp/>be<sp/>positive<sp/>for<sp/>points<sp/>in<sp/>front<sp/>of<sp/>camera</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(transformed.w,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="155"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>5:<sp/>Model<sp/>matrix<sp/>with<sp/>rotation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="158" refid="da/d79/test__mvp__matrices_8cpp_1a8e69492b43d46508a0031d81472f9422" refkind="member"><highlight class="normal"><ref refid="da/d79/test__mvp__matrices_8cpp_1afeb036c9bc6867788576ee74cbad35b6" kindref="member">TEST_F</ref>(<ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref>,<sp/>ModelMatrixWithRotation)<sp/>{</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Create<sp/>a<sp/>rotation<sp/>matrix</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>model<sp/>=<sp/>glm::mat4(1.0f);</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/>model<sp/>=<sp/>glm::rotate(model,<sp/>glm::radians(90.0f),<sp/>glm::vec3(0.0f,<sp/>1.0f,<sp/>0.0f));</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Test<sp/>point<sp/>on<sp/>X-axis</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec4<sp/>pointX(1.0f,<sp/>0.0f,<sp/>0.0f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec4<sp/>rotated<sp/>=<sp/>model<sp/>*<sp/>pointX;</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>After<sp/>90°<sp/>rotation<sp/>around<sp/>Y,<sp/>point<sp/>on<sp/>X<sp/>should<sp/>move<sp/>to<sp/>-Z</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(rotated.x,<sp/>0.0f,<sp/>0.001f);</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(rotated.y,<sp/>0.0f,<sp/>0.001f);</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(rotated.z,<sp/>-1.0f,<sp/>0.001f);</highlight></codeline>
+<codeline lineno="171"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>6:<sp/>Normal<sp/>matrix<sp/>calculation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="174" refid="da/d79/test__mvp__matrices_8cpp_1a100e9a401e3ed34e9eece2490988e0e2" refkind="member"><highlight class="normal"><ref refid="da/d79/test__mvp__matrices_8cpp_1afeb036c9bc6867788576ee74cbad35b6" kindref="member">TEST_F</ref>(<ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref>,<sp/>NormalMatrixCalculation)<sp/>{</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Create<sp/>a<sp/>non-uniform<sp/>scaled<sp/>model<sp/>matrix</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>model<sp/>=<sp/>glm::mat4(1.0f);</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/><sp/><sp/>model<sp/>=<sp/>glm::scale(model,<sp/>glm::vec3(2.0f,<sp/>1.0f,<sp/>1.0f));<sp/><sp/></highlight><highlight class="comment">//<sp/>Scale<sp/>X<sp/>by<sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Calculate<sp/>normal<sp/>matrix<sp/>(inverse<sp/>transpose<sp/>of<sp/>upper<sp/>3x3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat3<sp/>normalMatrix<sp/>=<sp/>glm::transpose(glm::inverse(glm::mat3(model)));</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Normal<sp/>matrix<sp/>should<sp/>be<sp/>different<sp/>from<sp/>model<sp/>matrix<sp/>upper<sp/>3x3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat3<sp/>modelUpper<sp/>=<sp/>glm::mat3(model);</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(normalMatrix,<sp/>modelUpper);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Test<sp/>normal<sp/>transformation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>normal(1.0f,<sp/>0.0f,<sp/>0.0f);<sp/><sp/></highlight><highlight class="comment">//<sp/>Normal<sp/>pointing<sp/>in<sp/>X<sp/>direction</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>transformedNormal<sp/>=<sp/>normalMatrix<sp/>*<sp/>normal;</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Normal<sp/>should<sp/>be<sp/>correctly<sp/>transformed<sp/>(scaled<sp/>down<sp/>in<sp/>X<sp/>due<sp/>to<sp/>inverse)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(transformedNormal.x,<sp/>0.5f,<sp/>0.001f);</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(transformedNormal.y,<sp/>0.0f,<sp/>0.001f);</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(transformedNormal.z,<sp/>0.0f,<sp/>0.001f);</highlight></codeline>
+<codeline lineno="194"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"></highlight></codeline>
+<codeline lineno="196"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>7:<sp/>Camera<sp/>zoom<sp/>affects<sp/>projection<sp/>matrix</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="197" refid="da/d79/test__mvp__matrices_8cpp_1a4276d75c052f258b88bd8fae9080409d" refkind="member"><highlight class="normal"><ref refid="da/d79/test__mvp__matrices_8cpp_1afeb036c9bc6867788576ee74cbad35b6" kindref="member">TEST_F</ref>(<ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref>,<sp/>CameraZoomAffectsProjection)<sp/>{</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>camera<sp/>=<sp/>viewport-&gt;getCamera();</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>aspect<sp/>=<sp/>16.0f<sp/>/<sp/>9.0f;</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Get<sp/>initial<sp/>distance</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>initialDistance<sp/>=<sp/>camera-&gt;getDistance();</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>proj1<sp/>=<sp/>camera-&gt;getProjectionMatrix(aspect);</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Zoom<sp/>in<sp/>(decrease<sp/>distance)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;zoom(-2.0);</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_LT(camera-&gt;getDistance(),<sp/>initialDistance);</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>proj2<sp/>=<sp/>camera-&gt;getProjectionMatrix(aspect);</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Projection<sp/>matrix<sp/>should<sp/>remain<sp/>the<sp/>same<sp/>(FOV<sp/>doesn&apos;t<sp/>change)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>But<sp/>view<sp/>matrix<sp/>should<sp/>change</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>view1<sp/>=<sp/>camera-&gt;getViewMatrix();</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;setDistance(initialDistance);</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>view2<sp/>=<sp/>camera-&gt;getViewMatrix();</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(view1,<sp/>view2);</highlight></codeline>
+<codeline lineno="217"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"></highlight></codeline>
+<codeline lineno="219"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>8:<sp/>Camera<sp/>pan<sp/>affects<sp/>view<sp/>matrix</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="220" refid="da/d79/test__mvp__matrices_8cpp_1acff1d07511782be434111f13509c5bec" refkind="member"><highlight class="normal"><ref refid="da/d79/test__mvp__matrices_8cpp_1afeb036c9bc6867788576ee74cbad35b6" kindref="member">TEST_F</ref>(<ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref>,<sp/>CameraPanAffectsView)<sp/>{</highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>camera<sp/>=<sp/>viewport-&gt;getCamera();</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>initialTarget<sp/>=<sp/>camera-&gt;getTarget();</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>view1<sp/>=<sp/>camera-&gt;getViewMatrix();</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Pan<sp/>camera</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;pan(0.5,<sp/>0.3);</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>newTarget<sp/>=<sp/>camera-&gt;getTarget();</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>view2<sp/>=<sp/>camera-&gt;getViewMatrix();</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="232"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Target<sp/>should<sp/>have<sp/>changed</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(initialTarget,<sp/>newTarget);</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>View<sp/>matrix<sp/>should<sp/>have<sp/>changed</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(view1,<sp/>view2);</highlight></codeline>
+<codeline lineno="237"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"></highlight></codeline>
+<codeline lineno="239"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>9:<sp/>Viewport<sp/>resize<sp/>updates<sp/>aspect<sp/>ratio</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="240" refid="da/d79/test__mvp__matrices_8cpp_1a3dee8c50250b45b65883c41989ebca81" refkind="member"><highlight class="normal"><ref refid="da/d79/test__mvp__matrices_8cpp_1afeb036c9bc6867788576ee74cbad35b6" kindref="member">TEST_F</ref>(<ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref>,<sp/>ViewportResizeUpdatesAspectRatio)<sp/>{</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>camera<sp/>=<sp/>viewport-&gt;getCamera();</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="243"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Initial<sp/>aspect<sp/>ratio<sp/>(800x600)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="244"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>aspect1<sp/>=<sp/></highlight><highlight class="keyword">static_cast&lt;</highlight><highlight class="keywordtype">float</highlight><highlight class="keyword">&gt;</highlight><highlight class="normal">(viewport-&gt;getWidth())<sp/>/<sp/>viewport-&gt;getHeight();</highlight></codeline>
+<codeline lineno="245"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(aspect1,<sp/>800.0f<sp/>/<sp/>600.0f,<sp/>0.01f);</highlight></codeline>
+<codeline lineno="246"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="247"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>proj1<sp/>=<sp/>camera-&gt;getProjectionMatrix(aspect1);</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="249"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Simulate<sp/>different<sp/>viewport<sp/>size</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="250"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>aspect2<sp/>=<sp/>1920.0f<sp/>/<sp/>1080.0f;</highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>proj2<sp/>=<sp/>camera-&gt;getProjectionMatrix(aspect2);</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Projection<sp/>matrices<sp/>should<sp/>be<sp/>different</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="254"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(proj1,<sp/>proj2);</highlight></codeline>
+<codeline lineno="255"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"></highlight></codeline>
+<codeline lineno="257"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>10:<sp/>Complete<sp/>rendering<sp/>pipeline<sp/>test</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="258" refid="da/d79/test__mvp__matrices_8cpp_1a15acd786d4380cbad2a143c33bec8566" refkind="member"><highlight class="normal"><ref refid="da/d79/test__mvp__matrices_8cpp_1afeb036c9bc6867788576ee74cbad35b6" kindref="member">TEST_F</ref>(<ref refid="d4/d5a/class_m_v_p_matrices_test" kindref="compound">MVPMatricesTest</ref>,<sp/>CompleteRenderingPipeline)<sp/>{</highlight></codeline>
+<codeline lineno="259"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>camera<sp/>=<sp/>viewport-&gt;getCamera();</highlight></codeline>
+<codeline lineno="260"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Setup<sp/>camera</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="262"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;setAzimuth(30.0);</highlight></codeline>
+<codeline lineno="263"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;setElevation(20.0);</highlight></codeline>
+<codeline lineno="264"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;setDistance(10.0);</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;setTarget(glm::vec3(0.0f,<sp/>0.5f,<sp/>0.0f));</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>aspect<sp/>=<sp/></highlight><highlight class="keyword">static_cast&lt;</highlight><highlight class="keywordtype">float</highlight><highlight class="keyword">&gt;</highlight><highlight class="normal">(viewport-&gt;getWidth())<sp/>/<sp/>viewport-&gt;getHeight();</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="269"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Get<sp/>all<sp/>matrices</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="270"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>model<sp/>=<sp/>glm::mat4(1.0f);</highlight></codeline>
+<codeline lineno="271"><highlight class="normal"><sp/><sp/><sp/><sp/>model<sp/>=<sp/>glm::translate(model,<sp/>glm::vec3(0.0f,<sp/>1.0f,<sp/>0.0f));</highlight></codeline>
+<codeline lineno="272"><highlight class="normal"><sp/><sp/><sp/><sp/>model<sp/>=<sp/>glm::rotate(model,<sp/>glm::radians(45.0f),<sp/>glm::vec3(0.0f,<sp/>1.0f,<sp/>0.0f));</highlight></codeline>
+<codeline lineno="273"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="274"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>view<sp/>=<sp/>camera-&gt;getViewMatrix();</highlight></codeline>
+<codeline lineno="275"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>projection<sp/>=<sp/>camera-&gt;getProjectionMatrix(aspect);</highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="277"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Calculate<sp/>MVP</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="278"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>mvp<sp/>=<sp/>projection<sp/>*<sp/>view<sp/>*<sp/>model;</highlight></codeline>
+<codeline lineno="279"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="280"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Calculate<sp/>normal<sp/>matrix</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="281"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat3<sp/>normalMatrix<sp/>=<sp/>glm::transpose(glm::inverse(glm::mat3(model)));</highlight></codeline>
+<codeline lineno="282"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="283"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>All<sp/>matrices<sp/>should<sp/>be<sp/>valid</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="284"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(glm::determinant(model),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="285"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(glm::determinant(view),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="286"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(glm::determinant(projection),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="287"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(glm::determinant(mvp),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="288"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(glm::determinant(normalMatrix),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="289"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="290"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Transform<sp/>a<sp/>test<sp/>vertex</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="291"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec4<sp/>vertex(1.0f,<sp/>1.0f,<sp/>1.0f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="292"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec4<sp/>clipSpace<sp/>=<sp/>mvp<sp/>*<sp/>vertex;</highlight></codeline>
+<codeline lineno="293"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="294"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Perspective<sp/>divide<sp/>to<sp/>get<sp/>NDC<sp/>coordinates</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="295"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(clipSpace.w<sp/>!=<sp/>0.0f)<sp/>{</highlight></codeline>
+<codeline lineno="296"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glm::vec3<sp/>ndc<sp/>=<sp/>glm::vec3(clipSpace)<sp/>/<sp/>clipSpace.w;</highlight></codeline>
+<codeline lineno="297"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="298"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>NDC<sp/>coordinates<sp/>should<sp/>be<sp/>in<sp/>range<sp/>[-1,<sp/>1]<sp/>for<sp/>visible<sp/>geometry</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="299"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>(though<sp/>our<sp/>test<sp/>point<sp/>might<sp/>be<sp/>outside<sp/>based<sp/>on<sp/>camera)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="300"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>EXPECT_TRUE(std::isfinite(ndc.x));</highlight></codeline>
+<codeline lineno="301"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>EXPECT_TRUE(std::isfinite(ndc.y));</highlight></codeline>
+<codeline lineno="302"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>EXPECT_TRUE(std::isfinite(ndc.z));</highlight></codeline>
+<codeline lineno="303"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="304"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/renderer/test_mvp_matrices.cpp"/>
+  </compounddef>
+</doxygen>

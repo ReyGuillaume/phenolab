@@ -1,0 +1,8 @@
+<map id="TEST_F" name="TEST_F">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,58,76,84"/>
+<area shape="rect" id="Node000002" href="$de/d32/classphenolab_1_1_input_manager.html#a9f6b6cf56651bff9330fe220ca596ee3" title="Get rotation sensitivity." alt="" coords="124,5,284,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,59,116,49,112,52,77,64"/>
+<area shape="rect" id="Node000003" href="$de/d32/classphenolab_1_1_input_manager.html#acfc6488f287a362b7e96f68859601524" title="Check if viewport is focused." alt="" coords="124,95,284,135"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="76,78,114,89,109,91,76,83"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="173,93,171,85,176,76,187,70,204,68,222,70,234,79,229,79,220,75,204,73,189,75,180,80,176,86,177,95"/>
+</map>

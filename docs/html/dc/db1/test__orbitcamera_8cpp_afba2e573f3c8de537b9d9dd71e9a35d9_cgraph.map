@@ -1,0 +1,13 @@
+<map id="TEST" name="TEST">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,112,61,137"/>
+<area shape="rect" id="Node000002" href="$d8/db0/classphenolab_1_1_orbit_camera.html#a4723cee89f9ecdd573e067b06449bf37" title="Get camera position in world space." alt="" coords="109,5,264,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="45,109,72,83,107,57,120,52,116,55,110,61,76,87,49,113"/>
+<area shape="rect" id="Node000003" href="$d8/db0/classphenolab_1_1_orbit_camera.html#af60cf5006ab4ce6dd5ffb1a438365bc4" title="Set azimuth angle in degrees." alt="" coords="109,71,264,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="60,116,96,109,92,113,63,121"/>
+<area shape="rect" id="Node000004" href="$d8/db0/classphenolab_1_1_orbit_camera.html#afe554abb6ada62e1bf1f20a55eebd332" title="Set elevation angle in degrees (clamped to [&#45;89, 89])." alt="" coords="109,136,264,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="61,127,96,135,91,138,62,133"/>
+<area shape="rect" id="Node000006" href="$dc/db1/test__orbitcamera_8cpp.html#a97a10a8a67bb8039cc34fbe71ec5c135" title=" " alt="" coords="125,201,248,226"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="47,135,75,161,110,186,124,195,118,195,107,191,72,165,46,140"/>
+<area shape="rect" id="Node000005" href="$d8/db0/classphenolab_1_1_orbit_camera.html#a6dbc02ca560401d928c79efdc560ed7d" title="Clamp value to range." alt="" coords="312,136,467,177"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="264,154,299,156,294,157,264,159"/>
+</map>

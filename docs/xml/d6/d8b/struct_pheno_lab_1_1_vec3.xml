@@ -1,0 +1,329 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d6/d8b/struct_pheno_lab_1_1_vec3" kind="struct" language="C++" prot="public">
+    <compoundname>PhenoLab::Vec3</compoundname>
+    <includes refid="d5/ddc/_basic_types_8h" local="no">BasicTypes.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" prot="public" static="no" mutable="no">
+        <type>double</type>
+        <definition>double PhenoLab::Vec3::x</definition>
+        <argsstring></argsstring>
+        <name>x</name>
+        <qualifiedname>PhenoLab::Vec3::x</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="20" column="12" bodyfile="src/core/BasicTypes.h" bodystart="20" bodyend="-1"/>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a66abfe9153dd2cbfca6dafeefcf8a444" compoundref="d4/d71/_mesh_generator_8cpp" startline="397" endline="446">phenolab::MeshGenerator::computeNormals</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1aaa9c223703b32d9eebc490c1f2c192f9" compoundref="d4/d71/_mesh_generator_8cpp" startline="448" endline="464">phenolab::MeshGenerator::computeTriangleNormal</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a52ebd5ba93360c804b3e3dc6c139be04" compoundref="d5/ddc/_basic_types_8h" startline="45" endline="51">cross</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1abdf213d6439378d5569275d2f88a79e9" compoundref="d5/ddc/_basic_types_8h" startline="41" endline="43">dot</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1ad8880be715c11c3a2ef1749a72f38ae6" compoundref="d5/ddc/_basic_types_8h" startline="53" endline="55">length</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a567bbb0eaf9c395a4995e2bee81767af" compoundref="d5/ddc/_basic_types_8h" startline="33" endline="35">operator*</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a6561078aba0f22994b3008d619b69d06" compoundref="d5/ddc/_basic_types_8h" startline="25" endline="27">operator+</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1af5695fb8516fcfd0d84a510cb0859e27" compoundref="d5/ddc/_basic_types_8h" startline="29" endline="31">operator-</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1addf699a426789bef17b47525e5081045" compoundref="d5/ddc/_basic_types_8h" startline="37" endline="39">operator/</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1a3a683c03b5ddedbe7a9863a009cd044e" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="102" endline="159">TEST</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" compoundref="d5/ddc/_basic_types_8h" startline="22" endline="22">Vec3</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a8fd15979821b988c230782f31137b4e6" compoundref="d5/ddc/_basic_types_8h" startline="23" endline="23">Vec3</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" prot="public" static="no" mutable="no">
+        <type>double</type>
+        <definition>double PhenoLab::Vec3::y</definition>
+        <argsstring></argsstring>
+        <name>y</name>
+        <qualifiedname>PhenoLab::Vec3::y</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="20" column="14" bodyfile="src/core/BasicTypes.h" bodystart="20" bodyend="-1"/>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a66abfe9153dd2cbfca6dafeefcf8a444" compoundref="d4/d71/_mesh_generator_8cpp" startline="397" endline="446">phenolab::MeshGenerator::computeNormals</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1aaa9c223703b32d9eebc490c1f2c192f9" compoundref="d4/d71/_mesh_generator_8cpp" startline="448" endline="464">phenolab::MeshGenerator::computeTriangleNormal</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a52ebd5ba93360c804b3e3dc6c139be04" compoundref="d5/ddc/_basic_types_8h" startline="45" endline="51">cross</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1abdf213d6439378d5569275d2f88a79e9" compoundref="d5/ddc/_basic_types_8h" startline="41" endline="43">dot</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1ad8880be715c11c3a2ef1749a72f38ae6" compoundref="d5/ddc/_basic_types_8h" startline="53" endline="55">length</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a567bbb0eaf9c395a4995e2bee81767af" compoundref="d5/ddc/_basic_types_8h" startline="33" endline="35">operator*</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a6561078aba0f22994b3008d619b69d06" compoundref="d5/ddc/_basic_types_8h" startline="25" endline="27">operator+</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1af5695fb8516fcfd0d84a510cb0859e27" compoundref="d5/ddc/_basic_types_8h" startline="29" endline="31">operator-</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1addf699a426789bef17b47525e5081045" compoundref="d5/ddc/_basic_types_8h" startline="37" endline="39">operator/</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1a3a683c03b5ddedbe7a9863a009cd044e" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="102" endline="159">TEST</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" compoundref="d5/ddc/_basic_types_8h" startline="22" endline="22">Vec3</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a8fd15979821b988c230782f31137b4e6" compoundref="d5/ddc/_basic_types_8h" startline="23" endline="23">Vec3</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" prot="public" static="no" mutable="no">
+        <type>double</type>
+        <definition>double PhenoLab::Vec3::z</definition>
+        <argsstring></argsstring>
+        <name>z</name>
+        <qualifiedname>PhenoLab::Vec3::z</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="20" column="16" bodyfile="src/core/BasicTypes.h" bodystart="20" bodyend="-1"/>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a66abfe9153dd2cbfca6dafeefcf8a444" compoundref="d4/d71/_mesh_generator_8cpp" startline="397" endline="446">phenolab::MeshGenerator::computeNormals</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1aaa9c223703b32d9eebc490c1f2c192f9" compoundref="d4/d71/_mesh_generator_8cpp" startline="448" endline="464">phenolab::MeshGenerator::computeTriangleNormal</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a52ebd5ba93360c804b3e3dc6c139be04" compoundref="d5/ddc/_basic_types_8h" startline="45" endline="51">cross</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1abdf213d6439378d5569275d2f88a79e9" compoundref="d5/ddc/_basic_types_8h" startline="41" endline="43">dot</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1ad8880be715c11c3a2ef1749a72f38ae6" compoundref="d5/ddc/_basic_types_8h" startline="53" endline="55">length</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a567bbb0eaf9c395a4995e2bee81767af" compoundref="d5/ddc/_basic_types_8h" startline="33" endline="35">operator*</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a6561078aba0f22994b3008d619b69d06" compoundref="d5/ddc/_basic_types_8h" startline="25" endline="27">operator+</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1af5695fb8516fcfd0d84a510cb0859e27" compoundref="d5/ddc/_basic_types_8h" startline="29" endline="31">operator-</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1addf699a426789bef17b47525e5081045" compoundref="d5/ddc/_basic_types_8h" startline="37" endline="39">operator/</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1a3a683c03b5ddedbe7a9863a009cd044e" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="102" endline="159">TEST</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" compoundref="d5/ddc/_basic_types_8h" startline="22" endline="22">Vec3</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a8fd15979821b988c230782f31137b4e6" compoundref="d5/ddc/_basic_types_8h" startline="23" endline="23">Vec3</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>PhenoLab::Vec3::Vec3</definition>
+        <argsstring>()</argsstring>
+        <name>Vec3</name>
+        <qualifiedname>PhenoLab::Vec3::Vec3</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="22" column="5" bodyfile="src/core/BasicTypes.h" bodystart="22" bodyend="22"/>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" compoundref="d5/ddc/_basic_types_8h" startline="20">x</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" compoundref="d5/ddc/_basic_types_8h" startline="20">y</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" compoundref="d5/ddc/_basic_types_8h" startline="20">z</references>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a52ebd5ba93360c804b3e3dc6c139be04" compoundref="d5/ddc/_basic_types_8h" startline="45" endline="51">cross</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1abdf213d6439378d5569275d2f88a79e9" compoundref="d5/ddc/_basic_types_8h" startline="41" endline="43">dot</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a9bd407e93bf109e612d83dc589a9d763" compoundref="d5/ddc/_basic_types_8h" startline="57" endline="63">normalized</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a567bbb0eaf9c395a4995e2bee81767af" compoundref="d5/ddc/_basic_types_8h" startline="33" endline="35">operator*</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a6561078aba0f22994b3008d619b69d06" compoundref="d5/ddc/_basic_types_8h" startline="25" endline="27">operator+</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1af5695fb8516fcfd0d84a510cb0859e27" compoundref="d5/ddc/_basic_types_8h" startline="29" endline="31">operator-</referencedby>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1addf699a426789bef17b47525e5081045" compoundref="d5/ddc/_basic_types_8h" startline="37" endline="39">operator/</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d6/d8b/struct_pheno_lab_1_1_vec3_1a8fd15979821b988c230782f31137b4e6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>PhenoLab::Vec3::Vec3</definition>
+        <argsstring>(double x_, double y_, double z_)</argsstring>
+        <name>Vec3</name>
+        <qualifiedname>PhenoLab::Vec3::Vec3</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>x_</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y_</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>z_</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="23" column="5" bodyfile="src/core/BasicTypes.h" bodystart="23" bodyend="23"/>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" compoundref="d5/ddc/_basic_types_8h" startline="20">x</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" compoundref="d5/ddc/_basic_types_8h" startline="20">y</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" compoundref="d5/ddc/_basic_types_8h" startline="20">z</references>
+      </memberdef>
+      <memberdef kind="function" id="d6/d8b/struct_pheno_lab_1_1_vec3_1a6561078aba0f22994b3008d619b69d06" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref></type>
+        <definition>Vec3 PhenoLab::Vec3::operator+</definition>
+        <argsstring>(const Vec3 &amp;other) const</argsstring>
+        <name>operator+</name>
+        <qualifiedname>PhenoLab::Vec3::operator+</qualifiedname>
+        <param>
+          <type>const <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="25" column="10" bodyfile="src/core/BasicTypes.h" bodystart="25" bodyend="27"/>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" compoundref="d5/ddc/_basic_types_8h" startline="22" endline="22">Vec3</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" compoundref="d5/ddc/_basic_types_8h" startline="20">x</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" compoundref="d5/ddc/_basic_types_8h" startline="20">y</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" compoundref="d5/ddc/_basic_types_8h" startline="20">z</references>
+      </memberdef>
+      <memberdef kind="function" id="d6/d8b/struct_pheno_lab_1_1_vec3_1af5695fb8516fcfd0d84a510cb0859e27" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref></type>
+        <definition>Vec3 PhenoLab::Vec3::operator-</definition>
+        <argsstring>(const Vec3 &amp;other) const</argsstring>
+        <name>operator-</name>
+        <qualifiedname>PhenoLab::Vec3::operator-</qualifiedname>
+        <param>
+          <type>const <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="29" column="10" bodyfile="src/core/BasicTypes.h" bodystart="29" bodyend="31"/>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" compoundref="d5/ddc/_basic_types_8h" startline="22" endline="22">Vec3</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" compoundref="d5/ddc/_basic_types_8h" startline="20">x</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" compoundref="d5/ddc/_basic_types_8h" startline="20">y</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" compoundref="d5/ddc/_basic_types_8h" startline="20">z</references>
+      </memberdef>
+      <memberdef kind="function" id="d6/d8b/struct_pheno_lab_1_1_vec3_1a567bbb0eaf9c395a4995e2bee81767af" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref></type>
+        <definition>Vec3 PhenoLab::Vec3::operator*</definition>
+        <argsstring>(double scalar) const</argsstring>
+        <name>operator*</name>
+        <qualifiedname>PhenoLab::Vec3::operator*</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>scalar</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="33" column="10" bodyfile="src/core/BasicTypes.h" bodystart="33" bodyend="35"/>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" compoundref="d5/ddc/_basic_types_8h" startline="22" endline="22">Vec3</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" compoundref="d5/ddc/_basic_types_8h" startline="20">x</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" compoundref="d5/ddc/_basic_types_8h" startline="20">y</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" compoundref="d5/ddc/_basic_types_8h" startline="20">z</references>
+      </memberdef>
+      <memberdef kind="function" id="d6/d8b/struct_pheno_lab_1_1_vec3_1addf699a426789bef17b47525e5081045" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref></type>
+        <definition>Vec3 PhenoLab::Vec3::operator/</definition>
+        <argsstring>(double scalar) const</argsstring>
+        <name>operator/</name>
+        <qualifiedname>PhenoLab::Vec3::operator/</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>scalar</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="37" column="10" bodyfile="src/core/BasicTypes.h" bodystart="37" bodyend="39"/>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" compoundref="d5/ddc/_basic_types_8h" startline="22" endline="22">Vec3</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" compoundref="d5/ddc/_basic_types_8h" startline="20">x</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" compoundref="d5/ddc/_basic_types_8h" startline="20">y</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" compoundref="d5/ddc/_basic_types_8h" startline="20">z</references>
+      </memberdef>
+      <memberdef kind="function" id="d6/d8b/struct_pheno_lab_1_1_vec3_1abdf213d6439378d5569275d2f88a79e9" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double PhenoLab::Vec3::dot</definition>
+        <argsstring>(const Vec3 &amp;other) const</argsstring>
+        <name>dot</name>
+        <qualifiedname>PhenoLab::Vec3::dot</qualifiedname>
+        <param>
+          <type>const <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="41" column="12" bodyfile="src/core/BasicTypes.h" bodystart="41" bodyend="43"/>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" compoundref="d5/ddc/_basic_types_8h" startline="22" endline="22">Vec3</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" compoundref="d5/ddc/_basic_types_8h" startline="20">x</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" compoundref="d5/ddc/_basic_types_8h" startline="20">y</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" compoundref="d5/ddc/_basic_types_8h" startline="20">z</references>
+      </memberdef>
+      <memberdef kind="function" id="d6/d8b/struct_pheno_lab_1_1_vec3_1a52ebd5ba93360c804b3e3dc6c139be04" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref></type>
+        <definition>Vec3 PhenoLab::Vec3::cross</definition>
+        <argsstring>(const Vec3 &amp;other) const</argsstring>
+        <name>cross</name>
+        <qualifiedname>PhenoLab::Vec3::cross</qualifiedname>
+        <param>
+          <type>const <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="45" column="10" bodyfile="src/core/BasicTypes.h" bodystart="45" bodyend="51"/>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" compoundref="d5/ddc/_basic_types_8h" startline="22" endline="22">Vec3</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" compoundref="d5/ddc/_basic_types_8h" startline="20">x</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" compoundref="d5/ddc/_basic_types_8h" startline="20">y</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" compoundref="d5/ddc/_basic_types_8h" startline="20">z</references>
+      </memberdef>
+      <memberdef kind="function" id="d6/d8b/struct_pheno_lab_1_1_vec3_1ad8880be715c11c3a2ef1749a72f38ae6" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double PhenoLab::Vec3::length</definition>
+        <argsstring>() const</argsstring>
+        <name>length</name>
+        <qualifiedname>PhenoLab::Vec3::length</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="53" column="12" bodyfile="src/core/BasicTypes.h" bodystart="53" bodyend="55"/>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" compoundref="d5/ddc/_basic_types_8h" startline="20">x</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" compoundref="d5/ddc/_basic_types_8h" startline="20">y</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" compoundref="d5/ddc/_basic_types_8h" startline="20">z</references>
+        <referencedby refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a9bd407e93bf109e612d83dc589a9d763" compoundref="d5/ddc/_basic_types_8h" startline="57" endline="63">normalized</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d6/d8b/struct_pheno_lab_1_1_vec3_1a9bd407e93bf109e612d83dc589a9d763" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" kindref="member">Vec3</ref></type>
+        <definition>Vec3 PhenoLab::Vec3::normalized</definition>
+        <argsstring>() const</argsstring>
+        <name>normalized</name>
+        <qualifiedname>PhenoLab::Vec3::normalized</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/BasicTypes.h" line="57" column="10" bodyfile="src/core/BasicTypes.h" bodystart="57" bodyend="63"/>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1ad8880be715c11c3a2ef1749a72f38ae6" compoundref="d5/ddc/_basic_types_8h" startline="53" endline="55">length</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" compoundref="d5/ddc/_basic_types_8h" startline="22" endline="22">Vec3</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Vecteur 3D simple. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/core/BasicTypes.h" line="19" column="1" bodyfile="src/core/BasicTypes.h" bodystart="19" bodyend="64"/>
+    <listofallmembers>
+      <member refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a52ebd5ba93360c804b3e3dc6c139be04" prot="public" virt="non-virtual"><scope>PhenoLab::Vec3</scope><name>cross</name></member>
+      <member refid="d6/d8b/struct_pheno_lab_1_1_vec3_1abdf213d6439378d5569275d2f88a79e9" prot="public" virt="non-virtual"><scope>PhenoLab::Vec3</scope><name>dot</name></member>
+      <member refid="d6/d8b/struct_pheno_lab_1_1_vec3_1ad8880be715c11c3a2ef1749a72f38ae6" prot="public" virt="non-virtual"><scope>PhenoLab::Vec3</scope><name>length</name></member>
+      <member refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a9bd407e93bf109e612d83dc589a9d763" prot="public" virt="non-virtual"><scope>PhenoLab::Vec3</scope><name>normalized</name></member>
+      <member refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a567bbb0eaf9c395a4995e2bee81767af" prot="public" virt="non-virtual"><scope>PhenoLab::Vec3</scope><name>operator*</name></member>
+      <member refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a6561078aba0f22994b3008d619b69d06" prot="public" virt="non-virtual"><scope>PhenoLab::Vec3</scope><name>operator+</name></member>
+      <member refid="d6/d8b/struct_pheno_lab_1_1_vec3_1af5695fb8516fcfd0d84a510cb0859e27" prot="public" virt="non-virtual"><scope>PhenoLab::Vec3</scope><name>operator-</name></member>
+      <member refid="d6/d8b/struct_pheno_lab_1_1_vec3_1addf699a426789bef17b47525e5081045" prot="public" virt="non-virtual"><scope>PhenoLab::Vec3</scope><name>operator/</name></member>
+      <member refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a7b2d3c90fb02c4898e3c13aa83512bdb" prot="public" virt="non-virtual"><scope>PhenoLab::Vec3</scope><name>Vec3</name></member>
+      <member refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a8fd15979821b988c230782f31137b4e6" prot="public" virt="non-virtual"><scope>PhenoLab::Vec3</scope><name>Vec3</name></member>
+      <member refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" prot="public" virt="non-virtual"><scope>PhenoLab::Vec3</scope><name>x</name></member>
+      <member refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" prot="public" virt="non-virtual"><scope>PhenoLab::Vec3</scope><name>y</name></member>
+      <member refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" prot="public" virt="non-virtual"><scope>PhenoLab::Vec3</scope><name>z</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

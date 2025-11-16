@@ -1,0 +1,416 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d4/dd7/classphenolab_1_1_ray_caster" kind="class" language="C++" prot="public">
+    <compoundname>phenolab::RayCaster</compoundname>
+    <includes refid="dc/de5/_ray_caster_8h" local="no">RayCaster.h</includes>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="d4/dd7/classphenolab_1_1_ray_caster_1a88ea1b254c41500df61829d849e493ca" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::RayCaster::EPSILON</definition>
+        <argsstring></argsstring>
+        <name>EPSILON</name>
+        <qualifiedname>phenolab::RayCaster::EPSILON</qualifiedname>
+        <initializer>= 1e-6f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="108" column="28" bodyfile="src/renderer/RayCaster.h" bodystart="108" bodyend="-1"/>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1af430f4eba3976a6b00ad6fbf947d01f9" compoundref="d0/d9a/_ray_caster_8cpp" startline="44" endline="91">intersectTriangle</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::RayCaster::RayCaster</definition>
+        <argsstring>()=default</argsstring>
+        <name>RayCaster</name>
+        <qualifiedname>phenolab::RayCaster::RayCaster</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="47" column="5"/>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1acce4b29ec46d1fbf6f2cf99b6d4d7d82">operator=</referencedby>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1a8bdbd3bc0bbdaeebf9c6742b6f9ae485">operator=</referencedby>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1a679b27792b8d65a19097e7b97ec3de8a">RayCaster</referencedby>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1a6944530c3666a2648fe174be6e94abcb">RayCaster</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/dd7/classphenolab_1_1_ray_caster_1a25261ff9fe25d81c7b5c04d8357d0c19" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::RayCaster::~RayCaster</definition>
+        <argsstring>()=default</argsstring>
+        <name>~RayCaster</name>
+        <qualifiedname>phenolab::RayCaster::~RayCaster</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="48" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="d4/dd7/classphenolab_1_1_ray_caster_1a679b27792b8d65a19097e7b97ec3de8a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::RayCaster::RayCaster</definition>
+        <argsstring>(const RayCaster &amp;)=delete</argsstring>
+        <name>RayCaster</name>
+        <qualifiedname>phenolab::RayCaster::RayCaster</qualifiedname>
+        <param>
+          <type>const RayCaster &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="51" column="5"/>
+        <references refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6">RayCaster</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/dd7/classphenolab_1_1_ray_caster_1acce4b29ec46d1fbf6f2cf99b6d4d7d82" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6" kindref="member">RayCaster</ref> &amp;</type>
+        <definition>RayCaster &amp; phenolab::RayCaster::operator=</definition>
+        <argsstring>(const RayCaster &amp;)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>phenolab::RayCaster::operator=</qualifiedname>
+        <param>
+          <type>const <ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6" kindref="member">RayCaster</ref> &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="52" column="15"/>
+        <references refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6">RayCaster</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/dd7/classphenolab_1_1_ray_caster_1a6944530c3666a2648fe174be6e94abcb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::RayCaster::RayCaster</definition>
+        <argsstring>(RayCaster &amp;&amp;)=default</argsstring>
+        <name>RayCaster</name>
+        <qualifiedname>phenolab::RayCaster::RayCaster</qualifiedname>
+        <param>
+          <type>RayCaster &amp;&amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="53" column="5"/>
+        <references refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6">RayCaster</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/dd7/classphenolab_1_1_ray_caster_1a8bdbd3bc0bbdaeebf9c6742b6f9ae485" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6" kindref="member">RayCaster</ref> &amp;</type>
+        <definition>RayCaster &amp; phenolab::RayCaster::operator=</definition>
+        <argsstring>(RayCaster &amp;&amp;)=default</argsstring>
+        <name>operator=</name>
+        <qualifiedname>phenolab::RayCaster::operator=</qualifiedname>
+        <param>
+          <type><ref refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6" kindref="member">RayCaster</ref> &amp;&amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="54" column="15"/>
+        <references refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6">RayCaster</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="d4/dd7/classphenolab_1_1_ray_caster_1a0667084dd6f36511a0b43e118b66c9e1" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="d3/da0/structphenolab_1_1_ray" kindref="compound">Ray</ref></type>
+        <definition>Ray phenolab::RayCaster::createRayFromScreen</definition>
+        <argsstring>(float mouseX, float mouseY, int screenWidth, int screenHeight, const glm::mat4 &amp;viewMatrix, const glm::mat4 &amp;projectionMatrix)</argsstring>
+        <name>createRayFromScreen</name>
+        <qualifiedname>phenolab::RayCaster::createRayFromScreen</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>mouseX</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>mouseY</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>screenWidth</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>screenHeight</declname>
+        </param>
+        <param>
+          <type>const glm::mat4 &amp;</type>
+          <declname>viewMatrix</declname>
+        </param>
+        <param>
+          <type>const glm::mat4 &amp;</type>
+          <declname>projectionMatrix</declname>
+        </param>
+        <briefdescription>
+<para>Create ray from screen coordinates. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>mouseX</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Mouse X in screen space (0 = left) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>mouseY</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Mouse Y in screen space (0 = top) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>screenWidth</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Width of viewport in pixels </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>screenHeight</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Height of viewport in pixels </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>viewMatrix</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Camera view matrix </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>projectionMatrix</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Camera projection matrix </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><ref refid="d3/da0/structphenolab_1_1_ray" kindref="compound">Ray</ref> in world space </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="66" column="16" bodyfile="src/renderer/RayCaster.cpp" bodystart="6" bodyend="42"/>
+        <references refid="d3/da0/structphenolab_1_1_ray_1af6f5006850173038044a89a0bdd60688" compoundref="dc/de5/_ray_caster_8h" startline="14">phenolab::Ray::direction</references>
+        <references refid="d3/da0/structphenolab_1_1_ray_1aaeb556b019f834dc443434043101d873" compoundref="dc/de5/_ray_caster_8h" startline="13">phenolab::Ray::origin</references>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a430706c74988bf2f17c5d05a29cbb922" compoundref="d0/db8/_viewport3_d_8cpp" startline="732" endline="789">PhenoLab::Viewport3D::performPicking</referencedby>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a47ea2e0fbffe863d70333d3d317b9ca7" compoundref="d0/db8/_viewport3_d_8cpp" startline="815" endline="892">PhenoLab::Viewport3D::pickCell</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1ad502d6ef9b56aaebc35266f15445d70a" compoundref="df/d04/test__picking_8cpp" startline="45" endline="82">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1ac15adb9475403af7b4199594c486b670" compoundref="df/d04/test__picking_8cpp" startline="85" endline="115">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/dd7/classphenolab_1_1_ray_caster_1af430f4eba3976a6b00ad6fbf947d01f9" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::RayCaster::intersectTriangle</definition>
+        <argsstring>(const Ray &amp;ray, const glm::vec3 &amp;v0, const glm::vec3 &amp;v1, const glm::vec3 &amp;v2, float &amp;t, float &amp;u, float &amp;v)</argsstring>
+        <name>intersectTriangle</name>
+        <qualifiedname>phenolab::RayCaster::intersectTriangle</qualifiedname>
+        <param>
+          <type>const <ref refid="d3/da0/structphenolab_1_1_ray" kindref="compound">Ray</ref> &amp;</type>
+          <declname>ray</declname>
+        </param>
+        <param>
+          <type>const glm::vec3 &amp;</type>
+          <declname>v0</declname>
+        </param>
+        <param>
+          <type>const glm::vec3 &amp;</type>
+          <declname>v1</declname>
+        </param>
+        <param>
+          <type>const glm::vec3 &amp;</type>
+          <declname>v2</declname>
+        </param>
+        <param>
+          <type>float &amp;</type>
+          <declname>t</declname>
+        </param>
+        <param>
+          <type>float &amp;</type>
+          <declname>u</declname>
+        </param>
+        <param>
+          <type>float &amp;</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+<para>Test ray intersection with a single triangle Uses Möller-Trumbore algorithm. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>ray</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="d3/da0/structphenolab_1_1_ray" kindref="compound">Ray</ref> to test </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>v0</parametername>
+<parametername>v1</parametername>
+<parametername>v2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Triangle vertices </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">t</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Distance along ray to intersection (if hit) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">u</parametername>
+<parametername direction="out">v</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Barycentric coordinates (if hit) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true if intersection found </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="82" column="17" bodyfile="src/renderer/RayCaster.cpp" bodystart="44" bodyend="91"/>
+        <references refid="d3/da0/structphenolab_1_1_ray_1af6f5006850173038044a89a0bdd60688" compoundref="dc/de5/_ray_caster_8h" startline="14">phenolab::Ray::direction</references>
+        <references refid="d4/dd7/classphenolab_1_1_ray_caster_1a88ea1b254c41500df61829d849e493ca" compoundref="dc/de5/_ray_caster_8h" startline="108">EPSILON</references>
+        <references refid="d3/da0/structphenolab_1_1_ray_1aaeb556b019f834dc443434043101d873" compoundref="dc/de5/_ray_caster_8h" startline="13">phenolab::Ray::origin</references>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1aa03531721576bb10a3b9875bfa3fa2e4" compoundref="d0/d9a/_ray_caster_8cpp" startline="93" endline="149">intersectMesh</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1aeda6072f1de6c46651fd49f1e359a624" compoundref="df/d04/test__picking_8cpp" startline="118" endline="139">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a5970075805f944b742bfcc566486df1d" compoundref="df/d04/test__picking_8cpp" startline="142" endline="156">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a99b0752bc7aee330008cf09d161dbf4a" compoundref="df/d04/test__picking_8cpp" startline="159" endline="174">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d4/dd7/classphenolab_1_1_ray_caster_1aa03531721576bb10a3b9875bfa3fa2e4" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="d2/d5e/structphenolab_1_1_ray_hit" kindref="compound">RayHit</ref></type>
+        <definition>RayHit phenolab::RayCaster::intersectMesh</definition>
+        <argsstring>(const Ray &amp;ray, const std::vector&lt; glm::vec3 &gt; &amp;vertices, const std::vector&lt; uint32_t &gt; &amp;indices, const std::vector&lt; glm::vec3 &gt; &amp;normals)</argsstring>
+        <name>intersectMesh</name>
+        <qualifiedname>phenolab::RayCaster::intersectMesh</qualifiedname>
+        <param>
+          <type>const <ref refid="d3/da0/structphenolab_1_1_ray" kindref="compound">Ray</ref> &amp;</type>
+          <declname>ray</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; glm::vec3 &gt; &amp;</type>
+          <declname>vertices</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; uint32_t &gt; &amp;</type>
+          <declname>indices</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; glm::vec3 &gt; &amp;</type>
+          <declname>normals</declname>
+        </param>
+        <briefdescription>
+<para>Test ray intersection with mesh. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>ray</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="d3/da0/structphenolab_1_1_ray" kindref="compound">Ray</ref> to test </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>vertices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Mesh vertices </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>indices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Mesh indices (triplets for triangles) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>normals</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="db/d56/structphenolab_1_1_vertex" kindref="compound">Vertex</ref> normals for interpolation </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><ref refid="d2/d5e/structphenolab_1_1_ray_hit" kindref="compound">RayHit</ref> with closest intersection, or invalid hit if no intersection </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="100" column="19" bodyfile="src/renderer/RayCaster.cpp" bodystart="93" bodyend="149"/>
+        <references refid="d3/da0/structphenolab_1_1_ray_1ac66ac66f1400183d4566583388ae85c2" compoundref="dc/de5/_ray_caster_8h" startline="19" endline="21">phenolab::Ray::at</references>
+        <references refid="d2/d5e/structphenolab_1_1_ray_hit_1a76eb09c3d3d78feb423bf1e642d7aea2" compoundref="dc/de5/_ray_caster_8h" startline="31">phenolab::RayHit::barycentric</references>
+        <references refid="d2/d5e/structphenolab_1_1_ray_hit_1a668e3dc34b671f8f3e00dcd7565b7f0c" compoundref="dc/de5/_ray_caster_8h" startline="28">phenolab::RayHit::distance</references>
+        <references refid="d2/d5e/structphenolab_1_1_ray_hit_1afeeabf0762219cb35f92f68c95811d2f" compoundref="dc/de5/_ray_caster_8h" startline="29">phenolab::RayHit::hitPoint</references>
+        <references refid="d4/dd7/classphenolab_1_1_ray_caster_1af430f4eba3976a6b00ad6fbf947d01f9" compoundref="d0/d9a/_ray_caster_8cpp" startline="44" endline="91">intersectTriangle</references>
+        <references refid="d2/d5e/structphenolab_1_1_ray_hit_1aa7c3268a3e210b9cec3e6bf3b1321582" compoundref="dc/de5/_ray_caster_8h" startline="30">phenolab::RayHit::normal</references>
+        <references refid="d2/d5e/structphenolab_1_1_ray_hit_1a1868b46369dd0054dbbdc36f30f3aae5" compoundref="dc/de5/_ray_caster_8h" startline="32">phenolab::RayHit::triangleIndex</references>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a430706c74988bf2f17c5d05a29cbb922" compoundref="d0/db8/_viewport3_d_8cpp" startline="732" endline="789">PhenoLab::Viewport3D::performPicking</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1ab7cac43a7618bfece6099199721dae84" compoundref="df/d04/test__picking_8cpp" startline="265" endline="296">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a2c4b4402ded8bac8b9231e02a72f6c3d" compoundref="df/d04/test__picking_8cpp" startline="177" endline="213">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a264080cbafe0c37176d3ddacf32104ae" compoundref="df/d04/test__picking_8cpp" startline="216" endline="235">TEST_F</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para><ref refid="d4/dd7/classphenolab_1_1_ray_caster" kindref="compound">RayCaster</ref> for mouse picking in 3D viewport. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Converts 2D screen coordinates to 3D rays and tests intersection with geometry. </para>
+    </detaileddescription>
+    <location file="src/renderer/RayCaster.h" line="45" column="1" bodyfile="src/renderer/RayCaster.h" bodystart="45" bodyend="109"/>
+    <listofallmembers>
+      <member refid="d4/dd7/classphenolab_1_1_ray_caster_1a0667084dd6f36511a0b43e118b66c9e1" prot="public" virt="non-virtual"><scope>phenolab::RayCaster</scope><name>createRayFromScreen</name></member>
+      <member refid="d4/dd7/classphenolab_1_1_ray_caster_1a88ea1b254c41500df61829d849e493ca" prot="private" virt="non-virtual"><scope>phenolab::RayCaster</scope><name>EPSILON</name></member>
+      <member refid="d4/dd7/classphenolab_1_1_ray_caster_1aa03531721576bb10a3b9875bfa3fa2e4" prot="public" virt="non-virtual"><scope>phenolab::RayCaster</scope><name>intersectMesh</name></member>
+      <member refid="d4/dd7/classphenolab_1_1_ray_caster_1af430f4eba3976a6b00ad6fbf947d01f9" prot="public" virt="non-virtual"><scope>phenolab::RayCaster</scope><name>intersectTriangle</name></member>
+      <member refid="d4/dd7/classphenolab_1_1_ray_caster_1acce4b29ec46d1fbf6f2cf99b6d4d7d82" prot="public" virt="non-virtual"><scope>phenolab::RayCaster</scope><name>operator=</name></member>
+      <member refid="d4/dd7/classphenolab_1_1_ray_caster_1a8bdbd3bc0bbdaeebf9c6742b6f9ae485" prot="public" virt="non-virtual"><scope>phenolab::RayCaster</scope><name>operator=</name></member>
+      <member refid="d4/dd7/classphenolab_1_1_ray_caster_1a77c9e768c5eec5d8d7005fd89af945c6" prot="public" virt="non-virtual"><scope>phenolab::RayCaster</scope><name>RayCaster</name></member>
+      <member refid="d4/dd7/classphenolab_1_1_ray_caster_1a679b27792b8d65a19097e7b97ec3de8a" prot="public" virt="non-virtual"><scope>phenolab::RayCaster</scope><name>RayCaster</name></member>
+      <member refid="d4/dd7/classphenolab_1_1_ray_caster_1a6944530c3666a2648fe174be6e94abcb" prot="public" virt="non-virtual"><scope>phenolab::RayCaster</scope><name>RayCaster</name></member>
+      <member refid="d4/dd7/classphenolab_1_1_ray_caster_1a25261ff9fe25d81c7b5c04d8357d0c19" prot="public" virt="non-virtual"><scope>phenolab::RayCaster</scope><name>~RayCaster</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

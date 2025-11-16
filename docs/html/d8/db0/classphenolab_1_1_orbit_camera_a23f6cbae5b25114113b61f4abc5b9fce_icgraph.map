@@ -1,0 +1,5 @@
+<map id="phenolab::OrbitCamera::pan" name="phenolab::OrbitCamera::pan">
+<area shape="rect" id="Node000001" title="Pan camera (move target in screen space)." alt="" coords="109,5,293,31"/>
+<area shape="rect" id="Node000002" href="$dc/db1/test__orbitcamera_8cpp.html#a7bbbb6b8ec3abba0f043790eb5822223" title=" " alt="" coords="5,5,61,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,19,61,21,61,16,96,18"/>
+</map>

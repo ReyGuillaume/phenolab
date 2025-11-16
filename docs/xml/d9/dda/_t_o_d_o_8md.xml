@@ -1,0 +1,497 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d9/dda/_t_o_d_o_8md" kind="file" language="Markdown">
+    <compoundname>TODO.md</compoundname>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline><highlight class="normal">#<sp/>PhenoLab<sp/>—<sp/>Roadmap<sp/>Evo-Devo</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Cette<sp/>roadmap<sp/>décrit<sp/>les<sp/>étapes<sp/>nécessaires<sp/>pour<sp/>migrer<sp/>PhenoLab<sp/>vers<sp/>un<sp/>système<sp/>Evo-Devo.<sp/>Chaque<sp/>phase<sp/>inclut<sp/>des<sp/>tâches<sp/>et<sp/>des<sp/>tests<sp/>unitaires<sp/>ou<sp/>d&apos;intégration<sp/>précis.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Phase<sp/>1<sp/>:<sp/>Nettoyage<sp/>et<sp/>préparation<sp/>de<sp/>l&apos;infrastructure</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>1.1<sp/>Audit<sp/>et<sp/>suppression<sp/>de<sp/>l&apos;ancien<sp/>système</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Identifier<sp/>et<sp/>lister<sp/>tous<sp/>les<sp/>fichiers<sp/>liés<sp/>à<sp/>l&apos;ancien<sp/>système<sp/>(Genome,<sp/>Spine,<sp/>Attachment)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Supprimer<sp/>ou<sp/>commenter<sp/>les<sp/>anciens<sp/>tests<sp/>liés<sp/>à<sp/>l&apos;ancien<sp/>génome</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>`test_genome.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>`test_genome_structures.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>`test_genome_parser.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>`test_genome_validator.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>`test_genome_export.cpp`</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Vérifier<sp/>que<sp/>la<sp/>compilation<sp/>fonctionne<sp/>après<sp/>suppression</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Nettoyer<sp/>les<sp/>références<sp/>dans<sp/>`main.cpp`<sp/>et<sp/>`EditorPanel`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>1.1<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>compilation<sp/>:<sp/>projet<sp/>compile<sp/>sans<sp/>erreurs<sp/>après<sp/>nettoyage</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>absence<sp/>de<sp/>références<sp/>:<sp/>aucune<sp/>référence<sp/>à<sp/>`Genome`,<sp/>`Spine`,<sp/>`Attachment`<sp/>dans<sp/>le<sp/>code</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>1.2<sp/>Préparation<sp/>de<sp/>l&apos;arborescence</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Créer<sp/>la<sp/>structure<sp/>de<sp/>dossiers<sp/>pour<sp/>le<sp/>système<sp/>Evo-Devo<sp/>:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>`src/core/evo/`<sp/>pour<sp/>les<sp/>classes<sp/>Evo-Devo</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>`src/biology/`<sp/>pour<sp/>les<sp/>concepts<sp/>biologiques<sp/>(Cell,<sp/>Morphogen)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>`tests/evo/`<sp/>pour<sp/>les<sp/>tests<sp/>du<sp/>nouveau<sp/>système</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Ajouter<sp/>des<sp/>fichiers<sp/>README<sp/>dans<sp/>chaque<sp/>nouveau<sp/>dossier<sp/>expliquant<sp/>leur<sp/>rôle</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Mettre<sp/>à<sp/>jour<sp/>`CMakeLists.txt`<sp/>pour<sp/>inclure<sp/>les<sp/>nouveaux<sp/>répertoires</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>1.2<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>structure<sp/>:<sp/>tous<sp/>les<sp/>dossiers<sp/>existent<sp/>et<sp/>sont<sp/>dans<sp/>CMake</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>compilation<sp/>:<sp/>projet<sp/>compile<sp/>avec<sp/>la<sp/>nouvelle<sp/>structure</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>1.3<sp/>Documentation<sp/>et<sp/>exemples</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Créer<sp/>un<sp/>fichier<sp/>`examples/luca_evo.json`<sp/>comme<sp/>premier<sp/>exemple<sp/>Evo-Devo<sp/>complet</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Documenter<sp/>la<sp/>structure<sp/>JSON<sp/>Evo-Devo<sp/>dans<sp/>un<sp/>fichier<sp/>`GENOME_EVO_SPEC.md`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Spécification<sp/>complète<sp/>des<sp/>champs</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Exemples<sp/>annotés</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Règles<sp/>de<sp/>validation</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Ajouter<sp/>des<sp/>diagrammes<sp/>de<sp/>classes<sp/>dans<sp/>`docs/architecture/`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>1.3<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Vérification<sp/>manuelle<sp/>:<sp/>documentation<sp/>claire<sp/>et<sp/>exemples<sp/>lisibles</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Phase<sp/>2<sp/>:<sp/>Refondation<sp/>du<sp/>core<sp/>Evo-Devo</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>2.1<sp/>Nouveau<sp/>modèle<sp/>génomique<sp/>Evo-Devo</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Créer<sp/>`src/core/evo/GenomeEvo.h`<sp/>et<sp/>`GenomeEvo.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Structures<sp/>pour<sp/>morphogènes<sp/>(nom,<sp/>diffusion,<sp/>decay,<sp/>production)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Structures<sp/>pour<sp/>organisateurs<sp/>(type,<sp/>position,<sp/>morphogène,<sp/>taux,<sp/>rayon)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Structures<sp/>pour<sp/>règles<sp/>cellulaires<sp/>(prolifération,<sp/>différenciation,<sp/>polarité)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Structures<sp/>pour<sp/>paramètres<sp/>mécaniques<sp/>et<sp/>de<sp/>rendu</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Métadonnées<sp/>(id,<sp/>génération,<sp/>parents)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Implémenter<sp/>les<sp/>méthodes<sp/>de<sp/>validation</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Vérifier<sp/>cohérence<sp/>des<sp/>références<sp/>morphogène/organisateur</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Valider<sp/>les<sp/>valeurs<sp/>numériques<sp/>(bornes,<sp/>cohérence)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Détecter<sp/>les<sp/>dépendances<sp/>circulaires</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Ajouter<sp/>support<sp/>sérialisation<sp/>JSON<sp/>(nlohmann/json)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>`toJson()`<sp/>:<sp/>GenomeEvo<sp/>→<sp/>JSON</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>`fromJson()`<sp/>:<sp/>JSON<sp/>→<sp/>GenomeEvo</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Gestion<sp/>des<sp/>erreurs<sp/>de<sp/>parsing</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Créer<sp/>`src/core/evo/GenomeEvoParser.h`<sp/>et<sp/>`.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Parser<sp/>robuste<sp/>avec<sp/>messages<sp/>d&apos;erreur<sp/>détaillés</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Validation<sp/>complète<sp/>du<sp/>JSON<sp/>avant<sp/>création<sp/>de<sp/>GenomeEvo</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Support<sp/>de<sp/>valeurs<sp/>par<sp/>défaut<sp/>pour<sp/>champs<sp/>optionnels</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>2.1<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_genomeevo_structures.cpp`<sp/>:<sp/>vérifier<sp/>création<sp/>et<sp/>accès<sp/>aux<sp/>structures</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_genomeevo_validation.cpp`<sp/>:<sp/>tester<sp/>validation<sp/>(références,<sp/>valeurs,<sp/>cycles)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_genomeevo_serialization.cpp`<sp/>:<sp/>tester<sp/>toJson()<sp/>et<sp/>fromJson()</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_genomeevo_parser.cpp`<sp/>:<sp/>parser<sp/>luca.json<sp/>et<sp/>vérifier<sp/>intégrité</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>erreurs<sp/>:<sp/>JSON<sp/>invalides<sp/>détectés<sp/>avec<sp/>messages<sp/>clairs</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>2.2<sp/>Développement<sp/>embryonnaire<sp/>:<sp/>structures<sp/>biologiques</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Créer<sp/>`src/biology/Cell.h`<sp/>et<sp/>`Cell.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Type<sp/>cellulaire<sp/>(enum:<sp/>stem,<sp/>differentiated,<sp/>fin_cell,<sp/>etc.)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Position<sp/>3D<sp/>dans<sp/>l&apos;espace<sp/>embryonnaire</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>État<sp/>génétique<sp/>(gènes<sp/>actifs/inactifs)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Récepteurs<sp/>pour<sp/>morphogènes<sp/>(map&lt;string,<sp/>float&gt;)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Méthodes<sp/>:<sp/>`canDivide()`,<sp/>`shouldDifferentiate()`,<sp/>`divide()`,<sp/>`differentiate()`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Attributs<sp/>mécaniques<sp/>:<sp/>connections<sp/>aux<sp/>voisins,<sp/>forces,<sp/>vélocité</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Créer<sp/>`src/biology/Morphogen.h`<sp/>et<sp/>`Morphogen.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Nom<sp/>du<sp/>morphogène</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Concentration<sp/>locale<sp/>par<sp/>cellule<sp/>(map&lt;Cell*,<sp/>float&gt;)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Paramètres<sp/>:<sp/>diffusion,<sp/>decay,<sp/>production</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Méthodes<sp/>:<sp/>`diffuse()`,<sp/>`decay()`,<sp/>`produceAt(Cell*,<sp/>float)`</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Créer<sp/>`src/core/evo/Embryo.h`<sp/>et<sp/>`Embryo.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Grille/graph<sp/>de<sp/>cellules<sp/>(vector&lt;Cell&gt;<sp/>ou<sp/>spatial<sp/>hash<sp/>map)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Liste<sp/>des<sp/>morphogènes<sp/>actifs<sp/>(map&lt;string,<sp/>Morphogen&gt;)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Horloge<sp/>de<sp/>développement<sp/>(step<sp/>count)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Méthodes<sp/>:<sp/>`initialize()`,<sp/>`step()`,<sp/>`applyCellRules()`,<sp/>`applyMechanics()`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Queries<sp/>spatiales<sp/>:<sp/>`getNeighbors()`,<sp/>`getCellsInRadius()`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>État<sp/>du<sp/>développement<sp/>:<sp/>isComplete(),<sp/>getCurrentStage()</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>2.2<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>`test_cell.cpp`<sp/>:<sp/>création,<sp/>division,<sp/>différenciation</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>`test_morphogen.cpp`<sp/>:<sp/>diffusion,<sp/>decay<sp/>sur<sp/>grille<sp/>simple</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>`test_embryo_init.cpp`<sp/>:<sp/>initialisation<sp/>depuis<sp/>GenomeEvo</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>`test_embryo_step.cpp`<sp/>:<sp/>vérifier<sp/>step()<sp/>modifie<sp/>l&apos;état<sp/>correctement</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>`test_spatial_queries.cpp`<sp/>:<sp/>getNeighbors()<sp/>retourne<sp/>les<sp/>bonnes<sp/>cellules</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>2.3<sp/>Moteur<sp/>de<sp/>développement<sp/>:<sp/>DeveloperEvo</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Créer<sp/>`src/core/evo/DeveloperEvo.h`<sp/>et<sp/>`DeveloperEvo.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Constructeur<sp/>:<sp/>`DeveloperEvo(const<sp/>GenomeEvo&amp;<sp/>genome)`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Méthode<sp/>principale<sp/>:<sp/>`Phenotype<sp/>develop(int<sp/>maxSteps<sp/>=<sp/>100)`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Initialisation<sp/>:<sp/>créer<sp/>embryon<sp/>initial<sp/>à<sp/>partir<sp/>du<sp/>génome</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Boucle<sp/>de<sp/>développement<sp/>:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>1.<sp/>Appliquer<sp/>diffusion<sp/>des<sp/>morphogènes</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>2.<sp/>Évaluer<sp/>règles<sp/>de<sp/>prolifération</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>3.<sp/>Évaluer<sp/>règles<sp/>de<sp/>différenciation</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>4.<sp/>Appliquer<sp/>règles<sp/>de<sp/>polarité</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>5.<sp/>Appliquer<sp/>contraintes<sp/>mécaniques</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>6.<sp/>Vérifier<sp/>conditions<sp/>d&apos;arrêt</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Logs<sp/>de<sp/>développement<sp/>:<sp/>enregistrer<sp/>états<sp/>intermédiaires</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Gestion<sp/>d&apos;erreurs<sp/>:<sp/>détecter<sp/>développements<sp/>aberrants</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>2.3<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>`test_developerevo_init.cpp`<sp/>:<sp/>initialisation<sp/>correcte<sp/>depuis<sp/>GenomeEvo</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>`test_developerevo_simulation.cpp`<sp/>:<sp/>développement<sp/>complet<sp/>produit<sp/>Phenotype<sp/>valide</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>`test_developerevo_errors.cpp`<sp/>:<sp/>erreurs<sp/>détectées<sp/>(instabilité,<sp/>trop<sp/>de<sp/>cellules)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Note:<sp/>Tests<sp/>écrits,<sp/>compilation<sp/>core<sp/>réussie,<sp/>corrections<sp/>mineures<sp/>des<sp/>tests<sp/>en<sp/>cours</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>2.4<sp/>Conversion<sp/>Embryon<sp/>→<sp/>Phenotype</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Adapter<sp/>`src/core/Phenotype.h`<sp/>si<sp/>nécessaire</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Vérifier<sp/>que<sp/>la<sp/>structure<sp/>supporte<sp/>géométrie<sp/>complexe</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Ajouter<sp/>métadonnées<sp/>Evo-Devo<sp/>(génération,<sp/>parents,<sp/>stats<sp/>développement)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Créer<sp/>`src/biology/MeshGenerator.h`<sp/>et<sp/>`MeshGenerator.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>`generateFromEmbryo(const<sp/>Embryo&amp;<sp/>embryo,<sp/>const<sp/>GenomeEvo&amp;<sp/>genome)<sp/>-&gt;<sp/>Phenotype`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Algorithmes<sp/>de<sp/>skinning<sp/>:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>-<sp/>[x]<sp/>Metaball/marching<sp/>cubes<sp/>pour<sp/>enveloppe<sp/>organique</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>-<sp/>[x]<sp/>Génération<sp/>de<sp/>surface<sp/>à<sp/>partir<sp/>de<sp/>points<sp/>cellulaires</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>-<sp/>[x]<sp/>Subdivision<sp/>adaptative<sp/>selon<sp/>densité<sp/>cellulaire</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Gestion<sp/>des<sp/>types<sp/>cellulaires<sp/>:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>-<sp/>[x]<sp/>Couleur<sp/>selon<sp/>type<sp/>(règles<sp/>de<sp/>rendu<sp/>du<sp/>génome)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>-<sp/>[x]<sp/>Épaisseur/texture<sp/>selon<sp/>différenciation</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Génération<sp/>des<sp/>normales<sp/>et<sp/>tangentes</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Optimisation<sp/>du<sp/>mesh<sp/>(suppression<sp/>vertices<sp/>dupliqués,<sp/>fusion<sp/>triangles)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Intégrer<sp/>avec<sp/>`MeshBuilder`<sp/>existant</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Vérifier<sp/>compatibilité<sp/>format<sp/>Phenotype</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Tester<sp/>pipeline<sp/>MeshGenerator<sp/>→<sp/>MeshBuilder<sp/>→<sp/>GLMesh</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>2.4<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>`test_meshgenerator_simple.cpp`<sp/>:<sp/>embryon<sp/>minimal<sp/>→<sp/>Phenotype<sp/>valide</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>`test_meshgenerator_complex.cpp`<sp/>:<sp/>embryon<sp/>complexe<sp/>→<sp/>géométrie<sp/>détaillée</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>`test_meshgenerator_colors.cpp`<sp/>:<sp/>types<sp/>cellulaires<sp/>→<sp/>couleurs<sp/>correctes</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>`test_meshgenerator_normals.cpp`<sp/>:<sp/>normales<sp/>calculées<sp/>correctement</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>`test_phenotype_integration.cpp`<sp/>:<sp/>Phenotype<sp/>compatible<sp/>avec<sp/>MeshBuilder/GLMesh</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Phase<sp/>3<sp/>:<sp/>Adaptation<sp/>de<sp/>l&apos;UI<sp/>et<sp/>pipeline</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>3.1<sp/>Éditeur<sp/>JSON<sp/>Evo-Devo</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Modifier<sp/>`src/ui/EditorPanel.h`<sp/>et<sp/>`EditorPanel.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Remplacer<sp/>l&apos;ancien<sp/>éditeur<sp/>par<sp/>un<sp/>éditeur<sp/>JSON<sp/>générique</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Coloration<sp/>syntaxique<sp/>JSON<sp/>(si<sp/>possible<sp/>avec<sp/>ImGui)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Numérotation<sp/>des<sp/>lignes</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Auto-indentation</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Ajouter<sp/>validation<sp/>en<sp/>temps<sp/>réel</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Parser<sp/>JSON<sp/>en<sp/>arrière-plan<sp/>pendant<sp/>la<sp/>saisie</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Afficher<sp/>erreurs<sp/>de<sp/>syntaxe<sp/>JSON</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Valider<sp/>structure<sp/>Evo-Devo<sp/>et<sp/>afficher<sp/>warnings/erreurs</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Highlight<sp/>de<sp/>la<sp/>ligne<sp/>avec<sp/>erreur</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Nouveaux<sp/>boutons<sp/>de<sp/>contrôle<sp/>:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>&quot;Charger<sp/>exemple&quot;<sp/>(dropdown<sp/>avec<sp/>luca.json,<sp/>etc.)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>&quot;Valider<sp/>génome&quot;<sp/>(validation<sp/>explicite)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>&quot;Générer<sp/>embryon&quot;<sp/>(créer<sp/>embryon<sp/>initial)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>&quot;Développer&quot;<sp/>(lancer<sp/>simulation<sp/>complète)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>&quot;Développer<sp/>étape<sp/>par<sp/>étape&quot;<sp/>(mode<sp/>debug)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>&quot;Exporter<sp/>Phenotype&quot;<sp/>(sauver<sp/>mesh<sp/>en<sp/>.obj)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>&quot;Sauver<sp/>génome&quot;<sp/>(export<sp/>JSON<sp/>modifié)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Affichage<sp/>d&apos;informations<sp/>de<sp/>développement</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Nombre<sp/>de<sp/>cellules<sp/>actuelles</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Étape<sp/>de<sp/>développement<sp/>en<sp/>cours</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Temps<sp/>de<sp/>calcul</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Erreurs/warnings<sp/>durant<sp/>le<sp/>développement</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Panel<sp/>de<sp/>contrôle<sp/>de<sp/>simulation</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Vitesse<sp/>de<sp/>développement<sp/>(steps/sec)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Pause/Play/Reset</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Slider<sp/>pour<sp/>naviguer<sp/>dans<sp/>l&apos;historique<sp/>de<sp/>développement</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>3.1<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_editor_evo_loading.cpp`<sp/>:<sp/>charger<sp/>luca.json<sp/>dans<sp/>l&apos;éditeur<sp/>(7/8<sp/>tests)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_editor_evo_validation.cpp`<sp/>:<sp/>validation<sp/>détecte<sp/>erreurs<sp/>JSON<sp/>(7/9<sp/>tests)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_editor_evo_buttons.cpp`<sp/>:<sp/>tous<sp/>les<sp/>boutons<sp/>fonctionnent<sp/>(12/12<sp/>tests)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>⚠️<sp/>Test<sp/>UI<sp/>manuel<sp/>:<sp/>édition<sp/>fluide,<sp/>validation<sp/>temps<sp/>réel,<sp/>messages<sp/>clairs<sp/>(À<sp/>TESTER<sp/>MANUELLEMENT)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>3.2<sp/>Intégration<sp/>viewport<sp/>3D</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Adapter<sp/>`src/ui/Viewport3D.h`<sp/>et<sp/>`Viewport3D.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Recevoir<sp/>Phenotype<sp/>depuis<sp/>DeveloperEvo</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Supporter<sp/>rendu<sp/>de<sp/>structures<sp/>cellulaires<sp/>(mode<sp/>wireframe<sp/>optionnel)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Affichage<sp/>optionnel<sp/>de<sp/>la<sp/>grille<sp/>embryonnaire</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Visualisation<sp/>des<sp/>morphogènes<sp/>(heatmap<sp/>colorée)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Ajouter<sp/>modes<sp/>de<sp/>visualisation<sp/>:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Mode<sp/>&quot;Organisme&quot;<sp/>:<sp/>rendu<sp/>final<sp/>avec<sp/>skin</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Mode<sp/>&quot;Cellules&quot;<sp/>:<sp/>afficher<sp/>chaque<sp/>cellule<sp/>comme<sp/>sphère/cube</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Mode<sp/>&quot;Morphogènes&quot;<sp/>:<sp/>overlay<sp/>de<sp/>concentration</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Mode<sp/>&quot;Axes&quot;<sp/>:<sp/>afficher<sp/>axes<sp/>AP/DV/LR</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Maintenir<sp/>interactions<sp/>existantes</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>`OrbitCamera`<sp/>:<sp/>rotation,<sp/>zoom,<sp/>pan</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>`InputManager`<sp/>:<sp/>contrôles<sp/>souris/clavier</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>`RayCaster`<sp/>:<sp/>picking<sp/>de<sp/>cellules<sp/>individuelles</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Affichage<sp/>d&apos;informations<sp/>sur<sp/>picking</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Type<sp/>de<sp/>cellule<sp/>cliquée</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Concentrations<sp/>de<sp/>morphogènes</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Position<sp/>dans<sp/>l&apos;embryon</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Voisins<sp/>et<sp/>connections</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Options<sp/>de<sp/>rendu<sp/>avancées</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Toggle<sp/>wireframe</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Toggle<sp/>normals<sp/>(debug)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Toggle<sp/>bounding<sp/>box</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Réglage<sp/>de<sp/>l&apos;éclairage</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>3.2<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_viewport3d_evo_render.cpp`<sp/>:<sp/>Phenotype<sp/>Evo-Devo<sp/>rendu<sp/>correctement</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_viewport3d_modes.cpp`<sp/>:<sp/>tous<sp/>les<sp/>modes<sp/>de<sp/>visualisation<sp/>fonctionnent</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_viewport3d_picking.cpp`<sp/>:<sp/>picking<sp/>de<sp/>cellules<sp/>avec<sp/>infos<sp/>correctes</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>UI<sp/>manuel<sp/>:<sp/>manipulations<sp/>fluides,<sp/>modes<sp/>visuels<sp/>clairs,<sp/>picking<sp/>précis</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>3.3<sp/>Pipeline<sp/>interactif<sp/>UI</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Créer<sp/>classe<sp/>`src/ui/SimulationController.h`<sp/>et<sp/>`.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Gère<sp/>le<sp/>cycle<sp/>:<sp/>GenomeEvo<sp/>→<sp/>DeveloperEvo<sp/>→<sp/>Phenotype<sp/>→<sp/>Rendu</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>États<sp/>:<sp/>Idle,<sp/>Developing,<sp/>Paused,<sp/>Completed,<sp/>Error</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Méthodes<sp/>:<sp/>`loadGenome()`,<sp/>`startDevelopment()`,<sp/>`pause()`,<sp/>`resume()`,<sp/>`reset()`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Callbacks<sp/>vers<sp/>UI<sp/>pour<sp/>mise<sp/>à<sp/>jour</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Intégrer<sp/>dans<sp/>`main.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Connecter<sp/>EditorPanel<sp/>→<sp/>SimulationController</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Connecter<sp/>SimulationController<sp/>→<sp/>Viewport3D</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Gérer<sp/>état<sp/>global<sp/>de<sp/>l&apos;application</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[x]<sp/>Gestion<sp/>d&apos;erreurs<sp/>robuste</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Attraper<sp/>exceptions<sp/>de<sp/>parsing</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Attraper<sp/>erreurs<sp/>de<sp/>développement</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Afficher<sp/>messages<sp/>utilisateur<sp/>clairs</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[x]<sp/>Permettre<sp/>récupération<sp/>sans<sp/>crash</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>3.3<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>⏳<sp/>`test_simulation_controller.cpp`<sp/>:<sp/>états<sp/>et<sp/>transitions<sp/>corrects</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>⏳<sp/>`test_pipeline_integration.cpp`<sp/>:<sp/>pipeline<sp/>complet<sp/>sans<sp/>erreur</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>⏳<sp/>`test_error_recovery.cpp`<sp/>:<sp/>erreurs<sp/>gérées<sp/>gracieusement</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>⏳<sp/>Test<sp/>UI<sp/>manuel<sp/>:<sp/>workflow<sp/>complet<sp/>fluide<sp/>et<sp/>intuitif</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Phase<sp/>4<sp/>:<sp/>Fonctionnalités<sp/>avancées<sp/>et<sp/>optimisations</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>4.1<sp/>Système<sp/>d&apos;évolution</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Créer<sp/>`src/core/evo/Evolution.h`<sp/>et<sp/>`Evolution.cpp`</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Classe<sp/>`Population`<sp/>gérant<sp/>un<sp/>ensemble<sp/>de<sp/>GenomeEvo</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Méthodes<sp/>de<sp/>mutation<sp/>:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>-<sp/>[<sp/>]<sp/>Mutation<sp/>de<sp/>paramètres<sp/>morphogènes<sp/>(diffusion,<sp/>decay)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>-<sp/>[<sp/>]<sp/>Mutation<sp/>de<sp/>positions<sp/>d&apos;organisateurs</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>-<sp/>[<sp/>]<sp/>Mutation<sp/>de<sp/>règles<sp/>cellulaires<sp/>(seuils,<sp/>taux)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>-<sp/>[<sp/>]<sp/>Mutation<sp/>de<sp/>paramètres<sp/>mécaniques</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Méthodes<sp/>de<sp/>crossover<sp/>:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>-<sp/>[<sp/>]<sp/>Crossover<sp/>uniforme</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>-<sp/>[<sp/>]<sp/>Crossover<sp/>par<sp/>blocs<sp/>fonctionnels</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>-<sp/>[<sp/>]<sp/>Préservation<sp/>de<sp/>la<sp/>cohérence<sp/>génomique</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Fonction<sp/>de<sp/>fitness<sp/>(à<sp/>définir<sp/>selon<sp/>objectifs)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Sélection<sp/>(tournament,<sp/>roulette,<sp/>elitism)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Intégrer<sp/>dans<sp/>l&apos;UI</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Panel<sp/>&quot;Évolution&quot;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Paramètres<sp/>:<sp/>taille<sp/>population,<sp/>taux<sp/>mutation,<sp/>taux<sp/>crossover</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Boutons<sp/>:<sp/>&quot;Nouvelle<sp/>génération&quot;,<sp/>&quot;Évolution<sp/>automatique&quot;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Affichage<sp/>de<sp/>statistiques<sp/>(fitness<sp/>moyenne,<sp/>diversité)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Galerie<sp/>d&apos;organismes<sp/>(thumbnails<sp/>cliquables)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>4.1<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_mutation.cpp`<sp/>:<sp/>mutations<sp/>produisent<sp/>génomes<sp/>valides</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_crossover.cpp`<sp/>:<sp/>crossover<sp/>préserve<sp/>cohérence</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_population.cpp`<sp/>:<sp/>population<sp/>évolue<sp/>correctement</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_evolution_ui.cpp`<sp/>:<sp/>UI<sp/>évolution<sp/>fonctionnelle</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>4.2<sp/>Optimisations<sp/>de<sp/>performance</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Profiler<sp/>le<sp/>code<sp/>et<sp/>identifier<sp/>bottlenecks</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Diffusion<sp/>de<sp/>morphogènes</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Recherche<sp/>de<sp/>voisins</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Génération<sp/>de<sp/>mesh</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Optimiser<sp/>diffusion</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Sparse<sp/>matrix<sp/>pour<sp/>grandes<sp/>grilles</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Cache<sp/>des<sp/>voisins</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Skip<sp/>cellules<sp/>inactives</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Optimiser<sp/>génération<sp/>de<sp/>mesh</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Parallel<sp/>mesh<sp/>generation<sp/>(threads)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>LOD<sp/>(Level<sp/>of<sp/>Detail)<sp/>adaptatif</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Instancing<sp/>pour<sp/>cellules<sp/>similaires</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Optimiser<sp/>mémoire</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Pool<sp/>allocator<sp/>pour<sp/>cellules</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Compression<sp/>des<sp/>données<sp/>historiques</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Garbage<sp/>collection<sp/>des<sp/>cellules<sp/>mortes</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>4.2<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Benchmark<sp/>:<sp/>développement<sp/>embryon<sp/>1000<sp/>cellules<sp/>&lt;<sp/>1s</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Benchmark<sp/>:<sp/>génération<sp/>mesh<sp/>complexe<sp/>&lt;<sp/>0.5s</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>stabilité<sp/>:<sp/>simulation<sp/>longue<sp/>(10000<sp/>steps)<sp/>sans<sp/>crash<sp/>ni<sp/>leak</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>4.3<sp/>Export<sp/>et<sp/>persistance</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Implémenter<sp/>export<sp/>mesh</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Format<sp/>.obj<sp/>(avec<sp/>matériaux)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Format<sp/>.stl<sp/>(pour<sp/>impression<sp/>3D)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Format<sp/>.ply<sp/>(avec<sp/>couleurs)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Implémenter<sp/>export<sp/>génome</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>JSON<sp/>formaté<sp/>(pretty-print)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Validation<sp/>avant<sp/>export</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Métadonnées<sp/>complètes</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Système<sp/>de<sp/>sauvegarde/chargement<sp/>de<sp/>session</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Sauver<sp/>état<sp/>complet<sp/>(génome<sp/>+<sp/>développement<sp/>+<sp/>rendu)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Charger<sp/>et<sp/>restaurer<sp/>état</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Historique<sp/>de<sp/>développement<sp/>(replay)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Base<sp/>de<sp/>données<sp/>d&apos;organismes</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>SQLite<sp/>pour<sp/>stocker<sp/>génomes<sp/>et<sp/>métadonnées</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Recherche<sp/>par<sp/>caractéristiques</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Arbre<sp/>généalogique</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>4.3<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_export_obj.cpp`<sp/>:<sp/>export<sp/>.obj<sp/>valide<sp/>et<sp/>importable</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_export_genome.cpp`<sp/>:<sp/>export<sp/>JSON<sp/>réimportable<sp/>identique</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_session.cpp`<sp/>:<sp/>sauvegarde<sp/>et<sp/>restauration<sp/>d&apos;état</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>manuel<sp/>:<sp/>exports<sp/>utilisables<sp/>dans<sp/>Blender/MeshLab</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>4.4<sp/>Visualisation<sp/>scientifique</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Graphiques<sp/>de<sp/>développement</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Courbe<sp/>du<sp/>nombre<sp/>de<sp/>cellules<sp/>vs<sp/>temps</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Évolution<sp/>des<sp/>concentrations<sp/>de<sp/>morphogènes</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Distribution<sp/>spatiale<sp/>des<sp/>types<sp/>cellulaires</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Outils<sp/>d&apos;analyse</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Mesure<sp/>de<sp/>symétrie</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Analyse<sp/>de<sp/>complexité<sp/>morphologique</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Détection<sp/>de<sp/>patterns<sp/>récurrents</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Export<sp/>de<sp/>données<sp/>pour<sp/>analyse<sp/>externe</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>CSV<sp/>de<sp/>statistiques<sp/>de<sp/>développement</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Images<sp/>de<sp/>heatmaps</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Vidéos<sp/>de<sp/>time-lapse<sp/>du<sp/>développement</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>4.4<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>`test_analytics.cpp`<sp/>:<sp/>statistiques<sp/>calculées<sp/>correctement</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>UI<sp/>:<sp/>graphiques<sp/>affichés<sp/>et<sp/>mis<sp/>à<sp/>jour</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>export<sp/>:<sp/>données<sp/>CSV<sp/>valides<sp/>et<sp/>complètes</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Phase<sp/>5<sp/>:<sp/>Tests,<sp/>documentation<sp/>et<sp/>polish</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>5.1<sp/>Tests<sp/>unitaires<sp/>complets</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Atteindre<sp/>&gt;80%<sp/>de<sp/>couverture<sp/>de<sp/>code</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Tests<sp/>pour<sp/>tous<sp/>les<sp/>modules<sp/>Evo-Devo</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>GenomeEvo,<sp/>Cell,<sp/>Morphogen,<sp/>Embryo</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>DeveloperEvo,<sp/>MeshGenerator</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Evolution,<sp/>Population</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Tests<sp/>d&apos;edge<sp/>cases</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Génomes<sp/>minimaux/maximaux</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Développements<sp/>très<sp/>courts/très<sp/>longs</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Erreurs<sp/>de<sp/>parsing<sp/>diverses</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Tests<sp/>de<sp/>régression</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Suite<sp/>de<sp/>génomes<sp/>de<sp/>référence</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Vérifier<sp/>résultats<sp/>stables<sp/>entre<sp/>versions</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>5.1<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Coverage<sp/>report<sp/>:<sp/>&gt;80%<sp/>couverture</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Tous<sp/>tests<sp/>passent<sp/>sur<sp/>CI/CD</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Tests<sp/>de<sp/>régression<sp/>:<sp/>aucune<sp/>régression<sp/>détectée</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>5.2<sp/>Tests<sp/>d&apos;intégration</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Test<sp/>pipeline<sp/>complet</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Charger<sp/>luca.json<sp/>→<sp/>développer<sp/>→<sp/>rendre<sp/>→<sp/>exporter</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Test<sp/>évolution<sp/>multi-générations</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>10<sp/>générations<sp/>sans<sp/>crash</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Cohérence<sp/>génomique<sp/>maintenue</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Test<sp/>stress</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Embryons<sp/>très<sp/>grands<sp/>(10000+<sp/>cellules)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Simulations<sp/>très<sp/>longues<sp/>(100000+<sp/>steps)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Populations<sp/>importantes<sp/>(100+<sp/>individus)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Test<sp/>UI<sp/>complète</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Workflow<sp/>utilisateur<sp/>complet<sp/>sans<sp/>blocage</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Tous<sp/>les<sp/>modes<sp/>de<sp/>visualisation</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Toutes<sp/>les<sp/>fonctionnalités<sp/>d&apos;export</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>5.2<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>intégration<sp/>:<sp/>pipeline<sp/>complet<sp/>sans<sp/>erreur</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>évolution<sp/>:<sp/>10<sp/>générations<sp/>stables</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>stress<sp/>:<sp/>simulation<sp/>grande<sp/>échelle<sp/>stable</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>UI<sp/>:<sp/>workflow<sp/>complet<sp/>fluide</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>5.3<sp/>Documentation</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Documenter<sp/>l&apos;API<sp/>C++</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Doxygen<sp/>pour<sp/>toutes<sp/>les<sp/>classes<sp/>publiques</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Exemples<sp/>de<sp/>code<sp/>inline</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Génération<sp/>HTML<sp/>de<sp/>la<sp/>doc</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Guide<sp/>utilisateur</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>`docs/USER_GUIDE.md`<sp/>:<sp/>comment<sp/>utiliser<sp/>PhenoLab</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Tutoriels<sp/>pas-à-pas</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Exemples<sp/>annotés</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Guide<sp/>développeur</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>`docs/DEVELOPER_GUIDE.md`<sp/>:<sp/>architecture,<sp/>contribution</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Diagrammes<sp/>de<sp/>classes<sp/>et<sp/>de<sp/>séquence</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Guide<sp/>de<sp/>contribution<sp/>(coding<sp/>style,<sp/>tests,<sp/>PR)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Documentation<sp/>scientifique</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>`docs/SCIENTIFIC_BACKGROUND.md`<sp/>:<sp/>concepts<sp/>Evo-Devo</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Références<sp/>bibliographiques</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Explication<sp/>des<sp/>algorithmes</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>5.3<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Vérification<sp/>manuelle<sp/>:<sp/>documentation<sp/>complète<sp/>et<sp/>claire</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>génération<sp/>Doxygen<sp/>:<sp/>HTML<sp/>généré<sp/>sans<sp/>erreur</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Review<sp/>:<sp/>documentation<sp/>validée<sp/>par<sp/>beta-testeurs</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>5.4<sp/>Polish<sp/>et<sp/>UX</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Améliorer<sp/>interface<sp/>utilisateur</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Thème<sp/>sombre/clair</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Raccourcis<sp/>clavier</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Tooltips<sp/>explicatifs</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Animations<sp/>de<sp/>transitions</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Messages<sp/>utilisateur</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Notifications<sp/>non-intrusives</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Confirmations<sp/>pour<sp/>actions<sp/>destructives</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Progression<sp/>détaillée<sp/>pour<sp/>opérations<sp/>longues</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Performance<sp/>UI</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Rendu<sp/>async<sp/>pour<sp/>ne<sp/>pas<sp/>bloquer<sp/>UI</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Responsive<sp/>même<sp/>durant<sp/>développement</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Accessibilité</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Support<sp/>clavier<sp/>complet</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Contraste<sp/>suffisant</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Tailles<sp/>de<sp/>police<sp/>réglables</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>5.4<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>UX<sp/>:<sp/>beta-testeurs<sp/>valident<sp/>l&apos;ergonomie</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>performance<sp/>UI<sp/>:<sp/>pas<sp/>de<sp/>freeze<sp/>même<sp/>durant<sp/>calculs</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>accessibilité<sp/>:<sp/>utilisation<sp/>possible<sp/>sans<sp/>souris</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>5.5<sp/>CI/CD<sp/>et<sp/>release</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Configurer<sp/>GitHub<sp/>Actions</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Build<sp/>automatique<sp/>(Linux,<sp/>macOS,<sp/>Windows)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Tests<sp/>automatiques</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Coverage<sp/>reporting</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Linting<sp/>(clang-format,<sp/>clang-tidy)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Packaging</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Binaires<sp/>standalone<sp/>pour<sp/>chaque<sp/>OS</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Installation<sp/>simplifiée</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>README<sp/>avec<sp/>instructions<sp/>d&apos;installation</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Release<sp/>process</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Versioning<sp/>sémantique<sp/>(semver)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Changelog<sp/>automatique</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>GitHub<sp/>releases<sp/>avec<sp/>assets</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Documentation<sp/>versionnée</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Tests<sp/>Phase<sp/>5.5<sp/>:**</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>CI<sp/>:<sp/>tous<sp/>builds<sp/>passent<sp/>sur<sp/>toutes<sp/>plateformes</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>packaging<sp/>:<sp/>binaires<sp/>fonctionnent<sp/>sur<sp/>machines<sp/>tierces</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>✅<sp/>Test<sp/>installation<sp/>:<sp/>procédure<sp/>simple<sp/>et<sp/>documentée</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Phase<sp/>6<sp/>:<sp/>Extensions<sp/>futures<sp/>(optionnel)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>6.1<sp/>Environnement<sp/>et<sp/>interactions</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Simuler<sp/>environnement<sp/>externe</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Gravité,<sp/>fluide,<sp/>lumière</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Ressources<sp/>(nourriture,<sp/>toxines)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Interactions<sp/>entre<sp/>organismes</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Prédation,<sp/>symbiose</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Communication<sp/>chimique</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Co-évolution</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Évolution<sp/>de<sp/>plusieurs<sp/>espèces<sp/>simultanément</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>6.2<sp/>Génétique<sp/>avancée</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Réseau<sp/>de<sp/>régulation<sp/>génétique</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Gènes<sp/>activent/inhibent<sp/>d&apos;autres<sp/>gènes</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Boucles<sp/>de<sp/>rétroaction</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Épigénétique</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Modifications<sp/>non<sp/>génétiques<sp/>héritables</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>[<sp/>]<sp/>Plasticité<sp/>phénotypique</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>6.3<sp/>Export<sp/>vers<sp/>moteurs<sp/>externes</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Export<sp/>Unity<sp/>(préfab<sp/>avec<sp/>scripts)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Export<sp/>Unreal<sp/>(blueprint)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Export<sp/>Blender<sp/>(add-on)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>[<sp/>]<sp/>Format<sp/>GLTF/GLB<sp/>pour<sp/>web<sp/>(Three.js)</highlight></codeline>
+    </programlisting>
+    <location file="TODO.md"/>
+  </compounddef>
+</doxygen>

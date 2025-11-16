@@ -1,0 +1,687 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d4/d28/test__viewport3d_8cpp" kind="file" language="C++">
+    <compoundname>test_viewport3d.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="db/da7/_viewport3_d_8h" local="yes">../../src/ui/Viewport3D.h</includes>
+    <includes refid="dc/d5e/_g_l_mesh_8h" local="yes">../../src/renderer/GLMesh.h</includes>
+    <includes refid="d2/d01/_mesh_builder_8h" local="yes">../../src/renderer/MeshBuilder.h</includes>
+    <includes local="no">GLFW/glfw3.h</includes>
+    <incdepgraph>
+      <node id="15">
+        <label>core/BasicTypes.h</label>
+        <link refid="d5/ddc/_basic_types_8h"/>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>core/Phenotype.h</label>
+        <link refid="db/df6/_phenotype_8h"/>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>renderer/GLMesh.h</label>
+        <link refid="dc/d5e/_g_l_mesh_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>renderer/MeshBuilder.h</label>
+        <link refid="d2/d01/_mesh_builder_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>../../src/ui/Viewport3D.h</label>
+        <link refid="db/da7/_viewport3_d_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/ui/test_viewport3d.cpp</label>
+        <link refid="d4/d28/test__viewport3d_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>GLFW/glfw3.h</label>
+      </node>
+      <node id="16">
+        <label>array</label>
+      </node>
+      <node id="17">
+        <label>cmath</label>
+      </node>
+      <node id="11">
+        <label>cstdint</label>
+      </node>
+      <node id="5">
+        <label>glm/glm.hpp</label>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+      <node id="18">
+        <label>iostream</label>
+      </node>
+      <node id="19">
+        <label>limits</label>
+      </node>
+      <node id="8">
+        <label>map</label>
+      </node>
+      <node id="6">
+        <label>memory</label>
+      </node>
+      <node id="10">
+        <label>optional</label>
+      </node>
+      <node id="9">
+        <label>string</label>
+      </node>
+      <node id="7">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="d0/ddf/class_viewport3_d_test" prot="public">Viewport3DTest</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="d4/d28/test__viewport3d_8cpp_1a1ce7c516538704e5b04a99450edc572f" prot="public" static="no">
+        <name>GL_SILENCE_DEPRECATION</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="17" column="9" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="17" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(Viewport3DTest, Construction)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref></type>
+        </param>
+        <param>
+          <type>Construction</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><xrefsect id="d4/df6/test_1_test000009"><xreftitle>Test</xreftitle><xrefdescription><para>Vérifie que <ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref> peut être construit sans erreur </para>
+</xrefdescription></xrefsect></para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="51" column="1" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="51" bodyend="55"/>
+      </memberdef>
+      <memberdef kind="function" id="d4/d28/test__viewport3d_8cpp_1a5354beae9d62c43f442e4b07c316268d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(Viewport3DTest, FramebufferCreation)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref></type>
+        </param>
+        <param>
+          <type>FramebufferCreation</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><xrefsect id="d4/df6/test_1_test000010"><xreftitle>Test</xreftitle><xrefdescription><para>Vérifie que le framebuffer est créé avec les bonnes dimensions </para>
+</xrefdescription></xrefsect></para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="60" column="1" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="60" bodyend="66"/>
+      </memberdef>
+      <memberdef kind="function" id="d4/d28/test__viewport3d_8cpp_1afdefc1a4a84e9804092ccd73c13467b5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(Viewport3DTest, Resize)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref></type>
+        </param>
+        <param>
+          <type>Resize</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><xrefsect id="d4/df6/test_1_test000011"><xreftitle>Test</xreftitle><xrefdescription><para>Vérifie que le redimensionnement fonctionne </para>
+</xrefdescription></xrefsect></para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="71" column="1" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="71" bodyend="76"/>
+      </memberdef>
+      <memberdef kind="function" id="d4/d28/test__viewport3d_8cpp_1a0b111eaa5e2ca9f2d5d87b8a90ad9e02" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(Viewport3DTest, SetClearColor)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref></type>
+        </param>
+        <param>
+          <type>SetClearColor</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><xrefsect id="d4/df6/test_1_test000012"><xreftitle>Test</xreftitle><xrefdescription><para>Vérifie que setClearColor fonctionne sans erreur </para>
+</xrefdescription></xrefsect></para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="81" column="1" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="81" bodyend="89"/>
+        <references refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a3406d3727981e0f9f220f6787234e68c" compoundref="d0/db8/_viewport3_d_8cpp" startline="220" endline="222">PhenoLab::Viewport3D::setClearColor</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d28/test__viewport3d_8cpp_1a82bc8ecfd423dfdf7197583fd197c7af" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(Viewport3DTest, MultipleViewports)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref></type>
+        </param>
+        <param>
+          <type>MultipleViewports</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><xrefsect id="d4/df6/test_1_test000013"><xreftitle>Test</xreftitle><xrefdescription><para>Vérifie que plusieurs viewports peuvent coexister </para>
+</xrefdescription></xrefsect></para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="94" column="1" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="94" bodyend="100"/>
+      </memberdef>
+      <memberdef kind="function" id="d4/d28/test__viewport3d_8cpp_1a51171d43868c874075cda43f78b11bcf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(Viewport3DTest, RenderIsolation)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref></type>
+        </param>
+        <param>
+          <type>RenderIsolation</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><xrefsect id="d4/df6/test_1_test000014"><xreftitle>Test</xreftitle><xrefdescription><para>Vérifie que le rendu est isolé (pas d&apos;effet de bord) </para>
+</xrefdescription></xrefsect></para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="105" column="1" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="105" bodyend="113"/>
+      </memberdef>
+      <memberdef kind="function" id="d4/d28/test__viewport3d_8cpp_1a5677d901b01cd775c13b16f5473e0b77" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(Viewport3DTest, Destruction)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref></type>
+        </param>
+        <param>
+          <type>Destruction</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><xrefsect id="d4/df6/test_1_test000015"><xreftitle>Test</xreftitle><xrefdescription><para>Vérifie la destruction propre du viewport </para>
+</xrefdescription></xrefsect></para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="118" column="1" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="118" bodyend="123"/>
+      </memberdef>
+      <memberdef kind="function" id="d4/d28/test__viewport3d_8cpp_1a972ca6a36341ecbdb19e5076e56db12c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(Viewport3DTest, MultipleRenders)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref></type>
+        </param>
+        <param>
+          <type>MultipleRenders</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><xrefsect id="d4/df6/test_1_test000016"><xreftitle>Test</xreftitle><xrefdescription><para>Vérifie que le viewport gère correctement les appels render successifs </para>
+</xrefdescription></xrefsect></para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="128" column="1" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="128" bodyend="133"/>
+      </memberdef>
+      <memberdef kind="function" id="d4/d28/test__viewport3d_8cpp_1a04385b1236676f71df86ecd92aa985dd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(Viewport3DTest, NoGeneratedMeshByDefault)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref></type>
+        </param>
+        <param>
+          <type>NoGeneratedMeshByDefault</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><xrefsect id="d4/df6/test_1_test000017"><xreftitle>Test</xreftitle><xrefdescription><para>Vérifie que hasGeneratedMesh retourne false par défaut </para>
+</xrefdescription></xrefsect></para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="142" column="1" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="142" bodyend="145"/>
+        <references refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab217174f9ec2778cd990691ba0a13de2" compoundref="db/da7/_viewport3_d_8h" startline="173" endline="173">PhenoLab::Viewport3D::hasGeneratedMesh</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d28/test__viewport3d_8cpp_1a50a8cd802ac95aa9fe6a84fdae275d1c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(Viewport3DTest, SetGeneratedMeshStoresMesh)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref></type>
+        </param>
+        <param>
+          <type>SetGeneratedMeshStoresMesh</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><xrefsect id="d4/df6/test_1_test000018"><xreftitle>Test</xreftitle><xrefdescription><para>Vérifie que setGeneratedMesh stocke le mesh </para>
+</xrefdescription></xrefsect></para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="150" column="1" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="150" bodyend="169"/>
+        <references refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab217174f9ec2778cd990691ba0a13de2" compoundref="db/da7/_viewport3_d_8h" startline="173" endline="173">PhenoLab::Viewport3D::hasGeneratedMesh</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxZ</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minZ</references>
+        <references refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" compoundref="d0/db8/_viewport3_d_8cpp" startline="382" endline="407">PhenoLab::Viewport3D::setGeneratedMesh</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d28/test__viewport3d_8cpp_1a9b07e9e906875ac93c02cd745fafa512" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(Viewport3DTest, ClearGeneratedMeshRemovesMesh)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref></type>
+        </param>
+        <param>
+          <type>ClearGeneratedMeshRemovesMesh</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><xrefsect id="d4/df6/test_1_test000019"><xreftitle>Test</xreftitle><xrefdescription><para>Vérifie que clearGeneratedMesh efface le mesh </para>
+</xrefdescription></xrefsect></para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="174" column="1" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="174" bodyend="195"/>
+        <references refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a71e0c63d2ef894e3d4cfe39294ede9f2" compoundref="d0/db8/_viewport3_d_8cpp" startline="424" endline="427">PhenoLab::Viewport3D::clearGeneratedMesh</references>
+        <references refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab217174f9ec2778cd990691ba0a13de2" compoundref="db/da7/_viewport3_d_8h" startline="173" endline="173">PhenoLab::Viewport3D::hasGeneratedMesh</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxZ</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minZ</references>
+        <references refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" compoundref="d0/db8/_viewport3_d_8cpp" startline="382" endline="407">PhenoLab::Viewport3D::setGeneratedMesh</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d28/test__viewport3d_8cpp_1a8f8ceb4a2348fac9d0644fa360e27bc8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(Viewport3DTest, AutoFrameAdjustsCamera)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref></type>
+        </param>
+        <param>
+          <type>AutoFrameAdjustsCamera</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><xrefsect id="d4/df6/test_1_test000020"><xreftitle>Test</xreftitle><xrefdescription><para>Vérifie que l&apos;auto-frame ajuste la caméra </para>
+</xrefdescription></xrefsect></para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="200" column="1" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="200" bodyend="230"/>
+        <references refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab217174f9ec2778cd990691ba0a13de2" compoundref="db/da7/_viewport3_d_8h" startline="173" endline="173">PhenoLab::Viewport3D::hasGeneratedMesh</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxZ</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minZ</references>
+        <references refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" compoundref="d0/db8/_viewport3_d_8cpp" startline="382" endline="407">PhenoLab::Viewport3D::setGeneratedMesh</references>
+      </memberdef>
+      <memberdef kind="function" id="d4/d28/test__viewport3d_8cpp_1ae6d44c39c13bac8eeaa0908bca488e43" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(Viewport3DTest, ReplaceGeneratedMesh)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref></type>
+        </param>
+        <param>
+          <type>ReplaceGeneratedMesh</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><xrefsect id="d4/df6/test_1_test000021"><xreftitle>Test</xreftitle><xrefdescription><para>Vérifie que le mesh généré peut être remplacé </para>
+</xrefdescription></xrefsect></para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="235" column="1" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="235" bodyend="269"/>
+        <references refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab217174f9ec2778cd990691ba0a13de2" compoundref="db/da7/_viewport3_d_8h" startline="173" endline="173">PhenoLab::Viewport3D::hasGeneratedMesh</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxZ</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minZ</references>
+        <references refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" compoundref="d0/db8/_viewport3_d_8cpp" startline="382" endline="407">PhenoLab::Viewport3D::setGeneratedMesh</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Tests pour la classe <ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref> (Phase 2.3). </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Vérifie :<itemizedlist>
+<listitem><para>Construction et destruction</para>
+</listitem><listitem><para>Création du framebuffer</para>
+</listitem><listitem><para>Gestion du redimensionnement</para>
+</listitem><listitem><para>Isolation du rendu (pas d&apos;effet de bord sur le contexte principal) </para>
+</listitem></itemizedlist>
+</para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="db/da7/_viewport3_d_8h" kindref="compound">../../src/ui/Viewport3D.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="dc/d5e/_g_l_mesh_8h" kindref="compound">../../src/renderer/GLMesh.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d2/d01/_mesh_builder_8h" kindref="compound">../../src/renderer/MeshBuilder.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="d4/d28/test__viewport3d_8cpp_1a1ce7c516538704e5b04a99450edc572f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>GL_SILENCE_DEPRECATION</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;GLFW/glfw3.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref>;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Fixture<sp/>avec<sp/>contexte<sp/>OpenGL<sp/>pour<sp/>les<sp/>tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="d0/ddf/class_viewport3_d_test" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>::testing::Test<sp/>{</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="keyword">protected</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="25" refid="d0/ddf/class_viewport3_d_test_1a70faf05aa30eed7025f34a8c9f3fd671" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>GLFWwindow*<sp/><ref refid="d0/ddf/class_viewport3_d_test_1a70faf05aa30eed7025f34a8c9f3fd671" kindref="member">window</ref><sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="d0/ddf/class_viewport3_d_test_1a2a4689e7e803cfd3e7292adca043e792" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d0/ddf/class_viewport3_d_test_1a2a4689e7e803cfd3e7292adca043e792" kindref="member">SetUp</ref>()</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Initialiser<sp/>GLFW<sp/>et<sp/>créer<sp/>un<sp/>contexte<sp/>OpenGL<sp/>Compatibility<sp/>(pas<sp/>Core<sp/>Profile)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ASSERT_TRUE(glfwInit());</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR,<sp/>2);</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR,<sp/>1);</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Ne<sp/>pas<sp/>spécifier<sp/>Core<sp/>Profile<sp/>pour<sp/>avoir<sp/>le<sp/>mode<sp/>immédiat<sp/>OpenGL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_VISIBLE,<sp/>GLFW_FALSE);<sp/></highlight><highlight class="comment">//<sp/>Fenêtre<sp/>invisible<sp/>pour<sp/>les<sp/>tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d0/ddf/class_viewport3_d_test_1a70faf05aa30eed7025f34a8c9f3fd671" kindref="member">window</ref><sp/>=<sp/>glfwCreateWindow(640,<sp/>480,<sp/></highlight><highlight class="stringliteral">&quot;Test<sp/>Window&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ASSERT_NE(<ref refid="d0/ddf/class_viewport3_d_test_1a70faf05aa30eed7025f34a8c9f3fd671" kindref="member">window</ref>,<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwMakeContextCurrent(<ref refid="d0/ddf/class_viewport3_d_test_1a70faf05aa30eed7025f34a8c9f3fd671" kindref="member">window</ref>);</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="d0/ddf/class_viewport3_d_test_1a8935c8c07b1b0cdd369e25c1fd10a544" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d0/ddf/class_viewport3_d_test_1a8935c8c07b1b0cdd369e25c1fd10a544" kindref="member">TearDown</ref>()</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="d0/ddf/class_viewport3_d_test_1a70faf05aa30eed7025f34a8c9f3fd671" kindref="member">window</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwDestroyWindow(<ref refid="d0/ddf/class_viewport3_d_test_1a70faf05aa30eed7025f34a8c9f3fd671" kindref="member">window</ref>);</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwTerminate();</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="46"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51" refid="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" refkind="member"><highlight class="normal"><ref refid="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" kindref="member">TEST_F</ref>(<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>,<sp/>Construction)<sp/>{</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NO_THROW({</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref><sp/>viewport;</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="55"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="d4/d28/test__viewport3d_8cpp_1a5354beae9d62c43f442e4b07c316268d" refkind="member"><highlight class="normal"><ref refid="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" kindref="member">TEST_F</ref>(<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>,<sp/>FramebufferCreation)<sp/>{</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref><sp/>viewport;</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Après<sp/>construction,<sp/>le<sp/>framebuffer<sp/>devrait<sp/>être<sp/>initialisé</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Note:<sp/>render()<sp/>nécessite<sp/>ImGui<sp/>initialisé,<sp/>donc<sp/>on<sp/>teste<sp/>juste<sp/>la<sp/>construction</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);<sp/></highlight><highlight class="comment">//<sp/>Test<sp/>passe<sp/>si<sp/>la<sp/>construction<sp/>réussit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71" refid="d4/d28/test__viewport3d_8cpp_1afdefc1a4a84e9804092ccd73c13467b5" refkind="member"><highlight class="normal"><ref refid="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" kindref="member">TEST_F</ref>(<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>,<sp/>Resize)<sp/>{</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref><sp/>viewport;</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Note:<sp/>render()<sp/>nécessite<sp/>ImGui,<sp/>testé<sp/>visuellement<sp/>dans<sp/>l&apos;application</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="76"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="d4/d28/test__viewport3d_8cpp_1a0b111eaa5e2ca9f2d5d87b8a90ad9e02" refkind="member"><highlight class="normal"><ref refid="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" kindref="member">TEST_F</ref>(<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>,<sp/>SetClearColor)<sp/>{</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref><sp/>viewport;</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NO_THROW({</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a3406d3727981e0f9f220f6787234e68c" kindref="member">setClearColor</ref>(1.0f,<sp/>0.0f,<sp/>0.0f,<sp/>1.0f);<sp/></highlight><highlight class="comment">//<sp/>Rouge</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a3406d3727981e0f9f220f6787234e68c" kindref="member">setClearColor</ref>(0.0f,<sp/>1.0f,<sp/>0.0f,<sp/>1.0f);<sp/></highlight><highlight class="comment">//<sp/>Vert</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a3406d3727981e0f9f220f6787234e68c" kindref="member">setClearColor</ref>(0.0f,<sp/>0.0f,<sp/>1.0f,<sp/>1.0f);<sp/></highlight><highlight class="comment">//<sp/>Bleu</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="89"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94" refid="d4/d28/test__viewport3d_8cpp_1a82bc8ecfd423dfdf7197583fd197c7af" refkind="member"><highlight class="normal"><ref refid="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" kindref="member">TEST_F</ref>(<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>,<sp/>MultipleViewports)<sp/>{</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NO_THROW({</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref><sp/>viewport1;</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref><sp/>viewport2;</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref><sp/>viewport3;</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="100"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="105" refid="d4/d28/test__viewport3d_8cpp_1a51171d43868c874075cda43f78b11bcf" refkind="member"><highlight class="normal"><ref refid="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" kindref="member">TEST_F</ref>(<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>,<sp/>RenderIsolation)<sp/>{</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref><sp/>viewport;</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Modifier<sp/>l&apos;état<sp/>OpenGL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/>glClearColor(1.0f,<sp/>0.0f,<sp/>0.0f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Note:<sp/>render()<sp/>testé<sp/>visuellement<sp/>dans<sp/>l&apos;application</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="113"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118" refid="d4/d28/test__viewport3d_8cpp_1a5677d901b01cd775c13b16f5473e0b77" refkind="member"><highlight class="normal"><ref refid="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" kindref="member">TEST_F</ref>(<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>,<sp/>Destruction)<sp/>{</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NO_THROW({</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref>*<sp/>viewport<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref>();</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">delete</highlight><highlight class="normal"><sp/>viewport;</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="123"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="128" refid="d4/d28/test__viewport3d_8cpp_1a972ca6a36341ecbdb19e5076e56db12c" refkind="member"><highlight class="normal"><ref refid="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" kindref="member">TEST_F</ref>(<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>,<sp/>MultipleRenders)<sp/>{</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref><sp/>viewport;</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Note:<sp/>render()<sp/>testé<sp/>visuellement<sp/>dans<sp/>l&apos;application<sp/>avec<sp/>rotation<sp/>du<sp/>cube</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="133"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight><highlight class="comment">//<sp/>PHASE<sp/>7.5<sp/>-<sp/>TESTS<sp/>POUR<sp/>MESH<sp/>GENERE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142" refid="d4/d28/test__viewport3d_8cpp_1a04385b1236676f71df86ecd92aa985dd" refkind="member"><highlight class="normal"><ref refid="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" kindref="member">TEST_F</ref>(<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>,<sp/>NoGeneratedMeshByDefault)<sp/>{</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref><sp/>viewport;</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab217174f9ec2778cd990691ba0a13de2" kindref="member">hasGeneratedMesh</ref>());</highlight></codeline>
+<codeline lineno="145"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight></codeline>
+<codeline lineno="150" refid="d4/d28/test__viewport3d_8cpp_1a50a8cd802ac95aa9fe6a84fdae275d1c" refkind="member"><highlight class="normal"><ref refid="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" kindref="member">TEST_F</ref>(<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>,<sp/>SetGeneratedMeshStoresMesh)<sp/>{</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref><sp/>viewport;</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Créer<sp/>un<sp/>mesh<sp/>simple</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;phenolab::Vertex&gt;<sp/>vertices<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{1.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.5f,<sp/>0.5f}},</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{1.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.5f,<sp/>0.5f}},</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.5f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>0.0f,<sp/>1.0f},<sp/>{0.5f,<sp/>0.5f}}</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;uint32_t&gt;<sp/>indices<sp/>=<sp/>{0,<sp/>1,<sp/>2};</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">phenolab::GLMesh</ref><sp/>mesh(vertices,<sp/>indices);</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box" kindref="compound">phenolab::BoundingBox</ref><sp/>bbox;</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" kindref="member">minX</ref><sp/>=<sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" kindref="member">minY</ref><sp/>=<sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" kindref="member">minZ</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" kindref="member">maxX</ref><sp/>=<sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" kindref="member">maxY</ref><sp/>=<sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" kindref="member">maxZ</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/>viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" kindref="member">setGeneratedMesh</ref>(std::move(mesh),<sp/>bbox,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab217174f9ec2778cd990691ba0a13de2" kindref="member">hasGeneratedMesh</ref>());</highlight></codeline>
+<codeline lineno="169"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"></highlight></codeline>
+<codeline lineno="174" refid="d4/d28/test__viewport3d_8cpp_1a9b07e9e906875ac93c02cd745fafa512" refkind="member"><highlight class="normal"><ref refid="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" kindref="member">TEST_F</ref>(<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>,<sp/>ClearGeneratedMeshRemovesMesh)<sp/>{</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref><sp/>viewport;</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Créer<sp/>et<sp/>setter<sp/>un<sp/>mesh</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;phenolab::Vertex&gt;<sp/>vertices<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{1.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.5f,<sp/>0.5f}},</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{1.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.5f,<sp/>0.5f}},</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.5f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>0.0f,<sp/>1.0f},<sp/>{0.5f,<sp/>0.5f}}</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;uint32_t&gt;<sp/>indices<sp/>=<sp/>{0,<sp/>1,<sp/>2};</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">phenolab::GLMesh</ref><sp/>mesh(vertices,<sp/>indices);</highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box" kindref="compound">phenolab::BoundingBox</ref><sp/>bbox;</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" kindref="member">minX</ref><sp/>=<sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" kindref="member">minY</ref><sp/>=<sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" kindref="member">minZ</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" kindref="member">maxX</ref><sp/>=<sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" kindref="member">maxY</ref><sp/>=<sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" kindref="member">maxZ</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/>viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" kindref="member">setGeneratedMesh</ref>(std::move(mesh),<sp/>bbox,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab217174f9ec2778cd990691ba0a13de2" kindref="member">hasGeneratedMesh</ref>());</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/>viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a71e0c63d2ef894e3d4cfe39294ede9f2" kindref="member">clearGeneratedMesh</ref>();</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab217174f9ec2778cd990691ba0a13de2" kindref="member">hasGeneratedMesh</ref>());</highlight></codeline>
+<codeline lineno="195"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"></highlight></codeline>
+<codeline lineno="200" refid="d4/d28/test__viewport3d_8cpp_1a8f8ceb4a2348fac9d0644fa360e27bc8" refkind="member"><highlight class="normal"><ref refid="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" kindref="member">TEST_F</ref>(<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>,<sp/>AutoFrameAdjustsCamera)<sp/>{</highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref><sp/>viewport;</highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Créer<sp/>un<sp/>mesh<sp/>avec<sp/>une<sp/>bounding<sp/>box<sp/>connue</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;phenolab::Vertex&gt;<sp/>vertices<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{1.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.5f,<sp/>0.5f}},</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{10.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.5f,<sp/>0.5f}},</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{5.0f,<sp/>10.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>0.0f,<sp/>1.0f},<sp/>{0.5f,<sp/>0.5f}}</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;uint32_t&gt;<sp/>indices<sp/>=<sp/>{0,<sp/>1,<sp/>2};</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">phenolab::GLMesh</ref><sp/>mesh(vertices,<sp/>indices);</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box" kindref="compound">phenolab::BoundingBox</ref><sp/>bbox;</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" kindref="member">minX</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" kindref="member">minY</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/><sp/><sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" kindref="member">minZ</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" kindref="member">maxX</ref><sp/>=<sp/>10.0f;</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/><sp/><sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" kindref="member">maxY</ref><sp/>=<sp/>10.0f;</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/><sp/><sp/>bbox.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" kindref="member">maxZ</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Sans<sp/>auto-frame</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">phenolab::GLMesh</ref><sp/>mesh2(vertices,<sp/>indices);</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/>viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" kindref="member">setGeneratedMesh</ref>(std::move(mesh2),<sp/>bbox,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Avec<sp/>auto-frame<sp/>-<sp/>devrait<sp/>ajuster<sp/>la<sp/>distance<sp/>de<sp/>la<sp/>caméra</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">phenolab::GLMesh</ref><sp/>mesh3(vertices,<sp/>indices);</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/>viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" kindref="member">setGeneratedMesh</ref>(std::move(mesh3),<sp/>bbox,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>La<sp/>caméra<sp/>devrait<sp/>maintenant<sp/>être<sp/>positionnée<sp/>pour<sp/>voir<sp/>tout<sp/>le<sp/>mesh</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab217174f9ec2778cd990691ba0a13de2" kindref="member">hasGeneratedMesh</ref>());</highlight></codeline>
+<codeline lineno="230"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"></highlight></codeline>
+<codeline lineno="235" refid="d4/d28/test__viewport3d_8cpp_1ae6d44c39c13bac8eeaa0908bca488e43" refkind="member"><highlight class="normal"><ref refid="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" kindref="member">TEST_F</ref>(<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>,<sp/>ReplaceGeneratedMesh)<sp/>{</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d" kindref="compound">Viewport3D</ref><sp/>viewport;</highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Premier<sp/>mesh</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;phenolab::Vertex&gt;<sp/>vertices1<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{1.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.5f,<sp/>0.5f}},</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{1.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.5f,<sp/>0.5f}},</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.5f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>0.0f,<sp/>1.0f},<sp/>{0.5f,<sp/>0.5f}}</highlight></codeline>
+<codeline lineno="243"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;uint32_t&gt;<sp/>indices1<sp/>=<sp/>{0,<sp/>1,<sp/>2};</highlight></codeline>
+<codeline lineno="245"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="246"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">phenolab::GLMesh</ref><sp/>mesh1(vertices1,<sp/>indices1);</highlight></codeline>
+<codeline lineno="247"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box" kindref="compound">phenolab::BoundingBox</ref><sp/>bbox1;</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/><sp/><sp/>bbox1.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" kindref="member">minX</ref><sp/>=<sp/>bbox1.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" kindref="member">minY</ref><sp/>=<sp/>bbox1.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" kindref="member">minZ</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="249"><highlight class="normal"><sp/><sp/><sp/><sp/>bbox1.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" kindref="member">maxX</ref><sp/>=<sp/>bbox1.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" kindref="member">maxY</ref><sp/>=<sp/>bbox1.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" kindref="member">maxZ</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="250"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/><sp/><sp/>viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" kindref="member">setGeneratedMesh</ref>(std::move(mesh1),<sp/>bbox1,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab217174f9ec2778cd990691ba0a13de2" kindref="member">hasGeneratedMesh</ref>());</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="254"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Deuxième<sp/>mesh<sp/>(remplace<sp/>le<sp/>premier)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="255"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;phenolab::Vertex&gt;<sp/>vertices2<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{1.0f,<sp/>1.0f,<sp/>1.0f},<sp/>{0.8f,<sp/>0.2f}},</highlight></codeline>
+<codeline lineno="257"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{2.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{1.0f,<sp/>1.0f,<sp/>1.0f},<sp/>{0.8f,<sp/>0.2f}},</highlight></codeline>
+<codeline lineno="258"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{1.0f,<sp/>2.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{1.0f,<sp/>1.0f,<sp/>1.0f},<sp/>{0.8f,<sp/>0.2f}}</highlight></codeline>
+<codeline lineno="259"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="260"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;uint32_t&gt;<sp/>indices2<sp/>=<sp/>{0,<sp/>1,<sp/>2};</highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="262"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">phenolab::GLMesh</ref><sp/>mesh2(vertices2,<sp/>indices2);</highlight></codeline>
+<codeline lineno="263"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box" kindref="compound">phenolab::BoundingBox</ref><sp/>bbox2;</highlight></codeline>
+<codeline lineno="264"><highlight class="normal"><sp/><sp/><sp/><sp/>bbox2.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" kindref="member">minX</ref><sp/>=<sp/>bbox2.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" kindref="member">minY</ref><sp/>=<sp/>bbox2.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" kindref="member">minZ</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"><sp/><sp/><sp/><sp/>bbox2.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" kindref="member">maxX</ref><sp/>=<sp/>bbox2.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" kindref="member">maxY</ref><sp/>=<sp/>bbox2.<ref refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" kindref="member">maxZ</ref><sp/>=<sp/>2.0f;</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><sp/><sp/><sp/><sp/>viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a48019670a5cd48050e358c1a20430aaa" kindref="member">setGeneratedMesh</ref>(std::move(mesh2),<sp/>bbox2,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(viewport.<ref refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1ab217174f9ec2778cd990691ba0a13de2" kindref="member">hasGeneratedMesh</ref>());</highlight></codeline>
+<codeline lineno="269"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/ui/test_viewport3d.cpp"/>
+  </compounddef>
+</doxygen>

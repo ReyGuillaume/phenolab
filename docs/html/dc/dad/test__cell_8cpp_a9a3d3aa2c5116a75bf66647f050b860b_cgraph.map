@@ -1,0 +1,7 @@
+<map id="TEST" name="TEST">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,35,61,60"/>
+<area shape="rect" id="Node000002" href="$d5/d66/classphenolab_1_1_cell.html#ab4ff372af32765d1b06634b29427ce62" title=" " alt="" coords="121,5,291,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="61,40,113,32,110,36,62,45"/>
+<area shape="rect" id="Node000003" href="$d5/d66/classphenolab_1_1_cell.html#ab487db1298c563cd6e06f6dc7ce1b47f" title=" " alt="" coords="109,55,303,96"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="61,49,96,56,91,58,61,55"/>
+</map>

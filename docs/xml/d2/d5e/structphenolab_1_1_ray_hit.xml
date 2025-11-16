@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d2/d5e/structphenolab_1_1_ray_hit" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::RayHit</compoundname>
+    <includes refid="dc/de5/_ray_caster_8h" local="no">RayCaster.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d2/d5e/structphenolab_1_1_ray_hit_1a668e3dc34b671f8f3e00dcd7565b7f0c" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::RayHit::distance</definition>
+        <argsstring></argsstring>
+        <name>distance</name>
+        <qualifiedname>phenolab::RayHit::distance</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="28" column="11" bodyfile="src/renderer/RayCaster.h" bodystart="28" bodyend="-1"/>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1aa03531721576bb10a3b9875bfa3fa2e4" compoundref="d0/d9a/_ray_caster_8cpp" startline="93" endline="149">phenolab::RayCaster::intersectMesh</referencedby>
+        <referencedby refid="d2/d5e/structphenolab_1_1_ray_hit_1a4e6d5dc51add8ceae81c53f2757aeea6" compoundref="dc/de5/_ray_caster_8h" startline="34" endline="35">RayHit</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1ab7cac43a7618bfece6099199721dae84" compoundref="df/d04/test__picking_8cpp" startline="265" endline="296">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a2c4b4402ded8bac8b9231e02a72f6c3d" compoundref="df/d04/test__picking_8cpp" startline="177" endline="213">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d2/d5e/structphenolab_1_1_ray_hit_1afeeabf0762219cb35f92f68c95811d2f" prot="public" static="no" mutable="no">
+        <type>glm::vec3</type>
+        <definition>glm::vec3 phenolab::RayHit::hitPoint</definition>
+        <argsstring></argsstring>
+        <name>hitPoint</name>
+        <qualifiedname>phenolab::RayHit::hitPoint</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="29" column="15" bodyfile="src/renderer/RayCaster.h" bodystart="29" bodyend="-1"/>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1aa03531721576bb10a3b9875bfa3fa2e4" compoundref="d0/d9a/_ray_caster_8cpp" startline="93" endline="149">phenolab::RayCaster::intersectMesh</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a2c4b4402ded8bac8b9231e02a72f6c3d" compoundref="df/d04/test__picking_8cpp" startline="177" endline="213">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d2/d5e/structphenolab_1_1_ray_hit_1aa7c3268a3e210b9cec3e6bf3b1321582" prot="public" static="no" mutable="no">
+        <type>glm::vec3</type>
+        <definition>glm::vec3 phenolab::RayHit::normal</definition>
+        <argsstring></argsstring>
+        <name>normal</name>
+        <qualifiedname>phenolab::RayHit::normal</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="30" column="15" bodyfile="src/renderer/RayCaster.h" bodystart="30" bodyend="-1"/>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1aa03531721576bb10a3b9875bfa3fa2e4" compoundref="d0/d9a/_ray_caster_8cpp" startline="93" endline="149">phenolab::RayCaster::intersectMesh</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d2/d5e/structphenolab_1_1_ray_hit_1a76eb09c3d3d78feb423bf1e642d7aea2" prot="public" static="no" mutable="no">
+        <type>glm::vec3</type>
+        <definition>glm::vec3 phenolab::RayHit::barycentric</definition>
+        <argsstring></argsstring>
+        <name>barycentric</name>
+        <qualifiedname>phenolab::RayHit::barycentric</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="31" column="15" bodyfile="src/renderer/RayCaster.h" bodystart="31" bodyend="-1"/>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1aa03531721576bb10a3b9875bfa3fa2e4" compoundref="d0/d9a/_ray_caster_8cpp" startline="93" endline="149">phenolab::RayCaster::intersectMesh</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d2/d5e/structphenolab_1_1_ray_hit_1a1868b46369dd0054dbbdc36f30f3aae5" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t phenolab::RayHit::triangleIndex</definition>
+        <argsstring></argsstring>
+        <name>triangleIndex</name>
+        <qualifiedname>phenolab::RayHit::triangleIndex</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="32" column="14" bodyfile="src/renderer/RayCaster.h" bodystart="32" bodyend="-1"/>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1aa03531721576bb10a3b9875bfa3fa2e4" compoundref="d0/d9a/_ray_caster_8cpp" startline="93" endline="149">phenolab::RayCaster::intersectMesh</referencedby>
+        <referencedby refid="d2/d5e/structphenolab_1_1_ray_hit_1a5cf60d62c8a896d7afed2409325b08b1" compoundref="dc/de5/_ray_caster_8h" startline="37" endline="37">isValid</referencedby>
+        <referencedby refid="d2/d5e/structphenolab_1_1_ray_hit_1a4e6d5dc51add8ceae81c53f2757aeea6" compoundref="dc/de5/_ray_caster_8h" startline="34" endline="35">RayHit</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1ab7cac43a7618bfece6099199721dae84" compoundref="df/d04/test__picking_8cpp" startline="265" endline="296">TEST_F</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d2/d5e/structphenolab_1_1_ray_hit_1a4e6d5dc51add8ceae81c53f2757aeea6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::RayHit::RayHit</definition>
+        <argsstring>()</argsstring>
+        <name>RayHit</name>
+        <qualifiedname>phenolab::RayHit::RayHit</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="34" column="5" bodyfile="src/renderer/RayCaster.h" bodystart="34" bodyend="35"/>
+        <references refid="d2/d5e/structphenolab_1_1_ray_hit_1a668e3dc34b671f8f3e00dcd7565b7f0c" compoundref="dc/de5/_ray_caster_8h" startline="28">distance</references>
+        <references refid="d2/d5e/structphenolab_1_1_ray_hit_1a1868b46369dd0054dbbdc36f30f3aae5" compoundref="dc/de5/_ray_caster_8h" startline="32">triangleIndex</references>
+      </memberdef>
+      <memberdef kind="function" id="d2/d5e/structphenolab_1_1_ray_hit_1a5cf60d62c8a896d7afed2409325b08b1" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::RayHit::isValid</definition>
+        <argsstring>() const</argsstring>
+        <name>isValid</name>
+        <qualifiedname>phenolab::RayHit::isValid</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="37" column="10" bodyfile="src/renderer/RayCaster.h" bodystart="37" bodyend="37"/>
+        <references refid="d2/d5e/structphenolab_1_1_ray_hit_1a1868b46369dd0054dbbdc36f30f3aae5" compoundref="dc/de5/_ray_caster_8h" startline="32">triangleIndex</references>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a583af34364d29d94fdcc67e66d666dc2" compoundref="d0/db8/_viewport3_d_8cpp" startline="448" endline="515">PhenoLab::Viewport3D::handleInput</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1ab7cac43a7618bfece6099199721dae84" compoundref="df/d04/test__picking_8cpp" startline="265" endline="296">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a2c4b4402ded8bac8b9231e02a72f6c3d" compoundref="df/d04/test__picking_8cpp" startline="177" endline="213">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a264080cbafe0c37176d3ddacf32104ae" compoundref="df/d04/test__picking_8cpp" startline="216" endline="235">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1aa9017728c660a05ccc5df8038267a5d6" compoundref="df/d04/test__picking_8cpp" startline="238" endline="250">TEST_F</referencedby>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a8f00f82e250a1a9d6a62d617ff154e13" compoundref="d0/db8/_viewport3_d_8cpp" startline="791" endline="800">PhenoLab::Viewport3D::updateHoverState</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Structure representing a ray-triangle intersection. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/renderer/RayCaster.h" line="27" column="1" bodyfile="src/renderer/RayCaster.h" bodystart="27" bodyend="38"/>
+    <listofallmembers>
+      <member refid="d2/d5e/structphenolab_1_1_ray_hit_1a76eb09c3d3d78feb423bf1e642d7aea2" prot="public" virt="non-virtual"><scope>phenolab::RayHit</scope><name>barycentric</name></member>
+      <member refid="d2/d5e/structphenolab_1_1_ray_hit_1a668e3dc34b671f8f3e00dcd7565b7f0c" prot="public" virt="non-virtual"><scope>phenolab::RayHit</scope><name>distance</name></member>
+      <member refid="d2/d5e/structphenolab_1_1_ray_hit_1afeeabf0762219cb35f92f68c95811d2f" prot="public" virt="non-virtual"><scope>phenolab::RayHit</scope><name>hitPoint</name></member>
+      <member refid="d2/d5e/structphenolab_1_1_ray_hit_1a5cf60d62c8a896d7afed2409325b08b1" prot="public" virt="non-virtual"><scope>phenolab::RayHit</scope><name>isValid</name></member>
+      <member refid="d2/d5e/structphenolab_1_1_ray_hit_1aa7c3268a3e210b9cec3e6bf3b1321582" prot="public" virt="non-virtual"><scope>phenolab::RayHit</scope><name>normal</name></member>
+      <member refid="d2/d5e/structphenolab_1_1_ray_hit_1a4e6d5dc51add8ceae81c53f2757aeea6" prot="public" virt="non-virtual"><scope>phenolab::RayHit</scope><name>RayHit</name></member>
+      <member refid="d2/d5e/structphenolab_1_1_ray_hit_1a1868b46369dd0054dbbdc36f30f3aae5" prot="public" virt="non-virtual"><scope>phenolab::RayHit</scope><name>triangleIndex</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

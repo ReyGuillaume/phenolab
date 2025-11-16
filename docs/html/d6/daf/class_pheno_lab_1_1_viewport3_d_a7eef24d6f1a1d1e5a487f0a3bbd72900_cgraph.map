@@ -1,0 +1,9 @@
+<map id="PhenoLab::Viewport3D::renderVisualizationControls" name="PhenoLab::Viewport3D::renderVisualizationControls">
+<area shape="rect" id="Node000001" title="Afficher le panneau de contrôles de visualisation." alt="" coords="5,71,194,111"/>
+<area shape="rect" id="Node000002" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a6431c6b6ccd8569d4020e03171eb5e49" title="Centrer la caméra sur le mesh actuel." alt="" coords="253,5,408,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,68,244,50,239,52,175,73"/>
+<area shape="rect" id="Node000003" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a70a85372b689324c1c684ed7e44adfb5" title="Paramètres de visualisation morphogènes." alt="" coords="242,71,420,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="193,88,229,90,223,92,194,94"/>
+<area shape="rect" id="Node000004" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a05aeba9b4544984a4b01a4f5ec9ffdca" title="Définir le mode de visualisation." alt="" coords="253,136,408,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="174,109,244,131,239,132,174,115"/>
+</map>

@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="de/d85/class_shader_test" kind="class" language="C++" prot="public">
+    <compoundname>ShaderTest</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">testing::Test</basecompoundref>
+    <sectiondef kind="protected-static-attrib">
+      <memberdef kind="variable" id="de/d85/class_shader_test_1a554a7a8f1f7a979b7ba224cbf622859a" prot="protected" static="yes" mutable="no">
+        <type>GLFWwindow *</type>
+        <definition>GLFWwindow * ShaderTest::window_</definition>
+        <argsstring></argsstring>
+        <name>window_</name>
+        <qualifiedname>ShaderTest::window_</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_shader.cpp" line="12" column="23" bodyfile="tests/renderer/test_shader.cpp" bodystart="12" bodyend="-1"/>
+        <referencedby refid="de/d85/class_shader_test_1a38adbba0901bb4eef5f11fe848914a98" compoundref="dc/d6d/test__shader_8cpp" startline="14" endline="33">SetUpTestSuite</referencedby>
+        <referencedby refid="de/d85/class_shader_test_1a78756a54fddf37f0596db007f0b56443" compoundref="dc/d6d/test__shader_8cpp" startline="35" endline="41">TearDownTestSuite</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="protected-static-func">
+      <memberdef kind="function" id="de/d85/class_shader_test_1a38adbba0901bb4eef5f11fe848914a98" prot="protected" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void ShaderTest::SetUpTestSuite</definition>
+        <argsstring>()</argsstring>
+        <name>SetUpTestSuite</name>
+        <qualifiedname>ShaderTest::SetUpTestSuite</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_shader.cpp" line="14" column="17" bodyfile="tests/renderer/test_shader.cpp" bodystart="14" bodyend="33"/>
+        <references refid="de/d85/class_shader_test_1a554a7a8f1f7a979b7ba224cbf622859a" compoundref="dc/d6d/test__shader_8cpp" startline="12">window_</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d85/class_shader_test_1a78756a54fddf37f0596db007f0b56443" prot="protected" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void ShaderTest::TearDownTestSuite</definition>
+        <argsstring>()</argsstring>
+        <name>TearDownTestSuite</name>
+        <qualifiedname>ShaderTest::TearDownTestSuite</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_shader.cpp" line="35" column="17" bodyfile="tests/renderer/test_shader.cpp" bodystart="35" bodyend="41"/>
+        <references refid="de/d85/class_shader_test_1a554a7a8f1f7a979b7ba224cbf622859a" compoundref="dc/d6d/test__shader_8cpp" startline="12">window_</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>ShaderTest</label>
+        <link refid="de/d85/class_shader_test"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>testing::Test</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>ShaderTest</label>
+        <link refid="de/d85/class_shader_test"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>testing::Test</label>
+      </node>
+    </collaborationgraph>
+    <location file="tests/renderer/test_shader.cpp" line="10" column="1" bodyfile="tests/renderer/test_shader.cpp" bodystart="10" bodyend="42"/>
+    <listofallmembers>
+      <member refid="de/d85/class_shader_test_1a38adbba0901bb4eef5f11fe848914a98" prot="protected" virt="non-virtual"><scope>ShaderTest</scope><name>SetUpTestSuite</name></member>
+      <member refid="de/d85/class_shader_test_1a78756a54fddf37f0596db007f0b56443" prot="protected" virt="non-virtual"><scope>ShaderTest</scope><name>TearDownTestSuite</name></member>
+      <member refid="de/d85/class_shader_test_1a554a7a8f1f7a979b7ba224cbf622859a" prot="protected" virt="non-virtual"><scope>ShaderTest</scope><name>window_</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

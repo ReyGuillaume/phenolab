@@ -1,0 +1,11 @@
+<map id="phenolab::Cell::getTypeString" name="phenolab::Cell::getTypeString">
+<area shape="rect" id="Node000001" title=" " alt="" coords="109,80,301,106"/>
+<area shape="rect" id="Node000002" href="$dc/dad/test__cell_8cpp.html#a2b3d22d64e2ea5cf5538872339042b64" title=" " alt="" coords="5,5,61,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,75,61,33,61,27,161,72"/>
+<area shape="rect" id="Node000003" href="$dc/dad/test__cell_8cpp.html#a216e0deb5bf4f08a75edd8d831f1cbc9" title=" " alt="" coords="5,55,61,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="96,79,62,74,61,69,101,76"/>
+<area shape="rect" id="Node000004" href="$dc/dad/test__cell_8cpp.html#a93dc4e4cabc8be8b3b8ad1e463f82aa8" title=" " alt="" coords="5,104,61,130"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="91,110,62,116,60,111,95,107"/>
+<area shape="rect" id="Node000005" href="$dc/dad/test__cell_8cpp.html#a946331c3bc64eacc422292903b7d09cd" title=" " alt="" coords="5,153,61,179"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="160,115,62,157,60,152,157,110"/>
+</map>

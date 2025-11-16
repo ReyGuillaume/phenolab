@@ -1,0 +1,871 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="db/dc7/classphenolab_1_1_developer_evo" kind="class" language="C++" prot="public">
+    <compoundname>phenolab::DeveloperEvo</compoundname>
+    <includes refid="d3/dce/_developer_evo_8h" local="no">DeveloperEvo.h</includes>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="db/dc7/classphenolab_1_1_developer_evo_1aa7cea1954954478c572400d9a08368c8" prot="public" static="no">
+        <type>std::function&lt; void(int currentStep, int cellCount, bool <ref refid="db/dc7/classphenolab_1_1_developer_evo_1a24fef2f95cf5576647aace3f4fe86d5e" kindref="member">isComplete</ref>)&gt;</type>
+        <definition>using phenolab::DeveloperEvo::ProgressCallback =  std::function&lt;void(int currentStep, int cellCount, bool isComplete)&gt;</definition>
+        <argsstring></argsstring>
+        <name>ProgressCallback</name>
+        <qualifiedname>phenolab::DeveloperEvo::ProgressCallback</qualifiedname>
+        <briefdescription>
+<para>Callback function for development progress updates. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>currentStep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Current simulation step </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>cellCount</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Current number of cells </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>isComplete</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>True if development is finished </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="77" column="5" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="77" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="db/dc7/classphenolab_1_1_developer_evo_1a588761391f6ed8b6aa714aaf3d2f47d9" prot="private" static="no" mutable="no">
+        <type><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref></type>
+        <definition>GenomeEvo phenolab::DeveloperEvo::genome_</definition>
+        <argsstring></argsstring>
+        <name>genome_</name>
+        <qualifiedname>phenolab::DeveloperEvo::genome_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="127" column="15" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="127" bodyend="-1"/>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1af3748535f791ad6389d9783a8b8b9e42" compoundref="d3/dc2/_developer_evo_8cpp" startline="263" endline="289">calculateAvgMorphogenConcentrations</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a8bf9e75efd8542fbf19c582a4eda3152" compoundref="d3/dc2/_developer_evo_8cpp" startline="9" endline="26">DeveloperEvo</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a511b8e858ad256903d1aabb59e4c4854" compoundref="d3/dc2/_developer_evo_8cpp" startline="138" endline="151">reset</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="db/dc7/classphenolab_1_1_developer_evo_1abf8b84ad050b4050cddc4e9ad1738833" prot="private" static="no" mutable="no">
+        <type><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref></type>
+        <definition>Embryo phenolab::DeveloperEvo::embryo_</definition>
+        <argsstring></argsstring>
+        <name>embryo_</name>
+        <qualifiedname>phenolab::DeveloperEvo::embryo_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="128" column="12" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="128" bodyend="-1"/>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1af3748535f791ad6389d9783a8b8b9e42" compoundref="d3/dc2/_developer_evo_8cpp" startline="263" endline="289">calculateAvgMorphogenConcentrations</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a56bd4e5cda259bd31f7af3b000a703e8" compoundref="d3/dc2/_developer_evo_8cpp" startline="198" endline="261">convertToPhenotype</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a056e05595e05925fcf513bc7335f7348" compoundref="d3/dc2/_developer_evo_8cpp" startline="153" endline="185">detectErrors</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a4492d77d592bb1491309a75b6cd5ddff" compoundref="d3/dc2/_developer_evo_8cpp" startline="28" endline="88">develop</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a8bf9e75efd8542fbf19c582a4eda3152" compoundref="d3/dc2/_developer_evo_8cpp" startline="9" endline="26">DeveloperEvo</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a62c5f34f4600728e2e77b465f331faea" compoundref="d3/dce/_developer_evo_8h" startline="109" endline="109">getEmbryo</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a24fef2f95cf5576647aace3f4fe86d5e" compoundref="d3/dc2/_developer_evo_8cpp" startline="134" endline="136">isComplete</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1acd4cd3d28b3aadaf99ed8c6999b1f1df" compoundref="d3/dc2/_developer_evo_8cpp" startline="291" endline="314">isStuck</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1ada4061a822c25ceb15b2207a8f74d726" compoundref="d3/dc2/_developer_evo_8cpp" startline="187" endline="196">recordSnapshot</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a511b8e858ad256903d1aabb59e4c4854" compoundref="d3/dc2/_developer_evo_8cpp" startline="138" endline="151">reset</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a9f3b8c26c07aaf42ae7322a2c4e13bd0" compoundref="d3/dc2/_developer_evo_8cpp" startline="90" endline="132">step</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="db/dc7/classphenolab_1_1_developer_evo_1a1753361a77ff782df57d94f5ecea1c78" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int phenolab::DeveloperEvo::currentStep_</definition>
+        <argsstring></argsstring>
+        <name>currentStep_</name>
+        <qualifiedname>phenolab::DeveloperEvo::currentStep_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="129" column="9" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="129" bodyend="-1"/>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a4492d77d592bb1491309a75b6cd5ddff" compoundref="d3/dc2/_developer_evo_8cpp" startline="28" endline="88">develop</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a8bf9e75efd8542fbf19c582a4eda3152" compoundref="d3/dc2/_developer_evo_8cpp" startline="9" endline="26">DeveloperEvo</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1af351d3a005f46dfbf700eb77a11d0513" compoundref="d3/dce/_developer_evo_8h" startline="114" endline="114">getCurrentStep</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1ada4061a822c25ceb15b2207a8f74d726" compoundref="d3/dc2/_developer_evo_8cpp" startline="187" endline="196">recordSnapshot</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a511b8e858ad256903d1aabb59e4c4854" compoundref="d3/dc2/_developer_evo_8cpp" startline="138" endline="151">reset</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a9f3b8c26c07aaf42ae7322a2c4e13bd0" compoundref="d3/dc2/_developer_evo_8cpp" startline="90" endline="132">step</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="db/dc7/classphenolab_1_1_developer_evo_1a7b0723865b08fb41ff354262c71aa6eb" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::DeveloperEvo::currentTime_</definition>
+        <argsstring></argsstring>
+        <name>currentTime_</name>
+        <qualifiedname>phenolab::DeveloperEvo::currentTime_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="130" column="11" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="130" bodyend="-1"/>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a4492d77d592bb1491309a75b6cd5ddff" compoundref="d3/dc2/_developer_evo_8cpp" startline="28" endline="88">develop</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a8bf9e75efd8542fbf19c582a4eda3152" compoundref="d3/dc2/_developer_evo_8cpp" startline="9" endline="26">DeveloperEvo</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1ada4061a822c25ceb15b2207a8f74d726" compoundref="d3/dc2/_developer_evo_8cpp" startline="187" endline="196">recordSnapshot</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a511b8e858ad256903d1aabb59e4c4854" compoundref="d3/dc2/_developer_evo_8cpp" startline="138" endline="151">reset</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a9f3b8c26c07aaf42ae7322a2c4e13bd0" compoundref="d3/dc2/_developer_evo_8cpp" startline="90" endline="132">step</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="db/dc7/classphenolab_1_1_developer_evo_1a30ce9e85c9aadc2331ddb9afedd8d83c" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool phenolab::DeveloperEvo::complete_</definition>
+        <argsstring></argsstring>
+        <name>complete_</name>
+        <qualifiedname>phenolab::DeveloperEvo::complete_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="131" column="10" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="131" bodyend="-1"/>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a4492d77d592bb1491309a75b6cd5ddff" compoundref="d3/dc2/_developer_evo_8cpp" startline="28" endline="88">develop</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a8bf9e75efd8542fbf19c582a4eda3152" compoundref="d3/dc2/_developer_evo_8cpp" startline="9" endline="26">DeveloperEvo</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a24fef2f95cf5576647aace3f4fe86d5e" compoundref="d3/dc2/_developer_evo_8cpp" startline="134" endline="136">isComplete</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a511b8e858ad256903d1aabb59e4c4854" compoundref="d3/dc2/_developer_evo_8cpp" startline="138" endline="151">reset</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a9f3b8c26c07aaf42ae7322a2c4e13bd0" compoundref="d3/dc2/_developer_evo_8cpp" startline="90" endline="132">step</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="db/dc7/classphenolab_1_1_developer_evo_1a6fe756827f89354b34a5502f9c490364" prot="private" static="no" mutable="no">
+        <type><ref refid="df/d73/namespacephenolab_1a90394a5862aa39c6ce1941df479e19de" kindref="member">DevelopmentError</ref></type>
+        <definition>DevelopmentError phenolab::DeveloperEvo::lastError_</definition>
+        <argsstring></argsstring>
+        <name>lastError_</name>
+        <qualifiedname>phenolab::DeveloperEvo::lastError_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="132" column="22" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="132" bodyend="-1"/>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a4492d77d592bb1491309a75b6cd5ddff" compoundref="d3/dc2/_developer_evo_8cpp" startline="28" endline="88">develop</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a8bf9e75efd8542fbf19c582a4eda3152" compoundref="d3/dc2/_developer_evo_8cpp" startline="9" endline="26">DeveloperEvo</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a511b8e858ad256903d1aabb59e4c4854" compoundref="d3/dc2/_developer_evo_8cpp" startline="138" endline="151">reset</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a9f3b8c26c07aaf42ae7322a2c4e13bd0" compoundref="d3/dc2/_developer_evo_8cpp" startline="90" endline="132">step</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="db/dc7/classphenolab_1_1_developer_evo_1a000c96270307dbb1f29e5eb2e9a94cc8" prot="private" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string phenolab::DeveloperEvo::lastErrorMessage_</definition>
+        <argsstring></argsstring>
+        <name>lastErrorMessage_</name>
+        <qualifiedname>phenolab::DeveloperEvo::lastErrorMessage_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="133" column="17" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="133" bodyend="-1"/>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a056e05595e05925fcf513bc7335f7348" compoundref="d3/dc2/_developer_evo_8cpp" startline="153" endline="185">detectErrors</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a4492d77d592bb1491309a75b6cd5ddff" compoundref="d3/dc2/_developer_evo_8cpp" startline="28" endline="88">develop</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a511b8e858ad256903d1aabb59e4c4854" compoundref="d3/dc2/_developer_evo_8cpp" startline="138" endline="151">reset</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="db/dc7/classphenolab_1_1_developer_evo_1a02fc6e016d466bde4710a1a2212f2bb7" prot="private" static="no" mutable="no">
+        <type>std::vector&lt; <ref refid="d1/d8d/structphenolab_1_1_development_snapshot" kindref="compound">DevelopmentSnapshot</ref> &gt;</type>
+        <definition>std::vector&lt;DevelopmentSnapshot&gt; phenolab::DeveloperEvo::history_</definition>
+        <argsstring></argsstring>
+        <name>history_</name>
+        <qualifiedname>phenolab::DeveloperEvo::history_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="134" column="17" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="134" bodyend="-1"/>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a4492d77d592bb1491309a75b6cd5ddff" compoundref="d3/dc2/_developer_evo_8cpp" startline="28" endline="88">develop</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1af0ed2baf3657ed4d897c77ddcd55210b" compoundref="d3/dce/_developer_evo_8h" startline="119" endline="119">getHistory</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1acd4cd3d28b3aadaf99ed8c6999b1f1df" compoundref="d3/dc2/_developer_evo_8cpp" startline="291" endline="314">isStuck</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1ada4061a822c25ceb15b2207a8f74d726" compoundref="d3/dc2/_developer_evo_8cpp" startline="187" endline="196">recordSnapshot</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a511b8e858ad256903d1aabb59e4c4854" compoundref="d3/dc2/_developer_evo_8cpp" startline="138" endline="151">reset</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="db/dc7/classphenolab_1_1_developer_evo_1ab47a592779176e8de956b5d65a6afccc" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool phenolab::DeveloperEvo::enableLogging_</definition>
+        <argsstring></argsstring>
+        <name>enableLogging_</name>
+        <qualifiedname>phenolab::DeveloperEvo::enableLogging_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="137" column="10" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="137" bodyend="-1"/>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a8bf9e75efd8542fbf19c582a4eda3152" compoundref="d3/dc2/_developer_evo_8cpp" startline="9" endline="26">DeveloperEvo</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a511b8e858ad256903d1aabb59e4c4854" compoundref="d3/dc2/_developer_evo_8cpp" startline="138" endline="151">reset</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a9f3b8c26c07aaf42ae7322a2c4e13bd0" compoundref="d3/dc2/_developer_evo_8cpp" startline="90" endline="132">step</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="db/dc7/classphenolab_1_1_developer_evo_1adb996bfbf91e2fc1db787d1ffca9d461" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int phenolab::DeveloperEvo::logInterval_</definition>
+        <argsstring></argsstring>
+        <name>logInterval_</name>
+        <qualifiedname>phenolab::DeveloperEvo::logInterval_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="138" column="9" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="138" bodyend="-1"/>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a8bf9e75efd8542fbf19c582a4eda3152" compoundref="d3/dc2/_developer_evo_8cpp" startline="9" endline="26">DeveloperEvo</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a9f3b8c26c07aaf42ae7322a2c4e13bd0" compoundref="d3/dc2/_developer_evo_8cpp" startline="90" endline="132">step</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="db/dc7/classphenolab_1_1_developer_evo_1a3061671c98d6f9dc2a768eaec772324a" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>int</type>
+        <definition>int phenolab::DeveloperEvo::MIN_CELLS_THRESHOLD</definition>
+        <argsstring></argsstring>
+        <name>MIN_CELLS_THRESHOLD</name>
+        <qualifiedname>phenolab::DeveloperEvo::MIN_CELLS_THRESHOLD</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="141" column="26" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="141" bodyend="-1"/>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a056e05595e05925fcf513bc7335f7348" compoundref="d3/dc2/_developer_evo_8cpp" startline="153" endline="185">detectErrors</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="db/dc7/classphenolab_1_1_developer_evo_1a177d0e21aa78359fd5f08b35e55e90c5" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>int</type>
+        <definition>int phenolab::DeveloperEvo::MAX_CELLS_THRESHOLD</definition>
+        <argsstring></argsstring>
+        <name>MAX_CELLS_THRESHOLD</name>
+        <qualifiedname>phenolab::DeveloperEvo::MAX_CELLS_THRESHOLD</qualifiedname>
+        <initializer>= 100000</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="142" column="26" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="142" bodyend="-1"/>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a056e05595e05925fcf513bc7335f7348" compoundref="d3/dc2/_developer_evo_8cpp" startline="153" endline="185">detectErrors</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="db/dc7/classphenolab_1_1_developer_evo_1a07957006883935179f67eb98916f6ef0" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::DeveloperEvo::MAX_VELOCITY</definition>
+        <argsstring></argsstring>
+        <name>MAX_VELOCITY</name>
+        <qualifiedname>phenolab::DeveloperEvo::MAX_VELOCITY</qualifiedname>
+        <initializer>= 1000.0f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="143" column="28" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="143" bodyend="-1"/>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a056e05595e05925fcf513bc7335f7348" compoundref="d3/dc2/_developer_evo_8cpp" startline="153" endline="185">detectErrors</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="db/dc7/classphenolab_1_1_developer_evo_1aa5110b09fb08e267e4f674453d48af27" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>int</type>
+        <definition>int phenolab::DeveloperEvo::STUCK_DETECTION_WINDOW</definition>
+        <argsstring></argsstring>
+        <name>STUCK_DETECTION_WINDOW</name>
+        <qualifiedname>phenolab::DeveloperEvo::STUCK_DETECTION_WINDOW</qualifiedname>
+        <initializer>= 50</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="144" column="26" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="144" bodyend="-1"/>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a056e05595e05925fcf513bc7335f7348" compoundref="d3/dc2/_developer_evo_8cpp" startline="153" endline="185">detectErrors</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1acd4cd3d28b3aadaf99ed8c6999b1f1df" compoundref="d3/dc2/_developer_evo_8cpp" startline="291" endline="314">isStuck</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="db/dc7/classphenolab_1_1_developer_evo_1a8bf9e75efd8542fbf19c582a4eda3152" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::DeveloperEvo::DeveloperEvo</definition>
+        <argsstring>(const GenomeEvo &amp;genome)</argsstring>
+        <name>DeveloperEvo</name>
+        <qualifiedname>phenolab::DeveloperEvo::DeveloperEvo</qualifiedname>
+        <param>
+          <type>const <ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref> &amp;</type>
+          <declname>genome</declname>
+        </param>
+        <briefdescription>
+<para>Construct developer with a genome. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>genome</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The genetic specification for development </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="83" column="14" bodyfile="src/core/evo/DeveloperEvo.cpp" bodystart="9" bodyend="26"/>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a30ce9e85c9aadc2331ddb9afedd8d83c" compoundref="d3/dce/_developer_evo_8h" startline="131">complete_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a1753361a77ff782df57d94f5ecea1c78" compoundref="d3/dce/_developer_evo_8h" startline="129">currentStep_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a7b0723865b08fb41ff354262c71aa6eb" compoundref="d3/dce/_developer_evo_8h" startline="130">currentTime_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1abf8b84ad050b4050cddc4e9ad1738833" compoundref="d3/dce/_developer_evo_8h" startline="128">embryo_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1ab47a592779176e8de956b5d65a6afccc" compoundref="d3/dce/_developer_evo_8h" startline="137">enableLogging_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a588761391f6ed8b6aa714aaf3d2f47d9" compoundref="d3/dce/_developer_evo_8h" startline="127">genome_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a6fe756827f89354b34a5502f9c490364" compoundref="d3/dce/_developer_evo_8h" startline="132">lastError_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1adb996bfbf91e2fc1db787d1ffca9d461" compoundref="d3/dce/_developer_evo_8h" startline="138">logInterval_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1ada4061a822c25ceb15b2207a8f74d726" compoundref="d3/dc2/_developer_evo_8cpp" startline="187" endline="196">recordSnapshot</references>
+      </memberdef>
+      <memberdef kind="function" id="db/dc7/classphenolab_1_1_developer_evo_1a4492d77d592bb1491309a75b6cd5ddff" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="d2/d1f/structphenolab_1_1_development_result" kindref="compound">DevelopmentResult</ref></type>
+        <definition>DevelopmentResult phenolab::DeveloperEvo::develop</definition>
+        <argsstring>(int maxSteps=100, float deltaTime=1.0f, ProgressCallback progressCallback=nullptr)</argsstring>
+        <name>develop</name>
+        <qualifiedname>phenolab::DeveloperEvo::develop</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>maxSteps</declname>
+          <defval>100</defval>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>deltaTime</declname>
+          <defval>1.0f</defval>
+        </param>
+        <param>
+          <type><ref refid="db/dc7/classphenolab_1_1_developer_evo_1aa7cea1954954478c572400d9a08368c8" kindref="member">ProgressCallback</ref></type>
+          <declname>progressCallback</declname>
+          <defval>nullptr</defval>
+        </param>
+        <briefdescription>
+<para>Run complete development simulation. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>maxSteps</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Maximum number of simulation steps (default: 100) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>deltaTime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Time step for each simulation step (default: 1.0f) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>progressCallback</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Optional callback for progress updates (called every step) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><ref refid="d3/d3d/structphenolab_1_1_development" kindref="compound">Development</ref> result containing success status, <ref refid="df/d73/namespacephenolab_1a80948345aacb82ab6704cd9556c66e58" kindref="member">Phenotype</ref>, and history </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="92" column="23" bodyfile="src/core/evo/DeveloperEvo.cpp" bodystart="28" bodyend="88"/>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a30ce9e85c9aadc2331ddb9afedd8d83c" compoundref="d3/dce/_developer_evo_8h" startline="131">complete_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a56bd4e5cda259bd31f7af3b000a703e8" compoundref="d3/dc2/_developer_evo_8cpp" startline="198" endline="261">convertToPhenotype</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a1753361a77ff782df57d94f5ecea1c78" compoundref="d3/dce/_developer_evo_8h" startline="129">currentStep_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a7b0723865b08fb41ff354262c71aa6eb" compoundref="d3/dce/_developer_evo_8h" startline="130">currentTime_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1abf8b84ad050b4050cddc4e9ad1738833" compoundref="d3/dce/_developer_evo_8h" startline="128">embryo_</references>
+        <references refid="d2/d1f/structphenolab_1_1_development_result_1a6ff4b4e103e45a68780774f093057655" compoundref="d3/dce/_developer_evo_8h" startline="48">phenolab::DevelopmentResult::error</references>
+        <references refid="d2/d1f/structphenolab_1_1_development_result_1a031dad25cb39d901bbcd511c0adcbf3c" compoundref="d3/dce/_developer_evo_8h" startline="49">phenolab::DevelopmentResult::errorMessage</references>
+        <references refid="d2/d1f/structphenolab_1_1_development_result_1a89f0ede3af7a7b5e439b016450bd1215" compoundref="d3/dce/_developer_evo_8h" startline="54">phenolab::DevelopmentResult::finalCellCount</references>
+        <references refid="d2/d1f/structphenolab_1_1_development_result_1aab675dcaa516c1e563f1fe10c68903dc" compoundref="d3/dce/_developer_evo_8h" startline="52">phenolab::DevelopmentResult::finalStep</references>
+        <references refid="d2/d1f/structphenolab_1_1_development_result_1a3bd1750e97ff82cdd008d91adfc3acc4" compoundref="d3/dce/_developer_evo_8h" startline="53">phenolab::DevelopmentResult::finalTime</references>
+        <references refid="d2/d1f/structphenolab_1_1_development_result_1a53ff57941e5b5523435dad8b40a20b6d" compoundref="d3/dce/_developer_evo_8h" startline="51">phenolab::DevelopmentResult::history</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a02fc6e016d466bde4710a1a2212f2bb7" compoundref="d3/dce/_developer_evo_8h" startline="134">history_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a6fe756827f89354b34a5502f9c490364" compoundref="d3/dce/_developer_evo_8h" startline="132">lastError_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a000c96270307dbb1f29e5eb2e9a94cc8" compoundref="d3/dce/_developer_evo_8h" startline="133">lastErrorMessage_</references>
+        <references refid="df/d73/namespacephenolab_1a90394a5862aa39c6ce1941df479e19deab50339a10e1de285ac99d4c3990b8693" compoundref="d3/dce/_developer_evo_8h" startline="35">phenolab::NONE</references>
+        <references refid="d2/d1f/structphenolab_1_1_development_result_1aa2f42eea5d7ec25397150fc87de1e4b1" compoundref="d3/dce/_developer_evo_8h" startline="50">phenolab::DevelopmentResult::phenotype</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a511b8e858ad256903d1aabb59e4c4854" compoundref="d3/dc2/_developer_evo_8cpp" startline="138" endline="151">reset</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a9f3b8c26c07aaf42ae7322a2c4e13bd0" compoundref="d3/dc2/_developer_evo_8cpp" startline="90" endline="132">step</references>
+        <references refid="d2/d1f/structphenolab_1_1_development_result_1a2db9c710562fad90b2613ca9a96dfb5d" compoundref="d3/dce/_developer_evo_8h" startline="47">phenolab::DevelopmentResult::success</references>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1adbd0194e424351e4a03012020ddb9963" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="50" endline="76">TEST</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1ac25d0e99defe7ea27469ce6c4e5036ed" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="10" endline="48">TEST</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1a0d17d2aa8aaf4e3f5001404f06dbdebc" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="210" endline="227">TEST</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1a2eee6c148f5a25256aaf1fa23a0a9497" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="96" endline="115">TEST</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1a492e1e58e0be8834bf80e22c5b32f997" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="159" endline="183">TEST</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1a6ac1dbfa105199a83b431c5c77dc48e7" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="185" endline="208">TEST</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1abaed6603bd14139895a7038e630251f4" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="78" endline="94">TEST</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1aec474c7da5364bd5174f69cf5cf0b84d" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="141" endline="157">TEST</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1a0e5756ebdcfe9f8edf7a9e3e69d73819" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="121" endline="139">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1a0c9d4c15fcafda414c7d6d0e12c7ae40" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="230" endline="250">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1a228354609528fad9f8beac7f904db3a3" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="134" endline="151">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1ac655911e57cdf25e4f1eb14b3127a8ca" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="29" endline="47">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1a2840c2228dc364e990196976a6d9f5a9" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="11" endline="27">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1ab9f86054177771401b6116085b15a0f8" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="92" endline="132">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1aa8005069875cf20d42e8a53f9251fb1b" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="49" endline="90">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1a72986ac297751119e306a196eb0f18f5" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="179" endline="195">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1a2a1b21e169278f3d6defa43439cd6238" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="197" endline="224">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1a4ba897c2a97d9af6e790e9c9c56db8a4" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="153" endline="177">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="25" endline="76">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="db/dc7/classphenolab_1_1_developer_evo_1a9f3b8c26c07aaf42ae7322a2c4e13bd0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::DeveloperEvo::step</definition>
+        <argsstring>(float deltaTime=1.0f)</argsstring>
+        <name>step</name>
+        <qualifiedname>phenolab::DeveloperEvo::step</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>deltaTime</declname>
+          <defval>1.0f</defval>
+        </param>
+        <briefdescription>
+<para>Run a single development step (for interactive debugging). </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>deltaTime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Time step duration </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>True if development can continue, false if complete or error </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="99" column="10" bodyfile="src/core/evo/DeveloperEvo.cpp" bodystart="90" bodyend="132"/>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a30ce9e85c9aadc2331ddb9afedd8d83c" compoundref="d3/dce/_developer_evo_8h" startline="131">complete_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a1753361a77ff782df57d94f5ecea1c78" compoundref="d3/dce/_developer_evo_8h" startline="129">currentStep_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a7b0723865b08fb41ff354262c71aa6eb" compoundref="d3/dce/_developer_evo_8h" startline="130">currentTime_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a056e05595e05925fcf513bc7335f7348" compoundref="d3/dc2/_developer_evo_8cpp" startline="153" endline="185">detectErrors</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1abf8b84ad050b4050cddc4e9ad1738833" compoundref="d3/dce/_developer_evo_8h" startline="128">embryo_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1ab47a592779176e8de956b5d65a6afccc" compoundref="d3/dce/_developer_evo_8h" startline="137">enableLogging_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a6fe756827f89354b34a5502f9c490364" compoundref="d3/dce/_developer_evo_8h" startline="132">lastError_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1adb996bfbf91e2fc1db787d1ffca9d461" compoundref="d3/dce/_developer_evo_8h" startline="138">logInterval_</references>
+        <references refid="df/d73/namespacephenolab_1a90394a5862aa39c6ce1941df479e19deab50339a10e1de285ac99d4c3990b8693" compoundref="d3/dce/_developer_evo_8h" startline="35">phenolab::NONE</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1ada4061a822c25ceb15b2207a8f74d726" compoundref="d3/dc2/_developer_evo_8cpp" startline="187" endline="196">recordSnapshot</references>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a4492d77d592bb1491309a75b6cd5ddff" compoundref="d3/dc2/_developer_evo_8cpp" startline="28" endline="88">develop</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1a492e1e58e0be8834bf80e22c5b32f997" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="159" endline="183">TEST</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1a6ac1dbfa105199a83b431c5c77dc48e7" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="185" endline="208">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1a683bffbbc661431e8c2fbf206577df9a" compoundref="d0/d60/test__developerevo__init_8cpp" startline="163" endline="189">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1acd5914953d31748a19de64bb1f066d9d" compoundref="d0/d60/test__developerevo__init_8cpp" startline="117" endline="134">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1aa1d74b41a3140cd9fd29dd3eb31b1785" compoundref="d0/d60/test__developerevo__init_8cpp" startline="53" endline="75">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1acf4a11c73469d70e5a751ea3c8e70789" compoundref="d0/d60/test__developerevo__init_8cpp" startline="98" endline="115">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1aef5520664ed53a6cc36eb44341519fe5" compoundref="d0/d60/test__developerevo__init_8cpp" startline="191" endline="224">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1a792fa3a0f73338082d013813716f1086" compoundref="d0/d60/test__developerevo__init_8cpp" startline="136" endline="157">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="db/dc7/classphenolab_1_1_developer_evo_1a24fef2f95cf5576647aace3f4fe86d5e" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::DeveloperEvo::isComplete</definition>
+        <argsstring>() const</argsstring>
+        <name>isComplete</name>
+        <qualifiedname>phenolab::DeveloperEvo::isComplete</qualifiedname>
+        <briefdescription>
+<para>Check if development is complete. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="104" column="10" bodyfile="src/core/evo/DeveloperEvo.cpp" bodystart="134" bodyend="136"/>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a30ce9e85c9aadc2331ddb9afedd8d83c" compoundref="d3/dce/_developer_evo_8h" startline="131">complete_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1abf8b84ad050b4050cddc4e9ad1738833" compoundref="d3/dce/_developer_evo_8h" startline="128">embryo_</references>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1a492e1e58e0be8834bf80e22c5b32f997" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="159" endline="183">TEST</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1a6ac1dbfa105199a83b431c5c77dc48e7" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="185" endline="208">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1a542195fe87af05d338777eafe4a75480" compoundref="d0/d60/test__developerevo__init_8cpp" startline="11" endline="19">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1a683bffbbc661431e8c2fbf206577df9a" compoundref="d0/d60/test__developerevo__init_8cpp" startline="163" endline="189">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1acd5914953d31748a19de64bb1f066d9d" compoundref="d0/d60/test__developerevo__init_8cpp" startline="117" endline="134">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1aa1d74b41a3140cd9fd29dd3eb31b1785" compoundref="d0/d60/test__developerevo__init_8cpp" startline="53" endline="75">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1acf4a11c73469d70e5a751ea3c8e70789" compoundref="d0/d60/test__developerevo__init_8cpp" startline="98" endline="115">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1aef5520664ed53a6cc36eb44341519fe5" compoundref="d0/d60/test__developerevo__init_8cpp" startline="191" endline="224">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1a792fa3a0f73338082d013813716f1086" compoundref="d0/d60/test__developerevo__init_8cpp" startline="136" endline="157">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="db/dc7/classphenolab_1_1_developer_evo_1a62c5f34f4600728e2e77b465f331faea" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const <ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref> &amp;</type>
+        <definition>const Embryo &amp; phenolab::DeveloperEvo::getEmbryo</definition>
+        <argsstring>() const</argsstring>
+        <name>getEmbryo</name>
+        <qualifiedname>phenolab::DeveloperEvo::getEmbryo</qualifiedname>
+        <briefdescription>
+<para>Get current embryo (for inspection/debugging). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="109" column="18" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="109" bodyend="109"/>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1abf8b84ad050b4050cddc4e9ad1738833" compoundref="d3/dce/_developer_evo_8h" startline="128">embryo_</references>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1a0e5756ebdcfe9f8edf7a9e3e69d73819" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="121" endline="139">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1a908b54cd4a107ed0b5c0fc6b874d415b" compoundref="d0/d60/test__developerevo__init_8cpp" startline="21" endline="33">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1ac5952d959eb1afd74f297f32b049f7ee" compoundref="d0/d60/test__developerevo__init_8cpp" startline="77" endline="92">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="db/dc7/classphenolab_1_1_developer_evo_1af351d3a005f46dfbf700eb77a11d0513" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int phenolab::DeveloperEvo::getCurrentStep</definition>
+        <argsstring>() const</argsstring>
+        <name>getCurrentStep</name>
+        <qualifiedname>phenolab::DeveloperEvo::getCurrentStep</qualifiedname>
+        <briefdescription>
+<para>Get current development step. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="114" column="9" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="114" bodyend="114"/>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a1753361a77ff782df57d94f5ecea1c78" compoundref="d3/dce/_developer_evo_8h" startline="129">currentStep_</references>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1a492e1e58e0be8834bf80e22c5b32f997" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="159" endline="183">TEST</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1a6ac1dbfa105199a83b431c5c77dc48e7" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="185" endline="208">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1a542195fe87af05d338777eafe4a75480" compoundref="d0/d60/test__developerevo__init_8cpp" startline="11" endline="19">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1ac5952d959eb1afd74f297f32b049f7ee" compoundref="d0/d60/test__developerevo__init_8cpp" startline="77" endline="92">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1acd5914953d31748a19de64bb1f066d9d" compoundref="d0/d60/test__developerevo__init_8cpp" startline="117" endline="134">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1aa1d74b41a3140cd9fd29dd3eb31b1785" compoundref="d0/d60/test__developerevo__init_8cpp" startline="53" endline="75">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1acf4a11c73469d70e5a751ea3c8e70789" compoundref="d0/d60/test__developerevo__init_8cpp" startline="98" endline="115">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="db/dc7/classphenolab_1_1_developer_evo_1af0ed2baf3657ed4d897c77ddcd55210b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::vector&lt; <ref refid="d1/d8d/structphenolab_1_1_development_snapshot" kindref="compound">DevelopmentSnapshot</ref> &gt; &amp;</type>
+        <definition>const std::vector&lt; DevelopmentSnapshot &gt; &amp; phenolab::DeveloperEvo::getHistory</definition>
+        <argsstring>() const</argsstring>
+        <name>getHistory</name>
+        <qualifiedname>phenolab::DeveloperEvo::getHistory</qualifiedname>
+        <briefdescription>
+<para>Get development history snapshots. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="119" column="23" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="119" bodyend="119"/>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a02fc6e016d466bde4710a1a2212f2bb7" compoundref="d3/dce/_developer_evo_8h" startline="134">history_</references>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1a683bffbbc661431e8c2fbf206577df9a" compoundref="d0/d60/test__developerevo__init_8cpp" startline="163" endline="189">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1a8056b545b9bd2590e0062c5862f1f2f5" compoundref="d0/d60/test__developerevo__init_8cpp" startline="35" endline="51">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1aef5520664ed53a6cc36eb44341519fe5" compoundref="d0/d60/test__developerevo__init_8cpp" startline="191" endline="224">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="db/dc7/classphenolab_1_1_developer_evo_1a511b8e858ad256903d1aabb59e4c4854" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::DeveloperEvo::reset</definition>
+        <argsstring>()</argsstring>
+        <name>reset</name>
+        <qualifiedname>phenolab::DeveloperEvo::reset</qualifiedname>
+        <briefdescription>
+<para>Reset development to initial state. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="124" column="10" bodyfile="src/core/evo/DeveloperEvo.cpp" bodystart="138" bodyend="151"/>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a30ce9e85c9aadc2331ddb9afedd8d83c" compoundref="d3/dce/_developer_evo_8h" startline="131">complete_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a1753361a77ff782df57d94f5ecea1c78" compoundref="d3/dce/_developer_evo_8h" startline="129">currentStep_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a7b0723865b08fb41ff354262c71aa6eb" compoundref="d3/dce/_developer_evo_8h" startline="130">currentTime_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1abf8b84ad050b4050cddc4e9ad1738833" compoundref="d3/dce/_developer_evo_8h" startline="128">embryo_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1ab47a592779176e8de956b5d65a6afccc" compoundref="d3/dce/_developer_evo_8h" startline="137">enableLogging_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a588761391f6ed8b6aa714aaf3d2f47d9" compoundref="d3/dce/_developer_evo_8h" startline="127">genome_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a02fc6e016d466bde4710a1a2212f2bb7" compoundref="d3/dce/_developer_evo_8h" startline="134">history_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a6fe756827f89354b34a5502f9c490364" compoundref="d3/dce/_developer_evo_8h" startline="132">lastError_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a000c96270307dbb1f29e5eb2e9a94cc8" compoundref="d3/dce/_developer_evo_8h" startline="133">lastErrorMessage_</references>
+        <references refid="df/d73/namespacephenolab_1a90394a5862aa39c6ce1941df479e19deab50339a10e1de285ac99d4c3990b8693" compoundref="d3/dce/_developer_evo_8h" startline="35">phenolab::NONE</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1ada4061a822c25ceb15b2207a8f74d726" compoundref="d3/dc2/_developer_evo_8cpp" startline="187" endline="196">recordSnapshot</references>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a4492d77d592bb1491309a75b6cd5ddff" compoundref="d3/dc2/_developer_evo_8cpp" startline="28" endline="88">develop</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1a492e1e58e0be8834bf80e22c5b32f997" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="159" endline="183">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1aa1d74b41a3140cd9fd29dd3eb31b1785" compoundref="d0/d60/test__developerevo__init_8cpp" startline="53" endline="75">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="db/dc7/classphenolab_1_1_developer_evo_1a056e05595e05925fcf513bc7335f7348" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="df/d73/namespacephenolab_1a90394a5862aa39c6ce1941df479e19de" kindref="member">DevelopmentError</ref></type>
+        <definition>DevelopmentError phenolab::DeveloperEvo::detectErrors</definition>
+        <argsstring>()</argsstring>
+        <name>detectErrors</name>
+        <qualifiedname>phenolab::DeveloperEvo::detectErrors</qualifiedname>
+        <briefdescription>
+<para>Check for aberrant development conditions. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Error type, or NONE if okay </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="150" column="22" bodyfile="src/core/evo/DeveloperEvo.cpp" bodystart="153" bodyend="185"/>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1abf8b84ad050b4050cddc4e9ad1738833" compoundref="d3/dce/_developer_evo_8h" startline="128">embryo_</references>
+        <references refid="df/d73/namespacephenolab_1a90394a5862aa39c6ce1941df479e19deaf04c9c61e342a8cdc2f251dedc8c269c" compoundref="d3/dce/_developer_evo_8h" startline="38">phenolab::INFINITE_LOOP</references>
+        <references refid="df/d73/namespacephenolab_1a90394a5862aa39c6ce1941df479e19dea424689562e6219bcd4b18936d4b7d7fb" compoundref="d3/dce/_developer_evo_8h" startline="39">phenolab::INSTABILITY</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1acd4cd3d28b3aadaf99ed8c6999b1f1df" compoundref="d3/dc2/_developer_evo_8cpp" startline="291" endline="314">isStuck</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a000c96270307dbb1f29e5eb2e9a94cc8" compoundref="d3/dce/_developer_evo_8h" startline="133">lastErrorMessage_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a177d0e21aa78359fd5f08b35e55e90c5" compoundref="d3/dce/_developer_evo_8h" startline="142">MAX_CELLS_THRESHOLD</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a07957006883935179f67eb98916f6ef0" compoundref="d3/dce/_developer_evo_8h" startline="143">MAX_VELOCITY</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a3061671c98d6f9dc2a768eaec772324a" compoundref="d3/dce/_developer_evo_8h" startline="141">MIN_CELLS_THRESHOLD</references>
+        <references refid="df/d73/namespacephenolab_1a90394a5862aa39c6ce1941df479e19deab50339a10e1de285ac99d4c3990b8693" compoundref="d3/dce/_developer_evo_8h" startline="35">phenolab::NONE</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1aa5110b09fb08e267e4f674453d48af27" compoundref="d3/dce/_developer_evo_8h" startline="144">STUCK_DETECTION_WINDOW</references>
+        <references refid="df/d73/namespacephenolab_1a90394a5862aa39c6ce1941df479e19dea489fde35827bf973cf55990160f7ba92" compoundref="d3/dce/_developer_evo_8h" startline="36">phenolab::TOO_FEW_CELLS</references>
+        <references refid="df/d73/namespacephenolab_1a90394a5862aa39c6ce1941df479e19dea628c0ef54dbf137bdaff4c671a75b899" compoundref="d3/dce/_developer_evo_8h" startline="37">phenolab::TOO_MANY_CELLS</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a9f3b8c26c07aaf42ae7322a2c4e13bd0" compoundref="d3/dc2/_developer_evo_8cpp" startline="90" endline="132">step</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="db/dc7/classphenolab_1_1_developer_evo_1ada4061a822c25ceb15b2207a8f74d726" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::DeveloperEvo::recordSnapshot</definition>
+        <argsstring>()</argsstring>
+        <name>recordSnapshot</name>
+        <qualifiedname>phenolab::DeveloperEvo::recordSnapshot</qualifiedname>
+        <briefdescription>
+<para>Record current state snapshot. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="155" column="10" bodyfile="src/core/evo/DeveloperEvo.cpp" bodystart="187" bodyend="196"/>
+        <references refid="d1/d8d/structphenolab_1_1_development_snapshot_1a93219ebe151486062ad3b1559df02aac" compoundref="d3/dce/_developer_evo_8h" startline="25">phenolab::DevelopmentSnapshot::avgMorphogenConcentrations</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1af3748535f791ad6389d9783a8b8b9e42" compoundref="d3/dc2/_developer_evo_8cpp" startline="263" endline="289">calculateAvgMorphogenConcentrations</references>
+        <references refid="d1/d8d/structphenolab_1_1_development_snapshot_1a9077e4fe8779465e2a4bc28ff9b8a86f" compoundref="d3/dce/_developer_evo_8h" startline="23">phenolab::DevelopmentSnapshot::cellCount</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a1753361a77ff782df57d94f5ecea1c78" compoundref="d3/dce/_developer_evo_8h" startline="129">currentStep_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a7b0723865b08fb41ff354262c71aa6eb" compoundref="d3/dce/_developer_evo_8h" startline="130">currentTime_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1abf8b84ad050b4050cddc4e9ad1738833" compoundref="d3/dce/_developer_evo_8h" startline="128">embryo_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a02fc6e016d466bde4710a1a2212f2bb7" compoundref="d3/dce/_developer_evo_8h" startline="134">history_</references>
+        <references refid="d1/d8d/structphenolab_1_1_development_snapshot_1a0890d390b4667c2901a51af7f7d5340a" compoundref="d3/dce/_developer_evo_8h" startline="24">phenolab::DevelopmentSnapshot::stage</references>
+        <references refid="d1/d8d/structphenolab_1_1_development_snapshot_1a3ab39b5effd8cb2266c82bd5e47662e5" compoundref="d3/dce/_developer_evo_8h" startline="21">phenolab::DevelopmentSnapshot::step</references>
+        <references refid="d1/d8d/structphenolab_1_1_development_snapshot_1a6d2100b7d649c4d01aaa24927bf62ed9" compoundref="d3/dce/_developer_evo_8h" startline="22">phenolab::DevelopmentSnapshot::time</references>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a8bf9e75efd8542fbf19c582a4eda3152" compoundref="d3/dc2/_developer_evo_8cpp" startline="9" endline="26">DeveloperEvo</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a511b8e858ad256903d1aabb59e4c4854" compoundref="d3/dc2/_developer_evo_8cpp" startline="138" endline="151">reset</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a9f3b8c26c07aaf42ae7322a2c4e13bd0" compoundref="d3/dc2/_developer_evo_8cpp" startline="90" endline="132">step</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="db/dc7/classphenolab_1_1_developer_evo_1a56bd4e5cda259bd31f7af3b000a703e8" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="df/d73/namespacephenolab_1a80948345aacb82ab6704cd9556c66e58" kindref="member">Phenotype</ref></type>
+        <definition>Phenotype phenolab::DeveloperEvo::convertToPhenotype</definition>
+        <argsstring>()</argsstring>
+        <name>convertToPhenotype</name>
+        <qualifiedname>phenolab::DeveloperEvo::convertToPhenotype</qualifiedname>
+        <briefdescription>
+<para>Convert final embryo to phenotype. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para><ref refid="df/d73/namespacephenolab_1a80948345aacb82ab6704cd9556c66e58" kindref="member">Phenotype</ref> representing the developed organism </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="161" column="15" bodyfile="src/core/evo/DeveloperEvo.cpp" bodystart="198" bodyend="261"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a460ae495b54ba3686303960789681d23" compoundref="d0/dcd/_phenotype_8cpp" startline="10" endline="30">PhenoLab::Phenotype::addMesh</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1abf8b84ad050b4050cddc4e9ad1738833" compoundref="d3/dce/_developer_evo_8h" startline="128">embryo_</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71a2295e0750a84297532f2a8197bb76b5e" compoundref="dd/dcf/_cell_8h" startline="22">phenolab::Cell::STEM</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a4492d77d592bb1491309a75b6cd5ddff" compoundref="d3/dc2/_developer_evo_8cpp" startline="28" endline="88">develop</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="db/dc7/classphenolab_1_1_developer_evo_1af3748535f791ad6389d9783a8b8b9e42" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::map&lt; std::string, float &gt;</type>
+        <definition>std::map&lt; std::string, float &gt; phenolab::DeveloperEvo::calculateAvgMorphogenConcentrations</definition>
+        <argsstring>()</argsstring>
+        <name>calculateAvgMorphogenConcentrations</name>
+        <qualifiedname>phenolab::DeveloperEvo::calculateAvgMorphogenConcentrations</qualifiedname>
+        <briefdescription>
+<para>Calculate average morphogen concentrations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="166" column="14" bodyfile="src/core/evo/DeveloperEvo.cpp" bodystart="263" bodyend="289"/>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1abf8b84ad050b4050cddc4e9ad1738833" compoundref="d3/dce/_developer_evo_8h" startline="128">embryo_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a588761391f6ed8b6aa714aaf3d2f47d9" compoundref="d3/dce/_developer_evo_8h" startline="127">genome_</references>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1ada4061a822c25ceb15b2207a8f74d726" compoundref="d3/dc2/_developer_evo_8cpp" startline="187" endline="196">recordSnapshot</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="db/dc7/classphenolab_1_1_developer_evo_1acd4cd3d28b3aadaf99ed8c6999b1f1df" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::DeveloperEvo::isStuck</definition>
+        <argsstring>() const</argsstring>
+        <name>isStuck</name>
+        <qualifiedname>phenolab::DeveloperEvo::isStuck</qualifiedname>
+        <briefdescription>
+<para>Check if simulation is stuck (not progressing). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="171" column="10" bodyfile="src/core/evo/DeveloperEvo.cpp" bodystart="291" bodyend="314"/>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1abf8b84ad050b4050cddc4e9ad1738833" compoundref="d3/dce/_developer_evo_8h" startline="128">embryo_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a02fc6e016d466bde4710a1a2212f2bb7" compoundref="d3/dce/_developer_evo_8h" startline="134">history_</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1aa5110b09fb08e267e4f674453d48af27" compoundref="d3/dce/_developer_evo_8h" startline="144">STUCK_DETECTION_WINDOW</references>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a056e05595e05925fcf513bc7335f7348" compoundref="d3/dc2/_developer_evo_8cpp" startline="153" endline="185">detectErrors</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Main development engine that orchestrates embryonic development. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Takes a <ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref> and simulates the complete development process:<itemizedlist>
+<listitem><para>Initializes an <ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref> from the genome</para>
+</listitem><listitem><para>Runs simulation steps (morphogen diffusion, cell rules, mechanics)</para>
+</listitem><listitem><para>Monitors for errors and stop conditions</para>
+</listitem><listitem><para>Converts final embryo to <ref refid="df/d73/namespacephenolab_1a80948345aacb82ab6704cd9556c66e58" kindref="member">Phenotype</ref></para>
+</listitem><listitem><para>Records development history for debugging </para>
+</listitem></itemizedlist>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="4">
+        <label>phenolab::Axes</label>
+        <link refid="d5/db1/structphenolab_1_1_axes"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>AP</edgelabel>
+          <edgelabel>DV</edgelabel>
+          <edgelabel>LR</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>phenolab::Axis</label>
+        <link refid="d3/d66/structphenolab_1_1_axis"/>
+        <childnode refid="6" relation="usage">
+          <edgelabel>direction</edgelabel>
+          <edgelabel>source</edgelabel>
+        </childnode>
+      </node>
+      <node id="7">
+        <label>phenolab::CellRules</label>
+        <link refid="d9/d32/structphenolab_1_1_cell_rules"/>
+        <childnode refid="8" relation="usage">
+          <edgelabel>proliferation</edgelabel>
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>polarity</edgelabel>
+        </childnode>
+      </node>
+      <node id="1">
+        <label>phenolab::DeveloperEvo</label>
+        <link refid="db/dc7/classphenolab_1_1_developer_evo"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>genome_</edgelabel>
+        </childnode>
+        <childnode refid="12" relation="usage">
+          <edgelabel>embryo_</edgelabel>
+        </childnode>
+      </node>
+      <node id="12">
+        <label>phenolab::Embryo</label>
+        <link refid="d5/dda/classphenolab_1_1_embryo"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>genome_</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>phenolab::GenomeEvo</label>
+        <link refid="db/d31/classphenolab_1_1_genome_evo"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>meta</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>axes</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>cellRules</edgelabel>
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>mechanics</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>render</edgelabel>
+        </childnode>
+      </node>
+      <node id="10">
+        <label>phenolab::Mechanics</label>
+        <link refid="d4/dd8/structphenolab_1_1_mechanics"/>
+        <childnode refid="6" relation="usage">
+          <edgelabel>gravity</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>phenolab::MetaData</label>
+        <link refid="d7/db7/structphenolab_1_1_meta_data"/>
+      </node>
+      <node id="9">
+        <label>phenolab::PolarityRule</label>
+        <link refid="d7/d05/structphenolab_1_1_polarity_rule"/>
+      </node>
+      <node id="8">
+        <label>phenolab::ProliferationRule</label>
+        <link refid="d1/d0e/structphenolab_1_1_proliferation_rule"/>
+      </node>
+      <node id="11">
+        <label>phenolab::RenderParams</label>
+        <link refid="d3/dc0/structphenolab_1_1_render_params"/>
+      </node>
+      <node id="6">
+        <label>phenolab::Vec3</label>
+        <link refid="d1/d74/structphenolab_1_1_vec3"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/core/evo/DeveloperEvo.h" line="69" column="1" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="69" bodyend="172"/>
+    <listofallmembers>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1af3748535f791ad6389d9783a8b8b9e42" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>calculateAvgMorphogenConcentrations</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a30ce9e85c9aadc2331ddb9afedd8d83c" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>complete_</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a56bd4e5cda259bd31f7af3b000a703e8" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>convertToPhenotype</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a1753361a77ff782df57d94f5ecea1c78" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>currentStep_</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a7b0723865b08fb41ff354262c71aa6eb" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>currentTime_</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a056e05595e05925fcf513bc7335f7348" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>detectErrors</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a4492d77d592bb1491309a75b6cd5ddff" prot="public" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>develop</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a8bf9e75efd8542fbf19c582a4eda3152" prot="public" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>DeveloperEvo</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1abf8b84ad050b4050cddc4e9ad1738833" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>embryo_</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1ab47a592779176e8de956b5d65a6afccc" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>enableLogging_</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a588761391f6ed8b6aa714aaf3d2f47d9" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>genome_</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1af351d3a005f46dfbf700eb77a11d0513" prot="public" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>getCurrentStep</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a62c5f34f4600728e2e77b465f331faea" prot="public" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>getEmbryo</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1af0ed2baf3657ed4d897c77ddcd55210b" prot="public" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>getHistory</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a02fc6e016d466bde4710a1a2212f2bb7" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>history_</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a24fef2f95cf5576647aace3f4fe86d5e" prot="public" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>isComplete</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1acd4cd3d28b3aadaf99ed8c6999b1f1df" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>isStuck</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a6fe756827f89354b34a5502f9c490364" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>lastError_</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a000c96270307dbb1f29e5eb2e9a94cc8" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>lastErrorMessage_</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1adb996bfbf91e2fc1db787d1ffca9d461" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>logInterval_</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a177d0e21aa78359fd5f08b35e55e90c5" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>MAX_CELLS_THRESHOLD</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a07957006883935179f67eb98916f6ef0" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>MAX_VELOCITY</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a3061671c98d6f9dc2a768eaec772324a" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>MIN_CELLS_THRESHOLD</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1aa7cea1954954478c572400d9a08368c8" prot="public" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>ProgressCallback</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1ada4061a822c25ceb15b2207a8f74d726" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>recordSnapshot</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a511b8e858ad256903d1aabb59e4c4854" prot="public" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>reset</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1a9f3b8c26c07aaf42ae7322a2c4e13bd0" prot="public" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>step</name></member>
+      <member refid="db/dc7/classphenolab_1_1_developer_evo_1aa5110b09fb08e267e4f674453d48af27" prot="private" virt="non-virtual"><scope>phenolab::DeveloperEvo</scope><name>STUCK_DETECTION_WINDOW</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,752 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dc/db1/test__orbitcamera_8cpp" kind="file" language="C++">
+    <compoundname>test_orbitcamera.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="d5/def/_orbit_camera_8h" local="yes">renderer/OrbitCamera.h</includes>
+    <includes local="no">glm/glm.hpp</includes>
+    <includes local="no">glm/gtc/matrix_transform.hpp</includes>
+    <includes local="no">cmath</includes>
+    <incdepgraph>
+      <node id="3">
+        <label>renderer/OrbitCamera.h</label>
+        <link refid="d5/def/_orbit_camera_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/renderer/test_orbitcamera.cpp</label>
+        <link refid="dc/db1/test__orbitcamera_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>cmath</label>
+      </node>
+      <node id="4">
+        <label>glm/glm.hpp</label>
+      </node>
+      <node id="5">
+        <label>glm/gtc/matrix_transform.hpp</label>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1a6ad0ce0746475dea0de22df0971f67cc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool matrixApproxEqual</definition>
+        <argsstring>(const glm::mat4 &amp;a, const glm::mat4 &amp;b, float epsilon=1e-5f)</argsstring>
+        <name>matrixApproxEqual</name>
+        <param>
+          <type>const glm::mat4 &amp;</type>
+          <declname>a</declname>
+        </param>
+        <param>
+          <type>const glm::mat4 &amp;</type>
+          <declname>b</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>epsilon</declname>
+          <defval>1e-5f</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="10" column="6" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="10" bodyend="19"/>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1af88937ab424c13d9e89b5cf657b8454f" compoundref="dc/db1/test__orbitcamera_8cpp" startline="136" endline="155">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1a97a10a8a67bb8039cc34fbe71ec5c135" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool vec3ApproxEqual</definition>
+        <argsstring>(const glm::vec3 &amp;a, const glm::vec3 &amp;b, float epsilon=1e-5f)</argsstring>
+        <name>vec3ApproxEqual</name>
+        <param>
+          <type>const glm::vec3 &amp;</type>
+          <declname>a</declname>
+        </param>
+        <param>
+          <type>const glm::vec3 &amp;</type>
+          <declname>b</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>epsilon</declname>
+          <defval>1e-5f</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="22" column="6" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="22" bodyend="24"/>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a7bbbb6b8ec3abba0f043790eb5822223" compoundref="dc/db1/test__orbitcamera_8cpp" startline="198" endline="212">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1afba2e573f3c8de537b9d9dd71e9a35d9" compoundref="dc/db1/test__orbitcamera_8cpp" startline="49" endline="69">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a47a18506ed5774de0206e00750297728" compoundref="dc/db1/test__orbitcamera_8cpp" startline="158" endline="177">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a75d45ff75f391a9fd28ad5dee493b51a" compoundref="dc/db1/test__orbitcamera_8cpp" startline="117" endline="133">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(OrbitCameraTest, DefaultConstruction)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>OrbitCameraTest</type>
+        </param>
+        <param>
+          <type>DefaultConstruction</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="27" column="1" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="27" bodyend="35"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" compoundref="d5/def/_orbit_camera_8h" startline="50" endline="50">phenolab::OrbitCamera::getAzimuth</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" compoundref="d5/def/_orbit_camera_8h" startline="45" endline="45">phenolab::OrbitCamera::getDistance</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" compoundref="d5/def/_orbit_camera_8h" startline="55" endline="55">phenolab::OrbitCamera::getElevation</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aea60dd0c6400cfdae80772a3c632d907" compoundref="d5/def/_orbit_camera_8h" startline="60" endline="60">phenolab::OrbitCamera::getFOV</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" compoundref="d5/def/_orbit_camera_8h" startline="40" endline="40">phenolab::OrbitCamera::getTarget</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1ae099cb01d6040554bcf8b612b1bcb15d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(OrbitCameraTest, ParameterizedConstruction)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>OrbitCameraTest</type>
+        </param>
+        <param>
+          <type>ParameterizedConstruction</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="38" column="1" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="38" bodyend="46"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" compoundref="d5/def/_orbit_camera_8h" startline="50" endline="50">phenolab::OrbitCamera::getAzimuth</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" compoundref="d5/def/_orbit_camera_8h" startline="45" endline="45">phenolab::OrbitCamera::getDistance</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" compoundref="d5/def/_orbit_camera_8h" startline="55" endline="55">phenolab::OrbitCamera::getElevation</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" compoundref="d5/def/_orbit_camera_8h" startline="40" endline="40">phenolab::OrbitCamera::getTarget</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1afba2e573f3c8de537b9d9dd71e9a35d9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(OrbitCameraTest, PositionCalculation)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>OrbitCameraTest</type>
+        </param>
+        <param>
+          <type>PositionCalculation</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="49" column="1" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="49" bodyend="69"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" compoundref="dd/dde/_orbit_camera_8cpp" startline="31" endline="45">phenolab::OrbitCamera::getPosition</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1af60cf5006ab4ce6dd5ffb1a438365bc4" compoundref="dd/dde/_orbit_camera_8cpp" startline="51" endline="56">phenolab::OrbitCamera::setAzimuth</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" compoundref="dd/dde/_orbit_camera_8cpp" startline="58" endline="60">phenolab::OrbitCamera::setElevation</references>
+        <references refid="dc/db1/test__orbitcamera_8cpp_1a97a10a8a67bb8039cc34fbe71ec5c135" compoundref="dc/db1/test__orbitcamera_8cpp" startline="22" endline="24">vec3ApproxEqual</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1af48da088d0ad9aaacf539a91ddca9937" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(OrbitCameraTest, ElevationConstraints)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>OrbitCameraTest</type>
+        </param>
+        <param>
+          <type>ElevationConstraints</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="72" column="1" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="72" bodyend="93"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" compoundref="d5/def/_orbit_camera_8h" startline="55" endline="55">phenolab::OrbitCamera::getElevation</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" compoundref="dd/dde/_orbit_camera_8cpp" startline="58" endline="60">phenolab::OrbitCamera::setElevation</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1a18ec24949841be66c979060da0995445" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(OrbitCameraTest, DistanceConstraints)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>OrbitCameraTest</type>
+        </param>
+        <param>
+          <type>DistanceConstraints</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="96" column="1" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="96" bodyend="114"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" compoundref="d5/def/_orbit_camera_8h" startline="45" endline="45">phenolab::OrbitCamera::getDistance</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" compoundref="dd/dde/_orbit_camera_8cpp" startline="47" endline="49">phenolab::OrbitCamera::setDistance</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1a75d45ff75f391a9fd28ad5dee493b51a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(OrbitCameraTest, ViewMatrixCalculation)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>OrbitCameraTest</type>
+        </param>
+        <param>
+          <type>ViewMatrixCalculation</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="117" column="1" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="117" bodyend="133"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" compoundref="dd/dde/_orbit_camera_8cpp" startline="31" endline="45">phenolab::OrbitCamera::getPosition</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a9ae4f6ebaeddacdabe350f2aae569342" compoundref="dd/dde/_orbit_camera_8cpp" startline="62" endline="67">phenolab::OrbitCamera::getViewMatrix</references>
+        <references refid="dc/db1/test__orbitcamera_8cpp_1a97a10a8a67bb8039cc34fbe71ec5c135" compoundref="dc/db1/test__orbitcamera_8cpp" startline="22" endline="24">vec3ApproxEqual</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1af88937ab424c13d9e89b5cf657b8454f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(OrbitCameraTest, ProjectionMatrixCalculation)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>OrbitCameraTest</type>
+        </param>
+        <param>
+          <type>ProjectionMatrixCalculation</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="136" column="1" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="136" bodyend="155"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a701537f8292bfac00d0aa4c133d05c19" compoundref="dd/dde/_orbit_camera_8cpp" startline="69" endline="71">phenolab::OrbitCamera::getProjectionMatrix</references>
+        <references refid="dc/db1/test__orbitcamera_8cpp_1a6ad0ce0746475dea0de22df0971f67cc" compoundref="dc/db1/test__orbitcamera_8cpp" startline="10" endline="19">matrixApproxEqual</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1a47a18506ed5774de0206e00750297728" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(OrbitCameraTest, Rotation)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>OrbitCameraTest</type>
+        </param>
+        <param>
+          <type>Rotation</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="158" column="1" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="158" bodyend="177"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" compoundref="d5/def/_orbit_camera_8h" startline="50" endline="50">phenolab::OrbitCamera::getAzimuth</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" compoundref="d5/def/_orbit_camera_8h" startline="55" endline="55">phenolab::OrbitCamera::getElevation</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" compoundref="dd/dde/_orbit_camera_8cpp" startline="31" endline="45">phenolab::OrbitCamera::getPosition</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" compoundref="d5/def/_orbit_camera_8h" startline="40" endline="40">phenolab::OrbitCamera::getTarget</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ad1034659f40092073825c89e7d17c9be" compoundref="dd/dde/_orbit_camera_8cpp" startline="73" endline="76">phenolab::OrbitCamera::rotate</references>
+        <references refid="dc/db1/test__orbitcamera_8cpp_1a97a10a8a67bb8039cc34fbe71ec5c135" compoundref="dc/db1/test__orbitcamera_8cpp" startline="22" endline="24">vec3ApproxEqual</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1a4e0824843993c1df176f8a33606cd044" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(OrbitCameraTest, Zoom)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>OrbitCameraTest</type>
+        </param>
+        <param>
+          <type>Zoom</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="180" column="1" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="180" bodyend="195"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" compoundref="d5/def/_orbit_camera_8h" startline="45" endline="45">phenolab::OrbitCamera::getDistance</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" compoundref="dd/dde/_orbit_camera_8cpp" startline="47" endline="49">phenolab::OrbitCamera::setDistance</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ae413b65ef953854c4738be36820bba88" compoundref="dd/dde/_orbit_camera_8cpp" startline="78" endline="80">phenolab::OrbitCamera::zoom</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1a7bbbb6b8ec3abba0f043790eb5822223" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(OrbitCameraTest, Pan)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>OrbitCameraTest</type>
+        </param>
+        <param>
+          <type>Pan</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="198" column="1" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="198" bodyend="212"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" compoundref="dd/dde/_orbit_camera_8cpp" startline="31" endline="45">phenolab::OrbitCamera::getPosition</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" compoundref="d5/def/_orbit_camera_8h" startline="40" endline="40">phenolab::OrbitCamera::getTarget</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a23f6cbae5b25114113b61f4abc5b9fce" compoundref="dd/dde/_orbit_camera_8cpp" startline="82" endline="95">phenolab::OrbitCamera::pan</references>
+        <references refid="dc/db1/test__orbitcamera_8cpp_1a97a10a8a67bb8039cc34fbe71ec5c135" compoundref="dc/db1/test__orbitcamera_8cpp" startline="22" endline="24">vec3ApproxEqual</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1a5c112eed22a9dc79964bb1ac759cab1b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(OrbitCameraTest, Reset)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>OrbitCameraTest</type>
+        </param>
+        <param>
+          <type>Reset</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="215" column="1" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="215" bodyend="231"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" compoundref="d5/def/_orbit_camera_8h" startline="50" endline="50">phenolab::OrbitCamera::getAzimuth</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" compoundref="d5/def/_orbit_camera_8h" startline="45" endline="45">phenolab::OrbitCamera::getDistance</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" compoundref="d5/def/_orbit_camera_8h" startline="55" endline="55">phenolab::OrbitCamera::getElevation</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" compoundref="d5/def/_orbit_camera_8h" startline="40" endline="40">phenolab::OrbitCamera::getTarget</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a94bc71d7b11faec924c732fd14a9611a" compoundref="dd/dde/_orbit_camera_8cpp" startline="97" endline="102">phenolab::OrbitCamera::reset</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1af60cf5006ab4ce6dd5ffb1a438365bc4" compoundref="dd/dde/_orbit_camera_8cpp" startline="51" endline="56">phenolab::OrbitCamera::setAzimuth</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" compoundref="dd/dde/_orbit_camera_8cpp" startline="47" endline="49">phenolab::OrbitCamera::setDistance</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" compoundref="dd/dde/_orbit_camera_8cpp" startline="58" endline="60">phenolab::OrbitCamera::setElevation</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aa92ae37a0fb7389ae7370920950176e7" compoundref="d5/def/_orbit_camera_8h" startline="77" endline="77">phenolab::OrbitCamera::setTarget</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1a7fa3ed161f95ea52ce37769997b0c1e4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(OrbitCameraTest, FrameObject)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>OrbitCameraTest</type>
+        </param>
+        <param>
+          <type>FrameObject</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="234" column="1" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="234" bodyend="248"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a040bcd4e5f483fc8195c7393b8ef7de1" compoundref="dd/dde/_orbit_camera_8cpp" startline="104" endline="115">phenolab::OrbitCamera::frameObject</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" compoundref="d5/def/_orbit_camera_8h" startline="45" endline="45">phenolab::OrbitCamera::getDistance</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" compoundref="d5/def/_orbit_camera_8h" startline="40" endline="40">phenolab::OrbitCamera::getTarget</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1a88d29208929336a125f79ae19223d7f6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(OrbitCameraTest, MVPComposition)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>OrbitCameraTest</type>
+        </param>
+        <param>
+          <type>MVPComposition</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="251" column="1" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="251" bodyend="263"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a701537f8292bfac00d0aa4c133d05c19" compoundref="dd/dde/_orbit_camera_8cpp" startline="69" endline="71">phenolab::OrbitCamera::getProjectionMatrix</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a9ae4f6ebaeddacdabe350f2aae569342" compoundref="dd/dde/_orbit_camera_8cpp" startline="62" endline="67">phenolab::OrbitCamera::getViewMatrix</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1afe5066fdd6980f7417bbcd66ae66ebed" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(OrbitCameraTest, AzimuthNormalization)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>OrbitCameraTest</type>
+        </param>
+        <param>
+          <type>AzimuthNormalization</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="266" column="1" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="266" bodyend="280"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" compoundref="d5/def/_orbit_camera_8h" startline="50" endline="50">phenolab::OrbitCamera::getAzimuth</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1af60cf5006ab4ce6dd5ffb1a438365bc4" compoundref="dd/dde/_orbit_camera_8cpp" startline="51" endline="56">phenolab::OrbitCamera::setAzimuth</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/db1/test__orbitcamera_8cpp_1ad0bfaf41d8c0111e61a94ec645920abb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(OrbitCameraTest, GimbalLockHandling)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>OrbitCameraTest</type>
+        </param>
+        <param>
+          <type>GimbalLockHandling</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_orbitcamera.cpp" line="283" column="1" bodyfile="tests/renderer/test_orbitcamera.cpp" bodystart="283" bodyend="302"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a9ae4f6ebaeddacdabe350f2aae569342" compoundref="dd/dde/_orbit_camera_8cpp" startline="62" endline="67">phenolab::OrbitCamera::getViewMatrix</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ad1034659f40092073825c89e7d17c9be" compoundref="dd/dde/_orbit_camera_8cpp" startline="73" endline="76">phenolab::OrbitCamera::rotate</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" compoundref="dd/dde/_orbit_camera_8cpp" startline="58" endline="60">phenolab::OrbitCamera::setElevation</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d5/def/_orbit_camera_8h" kindref="compound">renderer/OrbitCamera.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;glm/glm.hpp&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;glm/gtc/matrix_transform.hpp&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;cmath&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref>;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Helper<sp/>function<sp/>to<sp/>check<sp/>if<sp/>matrix<sp/>is<sp/>approximately<sp/>equal</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10" refid="dc/db1/test__orbitcamera_8cpp_1a6ad0ce0746475dea0de22df0971f67cc" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="dc/db1/test__orbitcamera_8cpp_1a6ad0ce0746475dea0de22df0971f67cc" kindref="member">matrixApproxEqual</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>glm::mat4&amp;<sp/>a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>glm::mat4&amp;<sp/>b,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>epsilon<sp/>=<sp/>1e-5f)<sp/>{</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>4;<sp/>++i)<sp/>{</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>j<sp/>=<sp/>0;<sp/>j<sp/>&lt;<sp/>4;<sp/>++j)<sp/>{</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(std::abs(a[i][j]<sp/>-<sp/>b[i][j])<sp/>&gt;<sp/>epsilon)<sp/>{</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Helper<sp/>function<sp/>to<sp/>check<sp/>if<sp/>vec3<sp/>is<sp/>approximately<sp/>equal</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="dc/db1/test__orbitcamera_8cpp_1a97a10a8a67bb8039cc34fbe71ec5c135" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="dc/db1/test__orbitcamera_8cpp_1a97a10a8a67bb8039cc34fbe71ec5c135" kindref="member">vec3ApproxEqual</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>glm::vec3&amp;<sp/>a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>glm::vec3&amp;<sp/>b,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>epsilon<sp/>=<sp/>1e-5f)<sp/>{</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>glm::length(a<sp/>-<sp/>b)<sp/>&lt;<sp/>epsilon;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---<sp/>Test<sp/>1:<sp/>Default<sp/>construction<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" refkind="member"><highlight class="normal"><ref refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" kindref="member">TEST</ref>(OrbitCameraTest,<sp/>DefaultConstruction)<sp/>{</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">OrbitCamera</ref><sp/>camera;</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" kindref="member">getTarget</ref>(),<sp/>glm::vec3(0.0f,<sp/>0.0f,<sp/>0.0f));</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" kindref="member">getDistance</ref>(),<sp/>5.0f);</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" kindref="member">getAzimuth</ref>(),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" kindref="member">getElevation</ref>(),<sp/>30.0f);</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1aea60dd0c6400cfdae80772a3c632d907" kindref="member">getFOV</ref>(),<sp/>45.0f);</highlight></codeline>
+<codeline lineno="35"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---<sp/>Test<sp/>2:<sp/>Parameterized<sp/>construction<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="dc/db1/test__orbitcamera_8cpp_1ae099cb01d6040554bcf8b612b1bcb15d" refkind="member"><highlight class="normal"><ref refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" kindref="member">TEST</ref>(OrbitCameraTest,<sp/>ParameterizedConstruction)<sp/>{</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>target(1.0f,<sp/>2.0f,<sp/>3.0f);</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">OrbitCamera</ref><sp/>camera(target,<sp/>10.0f,<sp/>45.0f,<sp/>60.0f);</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" kindref="member">getTarget</ref>(),<sp/>target);</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" kindref="member">getDistance</ref>(),<sp/>10.0f);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" kindref="member">getAzimuth</ref>(),<sp/>45.0f);</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" kindref="member">getElevation</ref>(),<sp/>60.0f);</highlight></codeline>
+<codeline lineno="46"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---<sp/>Test<sp/>3:<sp/>Position<sp/>calculation<sp/>(spherical<sp/>to<sp/>Cartesian)<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="dc/db1/test__orbitcamera_8cpp_1afba2e573f3c8de537b9d9dd71e9a35d9" refkind="member"><highlight class="normal"><ref refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" kindref="member">TEST</ref>(OrbitCameraTest,<sp/>PositionCalculation)<sp/>{</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">OrbitCamera</ref><sp/>camera(glm::vec3(0.0f),<sp/>5.0f,<sp/>0.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Azimuth=0,<sp/>Elevation=0<sp/>should<sp/>place<sp/>camera<sp/>at<sp/>(0,<sp/>0,<sp/>5)<sp/>(looking<sp/>down<sp/>-Z)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>pos<sp/>=<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" kindref="member">getPosition</ref>();</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(<ref refid="dc/db1/test__orbitcamera_8cpp_1a97a10a8a67bb8039cc34fbe71ec5c135" kindref="member">vec3ApproxEqual</ref>(pos,<sp/>glm::vec3(0.0f,<sp/>0.0f,<sp/>5.0f),<sp/>0.001f));</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Azimuth=90,<sp/>Elevation=0<sp/>should<sp/>place<sp/>camera<sp/>at<sp/>(5,<sp/>0,<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1af60cf5006ab4ce6dd5ffb1a438365bc4" kindref="member">setAzimuth</ref>(90.0f);</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/>pos<sp/>=<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" kindref="member">getPosition</ref>();</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(<ref refid="dc/db1/test__orbitcamera_8cpp_1a97a10a8a67bb8039cc34fbe71ec5c135" kindref="member">vec3ApproxEqual</ref>(pos,<sp/>glm::vec3(5.0f,<sp/>0.0f,<sp/>0.0f),<sp/>0.001f));</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Azimuth=0,<sp/>Elevation=89<sp/>should<sp/>place<sp/>camera<sp/>nearly<sp/>straight<sp/>up<sp/>(clamped<sp/>at<sp/>89)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1af60cf5006ab4ce6dd5ffb1a438365bc4" kindref="member">setAzimuth</ref>(0.0f);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" kindref="member">setElevation</ref>(89.0f);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>pos<sp/>=<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" kindref="member">getPosition</ref>();</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Should<sp/>be<sp/>very<sp/>close<sp/>to<sp/>(0,<sp/>5,<sp/>0)<sp/>but<sp/>not<sp/>exactly<sp/>due<sp/>to<sp/>89°<sp/>limit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(pos.y,<sp/>5.0f,<sp/>0.1f);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(pos.x,<sp/>0.0f,<sp/>0.1f);</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(pos.z,<sp/>0.0f,<sp/>0.5f);</highlight></codeline>
+<codeline lineno="69"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---<sp/>Test<sp/>4:<sp/>Elevation<sp/>constraints<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72" refid="dc/db1/test__orbitcamera_8cpp_1af48da088d0ad9aaacf539a91ddca9937" refkind="member"><highlight class="normal"><ref refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" kindref="member">TEST</ref>(OrbitCameraTest,<sp/>ElevationConstraints)<sp/>{</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">OrbitCamera</ref><sp/>camera;</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Valid<sp/>elevation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" kindref="member">setElevation</ref>(45.0f);</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" kindref="member">getElevation</ref>(),<sp/>45.0f);</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Elevation<sp/>too<sp/>high<sp/>(should<sp/>clamp<sp/>to<sp/>89)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" kindref="member">setElevation</ref>(95.0f);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" kindref="member">getElevation</ref>(),<sp/>89.0f);</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Elevation<sp/>too<sp/>low<sp/>(should<sp/>clamp<sp/>to<sp/>-89)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" kindref="member">setElevation</ref>(-100.0f);</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" kindref="member">getElevation</ref>(),<sp/>-89.0f);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Edge<sp/>cases</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" kindref="member">setElevation</ref>(89.0f);</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" kindref="member">getElevation</ref>(),<sp/>89.0f);</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" kindref="member">setElevation</ref>(-89.0f);</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" kindref="member">getElevation</ref>(),<sp/>-89.0f);</highlight></codeline>
+<codeline lineno="93"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---<sp/>Test<sp/>5:<sp/>Distance<sp/>constraints<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="96" refid="dc/db1/test__orbitcamera_8cpp_1a18ec24949841be66c979060da0995445" refkind="member"><highlight class="normal"><ref refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" kindref="member">TEST</ref>(OrbitCameraTest,<sp/>DistanceConstraints)<sp/>{</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">OrbitCamera</ref><sp/>camera;</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Valid<sp/>distance</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" kindref="member">setDistance</ref>(10.0f);</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" kindref="member">getDistance</ref>(),<sp/>10.0f);</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Distance<sp/>too<sp/>small<sp/>(should<sp/>clamp<sp/>to<sp/>0.1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" kindref="member">setDistance</ref>(0.05f);</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" kindref="member">getDistance</ref>(),<sp/>0.1f);</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Distance<sp/>too<sp/>large<sp/>(should<sp/>clamp<sp/>to<sp/>1000)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" kindref="member">setDistance</ref>(2000.0f);</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" kindref="member">getDistance</ref>(),<sp/>1000.0f);</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Negative<sp/>distance<sp/>(should<sp/>clamp<sp/>to<sp/>0.1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" kindref="member">setDistance</ref>(-5.0f);</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" kindref="member">getDistance</ref>(),<sp/>0.1f);</highlight></codeline>
+<codeline lineno="114"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---<sp/>Test<sp/>6:<sp/>View<sp/>matrix<sp/>calculation<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117" refid="dc/db1/test__orbitcamera_8cpp_1a75d45ff75f391a9fd28ad5dee493b51a" refkind="member"><highlight class="normal"><ref refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" kindref="member">TEST</ref>(OrbitCameraTest,<sp/>ViewMatrixCalculation)<sp/>{</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">OrbitCamera</ref><sp/>camera(glm::vec3(0.0f),<sp/>5.0f,<sp/>0.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>viewMatrix<sp/>=<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a9ae4f6ebaeddacdabe350f2aae569342" kindref="member">getViewMatrix</ref>();</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>View<sp/>matrix<sp/>should<sp/>be<sp/>valid<sp/>(non-zero<sp/>determinant)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>For<sp/>lookAt<sp/>matrix,<sp/>determinant<sp/>should<sp/>be<sp/>1<sp/>(orthonormal<sp/>rotation<sp/>+<sp/>translation)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>det<sp/>=<sp/>glm::determinant(viewMatrix);</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(std::abs(det)<sp/>&gt;<sp/>0.1f)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;View<sp/>matrix<sp/>has<sp/>near-zero<sp/>determinant&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Check<sp/>that<sp/>view<sp/>matrix<sp/>transforms<sp/>camera<sp/>position<sp/>to<sp/>origin</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>cameraPos<sp/>=<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" kindref="member">getPosition</ref>();</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec4<sp/>transformedPos<sp/>=<sp/>viewMatrix<sp/>*<sp/>glm::vec4(cameraPos,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>In<sp/>view<sp/>space,<sp/>camera<sp/>should<sp/>be<sp/>at<sp/>origin<sp/>(approximately)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(<ref refid="dc/db1/test__orbitcamera_8cpp_1a97a10a8a67bb8039cc34fbe71ec5c135" kindref="member">vec3ApproxEqual</ref>(glm::vec3(transformedPos),<sp/>glm::vec3(0.0f,<sp/>0.0f,<sp/>0.0f),<sp/>0.01f));</highlight></codeline>
+<codeline lineno="133"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---<sp/>Test<sp/>7:<sp/>Projection<sp/>matrix<sp/>calculation<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136" refid="dc/db1/test__orbitcamera_8cpp_1af88937ab424c13d9e89b5cf657b8454f" refkind="member"><highlight class="normal"><ref refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" kindref="member">TEST</ref>(OrbitCameraTest,<sp/>ProjectionMatrixCalculation)<sp/>{</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">OrbitCamera</ref><sp/>camera;</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>aspectRatio<sp/>=<sp/>16.0f<sp/>/<sp/>9.0f;</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>projMatrix<sp/>=<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a701537f8292bfac00d0aa4c133d05c19" kindref="member">getProjectionMatrix</ref>(aspectRatio);</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Projection<sp/>matrix<sp/>should<sp/>be<sp/>valid</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>det<sp/>=<sp/>glm::determinant(projMatrix);</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(std::abs(det)<sp/>&gt;<sp/>0.1f)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Projection<sp/>matrix<sp/>has<sp/>near-zero<sp/>determinant&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Compare<sp/>with<sp/>glm::perspective</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>expected<sp/>=<sp/>glm::perspective(</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glm::radians(45.0f),<sp/><sp/></highlight><highlight class="comment">//<sp/>FOV</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>aspectRatio,</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0.1f,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>near</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1000.0f<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>far</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/>);</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(<ref refid="dc/db1/test__orbitcamera_8cpp_1a6ad0ce0746475dea0de22df0971f67cc" kindref="member">matrixApproxEqual</ref>(projMatrix,<sp/>expected,<sp/>1e-5f));</highlight></codeline>
+<codeline lineno="155"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---<sp/>Test<sp/>8:<sp/>Rotation<sp/>(orbit)<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="158" refid="dc/db1/test__orbitcamera_8cpp_1a47a18506ed5774de0206e00750297728" refkind="member"><highlight class="normal"><ref refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" kindref="member">TEST</ref>(OrbitCameraTest,<sp/>Rotation)<sp/>{</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">OrbitCamera</ref><sp/>camera(glm::vec3(0.0f),<sp/>5.0f,<sp/>0.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>initialPos<sp/>=<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" kindref="member">getPosition</ref>();</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Rotate<sp/>azimuth<sp/>90<sp/>degrees</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ad1034659f40092073825c89e7d17c9be" kindref="member">rotate</ref>(90.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" kindref="member">getAzimuth</ref>(),<sp/>90.0f);</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" kindref="member">getElevation</ref>(),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>newPos<sp/>=<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" kindref="member">getPosition</ref>();</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(<ref refid="dc/db1/test__orbitcamera_8cpp_1a97a10a8a67bb8039cc34fbe71ec5c135" kindref="member">vec3ApproxEqual</ref>(initialPos,<sp/>newPos,<sp/>0.01f))<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Position<sp/>should<sp/>change<sp/>after<sp/>rotation&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Distance<sp/>should<sp/>remain<sp/>constant</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(glm::length(newPos<sp/>-<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" kindref="member">getTarget</ref>()),<sp/>5.0f);</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Rotate<sp/>elevation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ad1034659f40092073825c89e7d17c9be" kindref="member">rotate</ref>(0.0f,<sp/>45.0f);</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" kindref="member">getElevation</ref>(),<sp/>45.0f);</highlight></codeline>
+<codeline lineno="177"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"></highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---<sp/>Test<sp/>9:<sp/>Zoom<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="180" refid="dc/db1/test__orbitcamera_8cpp_1a4e0824843993c1df176f8a33606cd044" refkind="member"><highlight class="normal"><ref refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" kindref="member">TEST</ref>(OrbitCameraTest,<sp/>Zoom)<sp/>{</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">OrbitCamera</ref><sp/>camera(glm::vec3(0.0f),<sp/>10.0f,<sp/>0.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Zoom<sp/>in<sp/>(decrease<sp/>distance)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ae413b65ef953854c4738be36820bba88" kindref="member">zoom</ref>(-3.0f);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" kindref="member">getDistance</ref>(),<sp/>7.0f);</highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Zoom<sp/>out<sp/>(increase<sp/>distance)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ae413b65ef953854c4738be36820bba88" kindref="member">zoom</ref>(5.0f);</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" kindref="member">getDistance</ref>(),<sp/>12.0f);</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Zoom<sp/>too<sp/>close<sp/>(should<sp/>clamp)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" kindref="member">setDistance</ref>(1.0f);</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ae413b65ef953854c4738be36820bba88" kindref="member">zoom</ref>(-2.0f);</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" kindref="member">getDistance</ref>(),<sp/>0.1f);</highlight></codeline>
+<codeline lineno="195"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---<sp/>Test<sp/>10:<sp/>Pan<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="198" refid="dc/db1/test__orbitcamera_8cpp_1a7bbbb6b8ec3abba0f043790eb5822223" refkind="member"><highlight class="normal"><ref refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" kindref="member">TEST</ref>(OrbitCameraTest,<sp/>Pan)<sp/>{</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">OrbitCamera</ref><sp/>camera(glm::vec3(0.0f),<sp/>5.0f,<sp/>0.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>initialTarget<sp/>=<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" kindref="member">getTarget</ref>();</highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Pan<sp/>right</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a23f6cbae5b25114113b61f4abc5b9fce" kindref="member">pan</ref>(100.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>newTarget<sp/>=<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" kindref="member">getTarget</ref>();</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(<ref refid="dc/db1/test__orbitcamera_8cpp_1a97a10a8a67bb8039cc34fbe71ec5c135" kindref="member">vec3ApproxEqual</ref>(initialTarget,<sp/>newTarget,<sp/>0.01f))<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Target<sp/>should<sp/>move<sp/>after<sp/>pan&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="209"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Camera<sp/>position<sp/>should<sp/>also<sp/>move<sp/>to<sp/>maintain<sp/>same<sp/>relative<sp/>position</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>distance<sp/>=<sp/>glm::length(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" kindref="member">getPosition</ref>()<sp/>-<sp/>newTarget);</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(distance,<sp/>5.0f,<sp/>0.01f)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Distance<sp/>should<sp/>remain<sp/>constant<sp/>after<sp/>pan&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="212"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"></highlight></codeline>
+<codeline lineno="214"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---<sp/>Test<sp/>11:<sp/>Reset<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="215" refid="dc/db1/test__orbitcamera_8cpp_1a5c112eed22a9dc79964bb1ac759cab1b" refkind="member"><highlight class="normal"><ref refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" kindref="member">TEST</ref>(OrbitCameraTest,<sp/>Reset)<sp/>{</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">OrbitCamera</ref><sp/>camera;</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Modify<sp/>camera</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1aa92ae37a0fb7389ae7370920950176e7" kindref="member">setTarget</ref>(glm::vec3(5.0f,<sp/>5.0f,<sp/>5.0f));</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" kindref="member">setDistance</ref>(20.0f);</highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1af60cf5006ab4ce6dd5ffb1a438365bc4" kindref="member">setAzimuth</ref>(180.0f);</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" kindref="member">setElevation</ref>(-45.0f);</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Reset</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a94bc71d7b11faec924c732fd14a9611a" kindref="member">reset</ref>();</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" kindref="member">getTarget</ref>(),<sp/>glm::vec3(0.0f));</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" kindref="member">getDistance</ref>(),<sp/>5.0f);</highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" kindref="member">getAzimuth</ref>(),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" kindref="member">getElevation</ref>(),<sp/>30.0f);</highlight></codeline>
+<codeline lineno="231"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---<sp/>Test<sp/>12:<sp/>Frame<sp/>object<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="234" refid="dc/db1/test__orbitcamera_8cpp_1a7fa3ed161f95ea52ce37769997b0c1e4" refkind="member"><highlight class="normal"><ref refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" kindref="member">TEST</ref>(OrbitCameraTest,<sp/>FrameObject)<sp/>{</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">OrbitCamera</ref><sp/>camera;</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>objectCenter(10.0f,<sp/>5.0f,<sp/>-3.0f);</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>objectRadius<sp/>=<sp/>2.0f;</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a040bcd4e5f483fc8195c7393b8ef7de1" kindref="member">frameObject</ref>(objectCenter,<sp/>objectRadius);</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Target<sp/>should<sp/>be<sp/>at<sp/>object<sp/>center</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="243"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" kindref="member">getTarget</ref>(),<sp/>objectCenter);</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="245"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Distance<sp/>should<sp/>be<sp/>calculated<sp/>to<sp/>fit<sp/>object<sp/>in<sp/>view<sp/>(with<sp/>margin)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="246"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>expectedDistance<sp/>=<sp/>objectRadius<sp/>/<sp/>std::tan(glm::radians(45.0f<sp/>*<sp/>0.5f))<sp/>*<sp/>1.2f;</highlight></codeline>
+<codeline lineno="247"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" kindref="member">getDistance</ref>(),<sp/>expectedDistance,<sp/>0.01f);</highlight></codeline>
+<codeline lineno="248"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="249"><highlight class="normal"></highlight></codeline>
+<codeline lineno="250"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---<sp/>Test<sp/>13:<sp/>MVP<sp/>matrix<sp/>composition<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="251" refid="dc/db1/test__orbitcamera_8cpp_1a88d29208929336a125f79ae19223d7f6" refkind="member"><highlight class="normal"><ref refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" kindref="member">TEST</ref>(OrbitCameraTest,<sp/>MVPComposition)<sp/>{</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">OrbitCamera</ref><sp/>camera(glm::vec3(0.0f),<sp/>10.0f,<sp/>45.0f,<sp/>30.0f);</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="254"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>model<sp/>=<sp/>glm::mat4(1.0f);</highlight></codeline>
+<codeline lineno="255"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>view<sp/>=<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a9ae4f6ebaeddacdabe350f2aae569342" kindref="member">getViewMatrix</ref>();</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>projection<sp/>=<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a701537f8292bfac00d0aa4c133d05c19" kindref="member">getProjectionMatrix</ref>(16.0f<sp/>/<sp/>9.0f);</highlight></codeline>
+<codeline lineno="257"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="258"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>mvp<sp/>=<sp/>projection<sp/>*<sp/>view<sp/>*<sp/>model;</highlight></codeline>
+<codeline lineno="259"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="260"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>MVP<sp/>should<sp/>be<sp/>valid</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>det<sp/>=<sp/>glm::determinant(mvp);</highlight></codeline>
+<codeline lineno="262"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(std::abs(det)<sp/>&gt;<sp/>0.001f)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;MVP<sp/>matrix<sp/>has<sp/>near-zero<sp/>determinant&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="263"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="264"><highlight class="normal"></highlight></codeline>
+<codeline lineno="265"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---<sp/>Test<sp/>14:<sp/>Azimuth<sp/>normalization<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="266" refid="dc/db1/test__orbitcamera_8cpp_1afe5066fdd6980f7417bbcd66ae66ebed" refkind="member"><highlight class="normal"><ref refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" kindref="member">TEST</ref>(OrbitCameraTest,<sp/>AzimuthNormalization)<sp/>{</highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">OrbitCamera</ref><sp/>camera;</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="269"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Azimuth<sp/>&gt;<sp/>360<sp/>should<sp/>normalize</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="270"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1af60cf5006ab4ce6dd5ffb1a438365bc4" kindref="member">setAzimuth</ref>(450.0f);</highlight></codeline>
+<codeline lineno="271"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" kindref="member">getAzimuth</ref>(),<sp/>90.0f);</highlight></codeline>
+<codeline lineno="272"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="273"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Negative<sp/>azimuth<sp/>should<sp/>normalize</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="274"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1af60cf5006ab4ce6dd5ffb1a438365bc4" kindref="member">setAzimuth</ref>(-90.0f);</highlight></codeline>
+<codeline lineno="275"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" kindref="member">getAzimuth</ref>(),<sp/>270.0f);</highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="277"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Multiple<sp/>rotations</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="278"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1af60cf5006ab4ce6dd5ffb1a438365bc4" kindref="member">setAzimuth</ref>(720.0f);</highlight></codeline>
+<codeline lineno="279"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" kindref="member">getAzimuth</ref>(),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="280"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="281"><highlight class="normal"></highlight></codeline>
+<codeline lineno="282"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---<sp/>Test<sp/>15:<sp/>Extreme<sp/>elevation<sp/>gimbal<sp/>lock<sp/>handling<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="283" refid="dc/db1/test__orbitcamera_8cpp_1ad0bfaf41d8c0111e61a94ec645920abb" refkind="member"><highlight class="normal"><ref refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" kindref="member">TEST</ref>(OrbitCameraTest,<sp/>GimbalLockHandling)<sp/>{</highlight></codeline>
+<codeline lineno="284"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera" kindref="compound">OrbitCamera</ref><sp/>camera(glm::vec3(0.0f),<sp/>5.0f,<sp/>0.0f,<sp/>88.0f);</highlight></codeline>
+<codeline lineno="285"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="286"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Near<sp/>vertical<sp/>view<sp/>should<sp/>still<sp/>produce<sp/>valid<sp/>view<sp/>matrix</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="287"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/>viewMatrix<sp/>=<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a9ae4f6ebaeddacdabe350f2aae569342" kindref="member">getViewMatrix</ref>();</highlight></codeline>
+<codeline lineno="288"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>det<sp/>=<sp/>glm::determinant(viewMatrix);</highlight></codeline>
+<codeline lineno="289"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(std::abs(det)<sp/>&gt;<sp/>0.1f);</highlight></codeline>
+<codeline lineno="290"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="291"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>At<sp/>max<sp/>elevation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="292"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" kindref="member">setElevation</ref>(89.0f);</highlight></codeline>
+<codeline lineno="293"><highlight class="normal"><sp/><sp/><sp/><sp/>viewMatrix<sp/>=<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a9ae4f6ebaeddacdabe350f2aae569342" kindref="member">getViewMatrix</ref>();</highlight></codeline>
+<codeline lineno="294"><highlight class="normal"><sp/><sp/><sp/><sp/>det<sp/>=<sp/>glm::determinant(viewMatrix);</highlight></codeline>
+<codeline lineno="295"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(std::abs(det)<sp/>&gt;<sp/>0.1f);</highlight></codeline>
+<codeline lineno="296"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="297"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Rotate<sp/>azimuth<sp/>at<sp/>extreme<sp/>elevation<sp/>(test<sp/>up<sp/>vector<sp/>handling)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="298"><highlight class="normal"><sp/><sp/><sp/><sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ad1034659f40092073825c89e7d17c9be" kindref="member">rotate</ref>(90.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="299"><highlight class="normal"><sp/><sp/><sp/><sp/>viewMatrix<sp/>=<sp/>camera.<ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a9ae4f6ebaeddacdabe350f2aae569342" kindref="member">getViewMatrix</ref>();</highlight></codeline>
+<codeline lineno="300"><highlight class="normal"><sp/><sp/><sp/><sp/>det<sp/>=<sp/>glm::determinant(viewMatrix);</highlight></codeline>
+<codeline lineno="301"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(std::abs(det)<sp/>&gt;<sp/>0.1f);</highlight></codeline>
+<codeline lineno="302"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/renderer/test_orbitcamera.cpp"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dir_7aaa9be0db659c034f76fbd23c494013" kind="dir">
+    <compoundname>tests/core</compoundname>
+    <innerfile refid="d3/d86/test__genome_8cpp">test_genome.cpp</innerfile>
+    <innerfile refid="df/dbb/test__genome__export_8cpp">test_genome_export.cpp</innerfile>
+    <innerfile refid="d0/d30/test__genome__parser_8cpp">test_genome_parser.cpp</innerfile>
+    <innerfile refid="d2/da4/test__genome__structures_8cpp">test_genome_structures.cpp</innerfile>
+    <innerfile refid="d3/d04/test__genome__validator_8cpp">test_genome_validator.cpp</innerfile>
+    <innerfile refid="de/de9/test__phenotype_8cpp">test_phenotype.cpp</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="tests/core/"/>
+  </compounddef>
+</doxygen>

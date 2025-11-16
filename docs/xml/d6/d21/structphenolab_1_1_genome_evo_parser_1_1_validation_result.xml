@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d6/d21/structphenolab_1_1_genome_evo_parser_1_1_validation_result" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::GenomeEvoParser::ValidationResult</compoundname>
+    <includes refid="d4/de0/_genome_evo_parser_8h" local="no">GenomeEvoParser.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d6/d21/structphenolab_1_1_genome_evo_parser_1_1_validation_result_1a6f8e3eaa51344a4e59b9dd08b6ad8b17" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool phenolab::GenomeEvoParser::ValidationResult::valid</definition>
+        <argsstring></argsstring>
+        <name>valid</name>
+        <qualifiedname>phenolab::GenomeEvoParser::ValidationResult::valid</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvoParser.h" line="28" column="14" bodyfile="src/core/evo/GenomeEvoParser.h" bodystart="28" bodyend="-1"/>
+        <referencedby refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a103fe96b1e71042f6cc0470af3941e4c" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="89" endline="94">phenolab::GenomeEvoParser::validate</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d6/d21/structphenolab_1_1_genome_evo_parser_1_1_validation_result_1a4eca55606282e6b338a00a2fc7704433" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string phenolab::GenomeEvoParser::ValidationResult::errorMessage</definition>
+        <argsstring></argsstring>
+        <name>errorMessage</name>
+        <qualifiedname>phenolab::GenomeEvoParser::ValidationResult::errorMessage</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvoParser.h" line="29" column="21" bodyfile="src/core/evo/GenomeEvoParser.h" bodystart="29" bodyend="-1"/>
+        <referencedby refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a103fe96b1e71042f6cc0470af3941e4c" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="89" endline="94">phenolab::GenomeEvoParser::validate</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d6/d21/structphenolab_1_1_genome_evo_parser_1_1_validation_result_1afde93cf6361e44fff88a49d714cfd245" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; std::string &gt;</type>
+        <definition>std::vector&lt;std::string&gt; phenolab::GenomeEvoParser::ValidationResult::warnings</definition>
+        <argsstring></argsstring>
+        <name>warnings</name>
+        <qualifiedname>phenolab::GenomeEvoParser::ValidationResult::warnings</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvoParser.h" line="30" column="21" bodyfile="src/core/evo/GenomeEvoParser.h" bodystart="30" bodyend="-1"/>
+        <referencedby refid="d6/d45/classphenolab_1_1_genome_evo_parser_1a103fe96b1e71042f6cc0470af3941e4c" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="89" endline="94">phenolab::GenomeEvoParser::validate</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/core/evo/GenomeEvoParser.h" line="27" column="5" bodyfile="src/core/evo/GenomeEvoParser.h" bodystart="27" bodyend="31"/>
+    <listofallmembers>
+      <member refid="d6/d21/structphenolab_1_1_genome_evo_parser_1_1_validation_result_1a4eca55606282e6b338a00a2fc7704433" prot="public" virt="non-virtual"><scope>phenolab::GenomeEvoParser::ValidationResult</scope><name>errorMessage</name></member>
+      <member refid="d6/d21/structphenolab_1_1_genome_evo_parser_1_1_validation_result_1a6f8e3eaa51344a4e59b9dd08b6ad8b17" prot="public" virt="non-virtual"><scope>phenolab::GenomeEvoParser::ValidationResult</scope><name>valid</name></member>
+      <member refid="d6/d21/structphenolab_1_1_genome_evo_parser_1_1_validation_result_1afde93cf6361e44fff88a49d714cfd245" prot="public" virt="non-virtual"><scope>phenolab::GenomeEvoParser::ValidationResult</scope><name>warnings</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

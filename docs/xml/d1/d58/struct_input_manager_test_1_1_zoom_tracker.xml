@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d1/d58/struct_input_manager_test_1_1_zoom_tracker" kind="struct" language="C++" prot="protected">
+    <compoundname>InputManagerTest::ZoomTracker</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1a1d11402aa6f5203e4073f2e6c69e850b" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int InputManagerTest::ZoomTracker::callCount</definition>
+        <argsstring></argsstring>
+        <name>callCount</name>
+        <qualifiedname>InputManagerTest::ZoomTracker::callCount</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="27" column="13" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="27" bodyend="-1"/>
+        <referencedby refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1a8dac6c8d7cc70edc5a675f145ace223a" compoundref="dc/d5f/test__inputmanager_8cpp" startline="29" endline="32">operator()</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1acabf520251d44cbb654731b215dc845c" prot="public" static="no" mutable="no">
+        <type>double</type>
+        <definition>double InputManagerTest::ZoomTracker::lastDelta</definition>
+        <argsstring></argsstring>
+        <name>lastDelta</name>
+        <qualifiedname>InputManagerTest::ZoomTracker::lastDelta</qualifiedname>
+        <initializer>= 0.0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="28" column="16" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="28" bodyend="-1"/>
+        <referencedby refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1a8dac6c8d7cc70edc5a675f145ace223a" compoundref="dc/d5f/test__inputmanager_8cpp" startline="29" endline="32">operator()</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1a8dac6c8d7cc70edc5a675f145ace223a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void InputManagerTest::ZoomTracker::operator()</definition>
+        <argsstring>(double delta)</argsstring>
+        <name>operator()</name>
+        <qualifiedname>InputManagerTest::ZoomTracker::operator()</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>delta</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="29" column="14" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="29" bodyend="32"/>
+        <references refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1a1d11402aa6f5203e4073f2e6c69e850b" compoundref="dc/d5f/test__inputmanager_8cpp" startline="27">callCount</references>
+        <references refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1acabf520251d44cbb654731b215dc845c" compoundref="dc/d5f/test__inputmanager_8cpp" startline="28">lastDelta</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="tests/renderer/test_inputmanager.cpp" line="26" column="5" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="26" bodyend="33"/>
+    <listofallmembers>
+      <member refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1a1d11402aa6f5203e4073f2e6c69e850b" prot="public" virt="non-virtual"><scope>InputManagerTest::ZoomTracker</scope><name>callCount</name></member>
+      <member refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1acabf520251d44cbb654731b215dc845c" prot="public" virt="non-virtual"><scope>InputManagerTest::ZoomTracker</scope><name>lastDelta</name></member>
+      <member refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker_1a8dac6c8d7cc70edc5a675f145ace223a" prot="public" virt="non-virtual"><scope>InputManagerTest::ZoomTracker</scope><name>operator()</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

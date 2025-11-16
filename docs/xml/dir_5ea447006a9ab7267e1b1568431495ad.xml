@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dir_5ea447006a9ab7267e1b1568431495ad" kind="dir">
+    <compoundname>tests/evo</compoundname>
+    <innerfile refid="d3/d8e/test__developerevo__errors_8cpp">test_developerevo_errors.cpp</innerfile>
+    <innerfile refid="d0/d60/test__developerevo__init_8cpp">test_developerevo_init.cpp</innerfile>
+    <innerfile refid="d1/de4/test__developerevo__simulation_8cpp">test_developerevo_simulation.cpp</innerfile>
+    <innerfile refid="d8/d47/test__genomeevo__parser_8cpp">test_genomeevo_parser.cpp</innerfile>
+    <innerfile refid="d0/d6f/test__genomeevo__serialization_8cpp">test_genomeevo_serialization.cpp</innerfile>
+    <innerfile refid="d8/df7/test__genomeevo__structures_8cpp">test_genomeevo_structures.cpp</innerfile>
+    <innerfile refid="d3/dbb/test__genomeevo__validation_8cpp">test_genomeevo_validation.cpp</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<sect1 id="dir_5ea447006a9ab7267e1b1568431495ad_1autotoc_md130">
+<title>tests/evo/</title><para>Ce répertoire contient les tests unitaires pour le système Evo-Devo de <ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref>.</para>
+</sect1>
+<sect1 id="dir_5ea447006a9ab7267e1b1568431495ad_1autotoc_md131">
+<title>Organisation des tests</title><sect2 id="dir_5ea447006a9ab7267e1b1568431495ad_1autotoc_md132">
+<title>Tests GenomeEvo (Phase 2.1)</title><para><itemizedlist>
+<listitem><para><computeroutput><ref refid="d8/df7/test__genomeevo__structures_8cpp" kindref="compound">test_genomeevo_structures.cpp</ref></computeroutput> : création et accès aux structures</para>
+</listitem><listitem><para><computeroutput><ref refid="d3/dbb/test__genomeevo__validation_8cpp" kindref="compound">test_genomeevo_validation.cpp</ref></computeroutput> : validation (références, valeurs, cycles)</para>
+</listitem><listitem><para><computeroutput><ref refid="d0/d6f/test__genomeevo__serialization_8cpp" kindref="compound">test_genomeevo_serialization.cpp</ref></computeroutput> : toJson() et fromJson()</para>
+</listitem><listitem><para><computeroutput><ref refid="d8/d47/test__genomeevo__parser_8cpp" kindref="compound">test_genomeevo_parser.cpp</ref></computeroutput> : parsing de luca.json</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="dir_5ea447006a9ab7267e1b1568431495ad_1autotoc_md133">
+<title>Tests biologiques (Phase 2.2)</title><para><itemizedlist>
+<listitem><para><computeroutput><ref refid="dc/dad/test__cell_8cpp" kindref="compound">test_cell.cpp</ref></computeroutput> : création, division, différenciation</para>
+</listitem><listitem><para><computeroutput><ref refid="d7/d9c/test__morphogen_8cpp" kindref="compound">test_morphogen.cpp</ref></computeroutput> : diffusion, decay sur grille</para>
+</listitem><listitem><para><computeroutput><ref refid="d0/d27/test__embryo__init_8cpp" kindref="compound">test_embryo_init.cpp</ref></computeroutput> : initialisation depuis GenomeEvo</para>
+</listitem><listitem><para><computeroutput><ref refid="d3/d44/test__embryo__step_8cpp" kindref="compound">test_embryo_step.cpp</ref></computeroutput> : vérification des steps de simulation</para>
+</listitem><listitem><para><computeroutput><ref refid="db/dde/test__spatial__queries_8cpp" kindref="compound">test_spatial_queries.cpp</ref></computeroutput> : getNeighbors(), getCellsInRadius()</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="dir_5ea447006a9ab7267e1b1568431495ad_1autotoc_md134">
+<title>Tests DeveloperEvo (Phase 2.3)</title><para><itemizedlist>
+<listitem><para><computeroutput><ref refid="d0/d60/test__developerevo__init_8cpp" kindref="compound">test_developerevo_init.cpp</ref></computeroutput> : initialisation correcte</para>
+</listitem><listitem><para><computeroutput>test_developerevo_diffusion.cpp</computeroutput> : diffusion des morphogènes</para>
+</listitem><listitem><para><computeroutput>test_developerevo_proliferation.cpp</computeroutput> : division cellulaire</para>
+</listitem><listitem><para><computeroutput>test_developerevo_differentiation.cpp</computeroutput> : changement de type</para>
+</listitem><listitem><para><computeroutput>test_developerevo_mechanics.cpp</computeroutput> : forces et stabilité</para>
+</listitem><listitem><para><computeroutput>test_developerevo_complete.cpp</computeroutput> : développement complet → Phenotype</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="dir_5ea447006a9ab7267e1b1568431495ad_1autotoc_md135">
+<title>Tests MeshGenerator (Phase 2.4)</title><para><itemizedlist>
+<listitem><para><computeroutput><ref refid="dc/da8/test__meshgenerator__simple_8cpp" kindref="compound">test_meshgenerator_simple.cpp</ref></computeroutput> : embryon minimal → Phenotype</para>
+</listitem><listitem><para><computeroutput><ref refid="d2/d24/test__meshgenerator__complex_8cpp" kindref="compound">test_meshgenerator_complex.cpp</ref></computeroutput> : embryon complexe</para>
+</listitem><listitem><para><computeroutput><ref refid="d3/d80/test__meshgenerator__colors_8cpp" kindref="compound">test_meshgenerator_colors.cpp</ref></computeroutput> : types cellulaires → couleurs</para>
+</listitem><listitem><para><computeroutput><ref refid="dd/dc9/test__meshgenerator__normals_8cpp" kindref="compound">test_meshgenerator_normals.cpp</ref></computeroutput> : calcul des normales</para>
+</listitem><listitem><para><computeroutput><ref refid="d3/d6e/test__phenotype__integration_8cpp" kindref="compound">test_phenotype_integration.cpp</ref></computeroutput> : compatibilité MeshBuilder/GLMesh</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+</sect1>
+<sect1 id="dir_5ea447006a9ab7267e1b1568431495ad_1autotoc_md136">
+<title>Conventions de test</title><sect2 id="dir_5ea447006a9ab7267e1b1568431495ad_1autotoc_md137">
+<title>Nommage</title><para><itemizedlist>
+<listitem><para>Fichiers : <computeroutput>test_&lt;module&gt;.cpp</computeroutput></para>
+</listitem><listitem><para>Test cases : <computeroutput><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(&lt;ModuleName&gt;Test, &lt;TestDescription&gt;)</computeroutput></para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="dir_5ea447006a9ab7267e1b1568431495ad_1autotoc_md138">
+<title>Structure</title><para><programlisting filename=".cpp"><codeline><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="dd/dcf/_cell_8h" kindref="compound">biology/Cell.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline><highlight class="normal"></highlight></codeline>
+<codeline><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>DefaultConstruction)<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Cell<sp/>cell;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.getType(),<sp/>CellType::Stem);</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.getPosition(),<sp/>Vec3(0,<sp/>0,<sp/>0));</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+</programlisting></para>
+</sect2>
+<sect2 id="dir_5ea447006a9ab7267e1b1568431495ad_1autotoc_md139">
+<title>Assertions</title><para><itemizedlist>
+<listitem><para><computeroutput>EXPECT_*</computeroutput> : le test continue même si l&apos;assertion échoue</para>
+</listitem><listitem><para><computeroutput>ASSERT_*</computeroutput> : le test s&apos;arrête si l&apos;assertion échoue</para>
+</listitem><listitem><para>Utiliser <computeroutput>ASSERT_*</computeroutput> pour les conditions préalables</para>
+</listitem><listitem><para>Utiliser <computeroutput>EXPECT_*</computeroutput> pour les vérifications principales</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+</sect1>
+<sect1 id="dir_5ea447006a9ab7267e1b1568431495ad_1autotoc_md140">
+<title>Exécution des tests</title><para><programlisting filename=".bash"><codeline><highlight class="normal">cd<sp/>build</highlight></codeline>
+<codeline><highlight class="normal">make<sp/>-j8</highlight></codeline>
+<codeline><highlight class="normal">./tests/phenolab-tests</highlight></codeline>
+</programlisting></para>
+<sect2 id="dir_5ea447006a9ab7267e1b1568431495ad_1autotoc_md141">
+<title>Exécuter un test spécifique</title><para><programlisting filename=".bash"><codeline><highlight class="normal">./tests/phenolab-tests<sp/>--gtest_filter=CellTest.DefaultConstruction</highlight></codeline>
+</programlisting></para>
+</sect2>
+<sect2 id="dir_5ea447006a9ab7267e1b1568431495ad_1autotoc_md142">
+<title>Voir tous les tests disponibles</title><para><programlisting filename=".bash"><codeline><highlight class="normal">./tests/phenolab-tests<sp/>--gtest_list_tests</highlight></codeline>
+</programlisting></para>
+</sect2>
+</sect1>
+<sect1 id="dir_5ea447006a9ab7267e1b1568431495ad_1autotoc_md143">
+<title>Dépendances</title><para><itemizedlist>
+<listitem><para>Google Test (gtest/gmock)</para>
+</listitem><listitem><para>Modules testés : <computeroutput>src/core/evo/</computeroutput>, <computeroutput>src/biology/</computeroutput></para>
+</listitem></itemizedlist>
+</para>
+</sect1>
+<sect1 id="dir_5ea447006a9ab7267e1b1568431495ad_1autotoc_md144">
+<title>Phase de développement</title><para>Ces tests seront créés au fur et à mesure de l&apos;implémentation dans les <bold>Phases 2.1 à 2.4</bold> de la roadmap. </para>
+</sect1>
+    </detaileddescription>
+    <location file="tests/evo/"/>
+  </compounddef>
+</doxygen>

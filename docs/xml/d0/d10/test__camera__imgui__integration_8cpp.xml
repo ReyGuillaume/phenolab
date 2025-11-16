@@ -1,0 +1,631 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d0/d10/test__camera__imgui__integration_8cpp" kind="file" language="C++">
+    <compoundname>test_camera_imgui_integration.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="db/da7/_viewport3_d_8h" local="yes">ui/Viewport3D.h</includes>
+    <includes refid="d5/def/_orbit_camera_8h" local="yes">renderer/OrbitCamera.h</includes>
+    <includes refid="da/d09/_input_manager_8h" local="yes">renderer/InputManager.h</includes>
+    <includes local="no">GLFW/glfw3.h</includes>
+    <includes local="no">imgui.h</includes>
+    <includes local="no">imgui_impl_glfw.h</includes>
+    <includes local="no">imgui_impl_opengl3.h</includes>
+    <incdepgraph>
+      <node id="15">
+        <label>core/BasicTypes.h</label>
+        <link refid="d5/ddc/_basic_types_8h"/>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>core/Phenotype.h</label>
+        <link refid="db/df6/_phenotype_8h"/>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>renderer/GLMesh.h</label>
+        <link refid="dc/d5e/_g_l_mesh_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>renderer/InputManager.h</label>
+        <link refid="da/d09/_input_manager_8h"/>
+        <childnode refid="22" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>renderer/MeshBuilder.h</label>
+        <link refid="d2/d01/_mesh_builder_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>renderer/OrbitCamera.h</label>
+        <link refid="d5/def/_orbit_camera_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ui/Viewport3D.h</label>
+        <link refid="db/da7/_viewport3_d_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/renderer/test_camera_imgui_integration.cpp</label>
+        <link refid="d0/d10/test__camera__imgui__integration_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>GLFW/glfw3.h</label>
+      </node>
+      <node id="16">
+        <label>array</label>
+      </node>
+      <node id="17">
+        <label>cmath</label>
+      </node>
+      <node id="11">
+        <label>cstdint</label>
+      </node>
+      <node id="22">
+        <label>functional</label>
+      </node>
+      <node id="5">
+        <label>glm/glm.hpp</label>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+      <node id="23">
+        <label>imgui.h</label>
+      </node>
+      <node id="24">
+        <label>imgui_impl_glfw.h</label>
+      </node>
+      <node id="25">
+        <label>imgui_impl_opengl3.h</label>
+      </node>
+      <node id="18">
+        <label>iostream</label>
+      </node>
+      <node id="19">
+        <label>limits</label>
+      </node>
+      <node id="8">
+        <label>map</label>
+      </node>
+      <node id="6">
+        <label>memory</label>
+      </node>
+      <node id="10">
+        <label>optional</label>
+      </node>
+      <node id="9">
+        <label>string</label>
+      </node>
+      <node id="7">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="dc/dfc/class_camera_im_gui_integration_test" prot="public">CameraImGuiIntegrationTest</innerclass>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="d0/d10/test__camera__imgui__integration_8cpp_1ac54dc443a8d2fdb7ab3384d3b47149b1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(CameraImGuiIntegrationTest, HasCameraAndInputManager)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref></type>
+        </param>
+        <param>
+          <type>HasCameraAndInputManager</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_camera_imgui_integration.cpp" line="64" column="1" bodyfile="tests/renderer/test_camera_imgui_integration.cpp" bodystart="64" bodyend="67"/>
+      </memberdef>
+      <memberdef kind="function" id="d0/d10/test__camera__imgui__integration_8cpp_1aab1a868847f6f16c3dc4fafe801fcbaa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(CameraImGuiIntegrationTest, CameraDefaultValues)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref></type>
+        </param>
+        <param>
+          <type>CameraDefaultValues</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_camera_imgui_integration.cpp" line="70" column="1" bodyfile="tests/renderer/test_camera_imgui_integration.cpp" bodystart="70" bodyend="77"/>
+      </memberdef>
+      <memberdef kind="function" id="d0/d10/test__camera__imgui__integration_8cpp_1a9b1f479c1f5e3b10c2ccaa944e67ec55" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(CameraImGuiIntegrationTest, InputManagerDefaultState)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref></type>
+        </param>
+        <param>
+          <type>InputManagerDefaultState</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_camera_imgui_integration.cpp" line="80" column="1" bodyfile="tests/renderer/test_camera_imgui_integration.cpp" bodystart="80" bodyend="85"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" compoundref="da/d09/_input_manager_8h" startline="29">phenolab::InputManager::None</references>
+      </memberdef>
+      <memberdef kind="function" id="d0/d10/test__camera__imgui__integration_8cpp_1abd2d4c58d60490847b5cab94554ee554" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(CameraImGuiIntegrationTest, DirectCameraManipulation)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref></type>
+        </param>
+        <param>
+          <type>DirectCameraManipulation</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_camera_imgui_integration.cpp" line="88" column="1" bodyfile="tests/renderer/test_camera_imgui_integration.cpp" bodystart="88" bodyend="98"/>
+      </memberdef>
+      <memberdef kind="function" id="d0/d10/test__camera__imgui__integration_8cpp_1a0d6761348ae9203f041e0a302022e0a6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(CameraImGuiIntegrationTest, InputCallbacksTriggerCameraUpdates)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref></type>
+        </param>
+        <param>
+          <type>InputCallbacksTriggerCameraUpdates</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_camera_imgui_integration.cpp" line="101" column="1" bodyfile="tests/renderer/test_camera_imgui_integration.cpp" bodystart="101" bodyend="136"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" compoundref="da/d09/_input_manager_8h" startline="20">phenolab::InputManager::Left</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847ab1ca34f82e83c52b010f86955f264e05" compoundref="da/d09/_input_manager_8h" startline="21">phenolab::InputManager::Middle</references>
+      </memberdef>
+      <memberdef kind="function" id="d0/d10/test__camera__imgui__integration_8cpp_1a35466cad50dfe3af245ec20e0f2b8964" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(CameraImGuiIntegrationTest, CameraDebugPanelToggle)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref></type>
+        </param>
+        <param>
+          <type>CameraDebugPanelToggle</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_camera_imgui_integration.cpp" line="139" column="1" bodyfile="tests/renderer/test_camera_imgui_integration.cpp" bodystart="139" bodyend="147"/>
+      </memberdef>
+      <memberdef kind="function" id="d0/d10/test__camera__imgui__integration_8cpp_1aa6fb986a91007bc92cfd30ee6ce749d0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(CameraImGuiIntegrationTest, CameraResetFunctionality)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref></type>
+        </param>
+        <param>
+          <type>CameraResetFunctionality</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_camera_imgui_integration.cpp" line="150" column="1" bodyfile="tests/renderer/test_camera_imgui_integration.cpp" bodystart="150" bodyend="170"/>
+      </memberdef>
+      <memberdef kind="function" id="d0/d10/test__camera__imgui__integration_8cpp_1add871d5f93e10dba1ef21067e03656fa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(CameraImGuiIntegrationTest, CameraFrameObject)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref></type>
+        </param>
+        <param>
+          <type>CameraFrameObject</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_camera_imgui_integration.cpp" line="173" column="1" bodyfile="tests/renderer/test_camera_imgui_integration.cpp" bodystart="173" bodyend="190"/>
+      </memberdef>
+      <memberdef kind="function" id="d0/d10/test__camera__imgui__integration_8cpp_1afeaddf5a383fdc5d110e2787d19b35d8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(CameraImGuiIntegrationTest, InputManagerSensitivitySettings)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref></type>
+        </param>
+        <param>
+          <type>InputManagerSensitivitySettings</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_camera_imgui_integration.cpp" line="193" column="1" bodyfile="tests/renderer/test_camera_imgui_integration.cpp" bodystart="193" bodyend="209"/>
+      </memberdef>
+      <memberdef kind="function" id="d0/d10/test__camera__imgui__integration_8cpp_1a90408d84e56864aa7388f813e051a232" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(CameraImGuiIntegrationTest, CompleteWorkflow)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref></type>
+        </param>
+        <param>
+          <type>CompleteWorkflow</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_camera_imgui_integration.cpp" line="212" column="1" bodyfile="tests/renderer/test_camera_imgui_integration.cpp" bodystart="212" bodyend="262"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" compoundref="da/d09/_input_manager_8h" startline="20">phenolab::InputManager::Left</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847ab1ca34f82e83c52b010f86955f264e05" compoundref="da/d09/_input_manager_8h" startline="21">phenolab::InputManager::Middle</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" compoundref="da/d09/_input_manager_8h" startline="29">phenolab::InputManager::None</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36daf6d4a17b27da35c2d90ce13801f36782" compoundref="da/d09/_input_manager_8h" startline="31">phenolab::InputManager::Pan</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da8d2de5368588552fbae54044ac5c7b3d" compoundref="da/d09/_input_manager_8h" startline="30">phenolab::InputManager::Rotate</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="db/da7/_viewport3_d_8h" kindref="compound">ui/Viewport3D.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d5/def/_orbit_camera_8h" kindref="compound">renderer/OrbitCamera.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="da/d09/_input_manager_8h" kindref="compound">renderer/InputManager.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;GLFW/glfw3.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;imgui.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;imgui_impl_glfw.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;imgui_impl_opengl3.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref>;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref>;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="dc/dfc/class_camera_im_gui_integration_test" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>::testing::Test<sp/>{</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="keyword">protected</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="15" refid="dc/dfc/class_camera_im_gui_integration_test_1aadd4b1e1f2a54b36a10b781d696b9384" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dc/dfc/class_camera_im_gui_integration_test_1aadd4b1e1f2a54b36a10b781d696b9384" kindref="member">SetUp</ref>()</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Initialize<sp/>GLFW</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!glfwInit())<sp/>{</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>FAIL()<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Failed<sp/>to<sp/>initialize<sp/>GLFW&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Create<sp/>a<sp/>window<sp/>for<sp/>OpenGL<sp/>context</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR,<sp/>3);</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR,<sp/>3);</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_OPENGL_PROFILE,<sp/>GLFW_OPENGL_CORE_PROFILE);</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_OPENGL_FORWARD_COMPAT,<sp/>GL_TRUE);</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_VISIBLE,<sp/>GLFW_FALSE);</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="dc/dfc/class_camera_im_gui_integration_test_1aae61243688bc40befb0b8c953a55338c" kindref="member">window</ref><sp/>=<sp/>glfwCreateWindow(800,<sp/>600,<sp/></highlight><highlight class="stringliteral">&quot;Test<sp/>Window&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!<ref refid="dc/dfc/class_camera_im_gui_integration_test_1aae61243688bc40befb0b8c953a55338c" kindref="member">window</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwTerminate();</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>FAIL()<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Failed<sp/>to<sp/>create<sp/>GLFW<sp/>window&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwMakeContextCurrent(<ref refid="dc/dfc/class_camera_im_gui_integration_test_1aae61243688bc40befb0b8c953a55338c" kindref="member">window</ref>);</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Initialize<sp/>ImGui</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IMGUI_CHECKVERSION();</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ImGui::CreateContext();</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ImGui_ImplGlfw_InitForOpenGL(<ref refid="dc/dfc/class_camera_im_gui_integration_test_1aae61243688bc40befb0b8c953a55338c" kindref="member">window</ref>,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ImGui_ImplOpenGL3_Init(</highlight><highlight class="stringliteral">&quot;#version<sp/>330&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Create<sp/>viewport</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="dc/dfc/class_camera_im_gui_integration_test_1a5fb76ca729650b96f187e3d2693d3a13" kindref="member">viewport</ref><sp/>=<sp/>std::make_unique&lt;Viewport3D&gt;();</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="dc/dfc/class_camera_im_gui_integration_test_1a165e134d56d44f4ba55e4df78d09f8d7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dc/dfc/class_camera_im_gui_integration_test_1a165e134d56d44f4ba55e4df78d09f8d7" kindref="member">TearDown</ref>()</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="dc/dfc/class_camera_im_gui_integration_test_1a5fb76ca729650b96f187e3d2693d3a13" kindref="member">viewport</ref>.reset();</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ImGui_ImplOpenGL3_Shutdown();</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ImGui_ImplGlfw_Shutdown();</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ImGui::DestroyContext();</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="dc/dfc/class_camera_im_gui_integration_test_1aae61243688bc40befb0b8c953a55338c" kindref="member">window</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwDestroyWindow(<ref refid="dc/dfc/class_camera_im_gui_integration_test_1aae61243688bc40befb0b8c953a55338c" kindref="member">window</ref>);</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwTerminate();</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59" refid="dc/dfc/class_camera_im_gui_integration_test_1aae61243688bc40befb0b8c953a55338c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>GLFWwindow*<sp/><ref refid="dc/dfc/class_camera_im_gui_integration_test_1aae61243688bc40befb0b8c953a55338c" kindref="member">window</ref><sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="60" refid="dc/dfc/class_camera_im_gui_integration_test_1a5fb76ca729650b96f187e3d2693d3a13" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::unique_ptr&lt;Viewport3D&gt;<sp/><ref refid="dc/dfc/class_camera_im_gui_integration_test_1a5fb76ca729650b96f187e3d2693d3a13" kindref="member">viewport</ref>;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>1:<sp/>Viewport<sp/>has<sp/>camera<sp/>and<sp/>input<sp/>manager<sp/>after<sp/>construction</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="d0/d10/test__camera__imgui__integration_8cpp_1ac54dc443a8d2fdb7ab3384d3b47149b1" refkind="member"><highlight class="normal"><ref refid="d0/d10/test__camera__imgui__integration_8cpp_1ac54dc443a8d2fdb7ab3384d3b47149b1" kindref="member">TEST_F</ref>(<ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref>,<sp/>HasCameraAndInputManager)<sp/>{</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/>ASSERT_NE(viewport-&gt;getCamera(),<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/>ASSERT_NE(viewport-&gt;getInputManager(),<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>2:<sp/>Camera<sp/>starts<sp/>with<sp/>default<sp/>values</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70" refid="d0/d10/test__camera__imgui__integration_8cpp_1aab1a868847f6f16c3dc4fafe801fcbaa" refkind="member"><highlight class="normal"><ref refid="d0/d10/test__camera__imgui__integration_8cpp_1ac54dc443a8d2fdb7ab3384d3b47149b1" kindref="member">TEST_F</ref>(<ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref>,<sp/>CameraDefaultValues)<sp/>{</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>camera<sp/>=<sp/>viewport-&gt;getCamera();</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getAzimuth(),<sp/>0.0);</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getElevation(),<sp/>30.0);</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getDistance(),<sp/>5.0);</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(camera-&gt;getTarget(),<sp/>glm::vec3(0.0f,<sp/>0.0f,<sp/>0.0f));</highlight></codeline>
+<codeline lineno="77"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>3:<sp/>InputManager<sp/>starts<sp/>with<sp/>no<sp/>focus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="d0/d10/test__camera__imgui__integration_8cpp_1a9b1f479c1f5e3b10c2ccaa944e67ec55" refkind="member"><highlight class="normal"><ref refid="d0/d10/test__camera__imgui__integration_8cpp_1ac54dc443a8d2fdb7ab3384d3b47149b1" kindref="member">TEST_F</ref>(<ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref>,<sp/>InputManagerDefaultState)<sp/>{</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>inputManager<sp/>=<sp/>viewport-&gt;getInputManager();</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(inputManager-&gt;isViewportFocused());</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" kindref="member">InputManager::ControlMode::None</ref>);</highlight></codeline>
+<codeline lineno="85"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>4:<sp/>Camera<sp/>can<sp/>be<sp/>manipulated<sp/>directly</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88" refid="d0/d10/test__camera__imgui__integration_8cpp_1abd2d4c58d60490847b5cab94554ee554" refkind="member"><highlight class="normal"><ref refid="d0/d10/test__camera__imgui__integration_8cpp_1ac54dc443a8d2fdb7ab3384d3b47149b1" kindref="member">TEST_F</ref>(<ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref>,<sp/>DirectCameraManipulation)<sp/>{</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>camera<sp/>=<sp/>viewport-&gt;getCamera();</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;setAzimuth(45.0);</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;setElevation(20.0);</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;setDistance(10.0);</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getAzimuth(),<sp/>45.0);</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getElevation(),<sp/>20.0);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getDistance(),<sp/>10.0);</highlight></codeline>
+<codeline lineno="98"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>5:<sp/>InputManager<sp/>callbacks<sp/>trigger<sp/>camera<sp/>updates</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101" refid="d0/d10/test__camera__imgui__integration_8cpp_1a0d6761348ae9203f041e0a302022e0a6" refkind="member"><highlight class="normal"><ref refid="d0/d10/test__camera__imgui__integration_8cpp_1ac54dc443a8d2fdb7ab3384d3b47149b1" kindref="member">TEST_F</ref>(<ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref>,<sp/>InputCallbacksTriggerCameraUpdates)<sp/>{</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>camera<sp/>=<sp/>viewport-&gt;getCamera();</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>inputManager<sp/>=<sp/>viewport-&gt;getInputManager();</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Store<sp/>initial<sp/>values</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>initialAzimuth<sp/>=<sp/>camera-&gt;getAzimuth();</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>initialElevation<sp/>=<sp/>camera-&gt;getElevation();</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>initialDistance<sp/>=<sp/>camera-&gt;getDistance();</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>initialTarget<sp/>=<sp/>camera-&gt;getTarget();</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Enable<sp/>viewport<sp/>focus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Test<sp/>rotation<sp/>callback</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonDown(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" kindref="member">InputManager::MouseButton::Left</ref>,<sp/>100.0,<sp/>100.0,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseMove(110.0,<sp/>95.0);</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(camera-&gt;getAzimuth(),<sp/>initialAzimuth);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(camera-&gt;getElevation(),<sp/>initialElevation);</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getDistance(),<sp/>initialDistance);<sp/><sp/></highlight><highlight class="comment">//<sp/>Distance<sp/>unchanged</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonUp(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" kindref="member">InputManager::MouseButton::Left</ref>);</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Test<sp/>zoom<sp/>callback</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>azimuthAfterRotate<sp/>=<sp/>camera-&gt;getAzimuth();</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseScroll(1.0);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(camera-&gt;getDistance(),<sp/>initialDistance);</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getAzimuth(),<sp/>azimuthAfterRotate);<sp/><sp/></highlight><highlight class="comment">//<sp/>Azimuth<sp/>unchanged</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Test<sp/>pan<sp/>callback</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonDown(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847ab1ca34f82e83c52b010f86955f264e05" kindref="member">InputManager::MouseButton::Middle</ref>,<sp/>100.0,<sp/>100.0,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseMove(110.0,<sp/>110.0);</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(camera-&gt;getTarget(),<sp/>initialTarget);</highlight></codeline>
+<codeline lineno="136"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>6:<sp/>Camera<sp/>debug<sp/>panel<sp/>visibility<sp/>toggle</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="139" refid="d0/d10/test__camera__imgui__integration_8cpp_1a35466cad50dfe3af245ec20e0f2b8964" refkind="member"><highlight class="normal"><ref refid="d0/d10/test__camera__imgui__integration_8cpp_1ac54dc443a8d2fdb7ab3384d3b47149b1" kindref="member">TEST_F</ref>(<ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref>,<sp/>CameraDebugPanelToggle)<sp/>{</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(viewport-&gt;isShowingCameraDebug());<sp/><sp/></highlight><highlight class="comment">//<sp/>Default<sp/>is<sp/>true</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/>viewport-&gt;setShowCameraDebug(</highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(viewport-&gt;isShowingCameraDebug());</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/>viewport-&gt;setShowCameraDebug(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(viewport-&gt;isShowingCameraDebug());</highlight></codeline>
+<codeline lineno="147"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>7:<sp/>Camera<sp/>reset<sp/>functionality</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="150" refid="d0/d10/test__camera__imgui__integration_8cpp_1aa6fb986a91007bc92cfd30ee6ce749d0" refkind="member"><highlight class="normal"><ref refid="d0/d10/test__camera__imgui__integration_8cpp_1ac54dc443a8d2fdb7ab3384d3b47149b1" kindref="member">TEST_F</ref>(<ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref>,<sp/>CameraResetFunctionality)<sp/>{</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>camera<sp/>=<sp/>viewport-&gt;getCamera();</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Modify<sp/>camera</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;setAzimuth(90.0);</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;setElevation(45.0);</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;setDistance(15.0);</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;pan(5.0,<sp/>5.0);</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(camera-&gt;getAzimuth(),<sp/>0.0);</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(camera-&gt;getElevation(),<sp/>30.0);</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(camera-&gt;getDistance(),<sp/>5.0);</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Reset</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;reset();</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getAzimuth(),<sp/>0.0);</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getElevation(),<sp/>30.0);</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getDistance(),<sp/>5.0);</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(camera-&gt;getTarget(),<sp/>glm::vec3(0.0f,<sp/>0.0f,<sp/>0.0f));</highlight></codeline>
+<codeline lineno="170"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight></codeline>
+<codeline lineno="172"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>8:<sp/>Camera<sp/>frame<sp/>object<sp/>functionality</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="173" refid="d0/d10/test__camera__imgui__integration_8cpp_1add871d5f93e10dba1ef21067e03656fa" refkind="member"><highlight class="normal"><ref refid="d0/d10/test__camera__imgui__integration_8cpp_1ac54dc443a8d2fdb7ab3384d3b47149b1" kindref="member">TEST_F</ref>(<ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref>,<sp/>CameraFrameObject)<sp/>{</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>camera<sp/>=<sp/>viewport-&gt;getCamera();</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Frame<sp/>an<sp/>object<sp/>at<sp/>a<sp/>specific<sp/>position<sp/>with<sp/>specific<sp/>radius</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>objectCenter(5.0f,<sp/>3.0f,<sp/>-2.0f);</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>objectRadius<sp/>=<sp/>8.0f;</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;frameObject(objectCenter,<sp/>objectRadius);</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Target<sp/>should<sp/>be<sp/>at<sp/>object<sp/>center</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(camera-&gt;getTarget(),<sp/>objectCenter);</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Distance<sp/>should<sp/>be<sp/>calculated<sp/>to<sp/>fit<sp/>the<sp/>object<sp/>(radius<sp/>/<sp/>tan(FOV/2)<sp/>*<sp/>1.2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>FOV<sp/>default<sp/>is<sp/>45°,<sp/>so<sp/>tan(22.5°)<sp/>≈<sp/>0.4142</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Expected<sp/>distance<sp/>≈<sp/>8.0<sp/>/<sp/>0.4142<sp/>*<sp/>1.2<sp/>≈<sp/>23.16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(camera-&gt;getDistance(),<sp/>20.0);</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_LT(camera-&gt;getDistance(),<sp/>30.0);</highlight></codeline>
+<codeline lineno="190"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"></highlight></codeline>
+<codeline lineno="192"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>9:<sp/>InputManager<sp/>sensitivity<sp/>settings</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="193" refid="d0/d10/test__camera__imgui__integration_8cpp_1afeaddf5a383fdc5d110e2787d19b35d8" refkind="member"><highlight class="normal"><ref refid="d0/d10/test__camera__imgui__integration_8cpp_1ac54dc443a8d2fdb7ab3384d3b47149b1" kindref="member">TEST_F</ref>(<ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref>,<sp/>InputManagerSensitivitySettings)<sp/>{</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>inputManager<sp/>=<sp/>viewport-&gt;getInputManager();</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Default<sp/>sensitivities</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(inputManager-&gt;getRotateSensitivity(),<sp/>0.5);</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(inputManager-&gt;getZoomSensitivity(),<sp/>0.1);</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(inputManager-&gt;getPanSensitivity(),<sp/>0.002);</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Modify<sp/>sensitivities</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setRotateSensitivity(1.0);</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setZoomSensitivity(0.2);</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setPanSensitivity(0.005);</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(inputManager-&gt;getRotateSensitivity(),<sp/>1.0);</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(inputManager-&gt;getZoomSensitivity(),<sp/>0.2);</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(inputManager-&gt;getPanSensitivity(),<sp/>0.005);</highlight></codeline>
+<codeline lineno="209"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"></highlight></codeline>
+<codeline lineno="211"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>10:<sp/>Integration<sp/>test<sp/>-<sp/>complete<sp/>workflow</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="212" refid="d0/d10/test__camera__imgui__integration_8cpp_1a90408d84e56864aa7388f813e051a232" refkind="member"><highlight class="normal"><ref refid="d0/d10/test__camera__imgui__integration_8cpp_1ac54dc443a8d2fdb7ab3384d3b47149b1" kindref="member">TEST_F</ref>(<ref refid="dc/dfc/class_camera_im_gui_integration_test" kindref="compound">CameraImGuiIntegrationTest</ref>,<sp/>CompleteWorkflow)<sp/>{</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>camera<sp/>=<sp/>viewport-&gt;getCamera();</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>inputManager<sp/>=<sp/>viewport-&gt;getInputManager();</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>1.<sp/>Start<sp/>with<sp/>default<sp/>camera</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getAzimuth(),<sp/>0.0);</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>2.<sp/>Enable<sp/>viewport<sp/>focus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(inputManager-&gt;isViewportFocused());</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>3.<sp/>Perform<sp/>rotation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonDown(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" kindref="member">InputManager::MouseButton::Left</ref>,<sp/>100.0,<sp/>100.0,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da8d2de5368588552fbae54044ac5c7b3d" kindref="member">InputManager::ControlMode::Rotate</ref>);</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseMove(120.0,<sp/>90.0);</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>azimuthAfterRotate<sp/>=<sp/>camera-&gt;getAzimuth();</highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(azimuthAfterRotate,<sp/>0.0);<sp/><sp/></highlight><highlight class="comment">//<sp/>Azimuth<sp/>increased</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="231"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonUp(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" kindref="member">InputManager::MouseButton::Left</ref>);</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" kindref="member">InputManager::ControlMode::None</ref>);</highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>4.<sp/>Perform<sp/>zoom</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>distanceBefore<sp/>=<sp/>camera-&gt;getDistance();</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseScroll(-1.0);<sp/><sp/></highlight><highlight class="comment">//<sp/>Zoom<sp/>out</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(camera-&gt;getDistance(),<sp/>distanceBefore);</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>5.<sp/>Perform<sp/>pan</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/>targetBefore<sp/>=<sp/>camera-&gt;getTarget();</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonDown(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847ab1ca34f82e83c52b010f86955f264e05" kindref="member">InputManager::MouseButton::Middle</ref>,<sp/>100.0,<sp/>100.0,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36daf6d4a17b27da35c2d90ce13801f36782" kindref="member">InputManager::ControlMode::Pan</ref>);</highlight></codeline>
+<codeline lineno="243"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="244"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseMove(110.0,<sp/>110.0);</highlight></codeline>
+<codeline lineno="245"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(camera-&gt;getTarget(),<sp/>targetBefore);</highlight></codeline>
+<codeline lineno="246"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="247"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;onMouseButtonUp(<ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847ab1ca34f82e83c52b010f86955f264e05" kindref="member">InputManager::MouseButton::Middle</ref>);</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="249"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>6.<sp/>Frame<sp/>an<sp/>object</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="250"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;frameObject(glm::vec3(0.0f,<sp/>5.0f,<sp/>0.0f),<sp/>3.0f);</highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(camera-&gt;getTarget().y,<sp/>5.0f);</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>7.<sp/>Reset<sp/>to<sp/>defaults</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="254"><highlight class="normal"><sp/><sp/><sp/><sp/>camera-&gt;reset();</highlight></codeline>
+<codeline lineno="255"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_DOUBLE_EQ(camera-&gt;getAzimuth(),<sp/>0.0);</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(camera-&gt;getTarget(),<sp/>glm::vec3(0.0f,<sp/>0.0f,<sp/>0.0f));</highlight></codeline>
+<codeline lineno="257"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="258"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>8.<sp/>Lose<sp/>focus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="259"><highlight class="normal"><sp/><sp/><sp/><sp/>inputManager-&gt;setViewportFocused(</highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="260"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(inputManager-&gt;isViewportFocused());</highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(inputManager-&gt;getControlMode(),<sp/><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" kindref="member">InputManager::ControlMode::None</ref>);</highlight></codeline>
+<codeline lineno="262"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/renderer/test_camera_imgui_integration.cpp"/>
+  </compounddef>
+</doxygen>

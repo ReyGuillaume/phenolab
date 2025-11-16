@@ -1,0 +1,1109 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d8/db0/classphenolab_1_1_orbit_camera" kind="class" language="C++" prot="public">
+    <compoundname>phenolab::OrbitCamera</compoundname>
+    <includes refid="d5/def/_orbit_camera_8h" local="no">OrbitCamera.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1aa72be99508bd5d1b8ae281e91bab713a" prot="private" static="no" mutable="no">
+        <type>glm::vec3</type>
+        <definition>glm::vec3 phenolab::OrbitCamera::target_</definition>
+        <argsstring></argsstring>
+        <name>target_</name>
+        <qualifiedname>phenolab::OrbitCamera::target_</qualifiedname>
+        <briefdescription>
+<para>Point to orbit around. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="155" column="15" bodyfile="src/renderer/OrbitCamera.h" bodystart="155" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a040bcd4e5f483fc8195c7393b8ef7de1" compoundref="dd/dde/_orbit_camera_8cpp" startline="104" endline="115">frameObject</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" compoundref="dd/dde/_orbit_camera_8cpp" startline="31" endline="45">getPosition</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" compoundref="d5/def/_orbit_camera_8h" startline="40" endline="40">getTarget</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a9ae4f6ebaeddacdabe350f2aae569342" compoundref="dd/dde/_orbit_camera_8cpp" startline="62" endline="67">getViewMatrix</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" compoundref="dd/dde/_orbit_camera_8cpp" startline="9" endline="18">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" compoundref="dd/dde/_orbit_camera_8cpp" startline="20" endline="29">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a23f6cbae5b25114113b61f4abc5b9fce" compoundref="dd/dde/_orbit_camera_8cpp" startline="82" endline="95">pan</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a94bc71d7b11faec924c732fd14a9611a" compoundref="dd/dde/_orbit_camera_8cpp" startline="97" endline="102">reset</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aa92ae37a0fb7389ae7370920950176e7" compoundref="d5/def/_orbit_camera_8h" startline="77" endline="77">setTarget</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1a3fa1e296560a6ae1188220fde9babf57" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::distance_</definition>
+        <argsstring></argsstring>
+        <name>distance_</name>
+        <qualifiedname>phenolab::OrbitCamera::distance_</qualifiedname>
+        <briefdescription>
+<para>Distance from target. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="156" column="11" bodyfile="src/renderer/OrbitCamera.h" bodystart="156" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a040bcd4e5f483fc8195c7393b8ef7de1" compoundref="dd/dde/_orbit_camera_8cpp" startline="104" endline="115">frameObject</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" compoundref="d5/def/_orbit_camera_8h" startline="45" endline="45">getDistance</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" compoundref="dd/dde/_orbit_camera_8cpp" startline="31" endline="45">getPosition</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" compoundref="dd/dde/_orbit_camera_8cpp" startline="9" endline="18">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" compoundref="dd/dde/_orbit_camera_8cpp" startline="20" endline="29">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a23f6cbae5b25114113b61f4abc5b9fce" compoundref="dd/dde/_orbit_camera_8cpp" startline="82" endline="95">pan</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a94bc71d7b11faec924c732fd14a9611a" compoundref="dd/dde/_orbit_camera_8cpp" startline="97" endline="102">reset</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" compoundref="dd/dde/_orbit_camera_8cpp" startline="47" endline="49">setDistance</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1ae413b65ef953854c4738be36820bba88" compoundref="dd/dde/_orbit_camera_8cpp" startline="78" endline="80">zoom</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1aac4df05ab0b71e96193b9252d5663398" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::azimuth_</definition>
+        <argsstring></argsstring>
+        <name>azimuth_</name>
+        <qualifiedname>phenolab::OrbitCamera::azimuth_</qualifiedname>
+        <briefdescription>
+<para>Horizontal angle (degrees). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="157" column="11" bodyfile="src/renderer/OrbitCamera.h" bodystart="157" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a8bc2b9dd22a2fa00ced50b14552fb05e" compoundref="dd/dde/_orbit_camera_8cpp" startline="117" endline="129">calculateUpVector</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" compoundref="d5/def/_orbit_camera_8h" startline="50" endline="50">getAzimuth</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" compoundref="dd/dde/_orbit_camera_8cpp" startline="31" endline="45">getPosition</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" compoundref="dd/dde/_orbit_camera_8cpp" startline="9" endline="18">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" compoundref="dd/dde/_orbit_camera_8cpp" startline="20" endline="29">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a94bc71d7b11faec924c732fd14a9611a" compoundref="dd/dde/_orbit_camera_8cpp" startline="97" endline="102">reset</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1ad1034659f40092073825c89e7d17c9be" compoundref="dd/dde/_orbit_camera_8cpp" startline="73" endline="76">rotate</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1af60cf5006ab4ce6dd5ffb1a438365bc4" compoundref="dd/dde/_orbit_camera_8cpp" startline="51" endline="56">setAzimuth</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1a3bc532cfa9e73a79d57bd670fec70ed4" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::elevation_</definition>
+        <argsstring></argsstring>
+        <name>elevation_</name>
+        <qualifiedname>phenolab::OrbitCamera::elevation_</qualifiedname>
+        <briefdescription>
+<para>Vertical angle (degrees). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="158" column="11" bodyfile="src/renderer/OrbitCamera.h" bodystart="158" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a8bc2b9dd22a2fa00ced50b14552fb05e" compoundref="dd/dde/_orbit_camera_8cpp" startline="117" endline="129">calculateUpVector</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" compoundref="d5/def/_orbit_camera_8h" startline="55" endline="55">getElevation</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" compoundref="dd/dde/_orbit_camera_8cpp" startline="31" endline="45">getPosition</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" compoundref="dd/dde/_orbit_camera_8cpp" startline="9" endline="18">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" compoundref="dd/dde/_orbit_camera_8cpp" startline="20" endline="29">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a94bc71d7b11faec924c732fd14a9611a" compoundref="dd/dde/_orbit_camera_8cpp" startline="97" endline="102">reset</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1ad1034659f40092073825c89e7d17c9be" compoundref="dd/dde/_orbit_camera_8cpp" startline="73" endline="76">rotate</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" compoundref="dd/dde/_orbit_camera_8cpp" startline="58" endline="60">setElevation</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1ae30c75f78c0326c73d328eaedfd3822f" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::fov_</definition>
+        <argsstring></argsstring>
+        <name>fov_</name>
+        <qualifiedname>phenolab::OrbitCamera::fov_</qualifiedname>
+        <briefdescription>
+<para>Field of view (degrees). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="160" column="11" bodyfile="src/renderer/OrbitCamera.h" bodystart="160" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a040bcd4e5f483fc8195c7393b8ef7de1" compoundref="dd/dde/_orbit_camera_8cpp" startline="104" endline="115">frameObject</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aea60dd0c6400cfdae80772a3c632d907" compoundref="d5/def/_orbit_camera_8h" startline="60" endline="60">getFOV</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a701537f8292bfac00d0aa4c133d05c19" compoundref="dd/dde/_orbit_camera_8cpp" startline="69" endline="71">getProjectionMatrix</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" compoundref="dd/dde/_orbit_camera_8cpp" startline="9" endline="18">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" compoundref="dd/dde/_orbit_camera_8cpp" startline="20" endline="29">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aa0eef601d04bd0d2f3341b22414cf5a0" compoundref="d5/def/_orbit_camera_8h" startline="97" endline="97">setFOV</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1ab87cc75231fb37425faac17c9152f65f" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::nearPlane_</definition>
+        <argsstring></argsstring>
+        <name>nearPlane_</name>
+        <qualifiedname>phenolab::OrbitCamera::nearPlane_</qualifiedname>
+        <briefdescription>
+<para>Near clipping plane. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="161" column="11" bodyfile="src/renderer/OrbitCamera.h" bodystart="161" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a10df139c40d268ba93e61d934c541d61" compoundref="d5/def/_orbit_camera_8h" startline="65" endline="65">getNearPlane</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a701537f8292bfac00d0aa4c133d05c19" compoundref="dd/dde/_orbit_camera_8cpp" startline="69" endline="71">getProjectionMatrix</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" compoundref="dd/dde/_orbit_camera_8cpp" startline="9" endline="18">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" compoundref="dd/dde/_orbit_camera_8cpp" startline="20" endline="29">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a1eb1e098ee1a9c38f201993fb95447e0" compoundref="d5/def/_orbit_camera_8h" startline="102" endline="105">setClippingPlanes</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1ad465553284bdb3f0164b026974c45451" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::farPlane_</definition>
+        <argsstring></argsstring>
+        <name>farPlane_</name>
+        <qualifiedname>phenolab::OrbitCamera::farPlane_</qualifiedname>
+        <briefdescription>
+<para>Far clipping plane. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="162" column="11" bodyfile="src/renderer/OrbitCamera.h" bodystart="162" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1abfccd0094a127be88d901bb60a913728" compoundref="d5/def/_orbit_camera_8h" startline="70" endline="70">getFarPlane</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a701537f8292bfac00d0aa4c133d05c19" compoundref="dd/dde/_orbit_camera_8cpp" startline="69" endline="71">getProjectionMatrix</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" compoundref="dd/dde/_orbit_camera_8cpp" startline="9" endline="18">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" compoundref="dd/dde/_orbit_camera_8cpp" startline="20" endline="29">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a1eb1e098ee1a9c38f201993fb95447e0" compoundref="d5/def/_orbit_camera_8h" startline="102" endline="105">setClippingPlanes</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1a66bf710164e36db28bffef26fa47bfae" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::MIN_DISTANCE</definition>
+        <argsstring></argsstring>
+        <name>MIN_DISTANCE</name>
+        <qualifiedname>phenolab::OrbitCamera::MIN_DISTANCE</qualifiedname>
+        <initializer>= 0.1f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="165" column="28" bodyfile="src/renderer/OrbitCamera.h" bodystart="165" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a040bcd4e5f483fc8195c7393b8ef7de1" compoundref="dd/dde/_orbit_camera_8cpp" startline="104" endline="115">frameObject</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" compoundref="dd/dde/_orbit_camera_8cpp" startline="20" endline="29">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" compoundref="dd/dde/_orbit_camera_8cpp" startline="47" endline="49">setDistance</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1a1b8bb418a0e02f8a50274ce1d7f4dad3" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::MAX_DISTANCE</definition>
+        <argsstring></argsstring>
+        <name>MAX_DISTANCE</name>
+        <qualifiedname>phenolab::OrbitCamera::MAX_DISTANCE</qualifiedname>
+        <initializer>= 1000.0f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="166" column="28" bodyfile="src/renderer/OrbitCamera.h" bodystart="166" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a040bcd4e5f483fc8195c7393b8ef7de1" compoundref="dd/dde/_orbit_camera_8cpp" startline="104" endline="115">frameObject</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" compoundref="dd/dde/_orbit_camera_8cpp" startline="20" endline="29">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" compoundref="dd/dde/_orbit_camera_8cpp" startline="47" endline="49">setDistance</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1a2142b89b9f1083bd3b82f7660f1de206" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::MIN_ELEVATION</definition>
+        <argsstring></argsstring>
+        <name>MIN_ELEVATION</name>
+        <qualifiedname>phenolab::OrbitCamera::MIN_ELEVATION</qualifiedname>
+        <initializer>= -89.0f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="167" column="28" bodyfile="src/renderer/OrbitCamera.h" bodystart="167" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" compoundref="dd/dde/_orbit_camera_8cpp" startline="20" endline="29">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" compoundref="dd/dde/_orbit_camera_8cpp" startline="58" endline="60">setElevation</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1a32f3b955fdae77189f8a501ca8cb64e8" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::MAX_ELEVATION</definition>
+        <argsstring></argsstring>
+        <name>MAX_ELEVATION</name>
+        <qualifiedname>phenolab::OrbitCamera::MAX_ELEVATION</qualifiedname>
+        <initializer>= 89.0f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="168" column="28" bodyfile="src/renderer/OrbitCamera.h" bodystart="168" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" compoundref="dd/dde/_orbit_camera_8cpp" startline="20" endline="29">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" compoundref="dd/dde/_orbit_camera_8cpp" startline="58" endline="60">setElevation</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1a49e3b2722b36a8d6d0dbb99e038f1260" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::DEFAULT_DISTANCE</definition>
+        <argsstring></argsstring>
+        <name>DEFAULT_DISTANCE</name>
+        <qualifiedname>phenolab::OrbitCamera::DEFAULT_DISTANCE</qualifiedname>
+        <initializer>= 5.0f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="171" column="28" bodyfile="src/renderer/OrbitCamera.h" bodystart="171" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" compoundref="dd/dde/_orbit_camera_8cpp" startline="9" endline="18">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a94bc71d7b11faec924c732fd14a9611a" compoundref="dd/dde/_orbit_camera_8cpp" startline="97" endline="102">reset</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1a5d6661e243f1ced84c380582dbd3a8ed" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::DEFAULT_AZIMUTH</definition>
+        <argsstring></argsstring>
+        <name>DEFAULT_AZIMUTH</name>
+        <qualifiedname>phenolab::OrbitCamera::DEFAULT_AZIMUTH</qualifiedname>
+        <initializer>= 0.0f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="172" column="28" bodyfile="src/renderer/OrbitCamera.h" bodystart="172" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" compoundref="dd/dde/_orbit_camera_8cpp" startline="9" endline="18">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a94bc71d7b11faec924c732fd14a9611a" compoundref="dd/dde/_orbit_camera_8cpp" startline="97" endline="102">reset</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1a74118d24e1e4da698a9624c969e72c36" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::DEFAULT_ELEVATION</definition>
+        <argsstring></argsstring>
+        <name>DEFAULT_ELEVATION</name>
+        <qualifiedname>phenolab::OrbitCamera::DEFAULT_ELEVATION</qualifiedname>
+        <initializer>= 30.0f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="173" column="28" bodyfile="src/renderer/OrbitCamera.h" bodystart="173" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" compoundref="dd/dde/_orbit_camera_8cpp" startline="9" endline="18">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a94bc71d7b11faec924c732fd14a9611a" compoundref="dd/dde/_orbit_camera_8cpp" startline="97" endline="102">reset</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1ae76787d72dc2c386882a54ccdc4b6de6" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::DEFAULT_FOV</definition>
+        <argsstring></argsstring>
+        <name>DEFAULT_FOV</name>
+        <qualifiedname>phenolab::OrbitCamera::DEFAULT_FOV</qualifiedname>
+        <initializer>= 45.0f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="174" column="28" bodyfile="src/renderer/OrbitCamera.h" bodystart="174" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" compoundref="dd/dde/_orbit_camera_8cpp" startline="9" endline="18">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" compoundref="dd/dde/_orbit_camera_8cpp" startline="20" endline="29">OrbitCamera</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1afaeeea058e1f7094ba7171fa6d908bd8" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::DEFAULT_NEAR</definition>
+        <argsstring></argsstring>
+        <name>DEFAULT_NEAR</name>
+        <qualifiedname>phenolab::OrbitCamera::DEFAULT_NEAR</qualifiedname>
+        <initializer>= 0.1f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="175" column="28" bodyfile="src/renderer/OrbitCamera.h" bodystart="175" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" compoundref="dd/dde/_orbit_camera_8cpp" startline="9" endline="18">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" compoundref="dd/dde/_orbit_camera_8cpp" startline="20" endline="29">OrbitCamera</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/db0/classphenolab_1_1_orbit_camera_1a086ca972583d6b9c91fe62bc6bcbb087" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::DEFAULT_FAR</definition>
+        <argsstring></argsstring>
+        <name>DEFAULT_FAR</name>
+        <qualifiedname>phenolab::OrbitCamera::DEFAULT_FAR</qualifiedname>
+        <initializer>= 1000.0f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="176" column="28" bodyfile="src/renderer/OrbitCamera.h" bodystart="176" bodyend="-1"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" compoundref="dd/dde/_orbit_camera_8cpp" startline="9" endline="18">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" compoundref="dd/dde/_orbit_camera_8cpp" startline="20" endline="29">OrbitCamera</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::OrbitCamera::OrbitCamera</definition>
+        <argsstring>()</argsstring>
+        <name>OrbitCamera</name>
+        <qualifiedname>phenolab::OrbitCamera::OrbitCamera</qualifiedname>
+        <briefdescription>
+<para>Construct camera with default parameters. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="19" column="5" bodyfile="src/renderer/OrbitCamera.cpp" bodystart="9" bodyend="18"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aac4df05ab0b71e96193b9252d5663398" compoundref="d5/def/_orbit_camera_8h" startline="157">azimuth_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a5d6661e243f1ced84c380582dbd3a8ed" compoundref="d5/def/_orbit_camera_8h" startline="172">DEFAULT_AZIMUTH</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a49e3b2722b36a8d6d0dbb99e038f1260" compoundref="d5/def/_orbit_camera_8h" startline="171">DEFAULT_DISTANCE</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a74118d24e1e4da698a9624c969e72c36" compoundref="d5/def/_orbit_camera_8h" startline="173">DEFAULT_ELEVATION</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a086ca972583d6b9c91fe62bc6bcbb087" compoundref="d5/def/_orbit_camera_8h" startline="176">DEFAULT_FAR</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ae76787d72dc2c386882a54ccdc4b6de6" compoundref="d5/def/_orbit_camera_8h" startline="174">DEFAULT_FOV</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1afaeeea058e1f7094ba7171fa6d908bd8" compoundref="d5/def/_orbit_camera_8h" startline="175">DEFAULT_NEAR</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3fa1e296560a6ae1188220fde9babf57" compoundref="d5/def/_orbit_camera_8h" startline="156">distance_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3bc532cfa9e73a79d57bd670fec70ed4" compoundref="d5/def/_orbit_camera_8h" startline="158">elevation_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ad465553284bdb3f0164b026974c45451" compoundref="d5/def/_orbit_camera_8h" startline="162">farPlane_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ae30c75f78c0326c73d328eaedfd3822f" compoundref="d5/def/_orbit_camera_8h" startline="160">fov_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ab87cc75231fb37425faac17c9152f65f" compoundref="d5/def/_orbit_camera_8h" startline="161">nearPlane_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aa72be99508bd5d1b8ae281e91bab713a" compoundref="d5/def/_orbit_camera_8h" startline="155">target_</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::OrbitCamera::OrbitCamera</definition>
+        <argsstring>(const glm::vec3 &amp;target, float distance, float azimuth, float elevation)</argsstring>
+        <name>OrbitCamera</name>
+        <qualifiedname>phenolab::OrbitCamera::OrbitCamera</qualifiedname>
+        <param>
+          <type>const glm::vec3 &amp;</type>
+          <declname>target</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>distance</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>azimuth</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>elevation</declname>
+        </param>
+        <briefdescription>
+<para>Construct camera with specific parameters. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>target</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Point to orbit around (world space) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>distance</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Distance from target </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>azimuth</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Horizontal rotation angle in degrees (yaw) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>elevation</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Vertical rotation angle in degrees (pitch) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="28" column="5" bodyfile="src/renderer/OrbitCamera.cpp" bodystart="20" bodyend="29"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aac4df05ab0b71e96193b9252d5663398" compoundref="d5/def/_orbit_camera_8h" startline="157">azimuth_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a6dbc02ca560401d928c79efdc560ed7d" compoundref="dd/dde/_orbit_camera_8cpp" startline="131" endline="133">clamp</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a086ca972583d6b9c91fe62bc6bcbb087" compoundref="d5/def/_orbit_camera_8h" startline="176">DEFAULT_FAR</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ae76787d72dc2c386882a54ccdc4b6de6" compoundref="d5/def/_orbit_camera_8h" startline="174">DEFAULT_FOV</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1afaeeea058e1f7094ba7171fa6d908bd8" compoundref="d5/def/_orbit_camera_8h" startline="175">DEFAULT_NEAR</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3fa1e296560a6ae1188220fde9babf57" compoundref="d5/def/_orbit_camera_8h" startline="156">distance_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3bc532cfa9e73a79d57bd670fec70ed4" compoundref="d5/def/_orbit_camera_8h" startline="158">elevation_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ad465553284bdb3f0164b026974c45451" compoundref="d5/def/_orbit_camera_8h" startline="162">farPlane_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ae30c75f78c0326c73d328eaedfd3822f" compoundref="d5/def/_orbit_camera_8h" startline="160">fov_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a1b8bb418a0e02f8a50274ce1d7f4dad3" compoundref="d5/def/_orbit_camera_8h" startline="166">MAX_DISTANCE</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a32f3b955fdae77189f8a501ca8cb64e8" compoundref="d5/def/_orbit_camera_8h" startline="168">MAX_ELEVATION</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a66bf710164e36db28bffef26fa47bfae" compoundref="d5/def/_orbit_camera_8h" startline="165">MIN_DISTANCE</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a2142b89b9f1083bd3b82f7660f1de206" compoundref="d5/def/_orbit_camera_8h" startline="167">MIN_ELEVATION</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ab87cc75231fb37425faac17c9152f65f" compoundref="d5/def/_orbit_camera_8h" startline="161">nearPlane_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aa72be99508bd5d1b8ae281e91bab713a" compoundref="d5/def/_orbit_camera_8h" startline="155">target_</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>glm::vec3</type>
+        <definition>glm::vec3 phenolab::OrbitCamera::getPosition</definition>
+        <argsstring>() const</argsstring>
+        <name>getPosition</name>
+        <qualifiedname>phenolab::OrbitCamera::getPosition</qualifiedname>
+        <briefdescription>
+<para>Get camera position in world space. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="35" column="15" bodyfile="src/renderer/OrbitCamera.cpp" bodystart="31" bodyend="45"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aac4df05ab0b71e96193b9252d5663398" compoundref="d5/def/_orbit_camera_8h" startline="157">azimuth_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3fa1e296560a6ae1188220fde9babf57" compoundref="d5/def/_orbit_camera_8h" startline="156">distance_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3bc532cfa9e73a79d57bd670fec70ed4" compoundref="d5/def/_orbit_camera_8h" startline="158">elevation_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aa72be99508bd5d1b8ae281e91bab713a" compoundref="d5/def/_orbit_camera_8h" startline="155">target_</references>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a9ae4f6ebaeddacdabe350f2aae569342" compoundref="dd/dde/_orbit_camera_8cpp" startline="62" endline="67">getViewMatrix</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a23f6cbae5b25114113b61f4abc5b9fce" compoundref="dd/dde/_orbit_camera_8cpp" startline="82" endline="95">pan</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a7bbbb6b8ec3abba0f043790eb5822223" compoundref="dc/db1/test__orbitcamera_8cpp" startline="198" endline="212">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1afba2e573f3c8de537b9d9dd71e9a35d9" compoundref="dc/db1/test__orbitcamera_8cpp" startline="49" endline="69">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a47a18506ed5774de0206e00750297728" compoundref="dc/db1/test__orbitcamera_8cpp" startline="158" endline="177">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a75d45ff75f391a9fd28ad5dee493b51a" compoundref="dc/db1/test__orbitcamera_8cpp" startline="117" endline="133">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>glm::vec3</type>
+        <definition>glm::vec3 phenolab::OrbitCamera::getTarget</definition>
+        <argsstring>() const</argsstring>
+        <name>getTarget</name>
+        <qualifiedname>phenolab::OrbitCamera::getTarget</qualifiedname>
+        <briefdescription>
+<para>Get target point (center of orbit). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="40" column="15" bodyfile="src/renderer/OrbitCamera.h" bodystart="40" bodyend="40"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aa72be99508bd5d1b8ae281e91bab713a" compoundref="d5/def/_orbit_camera_8h" startline="155">target_</references>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" compoundref="dc/db1/test__orbitcamera_8cpp" startline="27" endline="35">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a7fa3ed161f95ea52ce37769997b0c1e4" compoundref="dc/db1/test__orbitcamera_8cpp" startline="234" endline="248">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a7bbbb6b8ec3abba0f043790eb5822223" compoundref="dc/db1/test__orbitcamera_8cpp" startline="198" endline="212">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1ae099cb01d6040554bcf8b612b1bcb15d" compoundref="dc/db1/test__orbitcamera_8cpp" startline="38" endline="46">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a5c112eed22a9dc79964bb1ac759cab1b" compoundref="dc/db1/test__orbitcamera_8cpp" startline="215" endline="231">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a47a18506ed5774de0206e00750297728" compoundref="dc/db1/test__orbitcamera_8cpp" startline="158" endline="177">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::getDistance</definition>
+        <argsstring>() const</argsstring>
+        <name>getDistance</name>
+        <qualifiedname>phenolab::OrbitCamera::getDistance</qualifiedname>
+        <briefdescription>
+<para>Get distance from target. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="45" column="11" bodyfile="src/renderer/OrbitCamera.h" bodystart="45" bodyend="45"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3fa1e296560a6ae1188220fde9babf57" compoundref="d5/def/_orbit_camera_8h" startline="156">distance_</references>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" compoundref="dc/db1/test__orbitcamera_8cpp" startline="27" endline="35">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a18ec24949841be66c979060da0995445" compoundref="dc/db1/test__orbitcamera_8cpp" startline="96" endline="114">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a7fa3ed161f95ea52ce37769997b0c1e4" compoundref="dc/db1/test__orbitcamera_8cpp" startline="234" endline="248">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1ae099cb01d6040554bcf8b612b1bcb15d" compoundref="dc/db1/test__orbitcamera_8cpp" startline="38" endline="46">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a5c112eed22a9dc79964bb1ac759cab1b" compoundref="dc/db1/test__orbitcamera_8cpp" startline="215" endline="231">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a4e0824843993c1df176f8a33606cd044" compoundref="dc/db1/test__orbitcamera_8cpp" startline="180" endline="195">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::getAzimuth</definition>
+        <argsstring>() const</argsstring>
+        <name>getAzimuth</name>
+        <qualifiedname>phenolab::OrbitCamera::getAzimuth</qualifiedname>
+        <briefdescription>
+<para>Get azimuth angle in degrees. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="50" column="11" bodyfile="src/renderer/OrbitCamera.h" bodystart="50" bodyend="50"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aac4df05ab0b71e96193b9252d5663398" compoundref="d5/def/_orbit_camera_8h" startline="157">azimuth_</references>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1afe5066fdd6980f7417bbcd66ae66ebed" compoundref="dc/db1/test__orbitcamera_8cpp" startline="266" endline="280">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" compoundref="dc/db1/test__orbitcamera_8cpp" startline="27" endline="35">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1ae099cb01d6040554bcf8b612b1bcb15d" compoundref="dc/db1/test__orbitcamera_8cpp" startline="38" endline="46">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a5c112eed22a9dc79964bb1ac759cab1b" compoundref="dc/db1/test__orbitcamera_8cpp" startline="215" endline="231">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a47a18506ed5774de0206e00750297728" compoundref="dc/db1/test__orbitcamera_8cpp" startline="158" endline="177">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::getElevation</definition>
+        <argsstring>() const</argsstring>
+        <name>getElevation</name>
+        <qualifiedname>phenolab::OrbitCamera::getElevation</qualifiedname>
+        <briefdescription>
+<para>Get elevation angle in degrees. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="55" column="11" bodyfile="src/renderer/OrbitCamera.h" bodystart="55" bodyend="55"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3bc532cfa9e73a79d57bd670fec70ed4" compoundref="d5/def/_orbit_camera_8h" startline="158">elevation_</references>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" compoundref="dc/db1/test__orbitcamera_8cpp" startline="27" endline="35">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1af48da088d0ad9aaacf539a91ddca9937" compoundref="dc/db1/test__orbitcamera_8cpp" startline="72" endline="93">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1ae099cb01d6040554bcf8b612b1bcb15d" compoundref="dc/db1/test__orbitcamera_8cpp" startline="38" endline="46">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a5c112eed22a9dc79964bb1ac759cab1b" compoundref="dc/db1/test__orbitcamera_8cpp" startline="215" endline="231">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a47a18506ed5774de0206e00750297728" compoundref="dc/db1/test__orbitcamera_8cpp" startline="158" endline="177">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1aea60dd0c6400cfdae80772a3c632d907" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::getFOV</definition>
+        <argsstring>() const</argsstring>
+        <name>getFOV</name>
+        <qualifiedname>phenolab::OrbitCamera::getFOV</qualifiedname>
+        <briefdescription>
+<para>Get field of view in degrees. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="60" column="11" bodyfile="src/renderer/OrbitCamera.h" bodystart="60" bodyend="60"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ae30c75f78c0326c73d328eaedfd3822f" compoundref="d5/def/_orbit_camera_8h" startline="160">fov_</references>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1ac7ebe2507f1b22216274fd8012361eb5" compoundref="dc/db1/test__orbitcamera_8cpp" startline="27" endline="35">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1a10df139c40d268ba93e61d934c541d61" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::getNearPlane</definition>
+        <argsstring>() const</argsstring>
+        <name>getNearPlane</name>
+        <qualifiedname>phenolab::OrbitCamera::getNearPlane</qualifiedname>
+        <briefdescription>
+<para>Get near plane distance. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="65" column="11" bodyfile="src/renderer/OrbitCamera.h" bodystart="65" bodyend="65"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ab87cc75231fb37425faac17c9152f65f" compoundref="d5/def/_orbit_camera_8h" startline="161">nearPlane_</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1abfccd0094a127be88d901bb60a913728" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::getFarPlane</definition>
+        <argsstring>() const</argsstring>
+        <name>getFarPlane</name>
+        <qualifiedname>phenolab::OrbitCamera::getFarPlane</qualifiedname>
+        <briefdescription>
+<para>Get far plane distance. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="70" column="11" bodyfile="src/renderer/OrbitCamera.h" bodystart="70" bodyend="70"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ad465553284bdb3f0164b026974c45451" compoundref="d5/def/_orbit_camera_8h" startline="162">farPlane_</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1aa92ae37a0fb7389ae7370920950176e7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::OrbitCamera::setTarget</definition>
+        <argsstring>(const glm::vec3 &amp;target)</argsstring>
+        <name>setTarget</name>
+        <qualifiedname>phenolab::OrbitCamera::setTarget</qualifiedname>
+        <param>
+          <type>const glm::vec3 &amp;</type>
+          <declname>target</declname>
+        </param>
+        <briefdescription>
+<para>Set target point. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="77" column="10" bodyfile="src/renderer/OrbitCamera.h" bodystart="77" bodyend="77"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aa72be99508bd5d1b8ae281e91bab713a" compoundref="d5/def/_orbit_camera_8h" startline="155">target_</references>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a5c112eed22a9dc79964bb1ac759cab1b" compoundref="dc/db1/test__orbitcamera_8cpp" startline="215" endline="231">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::OrbitCamera::setDistance</definition>
+        <argsstring>(float distance)</argsstring>
+        <name>setDistance</name>
+        <qualifiedname>phenolab::OrbitCamera::setDistance</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>distance</declname>
+        </param>
+        <briefdescription>
+<para>Set distance from target (clamped to valid range). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="82" column="10" bodyfile="src/renderer/OrbitCamera.cpp" bodystart="47" bodyend="49"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a6dbc02ca560401d928c79efdc560ed7d" compoundref="dd/dde/_orbit_camera_8cpp" startline="131" endline="133">clamp</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3fa1e296560a6ae1188220fde9babf57" compoundref="d5/def/_orbit_camera_8h" startline="156">distance_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a1b8bb418a0e02f8a50274ce1d7f4dad3" compoundref="d5/def/_orbit_camera_8h" startline="166">MAX_DISTANCE</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a66bf710164e36db28bffef26fa47bfae" compoundref="d5/def/_orbit_camera_8h" startline="165">MIN_DISTANCE</references>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a18ec24949841be66c979060da0995445" compoundref="dc/db1/test__orbitcamera_8cpp" startline="96" endline="114">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a5c112eed22a9dc79964bb1ac759cab1b" compoundref="dc/db1/test__orbitcamera_8cpp" startline="215" endline="231">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a4e0824843993c1df176f8a33606cd044" compoundref="dc/db1/test__orbitcamera_8cpp" startline="180" endline="195">TEST</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1ae413b65ef953854c4738be36820bba88" compoundref="dd/dde/_orbit_camera_8cpp" startline="78" endline="80">zoom</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1af60cf5006ab4ce6dd5ffb1a438365bc4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::OrbitCamera::setAzimuth</definition>
+        <argsstring>(float azimuth)</argsstring>
+        <name>setAzimuth</name>
+        <qualifiedname>phenolab::OrbitCamera::setAzimuth</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>azimuth</declname>
+        </param>
+        <briefdescription>
+<para>Set azimuth angle in degrees. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="87" column="10" bodyfile="src/renderer/OrbitCamera.cpp" bodystart="51" bodyend="56"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aac4df05ab0b71e96193b9252d5663398" compoundref="d5/def/_orbit_camera_8h" startline="157">azimuth_</references>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1ad1034659f40092073825c89e7d17c9be" compoundref="dd/dde/_orbit_camera_8cpp" startline="73" endline="76">rotate</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1afe5066fdd6980f7417bbcd66ae66ebed" compoundref="dc/db1/test__orbitcamera_8cpp" startline="266" endline="280">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1afba2e573f3c8de537b9d9dd71e9a35d9" compoundref="dc/db1/test__orbitcamera_8cpp" startline="49" endline="69">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a5c112eed22a9dc79964bb1ac759cab1b" compoundref="dc/db1/test__orbitcamera_8cpp" startline="215" endline="231">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::OrbitCamera::setElevation</definition>
+        <argsstring>(float elevation)</argsstring>
+        <name>setElevation</name>
+        <qualifiedname>phenolab::OrbitCamera::setElevation</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>elevation</declname>
+        </param>
+        <briefdescription>
+<para>Set elevation angle in degrees (clamped to [-89, 89]). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="92" column="10" bodyfile="src/renderer/OrbitCamera.cpp" bodystart="58" bodyend="60"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a6dbc02ca560401d928c79efdc560ed7d" compoundref="dd/dde/_orbit_camera_8cpp" startline="131" endline="133">clamp</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3bc532cfa9e73a79d57bd670fec70ed4" compoundref="d5/def/_orbit_camera_8h" startline="158">elevation_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a32f3b955fdae77189f8a501ca8cb64e8" compoundref="d5/def/_orbit_camera_8h" startline="168">MAX_ELEVATION</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a2142b89b9f1083bd3b82f7660f1de206" compoundref="d5/def/_orbit_camera_8h" startline="167">MIN_ELEVATION</references>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1ad1034659f40092073825c89e7d17c9be" compoundref="dd/dde/_orbit_camera_8cpp" startline="73" endline="76">rotate</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1af48da088d0ad9aaacf539a91ddca9937" compoundref="dc/db1/test__orbitcamera_8cpp" startline="72" endline="93">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1ad0bfaf41d8c0111e61a94ec645920abb" compoundref="dc/db1/test__orbitcamera_8cpp" startline="283" endline="302">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1afba2e573f3c8de537b9d9dd71e9a35d9" compoundref="dc/db1/test__orbitcamera_8cpp" startline="49" endline="69">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a5c112eed22a9dc79964bb1ac759cab1b" compoundref="dc/db1/test__orbitcamera_8cpp" startline="215" endline="231">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1aa0eef601d04bd0d2f3341b22414cf5a0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::OrbitCamera::setFOV</definition>
+        <argsstring>(float fov)</argsstring>
+        <name>setFOV</name>
+        <qualifiedname>phenolab::OrbitCamera::setFOV</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>fov</declname>
+        </param>
+        <briefdescription>
+<para>Set field of view in degrees. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="97" column="10" bodyfile="src/renderer/OrbitCamera.h" bodystart="97" bodyend="97"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ae30c75f78c0326c73d328eaedfd3822f" compoundref="d5/def/_orbit_camera_8h" startline="160">fov_</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1a1eb1e098ee1a9c38f201993fb95447e0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::OrbitCamera::setClippingPlanes</definition>
+        <argsstring>(float nearPlane, float farPlane)</argsstring>
+        <name>setClippingPlanes</name>
+        <qualifiedname>phenolab::OrbitCamera::setClippingPlanes</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>nearPlane</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>farPlane</declname>
+        </param>
+        <briefdescription>
+<para>Set near and far plane distances. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="102" column="10" bodyfile="src/renderer/OrbitCamera.h" bodystart="102" bodyend="105"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ad465553284bdb3f0164b026974c45451" compoundref="d5/def/_orbit_camera_8h" startline="162">farPlane_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ab87cc75231fb37425faac17c9152f65f" compoundref="d5/def/_orbit_camera_8h" startline="161">nearPlane_</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1a9ae4f6ebaeddacdabe350f2aae569342" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>glm::mat4</type>
+        <definition>glm::mat4 phenolab::OrbitCamera::getViewMatrix</definition>
+        <argsstring>() const</argsstring>
+        <name>getViewMatrix</name>
+        <qualifiedname>phenolab::OrbitCamera::getViewMatrix</qualifiedname>
+        <briefdescription>
+<para>Get view matrix (world to camera space). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="112" column="15" bodyfile="src/renderer/OrbitCamera.cpp" bodystart="62" bodyend="67"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a8bc2b9dd22a2fa00ced50b14552fb05e" compoundref="dd/dde/_orbit_camera_8cpp" startline="117" endline="129">calculateUpVector</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" compoundref="dd/dde/_orbit_camera_8cpp" startline="31" endline="45">getPosition</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aa72be99508bd5d1b8ae281e91bab713a" compoundref="d5/def/_orbit_camera_8h" startline="155">target_</references>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1ad0bfaf41d8c0111e61a94ec645920abb" compoundref="dc/db1/test__orbitcamera_8cpp" startline="283" endline="302">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a88d29208929336a125f79ae19223d7f6" compoundref="dc/db1/test__orbitcamera_8cpp" startline="251" endline="263">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a75d45ff75f391a9fd28ad5dee493b51a" compoundref="dc/db1/test__orbitcamera_8cpp" startline="117" endline="133">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1a701537f8292bfac00d0aa4c133d05c19" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>glm::mat4</type>
+        <definition>glm::mat4 phenolab::OrbitCamera::getProjectionMatrix</definition>
+        <argsstring>(float aspectRatio) const</argsstring>
+        <name>getProjectionMatrix</name>
+        <qualifiedname>phenolab::OrbitCamera::getProjectionMatrix</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>aspectRatio</declname>
+        </param>
+        <briefdescription>
+<para>Get projection matrix (camera to clip space). </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>aspectRatio</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Width / height ratio </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="118" column="15" bodyfile="src/renderer/OrbitCamera.cpp" bodystart="69" bodyend="71"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ad465553284bdb3f0164b026974c45451" compoundref="d5/def/_orbit_camera_8h" startline="162">farPlane_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ae30c75f78c0326c73d328eaedfd3822f" compoundref="d5/def/_orbit_camera_8h" startline="160">fov_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ab87cc75231fb37425faac17c9152f65f" compoundref="d5/def/_orbit_camera_8h" startline="161">nearPlane_</references>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a88d29208929336a125f79ae19223d7f6" compoundref="dc/db1/test__orbitcamera_8cpp" startline="251" endline="263">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1af88937ab424c13d9e89b5cf657b8454f" compoundref="dc/db1/test__orbitcamera_8cpp" startline="136" endline="155">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1ad1034659f40092073825c89e7d17c9be" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::OrbitCamera::rotate</definition>
+        <argsstring>(float deltaAzimuth, float deltaElevation)</argsstring>
+        <name>rotate</name>
+        <qualifiedname>phenolab::OrbitCamera::rotate</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>deltaAzimuth</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>deltaElevation</declname>
+        </param>
+        <briefdescription>
+<para>Rotate camera around target. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>deltaAzimuth</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Change in azimuth (degrees) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>deltaElevation</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Change in elevation (degrees) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="127" column="10" bodyfile="src/renderer/OrbitCamera.cpp" bodystart="73" bodyend="76"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aac4df05ab0b71e96193b9252d5663398" compoundref="d5/def/_orbit_camera_8h" startline="157">azimuth_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3bc532cfa9e73a79d57bd670fec70ed4" compoundref="d5/def/_orbit_camera_8h" startline="158">elevation_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1af60cf5006ab4ce6dd5ffb1a438365bc4" compoundref="dd/dde/_orbit_camera_8cpp" startline="51" endline="56">setAzimuth</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" compoundref="dd/dde/_orbit_camera_8cpp" startline="58" endline="60">setElevation</references>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1ad0bfaf41d8c0111e61a94ec645920abb" compoundref="dc/db1/test__orbitcamera_8cpp" startline="283" endline="302">TEST</referencedby>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a47a18506ed5774de0206e00750297728" compoundref="dc/db1/test__orbitcamera_8cpp" startline="158" endline="177">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1ae413b65ef953854c4738be36820bba88" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::OrbitCamera::zoom</definition>
+        <argsstring>(float deltaDistance)</argsstring>
+        <name>zoom</name>
+        <qualifiedname>phenolab::OrbitCamera::zoom</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>deltaDistance</declname>
+        </param>
+        <briefdescription>
+<para>Zoom camera (change distance). </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>deltaDistance</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Change in distance (positive = zoom out) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="133" column="10" bodyfile="src/renderer/OrbitCamera.cpp" bodystart="78" bodyend="80"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3fa1e296560a6ae1188220fde9babf57" compoundref="d5/def/_orbit_camera_8h" startline="156">distance_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" compoundref="dd/dde/_orbit_camera_8cpp" startline="47" endline="49">setDistance</references>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a4e0824843993c1df176f8a33606cd044" compoundref="dc/db1/test__orbitcamera_8cpp" startline="180" endline="195">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1a23f6cbae5b25114113b61f4abc5b9fce" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::OrbitCamera::pan</definition>
+        <argsstring>(float deltaX, float deltaY)</argsstring>
+        <name>pan</name>
+        <qualifiedname>phenolab::OrbitCamera::pan</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>deltaX</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>deltaY</declname>
+        </param>
+        <briefdescription>
+<para>Pan camera (move target in screen space). </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>deltaX</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Horizontal movement </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>deltaY</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Vertical movement </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="140" column="10" bodyfile="src/renderer/OrbitCamera.cpp" bodystart="82" bodyend="95"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a8bc2b9dd22a2fa00ced50b14552fb05e" compoundref="dd/dde/_orbit_camera_8cpp" startline="117" endline="129">calculateUpVector</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3fa1e296560a6ae1188220fde9babf57" compoundref="d5/def/_orbit_camera_8h" startline="156">distance_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" compoundref="dd/dde/_orbit_camera_8cpp" startline="31" endline="45">getPosition</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aa72be99508bd5d1b8ae281e91bab713a" compoundref="d5/def/_orbit_camera_8h" startline="155">target_</references>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a7bbbb6b8ec3abba0f043790eb5822223" compoundref="dc/db1/test__orbitcamera_8cpp" startline="198" endline="212">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1a94bc71d7b11faec924c732fd14a9611a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::OrbitCamera::reset</definition>
+        <argsstring>()</argsstring>
+        <name>reset</name>
+        <qualifiedname>phenolab::OrbitCamera::reset</qualifiedname>
+        <briefdescription>
+<para>Reset camera to default position. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="145" column="10" bodyfile="src/renderer/OrbitCamera.cpp" bodystart="97" bodyend="102"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aac4df05ab0b71e96193b9252d5663398" compoundref="d5/def/_orbit_camera_8h" startline="157">azimuth_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a5d6661e243f1ced84c380582dbd3a8ed" compoundref="d5/def/_orbit_camera_8h" startline="172">DEFAULT_AZIMUTH</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a49e3b2722b36a8d6d0dbb99e038f1260" compoundref="d5/def/_orbit_camera_8h" startline="171">DEFAULT_DISTANCE</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a74118d24e1e4da698a9624c969e72c36" compoundref="d5/def/_orbit_camera_8h" startline="173">DEFAULT_ELEVATION</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3fa1e296560a6ae1188220fde9babf57" compoundref="d5/def/_orbit_camera_8h" startline="156">distance_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3bc532cfa9e73a79d57bd670fec70ed4" compoundref="d5/def/_orbit_camera_8h" startline="158">elevation_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aa72be99508bd5d1b8ae281e91bab713a" compoundref="d5/def/_orbit_camera_8h" startline="155">target_</references>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a5c112eed22a9dc79964bb1ac759cab1b" compoundref="dc/db1/test__orbitcamera_8cpp" startline="215" endline="231">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1a040bcd4e5f483fc8195c7393b8ef7de1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::OrbitCamera::frameObject</definition>
+        <argsstring>(const glm::vec3 &amp;center, float radius)</argsstring>
+        <name>frameObject</name>
+        <qualifiedname>phenolab::OrbitCamera::frameObject</qualifiedname>
+        <param>
+          <type>const glm::vec3 &amp;</type>
+          <declname>center</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>radius</declname>
+        </param>
+        <briefdescription>
+<para>Frame object with given bounding sphere. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>center</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Center of object </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>radius</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Radius of bounding sphere </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="152" column="10" bodyfile="src/renderer/OrbitCamera.cpp" bodystart="104" bodyend="115"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a6dbc02ca560401d928c79efdc560ed7d" compoundref="dd/dde/_orbit_camera_8cpp" startline="131" endline="133">clamp</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3fa1e296560a6ae1188220fde9babf57" compoundref="d5/def/_orbit_camera_8h" startline="156">distance_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1ae30c75f78c0326c73d328eaedfd3822f" compoundref="d5/def/_orbit_camera_8h" startline="160">fov_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a1b8bb418a0e02f8a50274ce1d7f4dad3" compoundref="d5/def/_orbit_camera_8h" startline="166">MAX_DISTANCE</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a66bf710164e36db28bffef26fa47bfae" compoundref="d5/def/_orbit_camera_8h" startline="165">MIN_DISTANCE</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aa72be99508bd5d1b8ae281e91bab713a" compoundref="d5/def/_orbit_camera_8h" startline="155">target_</references>
+        <referencedby refid="dc/db1/test__orbitcamera_8cpp_1a7fa3ed161f95ea52ce37769997b0c1e4" compoundref="dc/db1/test__orbitcamera_8cpp" startline="234" endline="248">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1a8bc2b9dd22a2fa00ced50b14552fb05e" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>glm::vec3</type>
+        <definition>glm::vec3 phenolab::OrbitCamera::calculateUpVector</definition>
+        <argsstring>() const</argsstring>
+        <name>calculateUpVector</name>
+        <qualifiedname>phenolab::OrbitCamera::calculateUpVector</qualifiedname>
+        <briefdescription>
+<para>Calculate up vector to avoid gimbal lock. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="181" column="15" bodyfile="src/renderer/OrbitCamera.cpp" bodystart="117" bodyend="129"/>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1aac4df05ab0b71e96193b9252d5663398" compoundref="d5/def/_orbit_camera_8h" startline="157">azimuth_</references>
+        <references refid="d8/db0/classphenolab_1_1_orbit_camera_1a3bc532cfa9e73a79d57bd670fec70ed4" compoundref="d5/def/_orbit_camera_8h" startline="158">elevation_</references>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a9ae4f6ebaeddacdabe350f2aae569342" compoundref="dd/dde/_orbit_camera_8cpp" startline="62" endline="67">getViewMatrix</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a23f6cbae5b25114113b61f4abc5b9fce" compoundref="dd/dde/_orbit_camera_8cpp" startline="82" endline="95">pan</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="d8/db0/classphenolab_1_1_orbit_camera_1a6dbc02ca560401d928c79efdc560ed7d" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float phenolab::OrbitCamera::clamp</definition>
+        <argsstring>(float value, float min, float max)</argsstring>
+        <name>clamp</name>
+        <qualifiedname>phenolab::OrbitCamera::clamp</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>value</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>min</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>max</declname>
+        </param>
+        <briefdescription>
+<para>Clamp value to range. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/OrbitCamera.h" line="186" column="18" bodyfile="src/renderer/OrbitCamera.cpp" bodystart="131" bodyend="133"/>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a040bcd4e5f483fc8195c7393b8ef7de1" compoundref="dd/dde/_orbit_camera_8cpp" startline="104" endline="115">frameObject</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" compoundref="dd/dde/_orbit_camera_8cpp" startline="20" endline="29">OrbitCamera</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" compoundref="dd/dde/_orbit_camera_8cpp" startline="47" endline="49">setDistance</referencedby>
+        <referencedby refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" compoundref="dd/dde/_orbit_camera_8cpp" startline="58" endline="60">setElevation</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Orbital camera implementation for 3D scene navigation. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This camera orbits around a target point using spherical coordinates (azimuth, elevation, distance). It provides natural controls for inspecting 3D objects from all angles. </para>
+    </detaileddescription>
+    <location file="src/renderer/OrbitCamera.h" line="14" column="1" bodyfile="src/renderer/OrbitCamera.h" bodystart="14" bodyend="187"/>
+    <listofallmembers>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1aac4df05ab0b71e96193b9252d5663398" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>azimuth_</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a8bc2b9dd22a2fa00ced50b14552fb05e" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>calculateUpVector</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a6dbc02ca560401d928c79efdc560ed7d" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>clamp</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a5d6661e243f1ced84c380582dbd3a8ed" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>DEFAULT_AZIMUTH</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a49e3b2722b36a8d6d0dbb99e038f1260" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>DEFAULT_DISTANCE</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a74118d24e1e4da698a9624c969e72c36" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>DEFAULT_ELEVATION</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a086ca972583d6b9c91fe62bc6bcbb087" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>DEFAULT_FAR</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1ae76787d72dc2c386882a54ccdc4b6de6" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>DEFAULT_FOV</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1afaeeea058e1f7094ba7171fa6d908bd8" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>DEFAULT_NEAR</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a3fa1e296560a6ae1188220fde9babf57" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>distance_</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a3bc532cfa9e73a79d57bd670fec70ed4" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>elevation_</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1ad465553284bdb3f0164b026974c45451" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>farPlane_</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1ae30c75f78c0326c73d328eaedfd3822f" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>fov_</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a040bcd4e5f483fc8195c7393b8ef7de1" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>frameObject</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>getAzimuth</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>getDistance</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>getElevation</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1abfccd0094a127be88d901bb60a913728" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>getFarPlane</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1aea60dd0c6400cfdae80772a3c632d907" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>getFOV</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a10df139c40d268ba93e61d934c541d61" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>getNearPlane</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>getPosition</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a701537f8292bfac00d0aa4c133d05c19" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>getProjectionMatrix</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>getTarget</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a9ae4f6ebaeddacdabe350f2aae569342" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>getViewMatrix</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a1b8bb418a0e02f8a50274ce1d7f4dad3" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>MAX_DISTANCE</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a32f3b955fdae77189f8a501ca8cb64e8" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>MAX_ELEVATION</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a66bf710164e36db28bffef26fa47bfae" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>MIN_DISTANCE</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a2142b89b9f1083bd3b82f7660f1de206" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>MIN_ELEVATION</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1ab87cc75231fb37425faac17c9152f65f" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>nearPlane_</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>OrbitCamera</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a3af66b2700943d4e54e489654b17b758" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>OrbitCamera</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a23f6cbae5b25114113b61f4abc5b9fce" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>pan</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a94bc71d7b11faec924c732fd14a9611a" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>reset</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1ad1034659f40092073825c89e7d17c9be" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>rotate</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1af60cf5006ab4ce6dd5ffb1a438365bc4" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>setAzimuth</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a1eb1e098ee1a9c38f201993fb95447e0" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>setClippingPlanes</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>setDistance</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>setElevation</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1aa0eef601d04bd0d2f3341b22414cf5a0" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>setFOV</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1aa92ae37a0fb7389ae7370920950176e7" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>setTarget</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1aa72be99508bd5d1b8ae281e91bab713a" prot="private" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>target_</name></member>
+      <member refid="d8/db0/classphenolab_1_1_orbit_camera_1ae413b65ef953854c4738be36820bba88" prot="public" virt="non-virtual"><scope>phenolab::OrbitCamera</scope><name>zoom</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,1385 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="da/dab/class_pheno_lab_1_1_editor_panel" kind="class" language="C++" prot="public">
+    <compoundname>PhenoLab::EditorPanel</compoundname>
+    <includes refid="d2/d21/_editor_panel_8h" local="no">EditorPanel.h</includes>
+    <sectiondef kind="public-type">
+      <memberdef kind="enum" id="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914d" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>DevelopmentState</name>
+        <qualifiedname>PhenoLab::EditorPanel::DevelopmentState</qualifiedname>
+        <enumvalue id="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae599161956d626eda4cb0a5ffb85271c" prot="public">
+          <name>Idle</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dac423b2af9f3f373c6576a8512645da9b" prot="public">
+          <name>Validating</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da7af17d92a087795e9d952fe34a6938ad" prot="public">
+          <name>Generating</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da144d67164a93c6035d50ae99dd61cf5d" prot="public">
+          <name>Developing</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae99180abf47a8b3a856e0bcb2656990a" prot="public">
+          <name>Paused</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da07ca5050e697392c9ed47e6453f1453f" prot="public">
+          <name>Completed</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da902b0d55fddef6f8d651fe1035b7d4bd" prot="public">
+          <name>Error</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="38" column="5" bodyfile="src/ui/EditorPanel.h" bodystart="38" bodyend="46"/>
+      </memberdef>
+      <memberdef kind="typedef" id="da/dab/class_pheno_lab_1_1_editor_panel_1ae1ca91d9c46757d0a681b395e777ed47" prot="public" static="no">
+        <type>std::function&lt; bool(const std::string &amp;jsonContent, std::string &amp;error)&gt;</type>
+        <definition>using PhenoLab::EditorPanel::ValidateCallback =  std::function&lt;bool(const std::string&amp; jsonContent, std::string&amp; error)&gt;</definition>
+        <argsstring></argsstring>
+        <name>ValidateCallback</name>
+        <qualifiedname>PhenoLab::EditorPanel::ValidateCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="31" column="5" bodyfile="src/ui/EditorPanel.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="da/dab/class_pheno_lab_1_1_editor_panel_1af9a136fd1a424d2102bc851b85f674f4" prot="public" static="no">
+        <type>std::function&lt; bool(const std::string &amp;jsonContent)&gt;</type>
+        <definition>using PhenoLab::EditorPanel::GenerateEmbryoCallback =  std::function&lt;bool(const std::string&amp; jsonContent)&gt;</definition>
+        <argsstring></argsstring>
+        <name>GenerateEmbryoCallback</name>
+        <qualifiedname>PhenoLab::EditorPanel::GenerateEmbryoCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="32" column="5" bodyfile="src/ui/EditorPanel.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="da/dab/class_pheno_lab_1_1_editor_panel_1ab4e53e57fecbc88d82a437e374c1f98e" prot="public" static="no">
+        <type>std::function&lt; bool(bool stepByStep)&gt;</type>
+        <definition>using PhenoLab::EditorPanel::DevelopCallback =  std::function&lt;bool(bool stepByStep)&gt;</definition>
+        <argsstring></argsstring>
+        <name>DevelopCallback</name>
+        <qualifiedname>PhenoLab::EditorPanel::DevelopCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="33" column="5" bodyfile="src/ui/EditorPanel.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="da/dab/class_pheno_lab_1_1_editor_panel_1a6cd9b75c3c4f8d8726fe70a6301a12d2" prot="public" static="no">
+        <type>std::function&lt; bool(const std::string &amp;filepath)&gt;</type>
+        <definition>using PhenoLab::EditorPanel::ExportPhenotypeCallback =  std::function&lt;bool(const std::string&amp; filepath)&gt;</definition>
+        <argsstring></argsstring>
+        <name>ExportPhenotypeCallback</name>
+        <qualifiedname>PhenoLab::EditorPanel::ExportPhenotypeCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="34" column="5" bodyfile="src/ui/EditorPanel.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="da/dab/class_pheno_lab_1_1_editor_panel_1a22bf7916059588c3426d76b694a1f2a4" prot="public" static="no">
+        <type>std::function&lt; bool(const std::string &amp;filepath)&gt;</type>
+        <definition>using PhenoLab::EditorPanel::SaveGenomeCallback =  std::function&lt;bool(const std::string&amp; filepath)&gt;</definition>
+        <argsstring></argsstring>
+        <name>SaveGenomeCallback</name>
+        <qualifiedname>PhenoLab::EditorPanel::SaveGenomeCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="35" column="5" bodyfile="src/ui/EditorPanel.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1a94433a866527d6dc0c6b4fc4aff85471" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>size_t</type>
+        <definition>size_t PhenoLab::EditorPanel::BUFFER_SIZE</definition>
+        <argsstring></argsstring>
+        <name>BUFFER_SIZE</name>
+        <qualifiedname>PhenoLab::EditorPanel::BUFFER_SIZE</qualifiedname>
+        <initializer>= 131072</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="126" column="29" bodyfile="src/ui/EditorPanel.h" bodystart="126" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" compoundref="d9/d64/_editor_panel_8cpp" startline="478" endline="504">loadFromFile</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2f5dbd9fb8547f3c5f3794cf1e55e8e3" compoundref="d9/d64/_editor_panel_8cpp" startline="230" endline="271">renderEditor</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" compoundref="d9/d64/_editor_panel_8cpp" startline="472" endline="476">setContent</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1ac4483fe4f84cf1ce182b09cc3c357985" prot="private" static="no" mutable="no">
+        <type>std::vector&lt; char &gt;</type>
+        <definition>std::vector&lt;char&gt; PhenoLab::EditorPanel::m_textBuffer</definition>
+        <argsstring></argsstring>
+        <name>m_textBuffer</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_textBuffer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="127" column="17" bodyfile="src/ui/EditorPanel.h" bodystart="127" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" compoundref="d9/d64/_editor_panel_8cpp" startline="465" endline="470">getContent</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2f5dbd9fb8547f3c5f3794cf1e55e8e3" compoundref="d9/d64/_editor_panel_8cpp" startline="230" endline="271">renderEditor</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" compoundref="d9/d64/_editor_panel_8cpp" startline="79" endline="228">renderToolbar</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" compoundref="d9/d64/_editor_panel_8cpp" startline="472" endline="476">setContent</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1a92df8d529d7c21de5568ebb726d91565" prot="private" static="no" mutable="no">
+        <type><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae1ca91d9c46757d0a681b395e777ed47" kindref="member">ValidateCallback</ref></type>
+        <definition>ValidateCallback PhenoLab::EditorPanel::m_validateCallback</definition>
+        <argsstring></argsstring>
+        <name>m_validateCallback</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_validateCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="130" column="22" bodyfile="src/ui/EditorPanel.h" bodystart="130" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a76403d31a862555c75004c56be3d5157" compoundref="d9/d64/_editor_panel_8cpp" startline="445" endline="447">setValidateCallback</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac9881369fc842af6bd6cbbca97614714" compoundref="d9/d64/_editor_panel_8cpp" startline="564" endline="585">validateEvoDevo</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1a9fd9ed14ee9a302acbd6426fd1b32ed9" prot="private" static="no" mutable="no">
+        <type><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1af9a136fd1a424d2102bc851b85f674f4" kindref="member">GenerateEmbryoCallback</ref></type>
+        <definition>GenerateEmbryoCallback PhenoLab::EditorPanel::m_generateEmbryoCallback</definition>
+        <argsstring></argsstring>
+        <name>m_generateEmbryoCallback</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_generateEmbryoCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="131" column="28" bodyfile="src/ui/EditorPanel.h" bodystart="131" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" compoundref="d9/d64/_editor_panel_8cpp" startline="79" endline="228">renderToolbar</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae23facddc5108af0ef7aa7152b934a5d" compoundref="d9/d64/_editor_panel_8cpp" startline="449" endline="451">setGenerateEmbryoCallback</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1a893ba1d83c6256ea16f50c480ec6b1b7" prot="private" static="no" mutable="no">
+        <type><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab4e53e57fecbc88d82a437e374c1f98e" kindref="member">DevelopCallback</ref></type>
+        <definition>DevelopCallback PhenoLab::EditorPanel::m_developCallback</definition>
+        <argsstring></argsstring>
+        <name>m_developCallback</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_developCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="132" column="21" bodyfile="src/ui/EditorPanel.h" bodystart="132" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a832857c31287d3e995c8c9c88c87c4e2" compoundref="d9/d64/_editor_panel_8cpp" startline="354" endline="424">renderSimulationControls</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" compoundref="d9/d64/_editor_panel_8cpp" startline="79" endline="228">renderToolbar</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1adebaf841aba3e56f533093e09890cfc9" compoundref="d9/d64/_editor_panel_8cpp" startline="453" endline="455">setDevelopCallback</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1a8ec5ccb4e743bdb0688c2c12940957da" prot="private" static="no" mutable="no">
+        <type><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a6cd9b75c3c4f8d8726fe70a6301a12d2" kindref="member">ExportPhenotypeCallback</ref></type>
+        <definition>ExportPhenotypeCallback PhenoLab::EditorPanel::m_exportPhenotypeCallback</definition>
+        <argsstring></argsstring>
+        <name>m_exportPhenotypeCallback</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_exportPhenotypeCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="133" column="29" bodyfile="src/ui/EditorPanel.h" bodystart="133" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" compoundref="d9/d64/_editor_panel_8cpp" startline="79" endline="228">renderToolbar</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a3d49ca8085cd69ce60767834205d8f07" compoundref="d9/d64/_editor_panel_8cpp" startline="457" endline="459">setExportPhenotypeCallback</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1a69826090072dda26c534d300377d77be" prot="private" static="no" mutable="no">
+        <type><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a22bf7916059588c3426d76b694a1f2a4" kindref="member">SaveGenomeCallback</ref></type>
+        <definition>SaveGenomeCallback PhenoLab::EditorPanel::m_saveGenomeCallback</definition>
+        <argsstring></argsstring>
+        <name>m_saveGenomeCallback</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_saveGenomeCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="134" column="24" bodyfile="src/ui/EditorPanel.h" bodystart="134" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" compoundref="d9/d64/_editor_panel_8cpp" startline="79" endline="228">renderToolbar</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ad98bde6193b4e4cf162ff1042f476091" compoundref="d9/d64/_editor_panel_8cpp" startline="461" endline="463">setSaveGenomeCallback</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1a29d5d353322cb5a970b7a7582cb2f28e" prot="private" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string PhenoLab::EditorPanel::m_errorMessage</definition>
+        <argsstring></argsstring>
+        <name>m_errorMessage</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_errorMessage</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="137" column="17" bodyfile="src/ui/EditorPanel.h" bodystart="137" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92e6fa80b96b72b4888104aaf40c97a4" compoundref="d9/d64/_editor_panel_8cpp" startline="512" endline="516">clearError</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac256122e16f113680752433a3d9048b8" compoundref="d9/d64/_editor_panel_8cpp" startline="273" endline="291">renderErrorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a708f5d06a9aa5f48bb772a44f19dcd16" compoundref="d9/d64/_editor_panel_8cpp" startline="506" endline="510">setError</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1a3e349a6c4363700429778c89bf0f75fe" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int PhenoLab::EditorPanel::m_errorLine</definition>
+        <argsstring></argsstring>
+        <name>m_errorLine</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_errorLine</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="138" column="9" bodyfile="src/ui/EditorPanel.h" bodystart="138" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92e6fa80b96b72b4888104aaf40c97a4" compoundref="d9/d64/_editor_panel_8cpp" startline="512" endline="516">clearError</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac256122e16f113680752433a3d9048b8" compoundref="d9/d64/_editor_panel_8cpp" startline="273" endline="291">renderErrorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a708f5d06a9aa5f48bb772a44f19dcd16" compoundref="d9/d64/_editor_panel_8cpp" startline="506" endline="510">setError</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1a7b8a39ba7ec0ff919f45e6cbb9653da1" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool PhenoLab::EditorPanel::m_hasError</definition>
+        <argsstring></argsstring>
+        <name>m_hasError</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_hasError</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="139" column="10" bodyfile="src/ui/EditorPanel.h" bodystart="139" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92e6fa80b96b72b4888104aaf40c97a4" compoundref="d9/d64/_editor_panel_8cpp" startline="512" endline="516">clearError</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a8d937af8bd0e3cd21b262388207394aa" compoundref="d9/d64/_editor_panel_8cpp" startline="41" endline="77">render</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a708f5d06a9aa5f48bb772a44f19dcd16" compoundref="d9/d64/_editor_panel_8cpp" startline="506" endline="510">setError</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1aa0b353d1a6d8041b633ddcf347b3f554" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool PhenoLab::EditorPanel::m_autoValidate</definition>
+        <argsstring></argsstring>
+        <name>m_autoValidate</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_autoValidate</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="140" column="10" bodyfile="src/ui/EditorPanel.h" bodystart="140" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2f5dbd9fb8547f3c5f3794cf1e55e8e3" compoundref="d9/d64/_editor_panel_8cpp" startline="230" endline="271">renderEditor</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" compoundref="d9/d64/_editor_panel_8cpp" startline="79" endline="228">renderToolbar</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1aa7e946450cd05b5c5087dafd975f093f" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float PhenoLab::EditorPanel::m_lastValidationTime</definition>
+        <argsstring></argsstring>
+        <name>m_lastValidationTime</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_lastValidationTime</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="141" column="11" bodyfile="src/ui/EditorPanel.h" bodystart="141" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2f5dbd9fb8547f3c5f3794cf1e55e8e3" compoundref="d9/d64/_editor_panel_8cpp" startline="230" endline="271">renderEditor</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1af88d7000783ad51d22b0b48cccbc6ed4" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool PhenoLab::EditorPanel::m_isLoading</definition>
+        <argsstring></argsstring>
+        <name>m_isLoading</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_isLoading</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="142" column="10" bodyfile="src/ui/EditorPanel.h" bodystart="142" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac30f6b695ba9c2d86fdb3af8afa27a75" compoundref="d9/d64/_editor_panel_8cpp" startline="587" endline="611">loadExample</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" compoundref="d9/d64/_editor_panel_8cpp" startline="478" endline="504">loadFromFile</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2f5dbd9fb8547f3c5f3794cf1e55e8e3" compoundref="d9/d64/_editor_panel_8cpp" startline="230" endline="271">renderEditor</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1a9f747f5993fe2f01443920a015f4526e" prot="private" static="no" mutable="no">
+        <type><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914d" kindref="member">DevelopmentState</ref></type>
+        <definition>DevelopmentState PhenoLab::EditorPanel::m_developmentState</definition>
+        <argsstring></argsstring>
+        <name>m_developmentState</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_developmentState</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="145" column="22" bodyfile="src/ui/EditorPanel.h" bodystart="145" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9a6dc90454ccf932ab601dc1226c766d" compoundref="d2/d21/_editor_panel_8h" startline="91" endline="91">getDevelopmentState</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a8d937af8bd0e3cd21b262388207394aa" compoundref="d9/d64/_editor_panel_8cpp" startline="41" endline="77">render</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2e824d824759026a5e1bb810a2fd8a21" compoundref="d9/d64/_editor_panel_8cpp" startline="293" endline="352">renderDevelopmentInfo</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a832857c31287d3e995c8c9c88c87c4e2" compoundref="d9/d64/_editor_panel_8cpp" startline="354" endline="424">renderSimulationControls</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" compoundref="d9/d64/_editor_panel_8cpp" startline="79" endline="228">renderToolbar</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7c6a034245ec45f6e4d541cedf7efb6d" compoundref="d9/d64/_editor_panel_8cpp" startline="530" endline="532">setDevelopmentState</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1aec097775a500612a7af074f021fbd7b7" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int PhenoLab::EditorPanel::m_currentCellCount</definition>
+        <argsstring></argsstring>
+        <name>m_currentCellCount</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_currentCellCount</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="146" column="9" bodyfile="src/ui/EditorPanel.h" bodystart="146" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2e824d824759026a5e1bb810a2fd8a21" compoundref="d9/d64/_editor_panel_8cpp" startline="293" endline="352">renderDevelopmentInfo</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a832857c31287d3e995c8c9c88c87c4e2" compoundref="d9/d64/_editor_panel_8cpp" startline="354" endline="424">renderSimulationControls</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a51fa13e8e6f1d0e698aa7ea7e0bafb1a" compoundref="d9/d64/_editor_panel_8cpp" startline="518" endline="528">setDevelopmentInfo</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1a1c96343690d1d7815b11fda6b958ad45" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int PhenoLab::EditorPanel::m_currentDevelopmentStep</definition>
+        <argsstring></argsstring>
+        <name>m_currentDevelopmentStep</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_currentDevelopmentStep</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="147" column="9" bodyfile="src/ui/EditorPanel.h" bodystart="147" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2e824d824759026a5e1bb810a2fd8a21" compoundref="d9/d64/_editor_panel_8cpp" startline="293" endline="352">renderDevelopmentInfo</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a832857c31287d3e995c8c9c88c87c4e2" compoundref="d9/d64/_editor_panel_8cpp" startline="354" endline="424">renderSimulationControls</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a51fa13e8e6f1d0e698aa7ea7e0bafb1a" compoundref="d9/d64/_editor_panel_8cpp" startline="518" endline="528">setDevelopmentInfo</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1a2d9549bc8ad22a69a92806fff0dca367" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float PhenoLab::EditorPanel::m_lastComputeTime</definition>
+        <argsstring></argsstring>
+        <name>m_lastComputeTime</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_lastComputeTime</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="148" column="11" bodyfile="src/ui/EditorPanel.h" bodystart="148" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2e824d824759026a5e1bb810a2fd8a21" compoundref="d9/d64/_editor_panel_8cpp" startline="293" endline="352">renderDevelopmentInfo</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a51fa13e8e6f1d0e698aa7ea7e0bafb1a" compoundref="d9/d64/_editor_panel_8cpp" startline="518" endline="528">setDevelopmentInfo</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1af42786b5d0f0cfb6405421a591d9b421" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float PhenoLab::EditorPanel::m_simulationSpeed</definition>
+        <argsstring></argsstring>
+        <name>m_simulationSpeed</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_simulationSpeed</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="151" column="11" bodyfile="src/ui/EditorPanel.h" bodystart="151" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1af2408388b57e6d1eea3dbc47dd9141da" compoundref="d2/d21/_editor_panel_8h" startline="96" endline="96">getSimulationSpeed</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a832857c31287d3e995c8c9c88c87c4e2" compoundref="d9/d64/_editor_panel_8cpp" startline="354" endline="424">renderSimulationControls</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1a5f22fb42416440195fbfaaf89b54c8cc" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int PhenoLab::EditorPanel::m_maxDevelopmentSteps</definition>
+        <argsstring></argsstring>
+        <name>m_maxDevelopmentSteps</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_maxDevelopmentSteps</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="152" column="9" bodyfile="src/ui/EditorPanel.h" bodystart="152" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2e824d824759026a5e1bb810a2fd8a21" compoundref="d9/d64/_editor_panel_8cpp" startline="293" endline="352">renderDevelopmentInfo</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a832857c31287d3e995c8c9c88c87c4e2" compoundref="d9/d64/_editor_panel_8cpp" startline="354" endline="424">renderSimulationControls</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1a0298da47a8deb8d420c4baf3e3f71685" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool PhenoLab::EditorPanel::m_stepByStepMode</definition>
+        <argsstring></argsstring>
+        <name>m_stepByStepMode</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_stepByStepMode</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="153" column="10" bodyfile="src/ui/EditorPanel.h" bodystart="153" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a832857c31287d3e995c8c9c88c87c4e2" compoundref="d9/d64/_editor_panel_8cpp" startline="354" endline="424">renderSimulationControls</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" compoundref="d9/d64/_editor_panel_8cpp" startline="79" endline="228">renderToolbar</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1a825d5febdb56ce59c27b120e74450fe6" prot="private" static="no" mutable="no">
+        <type>std::vector&lt; int &gt;</type>
+        <definition>std::vector&lt;int&gt; PhenoLab::EditorPanel::m_cellCountHistory</definition>
+        <argsstring></argsstring>
+        <name>m_cellCountHistory</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_cellCountHistory</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="156" column="17" bodyfile="src/ui/EditorPanel.h" bodystart="156" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a832857c31287d3e995c8c9c88c87c4e2" compoundref="d9/d64/_editor_panel_8cpp" startline="354" endline="424">renderSimulationControls</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a51fa13e8e6f1d0e698aa7ea7e0bafb1a" compoundref="d9/d64/_editor_panel_8cpp" startline="518" endline="528">setDevelopmentInfo</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1ab6915c9f1b91a527c1d4d64dc04543c6" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int PhenoLab::EditorPanel::m_historyPlaybackIndex</definition>
+        <argsstring></argsstring>
+        <name>m_historyPlaybackIndex</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_historyPlaybackIndex</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="157" column="9" bodyfile="src/ui/EditorPanel.h" bodystart="157" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a832857c31287d3e995c8c9c88c87c4e2" compoundref="d9/d64/_editor_panel_8cpp" startline="354" endline="424">renderSimulationControls</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a51fa13e8e6f1d0e698aa7ea7e0bafb1a" compoundref="d9/d64/_editor_panel_8cpp" startline="518" endline="528">setDevelopmentInfo</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/dab/class_pheno_lab_1_1_editor_panel_1ae642b4f8acd0901bc9c143b3a13e324a" prot="private" static="no" mutable="no">
+        <type>class <ref refid="d4/d22/class_pheno_lab_1_1_simulation_controller" kindref="compound">SimulationController</ref> *</type>
+        <definition>class SimulationController* PhenoLab::EditorPanel::m_simulationController</definition>
+        <argsstring></argsstring>
+        <name>m_simulationController</name>
+        <qualifiedname>PhenoLab::EditorPanel::m_simulationController</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="160" column="32" bodyfile="src/ui/EditorPanel.h" bodystart="160" bodyend="-1"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a832857c31287d3e995c8c9c88c87c4e2" compoundref="d9/d64/_editor_panel_8cpp" startline="354" endline="424">renderSimulationControls</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1af70381a9a54a5b3e8dd9722afdfdd6f0" compoundref="d2/d21/_editor_panel_8h" startline="101" endline="101">setSimulationController</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>PhenoLab::EditorPanel::EditorPanel</definition>
+        <argsstring>()</argsstring>
+        <name>EditorPanel</name>
+        <qualifiedname>PhenoLab::EditorPanel::EditorPanel</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="48" column="5" bodyfile="src/ui/EditorPanel.cpp" bodystart="12" bodyend="36"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a94433a866527d6dc0c6b4fc4aff85471" compoundref="d2/d21/_editor_panel_8h" startline="126">BUFFER_SIZE</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac30f6b695ba9c2d86fdb3af8afa27a75" compoundref="d9/d64/_editor_panel_8cpp" startline="587" endline="611">loadExample</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aa0b353d1a6d8041b633ddcf347b3f554" compoundref="d2/d21/_editor_panel_8h" startline="140">m_autoValidate</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aec097775a500612a7af074f021fbd7b7" compoundref="d2/d21/_editor_panel_8h" startline="146">m_currentCellCount</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a1c96343690d1d7815b11fda6b958ad45" compoundref="d2/d21/_editor_panel_8h" startline="147">m_currentDevelopmentStep</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a893ba1d83c6256ea16f50c480ec6b1b7" compoundref="d2/d21/_editor_panel_8h" startline="132">m_developCallback</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9f747f5993fe2f01443920a015f4526e" compoundref="d2/d21/_editor_panel_8h" startline="145">m_developmentState</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a3e349a6c4363700429778c89bf0f75fe" compoundref="d2/d21/_editor_panel_8h" startline="138">m_errorLine</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a8ec5ccb4e743bdb0688c2c12940957da" compoundref="d2/d21/_editor_panel_8h" startline="133">m_exportPhenotypeCallback</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9fd9ed14ee9a302acbd6426fd1b32ed9" compoundref="d2/d21/_editor_panel_8h" startline="131">m_generateEmbryoCallback</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7b8a39ba7ec0ff919f45e6cbb9653da1" compoundref="d2/d21/_editor_panel_8h" startline="139">m_hasError</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab6915c9f1b91a527c1d4d64dc04543c6" compoundref="d2/d21/_editor_panel_8h" startline="157">m_historyPlaybackIndex</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1af88d7000783ad51d22b0b48cccbc6ed4" compoundref="d2/d21/_editor_panel_8h" startline="142">m_isLoading</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2d9549bc8ad22a69a92806fff0dca367" compoundref="d2/d21/_editor_panel_8h" startline="148">m_lastComputeTime</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aa7e946450cd05b5c5087dafd975f093f" compoundref="d2/d21/_editor_panel_8h" startline="141">m_lastValidationTime</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a5f22fb42416440195fbfaaf89b54c8cc" compoundref="d2/d21/_editor_panel_8h" startline="152">m_maxDevelopmentSteps</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a69826090072dda26c534d300377d77be" compoundref="d2/d21/_editor_panel_8h" startline="134">m_saveGenomeCallback</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae642b4f8acd0901bc9c143b3a13e324a" compoundref="d2/d21/_editor_panel_8h" startline="160">m_simulationController</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1af42786b5d0f0cfb6405421a591d9b421" compoundref="d2/d21/_editor_panel_8h" startline="151">m_simulationSpeed</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a0298da47a8deb8d420c4baf3e3f71685" compoundref="d2/d21/_editor_panel_8h" startline="153">m_stepByStepMode</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac4483fe4f84cf1ce182b09cc3c357985" compoundref="d2/d21/_editor_panel_8h" startline="127">m_textBuffer</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92df8d529d7c21de5568ebb726d91565" compoundref="d2/d21/_editor_panel_8h" startline="130">m_validateCallback</references>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a0d327785bf08cbc4e8e6f484631c7723" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>PhenoLab::EditorPanel::~EditorPanel</definition>
+        <argsstring>()</argsstring>
+        <name>~EditorPanel</name>
+        <qualifiedname>PhenoLab::EditorPanel::~EditorPanel</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="49" column="5" bodyfile="src/ui/EditorPanel.cpp" bodystart="38" bodyend="39"/>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a8d937af8bd0e3cd21b262388207394aa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::render</definition>
+        <argsstring>()</argsstring>
+        <name>render</name>
+        <qualifiedname>PhenoLab::EditorPanel::render</qualifiedname>
+        <briefdescription>
+<para>Afficher le panel dans ImGui. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="54" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="41" bodyend="77"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da07ca5050e697392c9ed47e6453f1453f" compoundref="d2/d21/_editor_panel_8h" startline="44">Completed</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da144d67164a93c6035d50ae99dd61cf5d" compoundref="d2/d21/_editor_panel_8h" startline="42">Developing</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da902b0d55fddef6f8d651fe1035b7d4bd" compoundref="d2/d21/_editor_panel_8h" startline="45">Error</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae599161956d626eda4cb0a5ffb85271c" compoundref="d2/d21/_editor_panel_8h" startline="39">Idle</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9f747f5993fe2f01443920a015f4526e" compoundref="d2/d21/_editor_panel_8h" startline="145">m_developmentState</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7b8a39ba7ec0ff919f45e6cbb9653da1" compoundref="d2/d21/_editor_panel_8h" startline="139">m_hasError</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae99180abf47a8b3a856e0bcb2656990a" compoundref="d2/d21/_editor_panel_8h" startline="43">Paused</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2e824d824759026a5e1bb810a2fd8a21" compoundref="d9/d64/_editor_panel_8cpp" startline="293" endline="352">renderDevelopmentInfo</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2f5dbd9fb8547f3c5f3794cf1e55e8e3" compoundref="d9/d64/_editor_panel_8cpp" startline="230" endline="271">renderEditor</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac256122e16f113680752433a3d9048b8" compoundref="d9/d64/_editor_panel_8cpp" startline="273" endline="291">renderErrorPanel</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a832857c31287d3e995c8c9c88c87c4e2" compoundref="d9/d64/_editor_panel_8cpp" startline="354" endline="424">renderSimulationControls</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" compoundref="d9/d64/_editor_panel_8cpp" startline="79" endline="228">renderToolbar</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a76403d31a862555c75004c56be3d5157" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::setValidateCallback</definition>
+        <argsstring>(ValidateCallback callback)</argsstring>
+        <name>setValidateCallback</name>
+        <qualifiedname>PhenoLab::EditorPanel::setValidateCallback</qualifiedname>
+        <param>
+          <type><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae1ca91d9c46757d0a681b395e777ed47" kindref="member">ValidateCallback</ref></type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+<para>Définir les callbacks. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="59" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="445" bodyend="447"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92df8d529d7c21de5568ebb726d91565" compoundref="d2/d21/_editor_panel_8h" startline="130">m_validateCallback</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+        <referencedby refid="d3/db0/test__editor__evo__buttons_8cpp_1a553df05e013855c80cd313d3e29aa4bf" compoundref="d3/db0/test__editor__evo__buttons_8cpp" startline="8" endline="35">TEST</referencedby>
+        <referencedby refid="d7/dd4/test__editor__panel_8cpp_1a8b017150ac4cf469d6dae7970205f060" compoundref="d7/dd4/test__editor__panel_8cpp" startline="32" endline="48">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1ae23facddc5108af0ef7aa7152b934a5d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::setGenerateEmbryoCallback</definition>
+        <argsstring>(GenerateEmbryoCallback callback)</argsstring>
+        <name>setGenerateEmbryoCallback</name>
+        <qualifiedname>PhenoLab::EditorPanel::setGenerateEmbryoCallback</qualifiedname>
+        <param>
+          <type><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1af9a136fd1a424d2102bc851b85f674f4" kindref="member">GenerateEmbryoCallback</ref></type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="60" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="449" bodyend="451"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9fd9ed14ee9a302acbd6426fd1b32ed9" compoundref="d2/d21/_editor_panel_8h" startline="131">m_generateEmbryoCallback</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1adebaf841aba3e56f533093e09890cfc9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::setDevelopCallback</definition>
+        <argsstring>(DevelopCallback callback)</argsstring>
+        <name>setDevelopCallback</name>
+        <qualifiedname>PhenoLab::EditorPanel::setDevelopCallback</qualifiedname>
+        <param>
+          <type><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab4e53e57fecbc88d82a437e374c1f98e" kindref="member">DevelopCallback</ref></type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="61" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="453" bodyend="455"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a893ba1d83c6256ea16f50c480ec6b1b7" compoundref="d2/d21/_editor_panel_8h" startline="132">m_developCallback</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a3d49ca8085cd69ce60767834205d8f07" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::setExportPhenotypeCallback</definition>
+        <argsstring>(ExportPhenotypeCallback callback)</argsstring>
+        <name>setExportPhenotypeCallback</name>
+        <qualifiedname>PhenoLab::EditorPanel::setExportPhenotypeCallback</qualifiedname>
+        <param>
+          <type><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a6cd9b75c3c4f8d8726fe70a6301a12d2" kindref="member">ExportPhenotypeCallback</ref></type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="62" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="457" bodyend="459"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a8ec5ccb4e743bdb0688c2c12940957da" compoundref="d2/d21/_editor_panel_8h" startline="133">m_exportPhenotypeCallback</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1ad98bde6193b4e4cf162ff1042f476091" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::setSaveGenomeCallback</definition>
+        <argsstring>(SaveGenomeCallback callback)</argsstring>
+        <name>setSaveGenomeCallback</name>
+        <qualifiedname>PhenoLab::EditorPanel::setSaveGenomeCallback</qualifiedname>
+        <param>
+          <type><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a22bf7916059588c3426d76b694a1f2a4" kindref="member">SaveGenomeCallback</ref></type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="63" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="461" bodyend="463"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a69826090072dda26c534d300377d77be" compoundref="d2/d21/_editor_panel_8h" startline="134">m_saveGenomeCallback</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>const std::string &amp;</type>
+        <definition>const std::string &amp; PhenoLab::EditorPanel::getContent</definition>
+        <argsstring>() const</argsstring>
+        <name>getContent</name>
+        <qualifiedname>PhenoLab::EditorPanel::getContent</qualifiedname>
+        <briefdescription>
+<para>Obtenir/définir le contenu de l&apos;éditeur. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="68" column="23" bodyfile="src/ui/EditorPanel.cpp" bodystart="465" bodyend="470"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac4483fe4f84cf1ce182b09cc3c357985" compoundref="d2/d21/_editor_panel_8h" startline="127">m_textBuffer</references>
+        <referencedby refid="da/d24/test__editor__evo__loading_8cpp_1a52f1e94c650f844b5aeeb17a6e53b54b" compoundref="da/d24/test__editor__evo__loading_8cpp" startline="86" endline="95">TEST</referencedby>
+        <referencedby refid="da/d24/test__editor__evo__loading_8cpp_1a51b15f7fa5c5ba108712e07cc52c373a" compoundref="da/d24/test__editor__evo__loading_8cpp" startline="9" endline="32">TEST</referencedby>
+        <referencedby refid="de/d11/test__editor__evo__validation_8cpp_1a41260b806fec4a690d04c2aa2733b8d9" compoundref="de/d11/test__editor__evo__validation_8cpp" startline="28" endline="44">TEST</referencedby>
+        <referencedby refid="de/d11/test__editor__evo__validation_8cpp_1a49c4994166361de44c8f3ebc567f971a" compoundref="de/d11/test__editor__evo__validation_8cpp" startline="85" endline="101">TEST</referencedby>
+        <referencedby refid="de/d11/test__editor__evo__validation_8cpp_1a281f20f62367b97c2b6a60124380432a" compoundref="de/d11/test__editor__evo__validation_8cpp" startline="8" endline="25">TEST</referencedby>
+        <referencedby refid="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" compoundref="d7/dd4/test__editor__panel_8cpp" startline="8" endline="11">TEST</referencedby>
+        <referencedby refid="d7/dd4/test__editor__panel_8cpp_1a97bfb49a97a4c18196d1c483113c31df" compoundref="d7/dd4/test__editor__panel_8cpp" startline="14" endline="21">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::setContent</definition>
+        <argsstring>(const std::string &amp;content)</argsstring>
+        <name>setContent</name>
+        <qualifiedname>PhenoLab::EditorPanel::setContent</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>content</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="69" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="472" bodyend="476"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a94433a866527d6dc0c6b4fc4aff85471" compoundref="d2/d21/_editor_panel_8h" startline="126">BUFFER_SIZE</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac4483fe4f84cf1ce182b09cc3c357985" compoundref="d2/d21/_editor_panel_8h" startline="127">m_textBuffer</references>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac30f6b695ba9c2d86fdb3af8afa27a75" compoundref="d9/d64/_editor_panel_8cpp" startline="587" endline="611">loadExample</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" compoundref="d9/d64/_editor_panel_8cpp" startline="478" endline="504">loadFromFile</referencedby>
+        <referencedby refid="da/d24/test__editor__evo__loading_8cpp_1a52f1e94c650f844b5aeeb17a6e53b54b" compoundref="da/d24/test__editor__evo__loading_8cpp" startline="86" endline="95">TEST</referencedby>
+        <referencedby refid="de/d11/test__editor__evo__validation_8cpp_1a41260b806fec4a690d04c2aa2733b8d9" compoundref="de/d11/test__editor__evo__validation_8cpp" startline="28" endline="44">TEST</referencedby>
+        <referencedby refid="d7/dd4/test__editor__panel_8cpp_1a97bfb49a97a4c18196d1c483113c31df" compoundref="d7/dd4/test__editor__panel_8cpp" startline="14" endline="21">TEST</referencedby>
+        <referencedby refid="d7/dd4/test__editor__panel_8cpp_1a8b017150ac4cf469d6dae7970205f060" compoundref="d7/dd4/test__editor__panel_8cpp" startline="32" endline="48">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool PhenoLab::EditorPanel::loadFromFile</definition>
+        <argsstring>(const std::string &amp;filepath)</argsstring>
+        <name>loadFromFile</name>
+        <qualifiedname>PhenoLab::EditorPanel::loadFromFile</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>filepath</declname>
+        </param>
+        <briefdescription>
+<para>Charger un fichier JSON dans l&apos;éditeur. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="74" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="478" bodyend="504"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a94433a866527d6dc0c6b4fc4aff85471" compoundref="d2/d21/_editor_panel_8h" startline="126">BUFFER_SIZE</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92e6fa80b96b72b4888104aaf40c97a4" compoundref="d9/d64/_editor_panel_8cpp" startline="512" endline="516">clearError</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1af88d7000783ad51d22b0b48cccbc6ed4" compoundref="d2/d21/_editor_panel_8h" startline="142">m_isLoading</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" compoundref="d9/d64/_editor_panel_8cpp" startline="472" endline="476">setContent</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a708f5d06a9aa5f48bb772a44f19dcd16" compoundref="d9/d64/_editor_panel_8cpp" startline="506" endline="510">setError</references>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac30f6b695ba9c2d86fdb3af8afa27a75" compoundref="d9/d64/_editor_panel_8cpp" startline="587" endline="611">loadExample</referencedby>
+        <referencedby refid="da/d24/test__editor__evo__loading_8cpp_1a788719291c6f250eb2b7664508c42b85" compoundref="da/d24/test__editor__evo__loading_8cpp" startline="35" endline="40">TEST</referencedby>
+        <referencedby refid="da/d24/test__editor__evo__loading_8cpp_1a51b15f7fa5c5ba108712e07cc52c373a" compoundref="da/d24/test__editor__evo__loading_8cpp" startline="9" endline="32">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a708f5d06a9aa5f48bb772a44f19dcd16" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::setError</definition>
+        <argsstring>(const std::string &amp;error, int line=-1)</argsstring>
+        <name>setError</name>
+        <qualifiedname>PhenoLab::EditorPanel::setError</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>error</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>line</declname>
+          <defval>-1</defval>
+        </param>
+        <briefdescription>
+<para>Afficher un message d&apos;erreur avec ligne optionnelle. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="79" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="506" bodyend="510"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a3e349a6c4363700429778c89bf0f75fe" compoundref="d2/d21/_editor_panel_8h" startline="138">m_errorLine</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a29d5d353322cb5a970b7a7582cb2f28e" compoundref="d2/d21/_editor_panel_8h" startline="137">m_errorMessage</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7b8a39ba7ec0ff919f45e6cbb9653da1" compoundref="d2/d21/_editor_panel_8h" startline="139">m_hasError</references>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" compoundref="d9/d64/_editor_panel_8cpp" startline="478" endline="504">loadFromFile</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2f5dbd9fb8547f3c5f3794cf1e55e8e3" compoundref="d9/d64/_editor_panel_8cpp" startline="230" endline="271">renderEditor</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" compoundref="d9/d64/_editor_panel_8cpp" startline="79" endline="228">renderToolbar</referencedby>
+        <referencedby refid="d7/dd4/test__editor__panel_8cpp_1ae559c68aae772eb442ce6ab9070230d6" compoundref="d7/dd4/test__editor__panel_8cpp" startline="24" endline="29">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a92e6fa80b96b72b4888104aaf40c97a4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::clearError</definition>
+        <argsstring>()</argsstring>
+        <name>clearError</name>
+        <qualifiedname>PhenoLab::EditorPanel::clearError</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="80" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="512" bodyend="516"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a3e349a6c4363700429778c89bf0f75fe" compoundref="d2/d21/_editor_panel_8h" startline="138">m_errorLine</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a29d5d353322cb5a970b7a7582cb2f28e" compoundref="d2/d21/_editor_panel_8h" startline="137">m_errorMessage</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7b8a39ba7ec0ff919f45e6cbb9653da1" compoundref="d2/d21/_editor_panel_8h" startline="139">m_hasError</references>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac30f6b695ba9c2d86fdb3af8afa27a75" compoundref="d9/d64/_editor_panel_8cpp" startline="587" endline="611">loadExample</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" compoundref="d9/d64/_editor_panel_8cpp" startline="478" endline="504">loadFromFile</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2f5dbd9fb8547f3c5f3794cf1e55e8e3" compoundref="d9/d64/_editor_panel_8cpp" startline="230" endline="271">renderEditor</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" compoundref="d9/d64/_editor_panel_8cpp" startline="79" endline="228">renderToolbar</referencedby>
+        <referencedby refid="d7/dd4/test__editor__panel_8cpp_1ae559c68aae772eb442ce6ab9070230d6" compoundref="d7/dd4/test__editor__panel_8cpp" startline="24" endline="29">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a51fa13e8e6f1d0e698aa7ea7e0bafb1a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::setDevelopmentInfo</definition>
+        <argsstring>(int cellCount, int step, float computeTime)</argsstring>
+        <name>setDevelopmentInfo</name>
+        <qualifiedname>PhenoLab::EditorPanel::setDevelopmentInfo</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>cellCount</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>step</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>computeTime</declname>
+        </param>
+        <briefdescription>
+<para>Mettre à jour les informations de développement. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="85" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="518" bodyend="528"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a825d5febdb56ce59c27b120e74450fe6" compoundref="d2/d21/_editor_panel_8h" startline="156">m_cellCountHistory</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aec097775a500612a7af074f021fbd7b7" compoundref="d2/d21/_editor_panel_8h" startline="146">m_currentCellCount</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a1c96343690d1d7815b11fda6b958ad45" compoundref="d2/d21/_editor_panel_8h" startline="147">m_currentDevelopmentStep</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab6915c9f1b91a527c1d4d64dc04543c6" compoundref="d2/d21/_editor_panel_8h" startline="157">m_historyPlaybackIndex</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2d9549bc8ad22a69a92806fff0dca367" compoundref="d2/d21/_editor_panel_8h" startline="148">m_lastComputeTime</references>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a7c6a034245ec45f6e4d541cedf7efb6d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::setDevelopmentState</definition>
+        <argsstring>(DevelopmentState state)</argsstring>
+        <name>setDevelopmentState</name>
+        <qualifiedname>PhenoLab::EditorPanel::setDevelopmentState</qualifiedname>
+        <param>
+          <type><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914d" kindref="member">DevelopmentState</ref></type>
+          <declname>state</declname>
+        </param>
+        <briefdescription>
+<para>Mettre à jour l&apos;état du développement. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="90" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="530" bodyend="532"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9f747f5993fe2f01443920a015f4526e" compoundref="d2/d21/_editor_panel_8h" startline="145">m_developmentState</references>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a9a6dc90454ccf932ab601dc1226c766d" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914d" kindref="member">DevelopmentState</ref></type>
+        <definition>DevelopmentState PhenoLab::EditorPanel::getDevelopmentState</definition>
+        <argsstring>() const</argsstring>
+        <name>getDevelopmentState</name>
+        <qualifiedname>PhenoLab::EditorPanel::getDevelopmentState</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="91" column="22" bodyfile="src/ui/EditorPanel.h" bodystart="91" bodyend="91"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9f747f5993fe2f01443920a015f4526e" compoundref="d2/d21/_editor_panel_8h" startline="145">m_developmentState</references>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1af2408388b57e6d1eea3dbc47dd9141da" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>float</type>
+        <definition>float PhenoLab::EditorPanel::getSimulationSpeed</definition>
+        <argsstring>() const</argsstring>
+        <name>getSimulationSpeed</name>
+        <qualifiedname>PhenoLab::EditorPanel::getSimulationSpeed</qualifiedname>
+        <briefdescription>
+<para>Obtenir la vitesse de simulation (steps/sec). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="96" column="11" bodyfile="src/ui/EditorPanel.h" bodystart="96" bodyend="96"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1af42786b5d0f0cfb6405421a591d9b421" compoundref="d2/d21/_editor_panel_8h" startline="151">m_simulationSpeed</references>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1af70381a9a54a5b3e8dd9722afdfdd6f0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::setSimulationController</definition>
+        <argsstring>(class SimulationController *controller)</argsstring>
+        <name>setSimulationController</name>
+        <qualifiedname>PhenoLab::EditorPanel::setSimulationController</qualifiedname>
+        <param>
+          <type>class <ref refid="d4/d22/class_pheno_lab_1_1_simulation_controller" kindref="compound">SimulationController</ref> *</type>
+          <declname>controller</declname>
+        </param>
+        <briefdescription>
+<para>Définir le contrôleur de simulation (pour vitesse temps-réel). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="101" column="10" bodyfile="src/ui/EditorPanel.h" bodystart="101" bodyend="101"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae642b4f8acd0901bc9c143b3a13e324a" compoundref="d2/d21/_editor_panel_8h" startline="160">m_simulationController</references>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::renderToolbar</definition>
+        <argsstring>()</argsstring>
+        <name>renderToolbar</name>
+        <qualifiedname>PhenoLab::EditorPanel::renderToolbar</qualifiedname>
+        <briefdescription>
+<para>Rendu des différentes sections de l&apos;UI. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="107" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="79" bodyend="228"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92e6fa80b96b72b4888104aaf40c97a4" compoundref="d9/d64/_editor_panel_8cpp" startline="512" endline="516">clearError</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da07ca5050e697392c9ed47e6453f1453f" compoundref="d2/d21/_editor_panel_8h" startline="44">Completed</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da144d67164a93c6035d50ae99dd61cf5d" compoundref="d2/d21/_editor_panel_8h" startline="42">Developing</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da902b0d55fddef6f8d651fe1035b7d4bd" compoundref="d2/d21/_editor_panel_8h" startline="45">Error</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da7af17d92a087795e9d952fe34a6938ad" compoundref="d2/d21/_editor_panel_8h" startline="41">Generating</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae599161956d626eda4cb0a5ffb85271c" compoundref="d2/d21/_editor_panel_8h" startline="39">Idle</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aa0b353d1a6d8041b633ddcf347b3f554" compoundref="d2/d21/_editor_panel_8h" startline="140">m_autoValidate</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a893ba1d83c6256ea16f50c480ec6b1b7" compoundref="d2/d21/_editor_panel_8h" startline="132">m_developCallback</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9f747f5993fe2f01443920a015f4526e" compoundref="d2/d21/_editor_panel_8h" startline="145">m_developmentState</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a8ec5ccb4e743bdb0688c2c12940957da" compoundref="d2/d21/_editor_panel_8h" startline="133">m_exportPhenotypeCallback</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9fd9ed14ee9a302acbd6426fd1b32ed9" compoundref="d2/d21/_editor_panel_8h" startline="131">m_generateEmbryoCallback</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a69826090072dda26c534d300377d77be" compoundref="d2/d21/_editor_panel_8h" startline="134">m_saveGenomeCallback</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a0298da47a8deb8d420c4baf3e3f71685" compoundref="d2/d21/_editor_panel_8h" startline="153">m_stepByStepMode</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac4483fe4f84cf1ce182b09cc3c357985" compoundref="d2/d21/_editor_panel_8h" startline="127">m_textBuffer</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4af674396b10e1da375b96f07118495a" compoundref="d9/d64/_editor_panel_8cpp" startline="426" endline="443">renderExampleMenu</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a708f5d06a9aa5f48bb772a44f19dcd16" compoundref="d9/d64/_editor_panel_8cpp" startline="506" endline="510">setError</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac9881369fc842af6bd6cbbca97614714" compoundref="d9/d64/_editor_panel_8cpp" startline="564" endline="585">validateEvoDevo</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a34b6427df88fe5ea972611582ec1cf57" compoundref="d9/d64/_editor_panel_8cpp" startline="534" endline="562">validateJSON</references>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a8d937af8bd0e3cd21b262388207394aa" compoundref="d9/d64/_editor_panel_8cpp" startline="41" endline="77">render</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a2f5dbd9fb8547f3c5f3794cf1e55e8e3" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::renderEditor</definition>
+        <argsstring>()</argsstring>
+        <name>renderEditor</name>
+        <qualifiedname>PhenoLab::EditorPanel::renderEditor</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="108" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="230" bodyend="271"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a94433a866527d6dc0c6b4fc4aff85471" compoundref="d2/d21/_editor_panel_8h" startline="126">BUFFER_SIZE</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92e6fa80b96b72b4888104aaf40c97a4" compoundref="d9/d64/_editor_panel_8cpp" startline="512" endline="516">clearError</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aa0b353d1a6d8041b633ddcf347b3f554" compoundref="d2/d21/_editor_panel_8h" startline="140">m_autoValidate</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1af88d7000783ad51d22b0b48cccbc6ed4" compoundref="d2/d21/_editor_panel_8h" startline="142">m_isLoading</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aa7e946450cd05b5c5087dafd975f093f" compoundref="d2/d21/_editor_panel_8h" startline="141">m_lastValidationTime</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac4483fe4f84cf1ce182b09cc3c357985" compoundref="d2/d21/_editor_panel_8h" startline="127">m_textBuffer</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a708f5d06a9aa5f48bb772a44f19dcd16" compoundref="d9/d64/_editor_panel_8cpp" startline="506" endline="510">setError</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac9881369fc842af6bd6cbbca97614714" compoundref="d9/d64/_editor_panel_8cpp" startline="564" endline="585">validateEvoDevo</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a34b6427df88fe5ea972611582ec1cf57" compoundref="d9/d64/_editor_panel_8cpp" startline="534" endline="562">validateJSON</references>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a8d937af8bd0e3cd21b262388207394aa" compoundref="d9/d64/_editor_panel_8cpp" startline="41" endline="77">render</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1ac256122e16f113680752433a3d9048b8" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::renderErrorPanel</definition>
+        <argsstring>()</argsstring>
+        <name>renderErrorPanel</name>
+        <qualifiedname>PhenoLab::EditorPanel::renderErrorPanel</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="109" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="273" bodyend="291"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a3e349a6c4363700429778c89bf0f75fe" compoundref="d2/d21/_editor_panel_8h" startline="138">m_errorLine</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a29d5d353322cb5a970b7a7582cb2f28e" compoundref="d2/d21/_editor_panel_8h" startline="137">m_errorMessage</references>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a8d937af8bd0e3cd21b262388207394aa" compoundref="d9/d64/_editor_panel_8cpp" startline="41" endline="77">render</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a2e824d824759026a5e1bb810a2fd8a21" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::renderDevelopmentInfo</definition>
+        <argsstring>()</argsstring>
+        <name>renderDevelopmentInfo</name>
+        <qualifiedname>PhenoLab::EditorPanel::renderDevelopmentInfo</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="110" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="293" bodyend="352"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da07ca5050e697392c9ed47e6453f1453f" compoundref="d2/d21/_editor_panel_8h" startline="44">Completed</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da144d67164a93c6035d50ae99dd61cf5d" compoundref="d2/d21/_editor_panel_8h" startline="42">Developing</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da902b0d55fddef6f8d651fe1035b7d4bd" compoundref="d2/d21/_editor_panel_8h" startline="45">Error</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da7af17d92a087795e9d952fe34a6938ad" compoundref="d2/d21/_editor_panel_8h" startline="41">Generating</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae599161956d626eda4cb0a5ffb85271c" compoundref="d2/d21/_editor_panel_8h" startline="39">Idle</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aec097775a500612a7af074f021fbd7b7" compoundref="d2/d21/_editor_panel_8h" startline="146">m_currentCellCount</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a1c96343690d1d7815b11fda6b958ad45" compoundref="d2/d21/_editor_panel_8h" startline="147">m_currentDevelopmentStep</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9f747f5993fe2f01443920a015f4526e" compoundref="d2/d21/_editor_panel_8h" startline="145">m_developmentState</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2d9549bc8ad22a69a92806fff0dca367" compoundref="d2/d21/_editor_panel_8h" startline="148">m_lastComputeTime</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a5f22fb42416440195fbfaaf89b54c8cc" compoundref="d2/d21/_editor_panel_8h" startline="152">m_maxDevelopmentSteps</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae99180abf47a8b3a856e0bcb2656990a" compoundref="d2/d21/_editor_panel_8h" startline="43">Paused</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dac423b2af9f3f373c6576a8512645da9b" compoundref="d2/d21/_editor_panel_8h" startline="40">Validating</references>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a8d937af8bd0e3cd21b262388207394aa" compoundref="d9/d64/_editor_panel_8cpp" startline="41" endline="77">render</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a832857c31287d3e995c8c9c88c87c4e2" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::renderSimulationControls</definition>
+        <argsstring>()</argsstring>
+        <name>renderSimulationControls</name>
+        <qualifiedname>PhenoLab::EditorPanel::renderSimulationControls</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="111" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="354" bodyend="424"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da144d67164a93c6035d50ae99dd61cf5d" compoundref="d2/d21/_editor_panel_8h" startline="42">Developing</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae599161956d626eda4cb0a5ffb85271c" compoundref="d2/d21/_editor_panel_8h" startline="39">Idle</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a825d5febdb56ce59c27b120e74450fe6" compoundref="d2/d21/_editor_panel_8h" startline="156">m_cellCountHistory</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aec097775a500612a7af074f021fbd7b7" compoundref="d2/d21/_editor_panel_8h" startline="146">m_currentCellCount</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a1c96343690d1d7815b11fda6b958ad45" compoundref="d2/d21/_editor_panel_8h" startline="147">m_currentDevelopmentStep</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a893ba1d83c6256ea16f50c480ec6b1b7" compoundref="d2/d21/_editor_panel_8h" startline="132">m_developCallback</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9f747f5993fe2f01443920a015f4526e" compoundref="d2/d21/_editor_panel_8h" startline="145">m_developmentState</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab6915c9f1b91a527c1d4d64dc04543c6" compoundref="d2/d21/_editor_panel_8h" startline="157">m_historyPlaybackIndex</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a5f22fb42416440195fbfaaf89b54c8cc" compoundref="d2/d21/_editor_panel_8h" startline="152">m_maxDevelopmentSteps</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae642b4f8acd0901bc9c143b3a13e324a" compoundref="d2/d21/_editor_panel_8h" startline="160">m_simulationController</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1af42786b5d0f0cfb6405421a591d9b421" compoundref="d2/d21/_editor_panel_8h" startline="151">m_simulationSpeed</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a0298da47a8deb8d420c4baf3e3f71685" compoundref="d2/d21/_editor_panel_8h" startline="153">m_stepByStepMode</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae99180abf47a8b3a856e0bcb2656990a" compoundref="d2/d21/_editor_panel_8h" startline="43">Paused</references>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a8d937af8bd0e3cd21b262388207394aa" compoundref="d9/d64/_editor_panel_8cpp" startline="41" endline="77">render</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a34b6427df88fe5ea972611582ec1cf57" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool PhenoLab::EditorPanel::validateJSON</definition>
+        <argsstring>(const std::string &amp;json, std::string &amp;error, int &amp;errorLine)</argsstring>
+        <name>validateJSON</name>
+        <qualifiedname>PhenoLab::EditorPanel::validateJSON</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>json</declname>
+        </param>
+        <param>
+          <type>std::string &amp;</type>
+          <declname>error</declname>
+        </param>
+        <param>
+          <type>int &amp;</type>
+          <declname>errorLine</declname>
+        </param>
+        <briefdescription>
+<para>Validation JSON et Evo-Devo. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="116" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="534" bodyend="562"/>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2f5dbd9fb8547f3c5f3794cf1e55e8e3" compoundref="d9/d64/_editor_panel_8cpp" startline="230" endline="271">renderEditor</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" compoundref="d9/d64/_editor_panel_8cpp" startline="79" endline="228">renderToolbar</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1ac9881369fc842af6bd6cbbca97614714" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool PhenoLab::EditorPanel::validateEvoDevo</definition>
+        <argsstring>(const std::string &amp;json, std::string &amp;error, int &amp;errorLine)</argsstring>
+        <name>validateEvoDevo</name>
+        <qualifiedname>PhenoLab::EditorPanel::validateEvoDevo</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>json</declname>
+        </param>
+        <param>
+          <type>std::string &amp;</type>
+          <declname>error</declname>
+        </param>
+        <param>
+          <type>int &amp;</type>
+          <declname>errorLine</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="117" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="564" bodyend="585"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92df8d529d7c21de5568ebb726d91565" compoundref="d2/d21/_editor_panel_8h" startline="130">m_validateCallback</references>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="31" endline="40">phenolab::GenomeEvoParser::parseString</references>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2f5dbd9fb8547f3c5f3794cf1e55e8e3" compoundref="d9/d64/_editor_panel_8cpp" startline="230" endline="271">renderEditor</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" compoundref="d9/d64/_editor_panel_8cpp" startline="79" endline="228">renderToolbar</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1ac30f6b695ba9c2d86fdb3af8afa27a75" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::loadExample</definition>
+        <argsstring>(const std::string &amp;exampleName)</argsstring>
+        <name>loadExample</name>
+        <qualifiedname>PhenoLab::EditorPanel::loadExample</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>exampleName</declname>
+        </param>
+        <briefdescription>
+<para>Charger des exemples. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="122" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="587" bodyend="611"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92e6fa80b96b72b4888104aaf40c97a4" compoundref="d9/d64/_editor_panel_8cpp" startline="512" endline="516">clearError</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac30f6b695ba9c2d86fdb3af8afa27a75" compoundref="d9/d64/_editor_panel_8cpp" startline="587" endline="611">loadExample</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" compoundref="d9/d64/_editor_panel_8cpp" startline="478" endline="504">loadFromFile</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1af88d7000783ad51d22b0b48cccbc6ed4" compoundref="d2/d21/_editor_panel_8h" startline="142">m_isLoading</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" compoundref="d9/d64/_editor_panel_8cpp" startline="472" endline="476">setContent</references>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" compoundref="d9/d64/_editor_panel_8cpp" startline="12" endline="36">EditorPanel</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac30f6b695ba9c2d86fdb3af8afa27a75" compoundref="d9/d64/_editor_panel_8cpp" startline="587" endline="611">loadExample</referencedby>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4af674396b10e1da375b96f07118495a" compoundref="d9/d64/_editor_panel_8cpp" startline="426" endline="443">renderExampleMenu</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="da/dab/class_pheno_lab_1_1_editor_panel_1a4af674396b10e1da375b96f07118495a" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void PhenoLab::EditorPanel::renderExampleMenu</definition>
+        <argsstring>()</argsstring>
+        <name>renderExampleMenu</name>
+        <qualifiedname>PhenoLab::EditorPanel::renderExampleMenu</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/ui/EditorPanel.h" line="123" column="10" bodyfile="src/ui/EditorPanel.cpp" bodystart="426" bodyend="443"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac30f6b695ba9c2d86fdb3af8afa27a75" compoundref="d9/d64/_editor_panel_8cpp" startline="587" endline="611">loadExample</references>
+        <referencedby refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" compoundref="d9/d64/_editor_panel_8cpp" startline="79" endline="228">renderToolbar</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Panel d&apos;édition JSON Evo-Devo. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Éditeur JSON avancé pour le système Evo-Devo avec:<itemizedlist>
+<listitem><para>Éditeur de texte avec numérotation de lignes</para>
+</listitem><listitem><para>Validation JSON en temps réel</para>
+</listitem><listitem><para>Validation structure Evo-Devo</para>
+</listitem><listitem><para>Highlight des erreurs sur ligne spécifique</para>
+</listitem><listitem><para>Boutons de contrôle: Charger exemple, Valider, Générer, Développer, etc.</para>
+</listitem><listitem><para>Affichage d&apos;informations de développement</para>
+</listitem><listitem><para>Panel de contrôle de simulation (pause/play/reset/vitesse)</para>
+</listitem><listitem><para>Export mesh et génome </para>
+</listitem></itemizedlist>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>PhenoLab::EditorPanel</label>
+        <link refid="da/dab/class_pheno_lab_1_1_editor_panel"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>m_simulationController</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>PhenoLab::SimulationController</label>
+        <link refid="d4/d22/class_pheno_lab_1_1_simulation_controller"/>
+        <childnode refid="1" relation="usage">
+          <edgelabel>m_editorPanel</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>m_viewport3D</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>PhenoLab::Viewport3D</label>
+        <link refid="d6/daf/class_pheno_lab_1_1_viewport3_d"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>m_currentMeshBBox</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>m_embryo</edgelabel>
+        </childnode>
+      </node>
+      <node id="8">
+        <label>phenolab::Axes</label>
+        <link refid="d5/db1/structphenolab_1_1_axes"/>
+        <childnode refid="9" relation="usage">
+          <edgelabel>AP</edgelabel>
+          <edgelabel>DV</edgelabel>
+          <edgelabel>LR</edgelabel>
+        </childnode>
+      </node>
+      <node id="9">
+        <label>phenolab::Axis</label>
+        <link refid="d3/d66/structphenolab_1_1_axis"/>
+        <childnode refid="10" relation="usage">
+          <edgelabel>direction</edgelabel>
+          <edgelabel>source</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>phenolab::BoundingBox</label>
+        <link refid="dc/d50/structphenolab_1_1_bounding_box"/>
+      </node>
+      <node id="11">
+        <label>phenolab::CellRules</label>
+        <link refid="d9/d32/structphenolab_1_1_cell_rules"/>
+        <childnode refid="12" relation="usage">
+          <edgelabel>proliferation</edgelabel>
+        </childnode>
+        <childnode refid="13" relation="usage">
+          <edgelabel>polarity</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>phenolab::Embryo</label>
+        <link refid="d5/dda/classphenolab_1_1_embryo"/>
+        <childnode refid="6" relation="usage">
+          <edgelabel>genome_</edgelabel>
+        </childnode>
+      </node>
+      <node id="6">
+        <label>phenolab::GenomeEvo</label>
+        <link refid="db/d31/classphenolab_1_1_genome_evo"/>
+        <childnode refid="7" relation="usage">
+          <edgelabel>meta</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>axes</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>cellRules</edgelabel>
+        </childnode>
+        <childnode refid="14" relation="usage">
+          <edgelabel>mechanics</edgelabel>
+        </childnode>
+        <childnode refid="15" relation="usage">
+          <edgelabel>render</edgelabel>
+        </childnode>
+      </node>
+      <node id="14">
+        <label>phenolab::Mechanics</label>
+        <link refid="d4/dd8/structphenolab_1_1_mechanics"/>
+        <childnode refid="10" relation="usage">
+          <edgelabel>gravity</edgelabel>
+        </childnode>
+      </node>
+      <node id="7">
+        <label>phenolab::MetaData</label>
+        <link refid="d7/db7/structphenolab_1_1_meta_data"/>
+      </node>
+      <node id="13">
+        <label>phenolab::PolarityRule</label>
+        <link refid="d7/d05/structphenolab_1_1_polarity_rule"/>
+      </node>
+      <node id="12">
+        <label>phenolab::ProliferationRule</label>
+        <link refid="d1/d0e/structphenolab_1_1_proliferation_rule"/>
+      </node>
+      <node id="15">
+        <label>phenolab::RenderParams</label>
+        <link refid="d3/dc0/structphenolab_1_1_render_params"/>
+      </node>
+      <node id="10">
+        <label>phenolab::Vec3</label>
+        <link refid="d1/d74/structphenolab_1_1_vec3"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/ui/EditorPanel.h" line="28" column="1" bodyfile="src/ui/EditorPanel.h" bodystart="28" bodyend="161"/>
+    <listofallmembers>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a94433a866527d6dc0c6b4fc4aff85471" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>BUFFER_SIZE</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92e6fa80b96b72b4888104aaf40c97a4" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>clearError</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab4e53e57fecbc88d82a437e374c1f98e" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>DevelopCallback</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914d" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>DevelopmentState</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>EditorPanel</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a6cd9b75c3c4f8d8726fe70a6301a12d2" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>ExportPhenotypeCallback</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1af9a136fd1a424d2102bc851b85f674f4" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>GenerateEmbryoCallback</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>getContent</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9a6dc90454ccf932ab601dc1226c766d" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>getDevelopmentState</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1af2408388b57e6d1eea3dbc47dd9141da" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>getSimulationSpeed</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac30f6b695ba9c2d86fdb3af8afa27a75" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>loadExample</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>loadFromFile</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1aa0b353d1a6d8041b633ddcf347b3f554" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_autoValidate</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a825d5febdb56ce59c27b120e74450fe6" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_cellCountHistory</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1aec097775a500612a7af074f021fbd7b7" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_currentCellCount</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a1c96343690d1d7815b11fda6b958ad45" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_currentDevelopmentStep</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a893ba1d83c6256ea16f50c480ec6b1b7" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_developCallback</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9f747f5993fe2f01443920a015f4526e" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_developmentState</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a3e349a6c4363700429778c89bf0f75fe" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_errorLine</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a29d5d353322cb5a970b7a7582cb2f28e" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_errorMessage</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a8ec5ccb4e743bdb0688c2c12940957da" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_exportPhenotypeCallback</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9fd9ed14ee9a302acbd6426fd1b32ed9" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_generateEmbryoCallback</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7b8a39ba7ec0ff919f45e6cbb9653da1" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_hasError</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab6915c9f1b91a527c1d4d64dc04543c6" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_historyPlaybackIndex</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1af88d7000783ad51d22b0b48cccbc6ed4" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_isLoading</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2d9549bc8ad22a69a92806fff0dca367" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_lastComputeTime</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1aa7e946450cd05b5c5087dafd975f093f" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_lastValidationTime</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a5f22fb42416440195fbfaaf89b54c8cc" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_maxDevelopmentSteps</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a69826090072dda26c534d300377d77be" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_saveGenomeCallback</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae642b4f8acd0901bc9c143b3a13e324a" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_simulationController</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1af42786b5d0f0cfb6405421a591d9b421" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_simulationSpeed</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a0298da47a8deb8d420c4baf3e3f71685" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_stepByStepMode</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac4483fe4f84cf1ce182b09cc3c357985" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_textBuffer</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92df8d529d7c21de5568ebb726d91565" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>m_validateCallback</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a8d937af8bd0e3cd21b262388207394aa" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>render</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2e824d824759026a5e1bb810a2fd8a21" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>renderDevelopmentInfo</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2f5dbd9fb8547f3c5f3794cf1e55e8e3" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>renderEditor</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac256122e16f113680752433a3d9048b8" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>renderErrorPanel</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4af674396b10e1da375b96f07118495a" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>renderExampleMenu</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a832857c31287d3e995c8c9c88c87c4e2" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>renderSimulationControls</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>renderToolbar</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a22bf7916059588c3426d76b694a1f2a4" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>SaveGenomeCallback</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>setContent</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1adebaf841aba3e56f533093e09890cfc9" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>setDevelopCallback</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a51fa13e8e6f1d0e698aa7ea7e0bafb1a" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>setDevelopmentInfo</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7c6a034245ec45f6e4d541cedf7efb6d" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>setDevelopmentState</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a708f5d06a9aa5f48bb772a44f19dcd16" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>setError</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a3d49ca8085cd69ce60767834205d8f07" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>setExportPhenotypeCallback</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae23facddc5108af0ef7aa7152b934a5d" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>setGenerateEmbryoCallback</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1ad98bde6193b4e4cf162ff1042f476091" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>setSaveGenomeCallback</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1af70381a9a54a5b3e8dd9722afdfdd6f0" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>setSimulationController</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a76403d31a862555c75004c56be3d5157" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>setValidateCallback</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae1ca91d9c46757d0a681b395e777ed47" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>ValidateCallback</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac9881369fc842af6bd6cbbca97614714" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>validateEvoDevo</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a34b6427df88fe5ea972611582ec1cf57" prot="private" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>validateJSON</name></member>
+      <member refid="da/dab/class_pheno_lab_1_1_editor_panel_1a0d327785bf08cbc4e8e6f484631c7723" prot="public" virt="non-virtual"><scope>PhenoLab::EditorPanel</scope><name>~EditorPanel</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

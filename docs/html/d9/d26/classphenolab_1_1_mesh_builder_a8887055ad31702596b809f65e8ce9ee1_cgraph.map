@@ -1,0 +1,7 @@
+<map id="phenolab::MeshBuilder::calculateBoundingBox" name="phenolab::MeshBuilder::calculateBoundingBox">
+<area shape="rect" id="Node000001" title="Calcule la bounding box d&#39;un phenotype." alt="" coords="5,39,164,79"/>
+<area shape="rect" id="Node000002" href="$dc/d50/structphenolab_1_1_bounding_box.html#a30d64c438be1a11c83f77a3eeedddcdb" title="Étend la bounding box pour inclure un point." alt="" coords="212,5,370,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,44,199,40,194,42,165,49"/>
+<area shape="rect" id="Node000003" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a41fa15b2235ffd9ad138ad3e2e72f2b4" title=" " alt="" coords="216,71,366,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="164,69,203,77,198,77,164,74"/>
+</map>

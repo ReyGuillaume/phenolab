@@ -1,0 +1,5 @@
+<map id="phenolab::MeshGenerator::interpolateColor" name="phenolab::MeshGenerator::interpolateColor">
+<area shape="rect" id="Node000001" title="Calcule la couleur interpolée à une position donnée Basé sur les cellules proches et leurs types." alt="" coords="5,5,176,46"/>
+<area shape="rect" id="Node000002" href="$dd/d51/classphenolab_1_1_mesh_generator.html#a291277a1be45986efcfbb0e4a66f14f4" title="Obtient la couleur d&#39;un type de cellule depuis le génome." alt="" coords="224,5,394,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,23,211,25,205,26,176,28"/>
+</map>

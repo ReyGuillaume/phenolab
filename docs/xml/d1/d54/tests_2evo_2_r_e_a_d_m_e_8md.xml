@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d1/d54/tests_2evo_2_r_e_a_d_m_e_8md" kind="file" language="Markdown">
+    <compoundname>README.md</compoundname>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline><highlight class="normal">#<sp/>tests/evo/</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Ce<sp/>répertoire<sp/>contient<sp/>les<sp/>tests<sp/>unitaires<sp/>pour<sp/>le<sp/>système<sp/>Evo-Devo<sp/>de<sp/>PhenoLab.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Organisation<sp/>des<sp/>tests</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Tests<sp/>GenomeEvo<sp/>(Phase<sp/>2.1)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_genomeevo_structures.cpp`<sp/>:<sp/>création<sp/>et<sp/>accès<sp/>aux<sp/>structures</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_genomeevo_validation.cpp`<sp/>:<sp/>validation<sp/>(références,<sp/>valeurs,<sp/>cycles)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_genomeevo_serialization.cpp`<sp/>:<sp/>toJson()<sp/>et<sp/>fromJson()</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_genomeevo_parser.cpp`<sp/>:<sp/>parsing<sp/>de<sp/>luca.json</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Tests<sp/>biologiques<sp/>(Phase<sp/>2.2)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_cell.cpp`<sp/>:<sp/>création,<sp/>division,<sp/>différenciation</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_morphogen.cpp`<sp/>:<sp/>diffusion,<sp/>decay<sp/>sur<sp/>grille</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_embryo_init.cpp`<sp/>:<sp/>initialisation<sp/>depuis<sp/>GenomeEvo</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_embryo_step.cpp`<sp/>:<sp/>vérification<sp/>des<sp/>steps<sp/>de<sp/>simulation</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_spatial_queries.cpp`<sp/>:<sp/>getNeighbors(),<sp/>getCellsInRadius()</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Tests<sp/>DeveloperEvo<sp/>(Phase<sp/>2.3)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_developerevo_init.cpp`<sp/>:<sp/>initialisation<sp/>correcte</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_developerevo_diffusion.cpp`<sp/>:<sp/>diffusion<sp/>des<sp/>morphogènes</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_developerevo_proliferation.cpp`<sp/>:<sp/>division<sp/>cellulaire</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_developerevo_differentiation.cpp`<sp/>:<sp/>changement<sp/>de<sp/>type</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_developerevo_mechanics.cpp`<sp/>:<sp/>forces<sp/>et<sp/>stabilité</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_developerevo_complete.cpp`<sp/>:<sp/>développement<sp/>complet<sp/>→<sp/>Phenotype</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Tests<sp/>MeshGenerator<sp/>(Phase<sp/>2.4)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_meshgenerator_simple.cpp`<sp/>:<sp/>embryon<sp/>minimal<sp/>→<sp/>Phenotype</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_meshgenerator_complex.cpp`<sp/>:<sp/>embryon<sp/>complexe</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_meshgenerator_colors.cpp`<sp/>:<sp/>types<sp/>cellulaires<sp/>→<sp/>couleurs</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_meshgenerator_normals.cpp`<sp/>:<sp/>calcul<sp/>des<sp/>normales</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`test_phenotype_integration.cpp`<sp/>:<sp/>compatibilité<sp/>MeshBuilder/GLMesh</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Conventions<sp/>de<sp/>test</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Nommage</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Fichiers<sp/>:<sp/>`test_&lt;module&gt;.cpp`</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Test<sp/>cases<sp/>:<sp/>`TEST(&lt;ModuleName&gt;Test,<sp/>&lt;TestDescription&gt;)`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Structure</highlight></codeline>
+<codeline><highlight class="normal">```cpp</highlight></codeline>
+<codeline><highlight class="normal">#include<sp/>&lt;gtest/gtest.h&gt;</highlight></codeline>
+<codeline><highlight class="normal">#include<sp/>&quot;biology/Cell.h&quot;</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">TEST(CellTest,<sp/>DefaultConstruction)<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Cell<sp/>cell;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.getType(),<sp/>CellType::Stem);</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.getPosition(),<sp/>Vec3(0,<sp/>0,<sp/>0));</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Assertions</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`EXPECT_*`<sp/>:<sp/>le<sp/>test<sp/>continue<sp/>même<sp/>si<sp/>l&apos;assertion<sp/>échoue</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`ASSERT_*`<sp/>:<sp/>le<sp/>test<sp/>s&apos;arrête<sp/>si<sp/>l&apos;assertion<sp/>échoue</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Utiliser<sp/>`ASSERT_*`<sp/>pour<sp/>les<sp/>conditions<sp/>préalables</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Utiliser<sp/>`EXPECT_*`<sp/>pour<sp/>les<sp/>vérifications<sp/>principales</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Exécution<sp/>des<sp/>tests</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">```bash</highlight></codeline>
+<codeline><highlight class="normal">cd<sp/>build</highlight></codeline>
+<codeline><highlight class="normal">make<sp/>-j8</highlight></codeline>
+<codeline><highlight class="normal">./tests/phenolab-tests</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Exécuter<sp/>un<sp/>test<sp/>spécifique</highlight></codeline>
+<codeline><highlight class="normal">```bash</highlight></codeline>
+<codeline><highlight class="normal">./tests/phenolab-tests<sp/>--gtest_filter=CellTest.DefaultConstruction</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Voir<sp/>tous<sp/>les<sp/>tests<sp/>disponibles</highlight></codeline>
+<codeline><highlight class="normal">```bash</highlight></codeline>
+<codeline><highlight class="normal">./tests/phenolab-tests<sp/>--gtest_list_tests</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Dépendances</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">-<sp/>Google<sp/>Test<sp/>(gtest/gmock)</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Modules<sp/>testés<sp/>:<sp/>`src/core/evo/`,<sp/>`src/biology/`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Phase<sp/>de<sp/>développement</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Ces<sp/>tests<sp/>seront<sp/>créés<sp/>au<sp/>fur<sp/>et<sp/>à<sp/>mesure<sp/>de<sp/>l&apos;implémentation<sp/>dans<sp/>les<sp/>**Phases<sp/>2.1<sp/>à<sp/>2.4**<sp/>de<sp/>la<sp/>roadmap.</highlight></codeline>
+    </programlisting>
+    <location file="tests/evo/README.md"/>
+  </compounddef>
+</doxygen>

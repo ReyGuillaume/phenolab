@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d1/d0e/structphenolab_1_1_proliferation_rule" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::ProliferationRule</compoundname>
+    <includes refid="d7/d35/_genome_evo_8h" local="no">GenomeEvo.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string phenolab::ProliferationRule::morphogen</definition>
+        <argsstring></argsstring>
+        <name>morphogen</name>
+        <qualifiedname>phenolab::ProliferationRule::morphogen</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="86" column="17" bodyfile="src/core/evo/GenomeEvo.h" bodystart="86" bodyend="-1"/>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1aa36d56781fbecda274c0b512716e5654" compoundref="d2/dfd/_embryo_8cpp" startline="167" endline="206">phenolab::Embryo::applyCellRules</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ab4ff372af32765d1b06634b29427ce62" compoundref="dd/ddd/_cell_8cpp" startline="50" endline="67">phenolab::Cell::canDivide</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a4cfa2802ea8ce29f2bcde36bee6e3d64" compoundref="dc/dad/test__cell_8cpp" startline="80" endline="90">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a9a3d3aa2c5116a75bf66647f050b860b" compoundref="dc/dad/test__cell_8cpp" startline="105" endline="116">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a4ae794efb03069c04a0a6341c7d92d4a" compoundref="dc/dad/test__cell_8cpp" startline="92" endline="103">TEST</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1ac25d0e99defe7ea27469ce6c4e5036ed" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="10" endline="48">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1aa8005069875cf20d42e8a53f9251fb1b" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="49" endline="90">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1ad8bca50625ec80ecd314d0a053de6dc2" compoundref="d0/d27/test__embryo__init_8cpp" startline="153" endline="164">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ad252af3a0e68834210934802c4cd6e38" compoundref="d3/d44/test__embryo__step_8cpp" startline="272" endline="319">TEST</referencedby>
+        <referencedby refid="d8/d47/test__genomeevo__parser_8cpp_1a5dbfcc8d2caaadc07645f3eab060e985" compoundref="d8/d47/test__genomeevo__parser_8cpp" startline="37" endline="42">TEST</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1aef2bf5526e8f97bf3bfbb4cc959b2164" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="179" endline="210">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aa4b2f62b267e73ec854b7e4434d376fe" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="157" endline="175">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a3b0e41ad0f34a7220fb4c17d61dadfaf" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="255" endline="279">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aec547cf99ae07a0f4da04199f571ebc1" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="87" endline="98">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1ae535330c96cfce1a944d725c3ebc9de0" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="96" endline="103">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="25" endline="76">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::ProliferationRule::threshold</definition>
+        <argsstring></argsstring>
+        <name>threshold</name>
+        <qualifiedname>phenolab::ProliferationRule::threshold</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="87" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="87" bodyend="-1"/>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a3a0c448359a6bcc14155d307b5a8f85c" compoundref="d7/d35/_genome_evo_8h" startline="91" endline="91">ProliferationRule</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a4cfa2802ea8ce29f2bcde36bee6e3d64" compoundref="dc/dad/test__cell_8cpp" startline="80" endline="90">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a9a3d3aa2c5116a75bf66647f050b860b" compoundref="dc/dad/test__cell_8cpp" startline="105" endline="116">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a4ae794efb03069c04a0a6341c7d92d4a" compoundref="dc/dad/test__cell_8cpp" startline="92" endline="103">TEST</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1ac25d0e99defe7ea27469ce6c4e5036ed" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="10" endline="48">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1aa8005069875cf20d42e8a53f9251fb1b" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="49" endline="90">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ad252af3a0e68834210934802c4cd6e38" compoundref="d3/d44/test__embryo__step_8cpp" startline="272" endline="319">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aa4b2f62b267e73ec854b7e4434d376fe" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="157" endline="175">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aec547cf99ae07a0f4da04199f571ebc1" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="87" endline="98">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a51e3bb8338fc3cf3d6bdcba554287b4d" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="205" endline="212">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="25" endline="76">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::ProliferationRule::rate</definition>
+        <argsstring></argsstring>
+        <name>rate</name>
+        <qualifiedname>phenolab::ProliferationRule::rate</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="88" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="88" bodyend="-1"/>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a3a0c448359a6bcc14155d307b5a8f85c" compoundref="d7/d35/_genome_evo_8h" startline="91" endline="91">ProliferationRule</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a4cfa2802ea8ce29f2bcde36bee6e3d64" compoundref="dc/dad/test__cell_8cpp" startline="80" endline="90">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a9a3d3aa2c5116a75bf66647f050b860b" compoundref="dc/dad/test__cell_8cpp" startline="105" endline="116">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a4ae794efb03069c04a0a6341c7d92d4a" compoundref="dc/dad/test__cell_8cpp" startline="92" endline="103">TEST</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1ac25d0e99defe7ea27469ce6c4e5036ed" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="10" endline="48">TEST</referencedby>
+        <referencedby refid="d1/de4/test__developerevo__simulation_8cpp_1aa8005069875cf20d42e8a53f9251fb1b" compoundref="d1/de4/test__developerevo__simulation_8cpp" startline="49" endline="90">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ad252af3a0e68834210934802c4cd6e38" compoundref="d3/d44/test__embryo__step_8cpp" startline="272" endline="319">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aec547cf99ae07a0f4da04199f571ebc1" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="87" endline="98">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1af106d5096bec7d9c9a1638fd58c5bb96" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="215" endline="222">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="25" endline="76">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d0e/structphenolab_1_1_proliferation_rule_1aee58fe1b73fc50185ff577a64a1daf59" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int phenolab::ProliferationRule::maxDivisions</definition>
+        <argsstring></argsstring>
+        <name>maxDivisions</name>
+        <qualifiedname>phenolab::ProliferationRule::maxDivisions</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="89" column="9" bodyfile="src/core/evo/GenomeEvo.h" bodystart="89" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a3a0c448359a6bcc14155d307b5a8f85c" compoundref="d7/d35/_genome_evo_8h" startline="91" endline="91">ProliferationRule</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aec547cf99ae07a0f4da04199f571ebc1" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="87" endline="98">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="25" endline="76">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d1/d0e/structphenolab_1_1_proliferation_rule_1a3a0c448359a6bcc14155d307b5a8f85c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::ProliferationRule::ProliferationRule</definition>
+        <argsstring>()</argsstring>
+        <name>ProliferationRule</name>
+        <qualifiedname>phenolab::ProliferationRule::ProliferationRule</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="91" column="5" bodyfile="src/core/evo/GenomeEvo.h" bodystart="91" bodyend="91"/>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1aee58fe1b73fc50185ff577a64a1daf59" compoundref="d7/d35/_genome_evo_8h" startline="89">maxDivisions</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" compoundref="d7/d35/_genome_evo_8h" startline="88">rate</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" compoundref="d7/d35/_genome_evo_8h" startline="87">threshold</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/core/evo/GenomeEvo.h" line="85" column="1" bodyfile="src/core/evo/GenomeEvo.h" bodystart="85" bodyend="92"/>
+    <listofallmembers>
+      <member refid="d1/d0e/structphenolab_1_1_proliferation_rule_1aee58fe1b73fc50185ff577a64a1daf59" prot="public" virt="non-virtual"><scope>phenolab::ProliferationRule</scope><name>maxDivisions</name></member>
+      <member refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" prot="public" virt="non-virtual"><scope>phenolab::ProliferationRule</scope><name>morphogen</name></member>
+      <member refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a3a0c448359a6bcc14155d307b5a8f85c" prot="public" virt="non-virtual"><scope>phenolab::ProliferationRule</scope><name>ProliferationRule</name></member>
+      <member refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" prot="public" virt="non-virtual"><scope>phenolab::ProliferationRule</scope><name>rate</name></member>
+      <member refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" prot="public" virt="non-virtual"><scope>phenolab::ProliferationRule</scope><name>threshold</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

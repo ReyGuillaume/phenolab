@@ -1,0 +1,1128 @@
+\chapter{Pheno\+Lab — Roadmap Evo-\/\+Devo }
+\hypertarget{md__t_o_d_o}{}\label{md__t_o_d_o}\index{PhenoLab — Roadmap Evo-\/Devo@{PhenoLab — Roadmap Evo-\/Devo}}
+\label{md__t_o_d_o_autotoc_md101}%
+\Hypertarget{md__t_o_d_o_autotoc_md101}%
+
+
+Cette roadmap décrit les étapes nécessaires pour migrer Pheno\+Lab vers un système Evo-\/\+Devo. Chaque phase inclut des tâches et des tests unitaires ou d\textquotesingle{}intégration précis.
+
+\DoxyHorRuler{0}
+\hypertarget{md__t_o_d_o_autotoc_md103}{}\doxysection{\texorpdfstring{Phase 1 \+: Nettoyage et préparation de l\textquotesingle{}infrastructure}{Phase 1 \+: Nettoyage et préparation de l\textquotesingle{}infrastructure}}\label{md__t_o_d_o_autotoc_md103}
+\hypertarget{md__t_o_d_o_autotoc_md104}{}\doxysubsection{\texorpdfstring{1.\+1 Audit et suppression de l\textquotesingle{}ancien système}{1.\+1 Audit et suppression de l\textquotesingle{}ancien système}}\label{md__t_o_d_o_autotoc_md104}
+
+\begin{DoxyItemize}
+\item[\DoxyChecked] Identifier et lister tous les fichiers liés à l\textquotesingle{}ancien système (Genome, Spine, Attachment)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Supprimer ou commenter les anciens tests liés à l\textquotesingle{}ancien génome
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+genome.\+cpp}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+genome\+\_\+structures.\+cpp}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+genome\+\_\+parser.\+cpp}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+genome\+\_\+validator.\+cpp}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+genome\+\_\+export.\+cpp}
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Vérifier que la compilation fonctionne après suppression
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Nettoyer les références dans {\ttfamily main.\+cpp} et {\ttfamily Editor\+Panel}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 1.\+1 \+:}}
+\begin{DoxyItemize}
+\item ✅ Test compilation \+: projet compile sans erreurs après nettoyage
+\item ✅ Test absence de références \+: aucune référence à {\ttfamily Genome}, {\ttfamily Spine}, {\ttfamily Attachment} dans le code
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md105}{}\doxysubsection{\texorpdfstring{1.\+2 Préparation de l\textquotesingle{}arborescence}{1.\+2 Préparation de l\textquotesingle{}arborescence}}\label{md__t_o_d_o_autotoc_md105}
+
+\begin{DoxyItemize}
+\item[\DoxyChecked] Créer la structure de dossiers pour le système Evo-\/\+Devo \+:
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily src/core/evo/} pour les classes Evo-\/\+Devo
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily src/biology/} pour les concepts biologiques (Cell, Morphogen)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily tests/evo/} pour les tests du nouveau système
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Ajouter des fichiers README dans chaque nouveau dossier expliquant leur rôle
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Mettre à jour {\ttfamily CMake\+Lists.\+txt} pour inclure les nouveaux répertoires
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 1.\+2 \+:}}
+\begin{DoxyItemize}
+\item ✅ Test structure \+: tous les dossiers existent et sont dans CMake
+\item ✅ Test compilation \+: projet compile avec la nouvelle structure
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md106}{}\doxysubsection{\texorpdfstring{1.\+3 Documentation et exemples}{1.\+3 Documentation et exemples}}\label{md__t_o_d_o_autotoc_md106}
+
+\begin{DoxyItemize}
+\item[\DoxyChecked] Créer un fichier {\ttfamily examples/luca\+\_\+evo.\+json} comme premier exemple Evo-\/\+Devo complet
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Documenter la structure JSON Evo-\/\+Devo dans un fichier {\ttfamily GENOME\+\_\+\+EVO\+\_\+\+SPEC.\+md}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Spécification complète des champs
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Exemples annotés
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Règles de validation
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Ajouter des diagrammes de classes dans {\ttfamily docs/architecture/}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 1.\+3 \+:}}
+\begin{DoxyItemize}
+\item ✅ Vérification manuelle \+: documentation claire et exemples lisibles
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__t_o_d_o_autotoc_md108}{}\doxysection{\texorpdfstring{Phase 2 \+: Refondation du core Evo-\/\+Devo}{Phase 2 \+: Refondation du core Evo-\/\+Devo}}\label{md__t_o_d_o_autotoc_md108}
+\hypertarget{md__t_o_d_o_autotoc_md109}{}\doxysubsection{\texorpdfstring{2.\+1 Nouveau modèle génomique Evo-\/\+Devo}{2.\+1 Nouveau modèle génomique Evo-\/\+Devo}}\label{md__t_o_d_o_autotoc_md109}
+
+\begin{DoxyItemize}
+\item[\DoxyChecked] Créer {\ttfamily src/core/evo/\+Genome\+Evo.\+h} et {\ttfamily Genome\+Evo.\+cpp}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Structures pour morphogènes (nom, diffusion, decay, production)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Structures pour organisateurs (type, position, morphogène, taux, rayon)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Structures pour règles cellulaires (prolifération, différenciation, polarité)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Structures pour paramètres mécaniques et de rendu
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Métadonnées (id, génération, parents)
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Implémenter les méthodes de validation
+\begin{DoxyItemize}
+\item[\DoxyChecked] Vérifier cohérence des références morphogène/organisateur
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Valider les valeurs numériques (bornes, cohérence)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Détecter les dépendances circulaires
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Ajouter support sérialisation JSON (nlohmann/json)
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily to\+Json()} \+: Genome\+Evo → JSON
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily from\+Json()} \+: JSON → Genome\+Evo
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Gestion des erreurs de parsing
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Créer {\ttfamily src/core/evo/\+Genome\+Evo\+Parser.\+h} et {\ttfamily .cpp}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Parser robuste avec messages d\textquotesingle{}erreur détaillés
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Validation complète du JSON avant création de Genome\+Evo
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Support de valeurs par défaut pour champs optionnels
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 2.\+1 \+:}}
+\begin{DoxyItemize}
+\item ✅ {\ttfamily test\+\_\+genomeevo\+\_\+structures.\+cpp} \+: vérifier création et accès aux structures
+\item ✅ {\ttfamily test\+\_\+genomeevo\+\_\+validation.\+cpp} \+: tester validation (références, valeurs, cycles)
+\item ✅ {\ttfamily test\+\_\+genomeevo\+\_\+serialization.\+cpp} \+: tester to\+Json() et from\+Json()
+\item ✅ {\ttfamily test\+\_\+genomeevo\+\_\+parser.\+cpp} \+: parser luca.\+json et vérifier intégrité
+\item ✅ Test erreurs \+: JSON invalides détectés avec messages clairs
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md110}{}\doxysubsection{\texorpdfstring{2.\+2 Développement embryonnaire \+: structures biologiques}{2.\+2 Développement embryonnaire \+: structures biologiques}}\label{md__t_o_d_o_autotoc_md110}
+
+\begin{DoxyItemize}
+\item[\DoxyChecked] Créer {\ttfamily src/biology/\+Cell.\+h} et {\ttfamily Cell.\+cpp}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Type cellulaire (enum\+: stem, differentiated, fin\+\_\+cell, etc.)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Position 3D dans l\textquotesingle{}espace embryonnaire
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] État génétique (gènes actifs/inactifs)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Récepteurs pour morphogènes (map$<$string, float$>$)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Méthodes \+: {\ttfamily can\+Divide()}, {\ttfamily should\+Differentiate()}, {\ttfamily divide()}, {\ttfamily differentiate()}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Attributs mécaniques \+: connections aux voisins, forces, vélocité
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Créer {\ttfamily src/biology/\+Morphogen.\+h} et {\ttfamily Morphogen.\+cpp}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Nom du morphogène
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Concentration locale par cellule (map$<$\+Cell\texorpdfstring{$\ast$}{*}, float$>$)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Paramètres \+: diffusion, decay, production
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Méthodes \+: {\ttfamily diffuse()}, {\ttfamily decay()}, {\ttfamily produce\+At(\+Cell\texorpdfstring{$\ast$}{*}, float)}
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Créer {\ttfamily src/core/evo/\+Embryo.\+h} et {\ttfamily Embryo.\+cpp}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Grille/graph de cellules (vector$<$\+Cell$>$ ou spatial hash map)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Liste des morphogènes actifs (map$<$string, Morphogen$>$)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Horloge de développement (step count)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Méthodes \+: {\ttfamily initialize()}, {\ttfamily step()}, {\ttfamily apply\+Cell\+Rules()}, {\ttfamily apply\+Mechanics()}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Queries spatiales \+: {\ttfamily get\+Neighbors()}, {\ttfamily get\+Cells\+In\+Radius()}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] État du développement \+: is\+Complete(), get\+Current\+Stage()
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 2.\+2 \+:}}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+cell.\+cpp} \+: création, division, différenciation
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+morphogen.\+cpp} \+: diffusion, decay sur grille simple
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+embryo\+\_\+init.\+cpp} \+: initialisation depuis Genome\+Evo
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+embryo\+\_\+step.\+cpp} \+: vérifier step() modifie l\textquotesingle{}état correctement
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+spatial\+\_\+queries.\+cpp} \+: get\+Neighbors() retourne les bonnes cellules
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md111}{}\doxysubsection{\texorpdfstring{2.\+3 Moteur de développement \+: Developer\+Evo}{2.\+3 Moteur de développement \+: Developer\+Evo}}\label{md__t_o_d_o_autotoc_md111}
+
+\begin{DoxyItemize}
+\item[\DoxyChecked] Créer {\ttfamily src/core/evo/\+Developer\+Evo.\+h} et {\ttfamily Developer\+Evo.\+cpp}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Constructeur \+: {\ttfamily Developer\+Evo(const Genome\+Evo\& genome)}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Méthode principale \+: {\ttfamily Phenotype develop(int max\+Steps = 100)}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Initialisation \+: créer embryon initial à partir du génome
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Boucle de développement \+:
+\begin{DoxyEnumerate}
+\item Appliquer diffusion des morphogènes
+\item Évaluer règles de prolifération
+\item Évaluer règles de différenciation
+\item Appliquer règles de polarité
+\item Appliquer contraintes mécaniques
+\item Vérifier conditions d\textquotesingle{}arrêt
+\end{DoxyEnumerate}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Logs de développement \+: enregistrer états intermédiaires
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Gestion d\textquotesingle{}erreurs \+: détecter développements aberrants
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 2.\+3 \+:}}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+developerevo\+\_\+init.\+cpp} \+: initialisation correcte depuis Genome\+Evo
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+developerevo\+\_\+simulation.\+cpp} \+: développement complet produit Phenotype valide
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+developerevo\+\_\+errors.\+cpp} \+: erreurs détectées (instabilité, trop de cellules)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item Note\+: Tests écrits, compilation core réussie, corrections mineures des tests en cours
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md112}{}\doxysubsection{\texorpdfstring{2.\+4 Conversion Embryon → Phenotype}{2.\+4 Conversion Embryon → Phenotype}}\label{md__t_o_d_o_autotoc_md112}
+
+\begin{DoxyItemize}
+\item[\DoxyChecked] Adapter {\ttfamily src/core/\+Phenotype.\+h} si nécessaire
+\begin{DoxyItemize}
+\item[\DoxyChecked] Vérifier que la structure supporte géométrie complexe
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Ajouter métadonnées Evo-\/\+Devo (génération, parents, stats développement)
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Créer {\ttfamily src/biology/\+Mesh\+Generator.\+h} et {\ttfamily Mesh\+Generator.\+cpp}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily generate\+From\+Embryo(const Embryo\& embryo, const Genome\+Evo\& genome) -\/\texorpdfstring{$>$}{>} Phenotype}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Algorithmes de skinning \+:
+\begin{DoxyItemize}
+\item[\DoxyChecked] Metaball/marching cubes pour enveloppe organique
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Génération de surface à partir de points cellulaires
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Subdivision adaptative selon densité cellulaire
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Gestion des types cellulaires \+:
+\begin{DoxyItemize}
+\item[\DoxyChecked] Couleur selon type (règles de rendu du génome)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Épaisseur/texture selon différenciation
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Génération des normales et tangentes
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Optimisation du mesh (suppression vertices dupliqués, fusion triangles)
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Intégrer avec {\ttfamily Mesh\+Builder} existant
+\begin{DoxyItemize}
+\item[\DoxyChecked] Vérifier compatibilité format Phenotype
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Tester pipeline Mesh\+Generator → Mesh\+Builder → GLMesh
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 2.\+4 \+:}}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+meshgenerator\+\_\+simple.\+cpp} \+: embryon minimal → Phenotype valide
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+meshgenerator\+\_\+complex.\+cpp} \+: embryon complexe → géométrie détaillée
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+meshgenerator\+\_\+colors.\+cpp} \+: types cellulaires → couleurs correctes
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+meshgenerator\+\_\+normals.\+cpp} \+: normales calculées correctement
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] {\ttfamily test\+\_\+phenotype\+\_\+integration.\+cpp} \+: Phenotype compatible avec Mesh\+Builder/\+GLMesh
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+
+
+\DoxyHorRuler{0}
+\hypertarget{md__t_o_d_o_autotoc_md115}{}\doxysection{\texorpdfstring{Phase 3 \+: Adaptation de l\textquotesingle{}UI et pipeline}{Phase 3 \+: Adaptation de l\textquotesingle{}UI et pipeline}}\label{md__t_o_d_o_autotoc_md115}
+\hypertarget{md__t_o_d_o_autotoc_md116}{}\doxysubsection{\texorpdfstring{3.\+1 Éditeur JSON Evo-\/\+Devo}{3.\+1 Éditeur JSON Evo-\/\+Devo}}\label{md__t_o_d_o_autotoc_md116}
+
+\begin{DoxyItemize}
+\item[\DoxyChecked] Modifier {\ttfamily src/ui/\+Editor\+Panel.\+h} et {\ttfamily Editor\+Panel.\+cpp}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Remplacer l\textquotesingle{}ancien éditeur par un éditeur JSON générique
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Coloration syntaxique JSON (si possible avec Im\+Gui)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Numérotation des lignes
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Auto-\/indentation
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Ajouter validation en temps réel
+\begin{DoxyItemize}
+\item[\DoxyChecked] Parser JSON en arrière-\/plan pendant la saisie
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Afficher erreurs de syntaxe JSON
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Valider structure Evo-\/\+Devo et afficher warnings/erreurs
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Highlight de la ligne avec erreur
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Nouveaux boutons de contrôle \+:
+\begin{DoxyItemize}
+\item[\DoxyChecked] "{}\+Charger exemple"{} (dropdown avec luca.\+json, etc.)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] "{}\+Valider génome"{} (validation explicite)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] "{}\+Générer embryon"{} (créer embryon initial)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] "{}\+Développer"{} (lancer simulation complète)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] "{}\+Développer étape par étape"{} (mode debug)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] "{}\+Exporter Phenotype"{} (sauver mesh en .obj)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] "{}\+Sauver génome"{} (export JSON modifié)
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Affichage d\textquotesingle{}informations de développement
+\begin{DoxyItemize}
+\item[\DoxyChecked] Nombre de cellules actuelles
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Étape de développement en cours
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Temps de calcul
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Erreurs/warnings durant le développement
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Panel de contrôle de simulation
+\begin{DoxyItemize}
+\item[\DoxyChecked] Vitesse de développement (steps/sec)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Pause/\+Play/\+Reset
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Slider pour naviguer dans l\textquotesingle{}historique de développement
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 3.\+1 \+:}}
+\begin{DoxyItemize}
+\item ✅ {\ttfamily test\+\_\+editor\+\_\+evo\+\_\+loading.\+cpp} \+: charger luca.\+json dans l\textquotesingle{}éditeur (7/8 tests)
+\item ✅ {\ttfamily test\+\_\+editor\+\_\+evo\+\_\+validation.\+cpp} \+: validation détecte erreurs JSON (7/9 tests)
+\item ✅ {\ttfamily test\+\_\+editor\+\_\+evo\+\_\+buttons.\+cpp} \+: tous les boutons fonctionnent (12/12 tests)
+\item ⚠️ Test UI manuel \+: édition fluide, validation temps réel, messages clairs (À TESTER MANUELLEMENT)
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md117}{}\doxysubsection{\texorpdfstring{3.\+2 Intégration viewport 3D}{3.\+2 Intégration viewport 3D}}\label{md__t_o_d_o_autotoc_md117}
+
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Adapter {\ttfamily src/ui/\+Viewport3\+D.\+h} et {\ttfamily Viewport3\+D.\+cpp}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Recevoir Phenotype depuis Developer\+Evo
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Supporter rendu de structures cellulaires (mode wireframe optionnel)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Affichage optionnel de la grille embryonnaire
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Visualisation des morphogènes (heatmap colorée)
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Ajouter modes de visualisation \+:
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Mode "{}\+Organisme"{} \+: rendu final avec skin
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Mode "{}\+Cellules"{} \+: afficher chaque cellule comme sphère/cube
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Mode "{}\+Morphogènes"{} \+: overlay de concentration
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Mode "{}\+Axes"{} \+: afficher axes AP/\+DV/\+LR
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Maintenir interactions existantes
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] {\ttfamily Orbit\+Camera} \+: rotation, zoom, pan
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] {\ttfamily Input\+Manager} \+: contrôles souris/clavier
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] {\ttfamily Ray\+Caster} \+: picking de cellules individuelles
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Affichage d\textquotesingle{}informations sur picking
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Type de cellule cliquée
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Concentrations de morphogènes
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Position dans l\textquotesingle{}embryon
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Voisins et connections
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Options de rendu avancées
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Toggle wireframe
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Toggle normals (debug)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Toggle bounding box
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Réglage de l\textquotesingle{}éclairage
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 3.\+2 \+:}}
+\begin{DoxyItemize}
+\item ✅ {\ttfamily test\+\_\+viewport3d\+\_\+evo\+\_\+render.\+cpp} \+: Phenotype Evo-\/\+Devo rendu correctement
+\item ✅ {\ttfamily test\+\_\+viewport3d\+\_\+modes.\+cpp} \+: tous les modes de visualisation fonctionnent
+\item ✅ {\ttfamily test\+\_\+viewport3d\+\_\+picking.\+cpp} \+: picking de cellules avec infos correctes
+\item ✅ Test UI manuel \+: manipulations fluides, modes visuels clairs, picking précis
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md118}{}\doxysubsection{\texorpdfstring{3.\+3 Pipeline interactif UI}{3.\+3 Pipeline interactif UI}}\label{md__t_o_d_o_autotoc_md118}
+
+\begin{DoxyItemize}
+\item[\DoxyChecked] Créer classe {\ttfamily src/ui/\+Simulation\+Controller.\+h} et {\ttfamily .cpp}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Gère le cycle \+: Genome\+Evo → Developer\+Evo → Phenotype → Rendu
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] États \+: Idle, Developing, Paused, Completed, Error
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Méthodes \+: {\ttfamily load\+Genome()}, {\ttfamily start\+Development()}, {\ttfamily pause()}, {\ttfamily resume()}, {\ttfamily reset()}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Callbacks vers UI pour mise à jour
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Intégrer dans {\ttfamily main.\+cpp}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Connecter Editor\+Panel → Simulation\+Controller
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Connecter Simulation\+Controller → Viewport3D
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Gérer état global de l\textquotesingle{}application
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Gestion d\textquotesingle{}erreurs robuste
+\begin{DoxyItemize}
+\item[\DoxyChecked] Attraper exceptions de parsing
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Attraper erreurs de développement
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Afficher messages utilisateur clairs
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyChecked] Permettre récupération sans crash
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 3.\+3 \+:}}
+\begin{DoxyItemize}
+\item ⏳ {\ttfamily test\+\_\+simulation\+\_\+controller.\+cpp} \+: états et transitions corrects
+\item ⏳ {\ttfamily test\+\_\+pipeline\+\_\+integration.\+cpp} \+: pipeline complet sans erreur
+\item ⏳ {\ttfamily test\+\_\+error\+\_\+recovery.\+cpp} \+: erreurs gérées gracieusement
+\item ⏳ Test UI manuel \+: workflow complet fluide et intuitif
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+
+
+\DoxyHorRuler{0}
+\hypertarget{md__t_o_d_o_autotoc_md121}{}\doxysection{\texorpdfstring{Phase 4 \+: Fonctionnalités avancées et optimisations}{Phase 4 \+: Fonctionnalités avancées et optimisations}}\label{md__t_o_d_o_autotoc_md121}
+\hypertarget{md__t_o_d_o_autotoc_md122}{}\doxysubsection{\texorpdfstring{4.\+1 Système d\textquotesingle{}évolution}{4.\+1 Système d\textquotesingle{}évolution}}\label{md__t_o_d_o_autotoc_md122}
+
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Créer {\ttfamily src/core/evo/\+Evolution.\+h} et {\ttfamily Evolution.\+cpp}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Classe {\ttfamily Population} gérant un ensemble de Genome\+Evo
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Méthodes de mutation \+:
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Mutation de paramètres morphogènes (diffusion, decay)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Mutation de positions d\textquotesingle{}organisateurs
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Mutation de règles cellulaires (seuils, taux)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Mutation de paramètres mécaniques
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Méthodes de crossover \+:
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Crossover uniforme
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Crossover par blocs fonctionnels
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Préservation de la cohérence génomique
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Fonction de fitness (à définir selon objectifs)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Sélection (tournament, roulette, elitism)
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Intégrer dans l\textquotesingle{}UI
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Panel "{}Évolution"{}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Paramètres \+: taille population, taux mutation, taux crossover
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Boutons \+: "{}\+Nouvelle génération"{}, "{}Évolution automatique"{}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Affichage de statistiques (fitness moyenne, diversité)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Galerie d\textquotesingle{}organismes (thumbnails cliquables)
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 4.\+1 \+:}}
+\begin{DoxyItemize}
+\item ✅ {\ttfamily test\+\_\+mutation.\+cpp} \+: mutations produisent génomes valides
+\item ✅ {\ttfamily test\+\_\+crossover.\+cpp} \+: crossover préserve cohérence
+\item ✅ {\ttfamily test\+\_\+population.\+cpp} \+: population évolue correctement
+\item ✅ {\ttfamily test\+\_\+evolution\+\_\+ui.\+cpp} \+: UI évolution fonctionnelle
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md123}{}\doxysubsection{\texorpdfstring{4.\+2 Optimisations de performance}{4.\+2 Optimisations de performance}}\label{md__t_o_d_o_autotoc_md123}
+
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Profiler le code et identifier bottlenecks
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Diffusion de morphogènes
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Recherche de voisins
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Génération de mesh
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Optimiser diffusion
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Sparse matrix pour grandes grilles
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Cache des voisins
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Skip cellules inactives
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Optimiser génération de mesh
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Parallel mesh generation (threads)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] LOD (Level of Detail) adaptatif
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Instancing pour cellules similaires
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Optimiser mémoire
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Pool allocator pour cellules
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Compression des données historiques
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Garbage collection des cellules mortes
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 4.\+2 \+:}}
+\begin{DoxyItemize}
+\item ✅ Benchmark \+: développement embryon 1000 cellules \texorpdfstring{$<$}{<} 1s
+\item ✅ Benchmark \+: génération mesh complexe \texorpdfstring{$<$}{<} 0.\+5s
+\item ✅ Test stabilité \+: simulation longue (10000 steps) sans crash ni leak
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md124}{}\doxysubsection{\texorpdfstring{4.\+3 Export et persistance}{4.\+3 Export et persistance}}\label{md__t_o_d_o_autotoc_md124}
+
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Implémenter export mesh
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Format .obj (avec matériaux)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Format .stl (pour impression 3D)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Format .ply (avec couleurs)
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Implémenter export génome
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] JSON formaté (pretty-\/print)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Validation avant export
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Métadonnées complètes
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Système de sauvegarde/chargement de session
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Sauver état complet (génome + développement + rendu)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Charger et restaurer état
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Historique de développement (replay)
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Base de données d\textquotesingle{}organismes
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] SQLite pour stocker génomes et métadonnées
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Recherche par caractéristiques
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Arbre généalogique
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 4.\+3 \+:}}
+\begin{DoxyItemize}
+\item ✅ {\ttfamily test\+\_\+export\+\_\+obj.\+cpp} \+: export .obj valide et importable
+\item ✅ {\ttfamily test\+\_\+export\+\_\+genome.\+cpp} \+: export JSON réimportable identique
+\item ✅ {\ttfamily test\+\_\+session.\+cpp} \+: sauvegarde et restauration d\textquotesingle{}état
+\item ✅ Test manuel \+: exports utilisables dans Blender/\+Mesh\+Lab
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md125}{}\doxysubsection{\texorpdfstring{4.\+4 Visualisation scientifique}{4.\+4 Visualisation scientifique}}\label{md__t_o_d_o_autotoc_md125}
+
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Graphiques de développement
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Courbe du nombre de cellules vs temps
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Évolution des concentrations de morphogènes
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Distribution spatiale des types cellulaires
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Outils d\textquotesingle{}analyse
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Mesure de symétrie
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Analyse de complexité morphologique
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Détection de patterns récurrents
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Export de données pour analyse externe
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] CSV de statistiques de développement
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Images de heatmaps
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Vidéos de time-\/lapse du développement
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 4.\+4 \+:}}
+\begin{DoxyItemize}
+\item ✅ {\ttfamily test\+\_\+analytics.\+cpp} \+: statistiques calculées correctement
+\item ✅ Test UI \+: graphiques affichés et mis à jour
+\item ✅ Test export \+: données CSV valides et complètes
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__t_o_d_o_autotoc_md127}{}\doxysection{\texorpdfstring{Phase 5 \+: Tests, documentation et polish}{Phase 5 \+: Tests, documentation et polish}}\label{md__t_o_d_o_autotoc_md127}
+\hypertarget{md__t_o_d_o_autotoc_md128}{}\doxysubsection{\texorpdfstring{5.\+1 Tests unitaires complets}{5.\+1 Tests unitaires complets}}\label{md__t_o_d_o_autotoc_md128}
+
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Atteindre \texorpdfstring{$>$}{>}80\% de couverture de code
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Tests pour tous les modules Evo-\/\+Devo
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Genome\+Evo, Cell, Morphogen, Embryo
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Developer\+Evo, Mesh\+Generator
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Evolution, Population
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Tests d\textquotesingle{}edge cases
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Génomes minimaux/maximaux
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Développements très courts/très longs
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Erreurs de parsing diverses
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Tests de régression
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Suite de génomes de référence
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Vérifier résultats stables entre versions
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 5.\+1 \+:}}
+\begin{DoxyItemize}
+\item ✅ Coverage report \+: \texorpdfstring{$>$}{>}80\% couverture
+\item ✅ Tous tests passent sur CI/\+CD
+\item ✅ Tests de régression \+: aucune régression détectée
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md129}{}\doxysubsection{\texorpdfstring{5.\+2 Tests d\textquotesingle{}intégration}{5.\+2 Tests d\textquotesingle{}intégration}}\label{md__t_o_d_o_autotoc_md129}
+
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Test pipeline complet
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Charger luca.\+json → développer → rendre → exporter
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Test évolution multi-\/générations
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] 10 générations sans crash
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Cohérence génomique maintenue
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Test stress
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Embryons très grands (10000+ cellules)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Simulations très longues (100000+ steps)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Populations importantes (100+ individus)
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Test UI complète
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Workflow utilisateur complet sans blocage
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Tous les modes de visualisation
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Toutes les fonctionnalités d\textquotesingle{}export
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 5.\+2 \+:}}
+\begin{DoxyItemize}
+\item ✅ Test intégration \+: pipeline complet sans erreur
+\item ✅ Test évolution \+: 10 générations stables
+\item ✅ Test stress \+: simulation grande échelle stable
+\item ✅ Test UI \+: workflow complet fluide
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md130}{}\doxysubsection{\texorpdfstring{5.\+3 Documentation}{5.\+3 Documentation}}\label{md__t_o_d_o_autotoc_md130}
+
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Documenter l\textquotesingle{}API C++
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Doxygen pour toutes les classes publiques
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Exemples de code inline
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Génération HTML de la doc
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Guide utilisateur
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] {\ttfamily docs/\+USER\+\_\+\+GUIDE.\+md} \+: comment utiliser Pheno\+Lab
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Tutoriels pas-\/à-\/pas
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Exemples annotés
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Guide développeur
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] {\ttfamily docs/\+DEVELOPER\+\_\+\+GUIDE.\+md} \+: architecture, contribution
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Diagrammes de classes et de séquence
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Guide de contribution (coding style, tests, PR)
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Documentation scientifique
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] {\ttfamily docs/\+SCIENTIFIC\+\_\+\+BACKGROUND.\+md} \+: concepts Evo-\/\+Devo
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Références bibliographiques
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Explication des algorithmes
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 5.\+3 \+:}}
+\begin{DoxyItemize}
+\item ✅ Vérification manuelle \+: documentation complète et claire
+\item ✅ Test génération Doxygen \+: HTML généré sans erreur
+\item ✅ Review \+: documentation validée par beta-\/testeurs
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md131}{}\doxysubsection{\texorpdfstring{5.\+4 Polish et UX}{5.\+4 Polish et UX}}\label{md__t_o_d_o_autotoc_md131}
+
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Améliorer interface utilisateur
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Thème sombre/clair
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Raccourcis clavier
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Tooltips explicatifs
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Animations de transitions
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Messages utilisateur
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Notifications non-\/intrusives
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Confirmations pour actions destructives
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Progression détaillée pour opérations longues
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Performance UI
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Rendu async pour ne pas bloquer UI
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Responsive même durant développement
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Accessibilité
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Support clavier complet
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Contraste suffisant
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Tailles de police réglables
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 5.\+4 \+:}}
+\begin{DoxyItemize}
+\item ✅ Test UX \+: beta-\/testeurs valident l\textquotesingle{}ergonomie
+\item ✅ Test performance UI \+: pas de freeze même durant calculs
+\item ✅ Test accessibilité \+: utilisation possible sans souris
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md132}{}\doxysubsection{\texorpdfstring{5.\+5 CI/\+CD et release}{5.\+5 CI/\+CD et release}}\label{md__t_o_d_o_autotoc_md132}
+
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Configurer Git\+Hub Actions
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Build automatique (Linux, mac\+OS, Windows)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Tests automatiques
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Coverage reporting
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Linting (clang-\/format, clang-\/tidy)
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Packaging
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Binaires standalone pour chaque OS
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Installation simplifiée
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] README avec instructions d\textquotesingle{}installation
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Release process
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Versioning sémantique (semver)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Changelog automatique
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Git\+Hub releases avec assets
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Documentation versionnée
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+{\bfseries{Tests Phase 5.\+5 \+:}}
+\begin{DoxyItemize}
+\item ✅ CI \+: tous builds passent sur toutes plateformes
+\item ✅ Test packaging \+: binaires fonctionnent sur machines tierces
+\item ✅ Test installation \+: procédure simple et documentée
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__t_o_d_o_autotoc_md134}{}\doxysection{\texorpdfstring{Phase 6 \+: Extensions futures (optionnel)}{Phase 6 \+: Extensions futures (optionnel)}}\label{md__t_o_d_o_autotoc_md134}
+\hypertarget{md__t_o_d_o_autotoc_md135}{}\doxysubsection{\texorpdfstring{6.\+1 Environnement et interactions}{6.\+1 Environnement et interactions}}\label{md__t_o_d_o_autotoc_md135}
+
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Simuler environnement externe
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Gravité, fluide, lumière
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Ressources (nourriture, toxines)
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Interactions entre organismes
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Prédation, symbiose
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Communication chimique
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Co-\/évolution
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Évolution de plusieurs espèces simultanément
+\end{DoxyItemize}
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md136}{}\doxysubsection{\texorpdfstring{6.\+2 Génétique avancée}{6.\+2 Génétique avancée}}\label{md__t_o_d_o_autotoc_md136}
+
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Réseau de régulation génétique
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Gènes activent/inhibent d\textquotesingle{}autres gènes
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Boucles de rétroaction
+\end{DoxyItemize}
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Épigénétique
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Modifications non génétiques héritables
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Plasticité phénotypique
+\end{DoxyItemize}
+\end{DoxyItemize}\hypertarget{md__t_o_d_o_autotoc_md137}{}\doxysubsection{\texorpdfstring{6.\+3 Export vers moteurs externes}{6.\+3 Export vers moteurs externes}}\label{md__t_o_d_o_autotoc_md137}
+
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Export Unity (préfab avec scripts)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Export Unreal (blueprint)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Export Blender (add-\/on)
+\end{DoxyItemize}
+\begin{DoxyItemize}
+\item[\DoxyUnchecked] Format GLTF/\+GLB pour web (Three.\+js) 
+\end{DoxyItemize}

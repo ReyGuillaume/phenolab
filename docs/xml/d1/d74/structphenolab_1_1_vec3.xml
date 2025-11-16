@@ -1,0 +1,249 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d1/d74/structphenolab_1_1_vec3" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::Vec3</compoundname>
+    <includes refid="d7/d35/_genome_evo_8h" local="no">GenomeEvo.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Vec3::x</definition>
+        <argsstring></argsstring>
+        <name>x</name>
+        <qualifiedname>phenolab::Vec3::x</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="31" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="31" bodyend="-1"/>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ae2a361d123f30d957120cd61692e81b9" compoundref="dd/ddd/_cell_8cpp" startline="139" endline="143">phenolab::Cell::applyForce</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a607132e34efb1960a88ed946c03a78ca" compoundref="d2/dfd/_embryo_8cpp" startline="208" endline="276">phenolab::Embryo::applyMechanics</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1aad8c064eb801f1479a248291d4085371" compoundref="d4/d71/_mesh_generator_8cpp" startline="306" endline="329">phenolab::MeshGenerator::computeBoundingBox</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a56bd4e5cda259bd31f7af3b000a703e8" compoundref="d3/dc2/_developer_evo_8cpp" startline="198" endline="261">phenolab::DeveloperEvo::convertToPhenotype</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a515875bdd08dece58ac6fa65163246d5" compoundref="d4/d71/_mesh_generator_8cpp" startline="548" endline="554">phenolab::MeshGenerator::cross</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a056e05595e05925fcf513bc7335f7348" compoundref="d3/dc2/_developer_evo_8cpp" startline="153" endline="185">phenolab::DeveloperEvo::detectErrors</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1ad99ef353ad50d4e63f126caf5046adcf" compoundref="d2/dfd/_embryo_8cpp" startline="390" endline="395">phenolab::Embryo::distance</referencedby>
+        <referencedby refid="dd/dbc/classphenolab_1_1_morphogen_1aa224869a9e3cc31cf398311bc83ccdc6" compoundref="df/db0/_morphogen_8cpp" startline="106" endline="111">phenolab::Morphogen::distance</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ae3fe29b7fa6ea999770031bbf29eaa79" compoundref="dd/ddd/_cell_8cpp" startline="115" endline="137">phenolab::Cell::divide</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a1e5919e0c7bd635c3a3703dbff2f8fd0" compoundref="d4/d71/_mesh_generator_8cpp" startline="544" endline="546">phenolab::MeshGenerator::dot</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a198ecac190b23e1d373b2e5022339c66" compoundref="d4/d71/_mesh_generator_8cpp" startline="175" endline="199">phenolab::MeshGenerator::evaluateMetaballField</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1ab0ed06ae2a052b47d0bb4dd78b87bea2" compoundref="dc/db0/_genome_evo_8cpp" startline="307" endline="344">phenolab::GenomeEvo::getWarnings</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" compoundref="d2/dfd/_embryo_8cpp" startline="29" endline="80">phenolab::Embryo::initialize</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a86879ee43392f2fa0d44e25178e86c85" compoundref="d4/d71/_mesh_generator_8cpp" startline="349" endline="391">phenolab::MeshGenerator::interpolateColor</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a4205b0db27901a47f2d9419c575f3cc6" compoundref="d4/d71/_mesh_generator_8cpp" startline="532" endline="534">phenolab::MeshGenerator::length</referencedby>
+        <referencedby refid="d1/d74/structphenolab_1_1_vec3_1ab67337fc520fbe2b3012ece2bbbcd13c" compoundref="dc/db0/_genome_evo_8cpp" startline="12" endline="14">length</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a3d0168a817acd11a5bd663e1eced89ac" compoundref="d4/d71/_mesh_generator_8cpp" startline="556" endline="562">phenolab::MeshGenerator::lerp</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1ac09d018e2c20457eda9877ed4a8c632b" compoundref="d4/d71/_mesh_generator_8cpp" startline="205" endline="300">phenolab::MeshGenerator::marchCube</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1aabff6d3e0e9f5377ac4fcdf0038464db" compoundref="d4/d71/_mesh_generator_8cpp" startline="536" endline="542">phenolab::MeshGenerator::normalize</referencedby>
+        <referencedby refid="d1/d74/structphenolab_1_1_vec3_1a441381bb8a123af3e04d0bdbeec5adf1" compoundref="dc/db0/_genome_evo_8cpp" startline="16" endline="20">normalized</referencedby>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a47ea2e0fbffe863d70333d3d317b9ca7" compoundref="d0/db8/_viewport3_d_8cpp" startline="815" endline="892">PhenoLab::Viewport3D::pickCell</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a70fc4a1fd371f29ab771c58044ed16bc" compoundref="dc/dad/test__cell_8cpp" startline="242" endline="257">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a216e0deb5bf4f08a75edd8d831f1cbc9" compoundref="dc/dad/test__cell_8cpp" startline="22" endline="30">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" compoundref="dc/dad/test__cell_8cpp" startline="11" endline="20">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1afd9656edb9867f6ed20fd511f1b8cc00" compoundref="dc/dad/test__cell_8cpp" startline="259" endline="269">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aee80bdf0b7c65ebe2760ba9633b9124f" compoundref="d0/d27/test__embryo__init_8cpp" startline="69" endline="88">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a22660810cd14b819fba3f17b5baad098" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="47" endline="56">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a2fc5f0219de9d402efa9791bf55f2c19" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="37" endline="44">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1abf0de20a33543e424628836e48537ca4" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="23" endline="34">TEST</referencedby>
+        <referencedby refid="d1/d74/structphenolab_1_1_vec3_1aca805e29af593884ade20298b51589c2" compoundref="d7/d35/_genome_evo_8h" startline="33" endline="33">Vec3</referencedby>
+        <referencedby refid="d1/d74/structphenolab_1_1_vec3_1aa843793da73ea7fbd06c164120643d00" compoundref="d7/d35/_genome_evo_8h" startline="34" endline="34">Vec3</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Vec3::y</definition>
+        <argsstring></argsstring>
+        <name>y</name>
+        <qualifiedname>phenolab::Vec3::y</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="31" column="13" bodyfile="src/core/evo/GenomeEvo.h" bodystart="31" bodyend="-1"/>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ae2a361d123f30d957120cd61692e81b9" compoundref="dd/ddd/_cell_8cpp" startline="139" endline="143">phenolab::Cell::applyForce</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a607132e34efb1960a88ed946c03a78ca" compoundref="d2/dfd/_embryo_8cpp" startline="208" endline="276">phenolab::Embryo::applyMechanics</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1aad8c064eb801f1479a248291d4085371" compoundref="d4/d71/_mesh_generator_8cpp" startline="306" endline="329">phenolab::MeshGenerator::computeBoundingBox</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a56bd4e5cda259bd31f7af3b000a703e8" compoundref="d3/dc2/_developer_evo_8cpp" startline="198" endline="261">phenolab::DeveloperEvo::convertToPhenotype</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a515875bdd08dece58ac6fa65163246d5" compoundref="d4/d71/_mesh_generator_8cpp" startline="548" endline="554">phenolab::MeshGenerator::cross</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a056e05595e05925fcf513bc7335f7348" compoundref="d3/dc2/_developer_evo_8cpp" startline="153" endline="185">phenolab::DeveloperEvo::detectErrors</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1ad99ef353ad50d4e63f126caf5046adcf" compoundref="d2/dfd/_embryo_8cpp" startline="390" endline="395">phenolab::Embryo::distance</referencedby>
+        <referencedby refid="dd/dbc/classphenolab_1_1_morphogen_1aa224869a9e3cc31cf398311bc83ccdc6" compoundref="df/db0/_morphogen_8cpp" startline="106" endline="111">phenolab::Morphogen::distance</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ae3fe29b7fa6ea999770031bbf29eaa79" compoundref="dd/ddd/_cell_8cpp" startline="115" endline="137">phenolab::Cell::divide</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a1e5919e0c7bd635c3a3703dbff2f8fd0" compoundref="d4/d71/_mesh_generator_8cpp" startline="544" endline="546">phenolab::MeshGenerator::dot</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a198ecac190b23e1d373b2e5022339c66" compoundref="d4/d71/_mesh_generator_8cpp" startline="175" endline="199">phenolab::MeshGenerator::evaluateMetaballField</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1ab0ed06ae2a052b47d0bb4dd78b87bea2" compoundref="dc/db0/_genome_evo_8cpp" startline="307" endline="344">phenolab::GenomeEvo::getWarnings</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a86879ee43392f2fa0d44e25178e86c85" compoundref="d4/d71/_mesh_generator_8cpp" startline="349" endline="391">phenolab::MeshGenerator::interpolateColor</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a4205b0db27901a47f2d9419c575f3cc6" compoundref="d4/d71/_mesh_generator_8cpp" startline="532" endline="534">phenolab::MeshGenerator::length</referencedby>
+        <referencedby refid="d1/d74/structphenolab_1_1_vec3_1ab67337fc520fbe2b3012ece2bbbcd13c" compoundref="dc/db0/_genome_evo_8cpp" startline="12" endline="14">length</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a3d0168a817acd11a5bd663e1eced89ac" compoundref="d4/d71/_mesh_generator_8cpp" startline="556" endline="562">phenolab::MeshGenerator::lerp</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1ac09d018e2c20457eda9877ed4a8c632b" compoundref="d4/d71/_mesh_generator_8cpp" startline="205" endline="300">phenolab::MeshGenerator::marchCube</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1aabff6d3e0e9f5377ac4fcdf0038464db" compoundref="d4/d71/_mesh_generator_8cpp" startline="536" endline="542">phenolab::MeshGenerator::normalize</referencedby>
+        <referencedby refid="d1/d74/structphenolab_1_1_vec3_1a441381bb8a123af3e04d0bdbeec5adf1" compoundref="dc/db0/_genome_evo_8cpp" startline="16" endline="20">normalized</referencedby>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a47ea2e0fbffe863d70333d3d317b9ca7" compoundref="d0/db8/_viewport3_d_8cpp" startline="815" endline="892">PhenoLab::Viewport3D::pickCell</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a70fc4a1fd371f29ab771c58044ed16bc" compoundref="dc/dad/test__cell_8cpp" startline="242" endline="257">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a216e0deb5bf4f08a75edd8d831f1cbc9" compoundref="dc/dad/test__cell_8cpp" startline="22" endline="30">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" compoundref="dc/dad/test__cell_8cpp" startline="11" endline="20">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1afd9656edb9867f6ed20fd511f1b8cc00" compoundref="dc/dad/test__cell_8cpp" startline="259" endline="269">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aee80bdf0b7c65ebe2760ba9633b9124f" compoundref="d0/d27/test__embryo__init_8cpp" startline="69" endline="88">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a22660810cd14b819fba3f17b5baad098" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="47" endline="56">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a2fc5f0219de9d402efa9791bf55f2c19" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="37" endline="44">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aadacc6a40004c8f01fa3a7e638b14266" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="178" endline="193">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aa73d522915e407899f0981e1d923e205" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="71" endline="84">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1abf0de20a33543e424628836e48537ca4" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="23" endline="34">TEST</referencedby>
+        <referencedby refid="d1/d74/structphenolab_1_1_vec3_1aca805e29af593884ade20298b51589c2" compoundref="d7/d35/_genome_evo_8h" startline="33" endline="33">Vec3</referencedby>
+        <referencedby refid="d1/d74/structphenolab_1_1_vec3_1aa843793da73ea7fbd06c164120643d00" compoundref="d7/d35/_genome_evo_8h" startline="34" endline="34">Vec3</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Vec3::z</definition>
+        <argsstring></argsstring>
+        <name>z</name>
+        <qualifiedname>phenolab::Vec3::z</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="31" column="15" bodyfile="src/core/evo/GenomeEvo.h" bodystart="31" bodyend="-1"/>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ae2a361d123f30d957120cd61692e81b9" compoundref="dd/ddd/_cell_8cpp" startline="139" endline="143">phenolab::Cell::applyForce</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a607132e34efb1960a88ed946c03a78ca" compoundref="d2/dfd/_embryo_8cpp" startline="208" endline="276">phenolab::Embryo::applyMechanics</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1aad8c064eb801f1479a248291d4085371" compoundref="d4/d71/_mesh_generator_8cpp" startline="306" endline="329">phenolab::MeshGenerator::computeBoundingBox</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a56bd4e5cda259bd31f7af3b000a703e8" compoundref="d3/dc2/_developer_evo_8cpp" startline="198" endline="261">phenolab::DeveloperEvo::convertToPhenotype</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a515875bdd08dece58ac6fa65163246d5" compoundref="d4/d71/_mesh_generator_8cpp" startline="548" endline="554">phenolab::MeshGenerator::cross</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1a056e05595e05925fcf513bc7335f7348" compoundref="d3/dc2/_developer_evo_8cpp" startline="153" endline="185">phenolab::DeveloperEvo::detectErrors</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1ad99ef353ad50d4e63f126caf5046adcf" compoundref="d2/dfd/_embryo_8cpp" startline="390" endline="395">phenolab::Embryo::distance</referencedby>
+        <referencedby refid="dd/dbc/classphenolab_1_1_morphogen_1aa224869a9e3cc31cf398311bc83ccdc6" compoundref="df/db0/_morphogen_8cpp" startline="106" endline="111">phenolab::Morphogen::distance</referencedby>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ae3fe29b7fa6ea999770031bbf29eaa79" compoundref="dd/ddd/_cell_8cpp" startline="115" endline="137">phenolab::Cell::divide</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a1e5919e0c7bd635c3a3703dbff2f8fd0" compoundref="d4/d71/_mesh_generator_8cpp" startline="544" endline="546">phenolab::MeshGenerator::dot</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a198ecac190b23e1d373b2e5022339c66" compoundref="d4/d71/_mesh_generator_8cpp" startline="175" endline="199">phenolab::MeshGenerator::evaluateMetaballField</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1ab0ed06ae2a052b47d0bb4dd78b87bea2" compoundref="dc/db0/_genome_evo_8cpp" startline="307" endline="344">phenolab::GenomeEvo::getWarnings</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" compoundref="d2/dfd/_embryo_8cpp" startline="29" endline="80">phenolab::Embryo::initialize</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a86879ee43392f2fa0d44e25178e86c85" compoundref="d4/d71/_mesh_generator_8cpp" startline="349" endline="391">phenolab::MeshGenerator::interpolateColor</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a4205b0db27901a47f2d9419c575f3cc6" compoundref="d4/d71/_mesh_generator_8cpp" startline="532" endline="534">phenolab::MeshGenerator::length</referencedby>
+        <referencedby refid="d1/d74/structphenolab_1_1_vec3_1ab67337fc520fbe2b3012ece2bbbcd13c" compoundref="dc/db0/_genome_evo_8cpp" startline="12" endline="14">length</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a3d0168a817acd11a5bd663e1eced89ac" compoundref="d4/d71/_mesh_generator_8cpp" startline="556" endline="562">phenolab::MeshGenerator::lerp</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1ac09d018e2c20457eda9877ed4a8c632b" compoundref="d4/d71/_mesh_generator_8cpp" startline="205" endline="300">phenolab::MeshGenerator::marchCube</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1aabff6d3e0e9f5377ac4fcdf0038464db" compoundref="d4/d71/_mesh_generator_8cpp" startline="536" endline="542">phenolab::MeshGenerator::normalize</referencedby>
+        <referencedby refid="d1/d74/structphenolab_1_1_vec3_1a441381bb8a123af3e04d0bdbeec5adf1" compoundref="dc/db0/_genome_evo_8cpp" startline="16" endline="20">normalized</referencedby>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a47ea2e0fbffe863d70333d3d317b9ca7" compoundref="d0/db8/_viewport3_d_8cpp" startline="815" endline="892">PhenoLab::Viewport3D::pickCell</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a216e0deb5bf4f08a75edd8d831f1cbc9" compoundref="dc/dad/test__cell_8cpp" startline="22" endline="30">TEST</referencedby>
+        <referencedby refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" compoundref="dc/dad/test__cell_8cpp" startline="11" endline="20">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aee80bdf0b7c65ebe2760ba9633b9124f" compoundref="d0/d27/test__embryo__init_8cpp" startline="69" endline="88">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a22660810cd14b819fba3f17b5baad098" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="47" endline="56">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1abf0de20a33543e424628836e48537ca4" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="23" endline="34">TEST</referencedby>
+        <referencedby refid="d1/d74/structphenolab_1_1_vec3_1aca805e29af593884ade20298b51589c2" compoundref="d7/d35/_genome_evo_8h" startline="33" endline="33">Vec3</referencedby>
+        <referencedby refid="d1/d74/structphenolab_1_1_vec3_1aa843793da73ea7fbd06c164120643d00" compoundref="d7/d35/_genome_evo_8h" startline="34" endline="34">Vec3</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d1/d74/structphenolab_1_1_vec3_1aca805e29af593884ade20298b51589c2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::Vec3::Vec3</definition>
+        <argsstring>()</argsstring>
+        <name>Vec3</name>
+        <qualifiedname>phenolab::Vec3::Vec3</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="33" column="5" bodyfile="src/core/evo/GenomeEvo.h" bodystart="33" bodyend="33"/>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">z</references>
+        <referencedby refid="d1/d74/structphenolab_1_1_vec3_1a441381bb8a123af3e04d0bdbeec5adf1" compoundref="dc/db0/_genome_evo_8cpp" startline="16" endline="20">normalized</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d1/d74/structphenolab_1_1_vec3_1aa843793da73ea7fbd06c164120643d00" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::Vec3::Vec3</definition>
+        <argsstring>(float x_, float y_, float z_)</argsstring>
+        <name>Vec3</name>
+        <qualifiedname>phenolab::Vec3::Vec3</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>x_</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>y_</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>z_</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="34" column="5" bodyfile="src/core/evo/GenomeEvo.h" bodystart="34" bodyend="34"/>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">z</references>
+      </memberdef>
+      <memberdef kind="function" id="d1/d74/structphenolab_1_1_vec3_1ab67337fc520fbe2b3012ece2bbbcd13c" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float phenolab::Vec3::length</definition>
+        <argsstring>() const</argsstring>
+        <name>length</name>
+        <qualifiedname>phenolab::Vec3::length</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="36" column="11" bodyfile="src/core/evo/GenomeEvo.cpp" bodystart="12" bodyend="14"/>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">z</references>
+        <referencedby refid="d1/d74/structphenolab_1_1_vec3_1a441381bb8a123af3e04d0bdbeec5adf1" compoundref="dc/db0/_genome_evo_8cpp" startline="16" endline="20">normalized</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1abf0de20a33543e424628836e48537ca4" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="23" endline="34">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d1/d74/structphenolab_1_1_vec3_1a441381bb8a123af3e04d0bdbeec5adf1" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="d1/d74/structphenolab_1_1_vec3_1aca805e29af593884ade20298b51589c2" kindref="member">Vec3</ref></type>
+        <definition>Vec3 phenolab::Vec3::normalized</definition>
+        <argsstring>() const</argsstring>
+        <name>normalized</name>
+        <qualifiedname>phenolab::Vec3::normalized</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="37" column="10" bodyfile="src/core/evo/GenomeEvo.cpp" bodystart="16" bodyend="20"/>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1ab67337fc520fbe2b3012ece2bbbcd13c" compoundref="dc/db0/_genome_evo_8cpp" startline="12" endline="14">length</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1aca805e29af593884ade20298b51589c2" compoundref="d7/d35/_genome_evo_8h" startline="33" endline="33">Vec3</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">z</references>
+        <referencedby refid="d5/d66/classphenolab_1_1_cell_1ae3fe29b7fa6ea999770031bbf29eaa79" compoundref="dd/ddd/_cell_8cpp" startline="115" endline="137">phenolab::Cell::divide</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1abf0de20a33543e424628836e48537ca4" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="23" endline="34">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/core/evo/GenomeEvo.h" line="30" column="1" bodyfile="src/core/evo/GenomeEvo.h" bodystart="30" bodyend="38"/>
+    <listofallmembers>
+      <member refid="d1/d74/structphenolab_1_1_vec3_1ab67337fc520fbe2b3012ece2bbbcd13c" prot="public" virt="non-virtual"><scope>phenolab::Vec3</scope><name>length</name></member>
+      <member refid="d1/d74/structphenolab_1_1_vec3_1a441381bb8a123af3e04d0bdbeec5adf1" prot="public" virt="non-virtual"><scope>phenolab::Vec3</scope><name>normalized</name></member>
+      <member refid="d1/d74/structphenolab_1_1_vec3_1aca805e29af593884ade20298b51589c2" prot="public" virt="non-virtual"><scope>phenolab::Vec3</scope><name>Vec3</name></member>
+      <member refid="d1/d74/structphenolab_1_1_vec3_1aa843793da73ea7fbd06c164120643d00" prot="public" virt="non-virtual"><scope>phenolab::Vec3</scope><name>Vec3</name></member>
+      <member refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" prot="public" virt="non-virtual"><scope>phenolab::Vec3</scope><name>x</name></member>
+      <member refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" prot="public" virt="non-virtual"><scope>phenolab::Vec3</scope><name>y</name></member>
+      <member refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" prot="public" virt="non-virtual"><scope>phenolab::Vec3</scope><name>z</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

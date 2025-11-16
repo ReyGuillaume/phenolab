@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "id": "algae_v1",
+    "generation": 0,
+    "description": "Algue filamenteuse simple avec croissance verticale et légères ramifications",
+    "author": "PhenoLab"
+  },
+
+  "axes": {
+    "AP": { "source": [0,0,0], "direction": [0,1,0] },
+    "DV": { "direction": [0,0,1] },
+    "LR": { "direction": [1,0,0] }
+  },
+
+  "morphogens": {
+    "A": { "diffusion": 0.7, "decay": 0.01, "production": 0.0 },   // Croissance verticale
+    "B": { "diffusion": 0.3, "decay": 0.03, "production": 0.0 },   // Induction de branches
+    "C": { "diffusion": 0.2, "decay": 0.05, "production": 0.0 }    // Différenciation feuille/simple lamelle
+  },
+
+  "organizers": [
+    {
+      "type": "source",
+      "morphogen": "A",
+      "pos": [0.0, -0.3, 0.0],     // Base de l’algue → pousse vers le haut
+      "rate": 1.0,
+      "radius": 0.25
+    },
+    {
+      "type": "source",
+      "morphogen": "B",
+      "pos": [0.0, 0.1, 0.0],      // Zones de ramification
+      "rate": 0.5,
+      "radius": 0.2
+    },
+    {
+      "type": "source",
+      "morphogen": "C",
+      "pos": [0.0, 0.4, 0.0],      // Légères structures velléitaires / pseudo-feuilles
+      "rate": 0.4,
+      "radius": 0.15
+    }
+  ],
+
+  "cellRules": {
+    "proliferation": {
+      "morphogen": "A",
+      "threshold": 0.2,
+      "rate": 0.06
+    },
+
+    "differentiation": [
+      {
+        "target": "branch_cell",
+        "morphogen": "B",
+        "min": 0.4,
+        "max": 1.0,
+        "probability": 0.6
+      },
+      {
+        "target": "leaf_cell",
+        "morphogen": "C",
+        "min": 0.3,
+        "max": 1.0,
+        "probability": 0.5
+      }
+    ],
+
+    "polarity": {
+      "axis": "AP",
+      "sensitivity": 0.9,
+      "morphogenGradient": "A"
+    }
+  },
+
+  "mechanics": {
+    "restLength": 0.03,
+    "stiffness": 20.0,
+    "damping": 0.95,
+    "repulsionRadius": 0.015,
+    "repulsionStrength": 50.0,
+    "gravity": [0.0, -0.002, 0.0]      // Faible gravité = algue flottante
+  },
+
+  "render": {
+    "skinThickness": 0.015,
+    "subdivisions": 10,
+    "algorithm": "metaballs",
+    "colors": {
+      "stem": [0.4, 0.7, 0.3],
+      "branch_cell": [0.3, 0.8, 0.4],
+      "leaf_cell": [0.2, 0.9, 0.4]
+    }
+  },
+
+  "development": {
+    "maxSteps": 120,
+    "initialCells": 1,
+    "initialPosition": [0.0, 0.0, 0.0],
+    "initialType": "stem"
+  }
+}

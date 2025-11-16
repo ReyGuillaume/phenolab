@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "fish_basic_v1",
+    "generation": 0,
+    "description": "Organisme poissoniforme simple avec corps, queue et nageoire dorsale"
+  },
+
+  "axes": {
+    "AP": { "source": [0,0,0], "direction": [0,1,0] },
+    "DV": { "direction": [0,0,1] },
+    "LR": { "direction": [1,0,0] }
+  },
+
+  "morphogens": {
+    "A": { "diffusion": 0.8, "decay": 0.02, "production": 0.0 },   // Croissance du corps
+    "B": { "diffusion": 0.3, "decay": 0.04, "production": 0.0 },   // Queue / propulsion
+    "C": { "diffusion": 0.4, "decay": 0.03, "production": 0.0 }    // Nageoire dorsale
+  },
+
+  "organizers": [
+    {
+      "type": "source",
+      "morphogen": "A",
+      "pos": [0, 0.4, 0],
+      "rate": 1.0,
+      "radius": 0.25
+    },
+    {
+      "type": "source",
+      "morphogen": "B",
+      "pos": [0, -0.4, 0],
+      "rate": 0.9,
+      "radius": 0.2
+    },
+    {
+      "type": "source",
+      "morphogen": "C",
+      "pos": [0, 0.1, 0.4],
+      "rate": 0.6,
+      "radius": 0.15
+    }
+  ],
+
+  "cellRules": {
+    "proliferation": {
+      "morphogen": "A",
+      "threshold": 0.25,
+      "rate": 0.04
+    },
+
+    "differentiation": [
+      {
+        "target": "tail_cell",
+        "morphogen": "B",
+        "min": 0.4,
+        "max": 1.0
+      },
+      {
+        "target": "dorsal_fin",
+        "morphogen": "C",
+        "min": 0.45,
+        "max": 1.0
+      }
+    ],
+
+    "polarity": {
+      "axis": "AP",
+      "sensitivity": 0.9,
+      "morphogenGradient": "A"
+    }
+  },
+
+  "mechanics": {
+    "restLength": 0.018,
+    "stiffness": 45.0,
+    "damping": 0.85,
+    "repulsionRadius": 0.012,
+    "repulsionStrength": 80.0
+  },
+
+  "render": {
+    "skinThickness": 0.02,
+    "subdivisions": 10,
+    "algorithm": "metaballs",
+    "colors": {
+      "stem": [0.7, 0.7, 0.7],
+      "tail_cell": [0.2, 0.4, 0.9],
+      "dorsal_fin": [0.1, 0.7, 0.3]
+    }
+  },
+
+  "development": {
+    "maxSteps": 120,
+    "stopConditions": {
+      "minCells": 20,
+      "maxCells": 1500,
+      "stabilization": true,
+      "stabilizationThreshold": 0.01
+    },
+
+    "initialCells": 1,
+    "initialPosition": [0,0,0],
+    "initialType": "stem"
+  }
+}

@@ -1,0 +1,9 @@
+<map id="PhenoLab::EditorPanel::renderExampleMenu" name="PhenoLab::EditorPanel::renderExampleMenu">
+<area shape="rect" id="Node000001" title=" " alt="" coords="507,5,662,46"/>
+<area shape="rect" id="Node000002" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#ab00138803cd875b5c80933d17a21e503" title="Rendu des différentes sections de l&#39;UI." alt="" coords="305,5,459,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="489,26,459,28,459,23,495,26"/>
+<area shape="rect" id="Node000003" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a8d937af8bd0e3cd21b262388207394aa" title="Afficher le panel dans ImGui." alt="" coords="103,5,257,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="287,26,257,28,257,23,292,26"/>
+<area shape="rect" id="Node000004" href="$df/d0a/main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,13,55,38"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="85,27,55,28,55,23,90,25"/>
+</map>

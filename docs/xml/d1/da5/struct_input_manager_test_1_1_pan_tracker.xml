@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d1/da5/struct_input_manager_test_1_1_pan_tracker" kind="struct" language="C++" prot="protected">
+    <compoundname>InputManagerTest::PanTracker</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d1/da5/struct_input_manager_test_1_1_pan_tracker_1aebeca96aa8c9b0280beff046ec3b1f6a" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int InputManagerTest::PanTracker::callCount</definition>
+        <argsstring></argsstring>
+        <name>callCount</name>
+        <qualifiedname>InputManagerTest::PanTracker::callCount</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="36" column="13" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="36" bodyend="-1"/>
+        <referencedby refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1acee2a205ccb415b855de478f20548573" compoundref="dc/d5f/test__inputmanager_8cpp" startline="39" endline="43">operator()</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/da5/struct_input_manager_test_1_1_pan_tracker_1a1625298665e00fab7885561235727733" prot="public" static="no" mutable="no">
+        <type>double</type>
+        <definition>double InputManagerTest::PanTracker::lastDeltaX</definition>
+        <argsstring></argsstring>
+        <name>lastDeltaX</name>
+        <qualifiedname>InputManagerTest::PanTracker::lastDeltaX</qualifiedname>
+        <initializer>= 0.0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="37" column="16" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="37" bodyend="-1"/>
+        <referencedby refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1acee2a205ccb415b855de478f20548573" compoundref="dc/d5f/test__inputmanager_8cpp" startline="39" endline="43">operator()</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/da5/struct_input_manager_test_1_1_pan_tracker_1a0f0e2537b8144b37bcf030ed064db198" prot="public" static="no" mutable="no">
+        <type>double</type>
+        <definition>double InputManagerTest::PanTracker::lastDeltaY</definition>
+        <argsstring></argsstring>
+        <name>lastDeltaY</name>
+        <qualifiedname>InputManagerTest::PanTracker::lastDeltaY</qualifiedname>
+        <initializer>= 0.0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="38" column="16" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="38" bodyend="-1"/>
+        <referencedby refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1acee2a205ccb415b855de478f20548573" compoundref="dc/d5f/test__inputmanager_8cpp" startline="39" endline="43">operator()</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d1/da5/struct_input_manager_test_1_1_pan_tracker_1acee2a205ccb415b855de478f20548573" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void InputManagerTest::PanTracker::operator()</definition>
+        <argsstring>(double deltaX, double deltaY)</argsstring>
+        <name>operator()</name>
+        <qualifiedname>InputManagerTest::PanTracker::operator()</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>deltaX</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>deltaY</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="39" column="14" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="39" bodyend="43"/>
+        <references refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1aebeca96aa8c9b0280beff046ec3b1f6a" compoundref="dc/d5f/test__inputmanager_8cpp" startline="36">callCount</references>
+        <references refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1a1625298665e00fab7885561235727733" compoundref="dc/d5f/test__inputmanager_8cpp" startline="37">lastDeltaX</references>
+        <references refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1a0f0e2537b8144b37bcf030ed064db198" compoundref="dc/d5f/test__inputmanager_8cpp" startline="38">lastDeltaY</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="tests/renderer/test_inputmanager.cpp" line="35" column="5" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="35" bodyend="44"/>
+    <listofallmembers>
+      <member refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1aebeca96aa8c9b0280beff046ec3b1f6a" prot="public" virt="non-virtual"><scope>InputManagerTest::PanTracker</scope><name>callCount</name></member>
+      <member refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1a1625298665e00fab7885561235727733" prot="public" virt="non-virtual"><scope>InputManagerTest::PanTracker</scope><name>lastDeltaX</name></member>
+      <member refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1a0f0e2537b8144b37bcf030ed064db198" prot="public" virt="non-virtual"><scope>InputManagerTest::PanTracker</scope><name>lastDeltaY</name></member>
+      <member refid="d1/da5/struct_input_manager_test_1_1_pan_tracker_1acee2a205ccb415b855de478f20548573" prot="public" virt="non-virtual"><scope>InputManagerTest::PanTracker</scope><name>operator()</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

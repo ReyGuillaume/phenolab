@@ -1,0 +1,14 @@
+<map id="PhenoLab::EditorPanel::loadExample" name="PhenoLab::EditorPanel::loadExample">
+<area shape="rect" id="Node000001" title="Charger des exemples." alt="" coords="5,71,160,111"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="44,70,42,61,48,52,62,46,83,44,105,46,119,54,114,56,103,52,82,49,63,51,52,56,47,62,49,70"/>
+<area shape="rect" id="Node000002" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a92e6fa80b96b72b4888104aaf40c97a4" title=" " alt="" coords="410,5,564,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,68,207,56,304,41,397,33,392,34,304,47,208,62,159,73"/>
+<area shape="rect" id="Node000003" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a4846f10aa8f33f176c3bfb7f72dbb4d3" title="Charger un fichier JSON dans l&#39;éditeur." alt="" coords="208,71,362,111"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="159,88,195,90,190,92,160,94"/>
+<area shape="rect" id="Node000004" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a70c1a13389dffd78e0dea9142ca039c8" title=" " alt="" coords="410,136,564,177"/>
+<area shape="poly" id="edge7_Node000001_Node000004" title=" " alt="" coords="158,109,208,120,304,135,398,148,392,149,304,141,207,126,158,115"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="349,68,405,52,410,51,351,73"/>
+<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="350,109,410,131,405,131,350,114"/>
+<area shape="rect" id="Node000005" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a708f5d06a9aa5f48bb772a44f19dcd16" title="Afficher un message d&#39;erreur avec ligne optionnelle." alt="" coords="410,71,564,111"/>
+<area shape="poly" id="edge6_Node000003_Node000005" title=" " alt="" coords="362,88,397,91,392,91,362,94"/>
+</map>

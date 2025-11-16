@@ -1,0 +1,6 @@
+<map id="phenolab::InputManager::isViewportFocused" name="phenolab::InputManager::isViewportFocused">
+<area shape="rect" id="Node000001" title="Check if viewport is focused." alt="" coords="124,29,284,70"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="229,13,220,10,204,8,189,10,180,14,176,20,177,30,173,27,171,19,176,11,187,5,204,3,222,5,234,14"/>
+<area shape="rect" id="Node000002" href="$dc/d5f/test__inputmanager_8cpp.html#a624a0dfd3a75dfe7e309e37a64cfc7a0" title=" " alt="" coords="5,37,76,62"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="105,50,76,52,76,47,111,49"/>
+</map>

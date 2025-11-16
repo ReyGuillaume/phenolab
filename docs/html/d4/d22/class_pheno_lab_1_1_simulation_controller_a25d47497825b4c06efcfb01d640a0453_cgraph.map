@@ -1,0 +1,8 @@
+<map id="PhenoLab::SimulationController::reset" name="PhenoLab::SimulationController::reset">
+<area shape="rect" id="Node000001" title="Réinitialiser la simulation." alt="" coords="5,35,210,75"/>
+<area shape="rect" id="Node000002" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#a079464cbd3b909562d6cc4ed3c457ed0" title="Changer l&#39;état de la simulation." alt="" coords="258,5,462,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,40,245,39,239,40,210,46"/>
+<area shape="rect" id="Node000003" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#a30723dfb36448da5b6809943106a0990" title="Mettre à jour l&#39;UI avec les informations actuelles." alt="" coords="510,35,714,75"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="210,54,258,55,462,55,497,57,492,57,462,60,258,60,210,60"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="462,35,497,41,492,41,462,40"/>
+</map>

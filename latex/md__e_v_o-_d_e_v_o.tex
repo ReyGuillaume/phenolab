@@ -1,0 +1,171 @@
+\chapter{Pheno\+Lab — Système Evo-\/\+Devo }
+\hypertarget{md__e_v_o-_d_e_v_o}{}\label{md__e_v_o-_d_e_v_o}\index{PhenoLab — Système Evo-\/Devo@{PhenoLab — Système Evo-\/Devo}}
+\label{md__e_v_o-_d_e_v_o_autotoc_md0}%
+\Hypertarget{md__e_v_o-_d_e_v_o_autotoc_md0}%
+\hypertarget{md__e_v_o-_d_e_v_o_autotoc_md1}{}\doxysection{\texorpdfstring{1. Introduction}{1. Introduction}}\label{md__e_v_o-_d_e_v_o_autotoc_md1}
+Pheno\+Lab adopte désormais un {\bfseries{système Evo-\/\+Devo}} pour générer des créatures biologiquement réalistes. Contrairement au modèle précédent "{}assemblage de segments"{}, Evo-\/\+Devo simule le {\bfseries{développement embryonnaire}} à partir d’un génome, en appliquant des règles morphogénétiques et des interactions cellulaires.
+
+Ce document décrit \+:
+
+
+\begin{DoxyItemize}
+\item La structure de données du nouveau système.
+\item Les concepts clés Evo-\/\+Devo.
+\item Les algorithmes de développement utilisés.
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__e_v_o-_d_e_v_o_autotoc_md3}{}\doxysection{\texorpdfstring{2. Concepts clés}{2. Concepts clés}}\label{md__e_v_o-_d_e_v_o_autotoc_md3}
+\hypertarget{md__e_v_o-_d_e_v_o_autotoc_md4}{}\doxysubsection{\texorpdfstring{2.\+1 Génome Evo-\/\+Devo ({\ttfamily Genome\+Evo})}{2.\+1 Génome Evo-\/\+Devo ({\ttfamily Genome\+Evo})}}\label{md__e_v_o-_d_e_v_o_autotoc_md4}
+Le génome Evo-\/\+Devo contient {\bfseries{toutes les informations nécessaires pour générer un organisme}} \+:
+
+
+\begin{DoxyItemize}
+\item {\bfseries{Morphogènes}} \+: substances diffusant dans l’embryon, influençant la différenciation des cellules.
+\item {\bfseries{Organisateurs}} \+: points ou régions qui émettent des morphogènes et coordonnent le développement.
+\item {\bfseries{Règles de différenciation}} \+: logiques qui dictent comment les cellules changent de type en fonction des morphogènes.
+\item {\bfseries{Paramètres évolutifs}} \+: taux de division, diffusion, taille des cellules, contraintes biologiques.
+\end{DoxyItemize}
+
+{\bfseries{Structure simplifiée \+:}}
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }GenomeEvo\ \{}
+\DoxyCodeLine{\ \ \ \ std::vector<MorphogenRule>\ morphogens;}
+\DoxyCodeLine{\ \ \ \ std::vector<Organizer>\ organizers;}
+\DoxyCodeLine{\ \ \ \ std::vector<DifferentiationRule>\ differentiationRules;}
+\DoxyCodeLine{\ \ \ \ EvolutionParams\ evolutionParams;}
+\DoxyCodeLine{\};}
+
+\end{DoxyCode}
+
+
+\DoxyHorRuler{0}
+\hypertarget{md__e_v_o-_d_e_v_o_autotoc_md6}{}\doxysubsection{\texorpdfstring{2.\+2 Embryon ({\ttfamily Embryo})}{2.\+2 Embryon ({\ttfamily Embryo})}}\label{md__e_v_o-_d_e_v_o_autotoc_md6}
+L’embryon est une {\bfseries{grille de cellules}} ou une structure cellulaire dynamique qui évolue dans le temps \+:
+
+
+\begin{DoxyItemize}
+\item Chaque cellule est représentée par la classe {\ttfamily Cell} avec \+:
+\begin{DoxyItemize}
+\item Type cellulaire
+\item État génétique
+\item Récepteurs pour morphogènes
+\end{DoxyItemize}
+\item L’embryon applique les morphogènes et les règles du génome pour se développer étape par étape.
+\end{DoxyItemize}
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\textcolor{keyword}{struct\ }Cell\ \{}
+\DoxyCodeLine{\ \ \ \ CellType\ type;}
+\DoxyCodeLine{\ \ \ \ Vector3\ position;}
+\DoxyCodeLine{\ \ \ \ std::map<MorphogenType,\ float>\ receptors;}
+\DoxyCodeLine{\};}
+
+\end{DoxyCode}
+
+
+\DoxyHorRuler{0}
+\hypertarget{md__e_v_o-_d_e_v_o_autotoc_md8}{}\doxysubsection{\texorpdfstring{2.\+3 Morphogènes}{2.\+3 Morphogènes}}\label{md__e_v_o-_d_e_v_o_autotoc_md8}
+
+\begin{DoxyItemize}
+\item Les morphogènes sont des substances chimiques diffusant à travers l’embryon.
+\item Ils influencent la {\bfseries{différenciation et la croissance}} des cellules.
+\item Chaque morphogène a des propriétés \+:
+\begin{DoxyItemize}
+\item Taux de diffusion
+\item Dégradation
+\item Concentration initiale
+\item Influence sur les types cellulaires
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__e_v_o-_d_e_v_o_autotoc_md10}{}\doxysubsection{\texorpdfstring{2.\+4 Développeur Evo-\/\+Devo ({\ttfamily Developer\+Evo})}{2.\+4 Développeur Evo-\/\+Devo ({\ttfamily Developer\+Evo})}}\label{md__e_v_o-_d_e_v_o_autotoc_md10}
+{\ttfamily Developer\+Evo} est le moteur qui transforme un {\ttfamily Genome\+Evo} en {\ttfamily Phenotype} \+:
+
+
+\begin{DoxyEnumerate}
+\item Initialisation de l’embryon avec une ou plusieurs cellules initiales.
+\item Boucle de développement \+:
+\begin{DoxyItemize}
+\item Diffusion des morphogènes
+\item Division et différenciation des cellules selon les règles
+\item Application des contraintes biologiques
+\end{DoxyItemize}
+\item Transformation finale de la structure cellulaire en {\bfseries{géométrie 3D}} ({\ttfamily Phenotype}) pour le rendu.
+\end{DoxyEnumerate}
+
+\DoxyHorRuler{0}
+\hypertarget{md__e_v_o-_d_e_v_o_autotoc_md12}{}\doxysection{\texorpdfstring{3. Algorithmes clés}{3. Algorithmes clés}}\label{md__e_v_o-_d_e_v_o_autotoc_md12}
+\hypertarget{md__e_v_o-_d_e_v_o_autotoc_md13}{}\doxysubsection{\texorpdfstring{3.\+1 Diffusion de morphogènes}{3.\+1 Diffusion de morphogènes}}\label{md__e_v_o-_d_e_v_o_autotoc_md13}
+
+\begin{DoxyItemize}
+\item La concentration d’un morphogène {\ttfamily M} dans une cellule {\ttfamily c} à l’itération {\ttfamily t+1} est \+:
+\end{DoxyItemize}
+
+\mbox{[} M\+\_\+c\texorpdfstring{$^\wedge$}{\string^}\{t+1\} = M\+\_\+c\texorpdfstring{$^\wedge$}{\string^}t + D \textbackslash{}sum\+\_\+\{n \textbackslash{}in voisins(c)\} (M\+\_\+n\texorpdfstring{$^\wedge$}{\string^}t -\/ M\+\_\+c\texorpdfstring{$^\wedge$}{\string^}t) -\/ \textbackslash{}lambda M\+\_\+c\texorpdfstring{$^\wedge$}{\string^}t \mbox{]}
+
+où \+:
+
+
+\begin{DoxyItemize}
+\item {\ttfamily D} = coefficient de diffusion
+\item {\ttfamily λ} = taux de dégradation
+\item {\ttfamily voisins(c)} = cellules voisines de {\ttfamily c}
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__e_v_o-_d_e_v_o_autotoc_md15}{}\doxysubsection{\texorpdfstring{3.\+2 Division et différenciation des cellules}{3.\+2 Division et différenciation des cellules}}\label{md__e_v_o-_d_e_v_o_autotoc_md15}
+
+\begin{DoxyEnumerate}
+\item Chaque cellule évalue les morphogènes présents.
+\item Si les conditions de division sont remplies → la cellule se divise.
+\item La nouvelle cellule peut changer de type selon une {\bfseries{table de différenciation}} définie dans le génome.
+\end{DoxyEnumerate}
+
+\DoxyHorRuler{0}
+\hypertarget{md__e_v_o-_d_e_v_o_autotoc_md17}{}\doxysubsection{\texorpdfstring{3.\+3 Génération de la géométrie 3D}{3.\+3 Génération de la géométrie 3D}}\label{md__e_v_o-_d_e_v_o_autotoc_md17}
+
+\begin{DoxyItemize}
+\item Une fois le développement terminé, chaque cellule ou groupe de cellules est converti en {\bfseries{mesh 3D}}.
+\item Les règles Evo-\/\+Devo permettent d’obtenir \+:
+\begin{DoxyItemize}
+\item Branches
+\item Appendices
+\item Formes organiques naturelles
+\end{DoxyItemize}
+\item Le résultat est stocké dans {\ttfamily Phenotype} pour être rendu avec Open\+GL via {\ttfamily Mesh\+Builder} et {\ttfamily GLMesh}.
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__e_v_o-_d_e_v_o_autotoc_md19}{}\doxysection{\texorpdfstring{4. Pipeline global}{4. Pipeline global}}\label{md__e_v_o-_d_e_v_o_autotoc_md19}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{GenomeEvo\ (JSON)}
+\DoxyCodeLine{\ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ ▼}
+\DoxyCodeLine{\ \ Embryo\ initial}
+\DoxyCodeLine{\ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ ▼}
+\DoxyCodeLine{\ DeveloperEvo\ (diffusion,\ division,\ différenciation)}
+\DoxyCodeLine{\ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ ▼}
+\DoxyCodeLine{\ \ Phenotype\ (vertices,\ couleurs,\ normals)}
+\DoxyCodeLine{\ \ \ \ \ \ \ │}
+\DoxyCodeLine{\ \ \ \ \ \ \ ▼}
+\DoxyCodeLine{\ MeshBuilder\ →\ GLMesh\ →\ Viewport3D}
+
+\end{DoxyCode}
+
+
+\DoxyHorRuler{0}
+\hypertarget{md__e_v_o-_d_e_v_o_autotoc_md21}{}\doxysection{\texorpdfstring{5. Avantages du système Evo-\/\+Devo}{5. Avantages du système Evo-\/\+Devo}}\label{md__e_v_o-_d_e_v_o_autotoc_md21}
+
+\begin{DoxyItemize}
+\item Créatures {\bfseries{biologiquement cohérentes}} et variées.
+\item Évolution plus réaliste via mutations sur morphogènes et règles de différenciation.
+\item Possibilité d’implémenter {\bfseries{interactions développementales complexes}} (patterning, asymétrie, appendices dynamiques). 
+\end{DoxyItemize}

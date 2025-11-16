@@ -1,0 +1,7 @@
+<map id="phenolab::DeveloperEvo::reset" name="phenolab::DeveloperEvo::reset">
+<area shape="rect" id="Node000001" title="Reset development to initial state." alt="" coords="5,5,169,46"/>
+<area shape="rect" id="Node000002" href="$db/dc7/classphenolab_1_1_developer_evo.html#ada4061a822c25ceb15b2207a8f74d726" title="Record current state snapshot." alt="" coords="217,5,380,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="169,23,204,25,198,26,169,28"/>
+<area shape="rect" id="Node000003" href="$db/dc7/classphenolab_1_1_developer_evo.html#af3748535f791ad6389d9783a8b8b9e42" title="Calculate average morphogen concentrations." alt="" coords="428,5,684,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="380,23,415,26,410,26,380,28"/>
+</map>

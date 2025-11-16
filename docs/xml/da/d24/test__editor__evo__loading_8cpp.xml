@@ -1,0 +1,330 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="da/d24/test__editor__evo__loading_8cpp" kind="file" language="C++">
+    <compoundname>test_editor_evo_loading.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="d2/d21/_editor_panel_8h" local="yes">ui/EditorPanel.h</includes>
+    <includes local="no">fstream</includes>
+    <includes local="no">sstream</includes>
+    <incdepgraph>
+      <node id="3">
+        <label>ui/EditorPanel.h</label>
+        <link refid="d2/d21/_editor_panel_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/ui/test_editor_evo_loading.cpp</label>
+        <link refid="da/d24/test__editor__evo__loading_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>fstream</label>
+      </node>
+      <node id="6">
+        <label>functional</label>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+      <node id="7">
+        <label>memory</label>
+      </node>
+      <node id="9">
+        <label>sstream</label>
+      </node>
+      <node id="4">
+        <label>string</label>
+      </node>
+      <node id="5">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="da/d24/test__editor__evo__loading_8cpp_1a51b15f7fa5c5ba108712e07cc52c373a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoLoading, LoadFileSuccess)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoLoading</type>
+        </param>
+        <param>
+          <type>LoadFileSuccess</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_loading.cpp" line="9" column="1" bodyfile="tests/ui/test_editor_evo_loading.cpp" bodystart="9" bodyend="32"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" compoundref="d9/d64/_editor_panel_8cpp" startline="465" endline="470">PhenoLab::EditorPanel::getContent</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" compoundref="d9/d64/_editor_panel_8cpp" startline="478" endline="504">PhenoLab::EditorPanel::loadFromFile</references>
+      </memberdef>
+      <memberdef kind="function" id="da/d24/test__editor__evo__loading_8cpp_1a788719291c6f250eb2b7664508c42b85" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoLoading, LoadFileNotFound)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoLoading</type>
+        </param>
+        <param>
+          <type>LoadFileNotFound</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_loading.cpp" line="35" column="1" bodyfile="tests/ui/test_editor_evo_loading.cpp" bodystart="35" bodyend="40"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" compoundref="d9/d64/_editor_panel_8cpp" startline="478" endline="504">PhenoLab::EditorPanel::loadFromFile</references>
+      </memberdef>
+      <memberdef kind="function" id="da/d24/test__editor__evo__loading_8cpp_1a87d5cc887feb50e3c13bec00e6d5fdd8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoLoading, SetAndGetContent)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoLoading</type>
+        </param>
+        <param>
+          <type>SetAndGetContent</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_loading.cpp" line="43" column="1" bodyfile="tests/ui/test_editor_evo_loading.cpp" bodystart="43" bodyend="52"/>
+      </memberdef>
+      <memberdef kind="function" id="da/d24/test__editor__evo__loading_8cpp_1a335fb8cbab24bf70c40f209773152ea1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoLoading, FileTooLarge)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoLoading</type>
+        </param>
+        <param>
+          <type>FileTooLarge</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_loading.cpp" line="55" column="1" bodyfile="tests/ui/test_editor_evo_loading.cpp" bodystart="55" bodyend="73"/>
+      </memberdef>
+      <memberdef kind="function" id="da/d24/test__editor__evo__loading_8cpp_1aff5f7b15e328e8b597a96102e500558b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoLoading, EmptyContent)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoLoading</type>
+        </param>
+        <param>
+          <type>EmptyContent</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_loading.cpp" line="76" column="1" bodyfile="tests/ui/test_editor_evo_loading.cpp" bodystart="76" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="function" id="da/d24/test__editor__evo__loading_8cpp_1a52f1e94c650f844b5aeeb17a6e53b54b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoLoading, ContentWithSpecialChars)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoLoading</type>
+        </param>
+        <param>
+          <type>ContentWithSpecialChars</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_loading.cpp" line="86" column="1" bodyfile="tests/ui/test_editor_evo_loading.cpp" bodystart="86" bodyend="95"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" compoundref="d9/d64/_editor_panel_8cpp" startline="465" endline="470">PhenoLab::EditorPanel::getContent</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" compoundref="d9/d64/_editor_panel_8cpp" startline="472" endline="476">PhenoLab::EditorPanel::setContent</references>
+      </memberdef>
+      <memberdef kind="function" id="da/d24/test__editor__evo__loading_8cpp_1aa20207cb9a6d406ef4505505a5bf8b20" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoLoading, ErrorHandling)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoLoading</type>
+        </param>
+        <param>
+          <type>ErrorHandling</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_loading.cpp" line="98" column="1" bodyfile="tests/ui/test_editor_evo_loading.cpp" bodystart="98" bodyend="112"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">//<sp/>test_editor_evo_loading.cpp<sp/>-<sp/>Phase<sp/>3.1:<sp/>Tests<sp/>de<sp/>chargement<sp/>d&apos;exemples<sp/>Evo-Devo</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d2/d21/_editor_panel_8h" kindref="compound">ui/EditorPanel.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;fstream&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;sstream&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>chargement<sp/>d&apos;un<sp/>fichier<sp/>JSON</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9" refid="da/d24/test__editor__evo__loading_8cpp_1a51b15f7fa5c5ba108712e07cc52c373a" refkind="member"><highlight class="normal"><ref refid="da/d24/test__editor__evo__loading_8cpp_1a51b15f7fa5c5ba108712e07cc52c373a" kindref="member">TEST</ref>(EditorEvoLoading,<sp/>LoadFileSuccess)<sp/>{</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Tenter<sp/>de<sp/>charger<sp/>luca_evo.json</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>loaded<sp/>=<sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" kindref="member">loadFromFile</ref>(</highlight><highlight class="stringliteral">&quot;examples/luca_evo.json&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Si<sp/>le<sp/>fichier<sp/>existe,<sp/>le<sp/>chargement<sp/>doit<sp/>réussir</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/>std::ifstream<sp/>file(</highlight><highlight class="stringliteral">&quot;examples/luca_evo.json&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(file.good())<sp/>{</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>EXPECT_TRUE(loaded);</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Vérifier<sp/>que<sp/>le<sp/>contenu<sp/>n&apos;est<sp/>pas<sp/>vide</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::string<sp/>content<sp/>=<sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>();</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>EXPECT_GT(content.size(),<sp/>0);</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Vérifier<sp/>qu&apos;il<sp/>contient<sp/>des<sp/>mots-clés<sp/>Evo-Devo</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>EXPECT_NE(content.find(</highlight><highlight class="stringliteral">&quot;meta&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>EXPECT_NE(content.find(</highlight><highlight class="stringliteral">&quot;morphogens&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Si<sp/>le<sp/>fichier<sp/>n&apos;existe<sp/>pas,<sp/>le<sp/>test<sp/>passe<sp/>quand<sp/>même</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>(car<sp/>l&apos;environnement<sp/>de<sp/>test<sp/>peut<sp/>ne<sp/>pas<sp/>avoir<sp/>le<sp/>fichier)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>GTEST_SKIP()<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;examples/luca_evo.json<sp/>n&apos;existe<sp/>pas<sp/>dans<sp/>cet<sp/>environnement&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="32"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>chargement<sp/>d&apos;un<sp/>fichier<sp/>inexistant</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="da/d24/test__editor__evo__loading_8cpp_1a788719291c6f250eb2b7664508c42b85" refkind="member"><highlight class="normal"><ref refid="da/d24/test__editor__evo__loading_8cpp_1a51b15f7fa5c5ba108712e07cc52c373a" kindref="member">TEST</ref>(EditorEvoLoading,<sp/>LoadFileNotFound)<sp/>{</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>loaded<sp/>=<sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" kindref="member">loadFromFile</ref>(</highlight><highlight class="stringliteral">&quot;nonexistent_file.json&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(loaded);</highlight></codeline>
+<codeline lineno="40"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>définition<sp/>et<sp/>récupération<sp/>du<sp/>contenu</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="da/d24/test__editor__evo__loading_8cpp_1a87d5cc887feb50e3c13bec00e6d5fdd8" refkind="member"><highlight class="normal"><ref refid="da/d24/test__editor__evo__loading_8cpp_1a51b15f7fa5c5ba108712e07cc52c373a" kindref="member">TEST</ref>(EditorEvoLoading,<sp/>SetAndGetContent)<sp/>{</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>testContent<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({</highlight></codeline>
+<codeline lineno="47"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;meta&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="48"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;id&quot;:<sp/>&quot;test&quot;,</highlight></codeline>
+<codeline lineno="49"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;generation&quot;:<sp/>0</highlight></codeline>
+<codeline lineno="50"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="51"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;axes&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="52"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;AP&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="53"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;source&quot;:<sp/>[0,<sp/>0,<sp/>0],</highlight></codeline>
+<codeline lineno="54"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;direction&quot;:<sp/>[0,<sp/>1,<sp/>0]</highlight></codeline>
+<codeline lineno="55" refid="da/d24/test__editor__evo__loading_8cpp_1a335fb8cbab24bf70c40f209773152ea1" refkind="member"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="56"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="57"><highlight class="stringliteral">})&quot;;</highlight></codeline>
+<codeline lineno="58"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="59"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(testContent);</highlight></codeline>
+<codeline lineno="60"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>std::string<sp/>retrieved<sp/>=<sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>();</highlight></codeline>
+<codeline lineno="61"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="62"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>EXPECT_EQ(retrieved,<sp/>testContent);</highlight></codeline>
+<codeline lineno="63"><highlight class="stringliteral">}</highlight></codeline>
+<codeline lineno="64"><highlight class="stringliteral"></highlight></codeline>
+<codeline lineno="65"><highlight class="stringliteral"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>chargement<sp/>d&apos;un<sp/>fichier<sp/>trop<sp/>grand</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><ref refid="da/d24/test__editor__evo__loading_8cpp_1a51b15f7fa5c5ba108712e07cc52c373a" kindref="member">TEST</ref>(EditorEvoLoading,<sp/>FileTooLarge)<sp/>{</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Créer<sp/>un<sp/>fichier<sp/>temporaire<sp/>très<sp/>grand</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>tempFile<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;/tmp/phenolab_large_test.json&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::ofstream<sp/>file(tempFile);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Écrire<sp/>plus<sp/>de<sp/>128KB<sp/>de<sp/>données</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>200000;<sp/>++i)<sp/>{</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>file<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;a&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="76" refid="da/d24/test__editor__evo__loading_8cpp_1aff5f7b15e328e8b597a96102e500558b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>loaded<sp/>=<sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" kindref="member">loadFromFile</ref>(tempFile);</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(loaded);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Nettoyer</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/>std::remove(tempFile.c_str());</highlight></codeline>
+<codeline lineno="84"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="da/d24/test__editor__evo__loading_8cpp_1a52f1e94c650f844b5aeeb17a6e53b54b" refkind="member"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>contenu<sp/>vide</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><ref refid="da/d24/test__editor__evo__loading_8cpp_1a51b15f7fa5c5ba108712e07cc52c373a" kindref="member">TEST</ref>(EditorEvoLoading,<sp/>EmptyContent)<sp/>{</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(</highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>content<sp/>=<sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>();</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(content.empty()<sp/>||<sp/>content[0]<sp/>==<sp/></highlight><highlight class="charliteral">&apos;\0&apos;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="94"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>contenu<sp/>avec<sp/>caractères<sp/>spéciaux</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><ref refid="da/d24/test__editor__evo__loading_8cpp_1a51b15f7fa5c5ba108712e07cc52c373a" kindref="member">TEST</ref>(EditorEvoLoading,<sp/>ContentWithSpecialChars)<sp/>{</highlight></codeline>
+<codeline lineno="98" refid="da/d24/test__editor__evo__loading_8cpp_1aa20207cb9a6d406ef4505505a5bf8b20" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>testContent<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({</highlight></codeline>
+<codeline lineno="101"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;description&quot;:<sp/>&quot;Test<sp/>avec<sp/>\&quot;quotes\&quot;<sp/>et<sp/>\n<sp/>newlines<sp/>et<sp/>\t<sp/>tabs&quot;,</highlight></codeline>
+<codeline lineno="102"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;unicode&quot;:<sp/>&quot;émojis<sp/>🧬<sp/>et<sp/>accents<sp/>éàç&quot;</highlight></codeline>
+<codeline lineno="103"><highlight class="stringliteral">})&quot;;</highlight></codeline>
+<codeline lineno="104"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="105"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(testContent);</highlight></codeline>
+<codeline lineno="106"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>std::string<sp/>retrieved<sp/>=<sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>();</highlight></codeline>
+<codeline lineno="107"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="108"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>EXPECT_EQ(retrieved,<sp/>testContent);</highlight></codeline>
+<codeline lineno="109"><highlight class="stringliteral">}</highlight></codeline>
+<codeline lineno="110"><highlight class="stringliteral"></highlight></codeline>
+<codeline lineno="111"><highlight class="stringliteral"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>callback<sp/>setError<sp/>et<sp/>clearError</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><ref refid="da/d24/test__editor__evo__loading_8cpp_1a51b15f7fa5c5ba108712e07cc52c373a" kindref="member">TEST</ref>(EditorEvoLoading,<sp/>ErrorHandling)<sp/>{</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Définir<sp/>une<sp/>erreur</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a708f5d06a9aa5f48bb772a44f19dcd16" kindref="member">setError</ref>(</highlight><highlight class="stringliteral">&quot;Erreur<sp/>de<sp/>test&quot;</highlight><highlight class="normal">,<sp/>42);</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>L&apos;éditeur<sp/>devrait<sp/>maintenant<sp/>avoir<sp/>une<sp/>erreur<sp/>(on<sp/>ne<sp/>peut<sp/>pas<sp/>tester<sp/>directement</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>car<sp/>m_hasError<sp/>est<sp/>privé,<sp/>mais<sp/>on<sp/>peut<sp/>tester<sp/>le<sp/>comportement)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Effacer<sp/>l&apos;erreur</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92e6fa80b96b72b4888104aaf40c97a4" kindref="member">clearError</ref>();</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Pas<sp/>d&apos;exception<sp/>=<sp/>test<sp/>réussi</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/>SUCCEED();</highlight></codeline>
+<codeline lineno="126"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/ui/test_editor_evo_loading.cpp"/>
+  </compounddef>
+</doxygen>

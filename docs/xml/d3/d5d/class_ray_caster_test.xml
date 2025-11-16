@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d3/d5d/class_ray_caster_test" kind="class" language="C++" prot="public">
+    <compoundname>RayCasterTest</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">testing::Test</basecompoundref>
+    <sectiondef kind="protected-attrib">
+      <memberdef kind="variable" id="d3/d5d/class_ray_caster_test_1ad4783df5fc99de6a42efcfbd4c09e4b0" prot="protected" static="no" mutable="no">
+        <type>GLFWwindow *</type>
+        <definition>GLFWwindow* RayCasterTest::window</definition>
+        <argsstring></argsstring>
+        <name>window</name>
+        <qualifiedname>RayCasterTest::window</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_picking.cpp" line="41" column="16" bodyfile="tests/renderer/test_picking.cpp" bodystart="41" bodyend="-1"/>
+        <referencedby refid="d3/d5d/class_ray_caster_test_1a8d4459d73013415ac5631ffed95ea288" compoundref="df/d04/test__picking_8cpp" startline="13" endline="32">SetUp</referencedby>
+        <referencedby refid="d3/d5d/class_ray_caster_test_1a58f4c928666c0a290f4ac52b9997888e" compoundref="df/d04/test__picking_8cpp" startline="34" endline="39">TearDown</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="protected-func">
+      <memberdef kind="function" id="d3/d5d/class_ray_caster_test_1a8d4459d73013415ac5631ffed95ea288" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void RayCasterTest::SetUp</definition>
+        <argsstring>() override</argsstring>
+        <name>SetUp</name>
+        <qualifiedname>RayCasterTest::SetUp</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_picking.cpp" line="13" column="10" bodyfile="tests/renderer/test_picking.cpp" bodystart="13" bodyend="32"/>
+        <references refid="d3/d5d/class_ray_caster_test_1ad4783df5fc99de6a42efcfbd4c09e4b0" compoundref="df/d04/test__picking_8cpp" startline="41">window</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/d5d/class_ray_caster_test_1a58f4c928666c0a290f4ac52b9997888e" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void RayCasterTest::TearDown</definition>
+        <argsstring>() override</argsstring>
+        <name>TearDown</name>
+        <qualifiedname>RayCasterTest::TearDown</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_picking.cpp" line="34" column="10" bodyfile="tests/renderer/test_picking.cpp" bodystart="34" bodyend="39"/>
+        <references refid="d3/d5d/class_ray_caster_test_1ad4783df5fc99de6a42efcfbd4c09e4b0" compoundref="df/d04/test__picking_8cpp" startline="41">window</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>RayCasterTest</label>
+        <link refid="d3/d5d/class_ray_caster_test"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>testing::Test</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>RayCasterTest</label>
+        <link refid="d3/d5d/class_ray_caster_test"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>testing::Test</label>
+      </node>
+    </collaborationgraph>
+    <location file="tests/renderer/test_picking.cpp" line="11" column="1" bodyfile="tests/renderer/test_picking.cpp" bodystart="11" bodyend="42"/>
+    <listofallmembers>
+      <member refid="d3/d5d/class_ray_caster_test_1a8d4459d73013415ac5631ffed95ea288" prot="protected" virt="non-virtual"><scope>RayCasterTest</scope><name>SetUp</name></member>
+      <member refid="d3/d5d/class_ray_caster_test_1a58f4c928666c0a290f4ac52b9997888e" prot="protected" virt="non-virtual"><scope>RayCasterTest</scope><name>TearDown</name></member>
+      <member refid="d3/d5d/class_ray_caster_test_1ad4783df5fc99de6a42efcfbd4c09e4b0" prot="protected" virt="non-virtual"><scope>RayCasterTest</scope><name>window</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,5 @@
+<map id="phenolab::InputManager::onMouseButtonDown" name="phenolab::InputManager::onMouseButtonDown">
+<area shape="rect" id="Node000001" title="Handle mouse button press." alt="" coords="5,5,166,46"/>
+<area shape="rect" id="Node000002" href="$de/d32/classphenolab_1_1_input_manager.html#a6ce210f50a3f959982f454e20624c86f" title="Update control mode based on button states." alt="" coords="214,5,374,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="166,23,201,25,195,26,166,28"/>
+</map>

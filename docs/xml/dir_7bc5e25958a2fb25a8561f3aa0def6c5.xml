@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dir_7bc5e25958a2fb25a8561f3aa0def6c5" kind="dir">
+    <compoundname>src/renderer</compoundname>
+    <innerfile refid="d4/db4/_g_l_mesh_8cpp">GLMesh.cpp</innerfile>
+    <innerfile refid="dc/d5e/_g_l_mesh_8h">GLMesh.h</innerfile>
+    <innerfile refid="d3/dee/_input_manager_8cpp">InputManager.cpp</innerfile>
+    <innerfile refid="da/d09/_input_manager_8h">InputManager.h</innerfile>
+    <innerfile refid="d7/d17/_mesh_builder_8cpp">MeshBuilder.cpp</innerfile>
+    <innerfile refid="d2/d01/_mesh_builder_8h">MeshBuilder.h</innerfile>
+    <innerfile refid="dd/dde/_orbit_camera_8cpp">OrbitCamera.cpp</innerfile>
+    <innerfile refid="d5/def/_orbit_camera_8h">OrbitCamera.h</innerfile>
+    <innerfile refid="d0/d9a/_ray_caster_8cpp">RayCaster.cpp</innerfile>
+    <innerfile refid="dc/de5/_ray_caster_8h">RayCaster.h</innerfile>
+    <innerfile refid="d5/d16/_shader_8cpp">Shader.cpp</innerfile>
+    <innerfile refid="d8/d34/_shader_8h">Shader.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/renderer/"/>
+  </compounddef>
+</doxygen>

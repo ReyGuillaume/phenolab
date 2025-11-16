@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d8/d34/_shader_8h" kind="file" language="C++">
+    <compoundname>Shader.h</compoundname>
+    <includes local="no">string</includes>
+    <includes local="no">glm/glm.hpp</includes>
+    <includes local="no">GL/gl.h</includes>
+    <includedby refid="d5/d16/_shader_8cpp" local="yes">src/renderer/Shader.cpp</includedby>
+    <includedby refid="d0/db8/_viewport3_d_8cpp" local="yes">src/ui/Viewport3D.cpp</includedby>
+    <includedby refid="da/d79/test__mvp__matrices_8cpp" local="yes">tests/renderer/test_mvp_matrices.cpp</includedby>
+    <includedby refid="dc/d6d/test__shader_8cpp" local="yes">tests/renderer/test_shader.cpp</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>src/renderer/Shader.h</label>
+        <link refid="d8/d34/_shader_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>GL/gl.h</label>
+      </node>
+      <node id="3">
+        <label>glm/glm.hpp</label>
+      </node>
+      <node id="2">
+        <label>string</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>src/renderer/Shader.cpp</label>
+        <link refid="d5/d16/_shader_8cpp"/>
+      </node>
+      <node id="1">
+        <label>src/renderer/Shader.h</label>
+        <link refid="d8/d34/_shader_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>src/ui/Viewport3D.cpp</label>
+        <link refid="d0/db8/_viewport3_d_8cpp"/>
+      </node>
+      <node id="4">
+        <label>tests/renderer/test_mvp_matrices.cpp</label>
+        <link refid="da/d79/test__mvp__matrices_8cpp"/>
+      </node>
+      <node id="5">
+        <label>tests/renderer/test_shader.cpp</label>
+        <link refid="dc/d6d/test__shader_8cpp"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="dc/d31/classphenolab_1_1_shader" prot="public">phenolab::Shader</innerclass>
+    <innernamespace refid="df/d73/namespacephenolab">phenolab</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>PHENOLAB_SHADER_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PHENOLAB_SHADER_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;string&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;glm/glm.hpp&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__APPLE__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;OpenGL/gl3.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;GL/gl.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref><sp/>{</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="dc/d31/classphenolab_1_1_shader" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" kindref="member">Shader</ref><sp/>{</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" kindref="member">Shader</ref>();</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a8a1ebe352a6dc6bd4caacd4e64fe3df3" kindref="member">~Shader</ref>();</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Non-copyable</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="dc/d31/classphenolab_1_1_shader_1a189626c9ac0e74b55a61e36e926f70d7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a189626c9ac0e74b55a61e36e926f70d7" kindref="member">Shader</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" kindref="member">Shader</ref>&amp;)<sp/>=<sp/></highlight><highlight class="keyword">delete</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="35" refid="dc/d31/classphenolab_1_1_shader_1a9281b1fe687708d3ee38e4994670eac4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" kindref="member">Shader</ref>&amp;<sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a9281b1fe687708d3ee38e4994670eac4" kindref="member">operator=</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" kindref="member">Shader</ref>&amp;)<sp/>=<sp/></highlight><highlight class="keyword">delete</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Movable</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" kindref="member">Shader</ref>(<ref refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" kindref="member">Shader</ref>&amp;&amp;<sp/>other)<sp/></highlight><highlight class="keyword">noexcept</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" kindref="member">Shader</ref>&amp;<sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a9281b1fe687708d3ee38e4994670eac4" kindref="member">operator=</ref>(<ref refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" kindref="member">Shader</ref>&amp;&amp;<sp/>other)<sp/></highlight><highlight class="keyword">noexcept</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a0909ba5cc0060df3bd7506bf3dcb1e15" kindref="member">loadFromSource</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>vertexSource,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>fragmentSource);</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a4541bce8002d66bebffa36f4e4438184" kindref="member">loadFromFile</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>vertexPath,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>fragmentPath);</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a595b4e9f86e342080de499a0d136f472" kindref="member">use</ref>()<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1ae4df2d5dbdb815e4985cd5de407af175" kindref="member">unuse</ref>()<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70" refid="dc/d31/classphenolab_1_1_shader_1a3e48055bfe0ae66de5b68a51321cbbe0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a3e48055bfe0ae66de5b68a51321cbbe0" kindref="member">isValid</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a5cd9a1bf0e1caa5ad013c7bc02f8387f" kindref="member">programID_</ref><sp/>!=<sp/>0;<sp/>}</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75" refid="dc/d31/classphenolab_1_1_shader_1a0d3f309dc0739bd7129db1fc609e983b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>GLuint<sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a0d3f309dc0739bd7129db1fc609e983b" kindref="member">getProgramID</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a5cd9a1bf0e1caa5ad013c7bc02f8387f" kindref="member">programID_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="dc/d31/classphenolab_1_1_shader_1a34178ad38f26db2b4ba43379196aeaaf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a34178ad38f26db2b4ba43379196aeaaf" kindref="member">getErrorLog</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a44e3266d10d9c3fdfe51fdac52633969" kindref="member">errorLog_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>---<sp/>Uniform<sp/>setters<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a86374170bdc080967065524988a07d0e" kindref="member">setInt</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>name,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>value)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1adb31ec7c2da87540b04f584b14cfb575" kindref="member">setFloat</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>name,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>value)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1afd0b86db1136393c52a0cdcc0ff79340" kindref="member">setVec3</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>name,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>glm::vec3&amp;<sp/>value)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1afd0b86db1136393c52a0cdcc0ff79340" kindref="member">setVec3</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>name,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>x,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>y,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>z)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a3d1c7c3d93c0bdf283a1c2ecb6e386a8" kindref="member">setMat3</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>name,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>glm::mat3&amp;<sp/>value)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a9180291166fe83f4f1f141b251de6bc8" kindref="member">setMat4</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>name,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>glm::mat4&amp;<sp/>value)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="92" refid="dc/d31/classphenolab_1_1_shader_1a5cd9a1bf0e1caa5ad013c7bc02f8387f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>GLuint<sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a5cd9a1bf0e1caa5ad013c7bc02f8387f" kindref="member">programID_</ref>;<sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="93" refid="dc/d31/classphenolab_1_1_shader_1a44e3266d10d9c3fdfe51fdac52633969" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a44e3266d10d9c3fdfe51fdac52633969" kindref="member">errorLog_</ref>;<sp/><sp/></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a42b541a249fbfa33c6a05bffe335e5b0" kindref="member">compileShader</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>source,<sp/>GLenum<sp/>type,<sp/>GLuint&amp;<sp/>outShaderID);</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a0816efb242dede11e0140f46419fc2e5" kindref="member">linkProgram</ref>(GLuint<sp/>vertexShaderID,<sp/>GLuint<sp/>fragmentShaderID);</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1ae4c3712c26eb07f317954065ac5fe287" kindref="member">readFile</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>filePath,<sp/>std::string&amp;<sp/>outContent);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/>GLint<sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a35a385b415cc254ef72adbdefd6348a9" kindref="member">getUniformLocation</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>name)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dc/d31/classphenolab_1_1_shader_1a00b6beb4d360aa0165209385b784321f" kindref="member">cleanup</ref>();</highlight></codeline>
+<codeline lineno="129"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>phenolab</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>PHENOLAB_SHADER_H</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/renderer/Shader.h"/>
+  </compounddef>
+</doxygen>

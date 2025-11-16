@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dir_b1d118617c35d7fad2506d546c18da0d" kind="dir">
+    <compoundname>tests/ui</compoundname>
+    <innerfile refid="d3/db0/test__editor__evo__buttons_8cpp">test_editor_evo_buttons.cpp</innerfile>
+    <innerfile refid="da/d24/test__editor__evo__loading_8cpp">test_editor_evo_loading.cpp</innerfile>
+    <innerfile refid="de/d11/test__editor__evo__validation_8cpp">test_editor_evo_validation.cpp</innerfile>
+    <innerfile refid="d0/dca/test__editor__generation_8cpp">test_editor_generation.cpp</innerfile>
+    <innerfile refid="d7/dd4/test__editor__panel_8cpp">test_editor_panel.cpp</innerfile>
+    <innerfile refid="da/d87/test__editor__parsing_8cpp">test_editor_parsing.cpp</innerfile>
+    <innerfile refid="df/dca/test__layout_8cpp">test_layout.cpp</innerfile>
+    <innerfile refid="d3/d2a/test__mesh__conversion_8cpp">test_mesh_conversion.cpp</innerfile>
+    <innerfile refid="dd/d8d/test__phenotype__generation_8cpp">test_phenotype_generation.cpp</innerfile>
+    <innerfile refid="d4/d28/test__viewport3d_8cpp">test_viewport3d.cpp</innerfile>
+    <innerfile refid="d9/ddf/test__window_8cpp">test_window.cpp</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="tests/ui/"/>
+  </compounddef>
+</doxygen>

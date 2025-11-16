@@ -1,0 +1,5 @@
+<map id="PhenoLab::Phenotype" name="PhenoLab::Phenotype">
+<area shape="rect" id="Node000001" title="Représente la géométrie 3D d&#39;une créature générée." alt="" coords="5,117,155,143"/>
+<area shape="rect" id="Node000002" href="$d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata.html" title="Structure contenant les métadonnées de développement Evo&#45;Devo." alt="" coords="5,5,155,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="82,60,83,117,77,116,78,63"/>
+</map>

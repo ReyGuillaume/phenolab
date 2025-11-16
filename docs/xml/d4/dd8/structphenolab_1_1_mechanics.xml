@@ -1,0 +1,219 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d4/dd8/structphenolab_1_1_mechanics" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::Mechanics</compoundname>
+    <includes refid="d7/d35/_genome_evo_8h" local="no">GenomeEvo.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d4/dd8/structphenolab_1_1_mechanics_1af58256c2719a9bc4986537b44796e842" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Mechanics::restLength</definition>
+        <argsstring></argsstring>
+        <name>restLength</name>
+        <qualifiedname>phenolab::Mechanics::restLength</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="140" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="140" bodyend="-1"/>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d4/dd8/structphenolab_1_1_mechanics_1ad6b7e8c0a245723e92c42f4c4b01930a" compoundref="d7/d35/_genome_evo_8h" startline="149" endline="157">Mechanics</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1adbd0194e424351e4a03012020ddb9963" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="50" endline="76">TEST</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1aef2bf5526e8f97bf3bfbb4cc959b2164" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="179" endline="210">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aadacc6a40004c8f01fa3a7e638b14266" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="178" endline="193">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a170278b4f2772286e4190178d2d41232" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="272" endline="279">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1a0a91def07eb95b629ba799138a1b697b" compoundref="db/dde/test__spatial__queries_8cpp" startline="205" endline="227">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/dd8/structphenolab_1_1_mechanics_1a83453dc49c7121274dae0e70780aefe9" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Mechanics::stiffness</definition>
+        <argsstring></argsstring>
+        <name>stiffness</name>
+        <qualifiedname>phenolab::Mechanics::stiffness</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="141" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="141" bodyend="-1"/>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d4/dd8/structphenolab_1_1_mechanics_1ad6b7e8c0a245723e92c42f4c4b01930a" compoundref="d7/d35/_genome_evo_8h" startline="149" endline="157">Mechanics</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1adbd0194e424351e4a03012020ddb9963" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="50" endline="76">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aadacc6a40004c8f01fa3a7e638b14266" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="178" endline="193">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1afec1dc93b16b65a0290e8f86623fd3b9" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="282" endline="289">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/dd8/structphenolab_1_1_mechanics_1a8b3b3142e0f4b09ad96c2612dfcb526a" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Mechanics::damping</definition>
+        <argsstring></argsstring>
+        <name>damping</name>
+        <qualifiedname>phenolab::Mechanics::damping</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="142" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="142" bodyend="-1"/>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d4/dd8/structphenolab_1_1_mechanics_1ad6b7e8c0a245723e92c42f4c4b01930a" compoundref="d7/d35/_genome_evo_8h" startline="149" endline="157">Mechanics</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1adbd0194e424351e4a03012020ddb9963" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="50" endline="76">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aadacc6a40004c8f01fa3a7e638b14266" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="178" endline="193">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1ade008cd1472007199343c2e73abc48e6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="292" endline="299">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/dd8/structphenolab_1_1_mechanics_1a2d1fe35ef98708bf78ca029c6a1d51ed" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Mechanics::repulsionRadius</definition>
+        <argsstring></argsstring>
+        <name>repulsionRadius</name>
+        <qualifiedname>phenolab::Mechanics::repulsionRadius</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="143" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="143" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d4/dd8/structphenolab_1_1_mechanics_1ad6b7e8c0a245723e92c42f4c4b01930a" compoundref="d7/d35/_genome_evo_8h" startline="149" endline="157">Mechanics</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aadacc6a40004c8f01fa3a7e638b14266" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="178" endline="193">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/dd8/structphenolab_1_1_mechanics_1a1bf0ec7892fd8916307a9c0691041889" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Mechanics::repulsionStrength</definition>
+        <argsstring></argsstring>
+        <name>repulsionStrength</name>
+        <qualifiedname>phenolab::Mechanics::repulsionStrength</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="144" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="144" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d4/dd8/structphenolab_1_1_mechanics_1ad6b7e8c0a245723e92c42f4c4b01930a" compoundref="d7/d35/_genome_evo_8h" startline="149" endline="157">Mechanics</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aadacc6a40004c8f01fa3a7e638b14266" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="178" endline="193">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/dd8/structphenolab_1_1_mechanics_1a607dd8d99123c4e508209f18fb54e3a5" prot="public" static="no" mutable="no">
+        <type><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref></type>
+        <definition>Vec3 phenolab::Mechanics::gravity</definition>
+        <argsstring></argsstring>
+        <name>gravity</name>
+        <qualifiedname>phenolab::Mechanics::gravity</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="145" column="10" bodyfile="src/core/evo/GenomeEvo.h" bodystart="145" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d4/dd8/structphenolab_1_1_mechanics_1ad6b7e8c0a245723e92c42f4c4b01930a" compoundref="d7/d35/_genome_evo_8h" startline="149" endline="157">Mechanics</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1adbd0194e424351e4a03012020ddb9963" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="50" endline="76">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aadacc6a40004c8f01fa3a7e638b14266" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="178" endline="193">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/dd8/structphenolab_1_1_mechanics_1a311483a167e638bd252ab87ea8aa17c3" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Mechanics::maxVelocity</definition>
+        <argsstring></argsstring>
+        <name>maxVelocity</name>
+        <qualifiedname>phenolab::Mechanics::maxVelocity</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="146" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="146" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d4/dd8/structphenolab_1_1_mechanics_1ad6b7e8c0a245723e92c42f4c4b01930a" compoundref="d7/d35/_genome_evo_8h" startline="149" endline="157">Mechanics</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1ade239b5180514bf302b241d0889b23c5" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="246" endline="282">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aadacc6a40004c8f01fa3a7e638b14266" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="178" endline="193">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d4/dd8/structphenolab_1_1_mechanics_1af586b4a7488e9aab401ac37912379b13" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Mechanics::timeStep</definition>
+        <argsstring></argsstring>
+        <name>timeStep</name>
+        <qualifiedname>phenolab::Mechanics::timeStep</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="147" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="147" bodyend="-1"/>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d4/dd8/structphenolab_1_1_mechanics_1ad6b7e8c0a245723e92c42f4c4b01930a" compoundref="d7/d35/_genome_evo_8h" startline="149" endline="157">Mechanics</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1aadacc6a40004c8f01fa3a7e638b14266" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="178" endline="193">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d4/dd8/structphenolab_1_1_mechanics_1ad6b7e8c0a245723e92c42f4c4b01930a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::Mechanics::Mechanics</definition>
+        <argsstring>()</argsstring>
+        <name>Mechanics</name>
+        <qualifiedname>phenolab::Mechanics::Mechanics</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="149" column="5" bodyfile="src/core/evo/GenomeEvo.h" bodystart="149" bodyend="157"/>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a8b3b3142e0f4b09ad96c2612dfcb526a" compoundref="d7/d35/_genome_evo_8h" startline="142">damping</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a607dd8d99123c4e508209f18fb54e3a5" compoundref="d7/d35/_genome_evo_8h" startline="145">gravity</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a311483a167e638bd252ab87ea8aa17c3" compoundref="d7/d35/_genome_evo_8h" startline="146">maxVelocity</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a2d1fe35ef98708bf78ca029c6a1d51ed" compoundref="d7/d35/_genome_evo_8h" startline="143">repulsionRadius</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a1bf0ec7892fd8916307a9c0691041889" compoundref="d7/d35/_genome_evo_8h" startline="144">repulsionStrength</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1af58256c2719a9bc4986537b44796e842" compoundref="d7/d35/_genome_evo_8h" startline="140">restLength</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a83453dc49c7121274dae0e70780aefe9" compoundref="d7/d35/_genome_evo_8h" startline="141">stiffness</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1af586b4a7488e9aab401ac37912379b13" compoundref="d7/d35/_genome_evo_8h" startline="147">timeStep</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>phenolab::Mechanics</label>
+        <link refid="d4/dd8/structphenolab_1_1_mechanics"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>gravity</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>phenolab::Vec3</label>
+        <link refid="d1/d74/structphenolab_1_1_vec3"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/core/evo/GenomeEvo.h" line="139" column="1" bodyfile="src/core/evo/GenomeEvo.h" bodystart="139" bodyend="158"/>
+    <listofallmembers>
+      <member refid="d4/dd8/structphenolab_1_1_mechanics_1a8b3b3142e0f4b09ad96c2612dfcb526a" prot="public" virt="non-virtual"><scope>phenolab::Mechanics</scope><name>damping</name></member>
+      <member refid="d4/dd8/structphenolab_1_1_mechanics_1a607dd8d99123c4e508209f18fb54e3a5" prot="public" virt="non-virtual"><scope>phenolab::Mechanics</scope><name>gravity</name></member>
+      <member refid="d4/dd8/structphenolab_1_1_mechanics_1a311483a167e638bd252ab87ea8aa17c3" prot="public" virt="non-virtual"><scope>phenolab::Mechanics</scope><name>maxVelocity</name></member>
+      <member refid="d4/dd8/structphenolab_1_1_mechanics_1ad6b7e8c0a245723e92c42f4c4b01930a" prot="public" virt="non-virtual"><scope>phenolab::Mechanics</scope><name>Mechanics</name></member>
+      <member refid="d4/dd8/structphenolab_1_1_mechanics_1a2d1fe35ef98708bf78ca029c6a1d51ed" prot="public" virt="non-virtual"><scope>phenolab::Mechanics</scope><name>repulsionRadius</name></member>
+      <member refid="d4/dd8/structphenolab_1_1_mechanics_1a1bf0ec7892fd8916307a9c0691041889" prot="public" virt="non-virtual"><scope>phenolab::Mechanics</scope><name>repulsionStrength</name></member>
+      <member refid="d4/dd8/structphenolab_1_1_mechanics_1af58256c2719a9bc4986537b44796e842" prot="public" virt="non-virtual"><scope>phenolab::Mechanics</scope><name>restLength</name></member>
+      <member refid="d4/dd8/structphenolab_1_1_mechanics_1a83453dc49c7121274dae0e70780aefe9" prot="public" virt="non-virtual"><scope>phenolab::Mechanics</scope><name>stiffness</name></member>
+      <member refid="d4/dd8/structphenolab_1_1_mechanics_1af586b4a7488e9aab401ac37912379b13" prot="public" virt="non-virtual"><scope>phenolab::Mechanics</scope><name>timeStep</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

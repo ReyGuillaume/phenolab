@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata" kind="struct" language="C++" prot="public">
+    <compoundname>PhenoLab::Phenotype::EvoDevoMetadata</compoundname>
+    <includes refid="db/df6/_phenotype_8h" local="no">Phenotype.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a0972f4eba0bf4e8d77239ce48437c390" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string PhenoLab::Phenotype::EvoDevoMetadata::genomeId</definition>
+        <argsstring></argsstring>
+        <name>genomeId</name>
+        <qualifiedname>PhenoLab::Phenotype::EvoDevoMetadata::genomeId</qualifiedname>
+        <briefdescription>
+<para>ID du génome source. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="81" column="21" bodyfile="src/core/Phenotype.h" bodystart="81" bodyend="-1"/>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1ad3016d1a3d0bfa98e36a19d503aba851" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int PhenoLab::Phenotype::EvoDevoMetadata::generation</definition>
+        <argsstring></argsstring>
+        <name>generation</name>
+        <qualifiedname>PhenoLab::Phenotype::EvoDevoMetadata::generation</qualifiedname>
+        <briefdescription>
+<para>Génération du génome. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="82" column="13" bodyfile="src/core/Phenotype.h" bodystart="82" bodyend="-1"/>
+        <referencedby refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1aafedc0261eac6a71740a48d52675ab90" compoundref="db/df6/_phenotype_8h" startline="90" endline="95">EvoDevoMetadata</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a9887ba9d498d186cb6de263f7e7f6f9d" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; std::string &gt;</type>
+        <definition>std::vector&lt;std::string&gt; PhenoLab::Phenotype::EvoDevoMetadata::parents</definition>
+        <argsstring></argsstring>
+        <name>parents</name>
+        <qualifiedname>PhenoLab::Phenotype::EvoDevoMetadata::parents</qualifiedname>
+        <briefdescription>
+<para>IDs des parents. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="83" column="21" bodyfile="src/core/Phenotype.h" bodystart="83" bodyend="-1"/>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1abefdc039605cf83d43015b4b7823bc3f" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int PhenoLab::Phenotype::EvoDevoMetadata::finalCellCount</definition>
+        <argsstring></argsstring>
+        <name>finalCellCount</name>
+        <qualifiedname>PhenoLab::Phenotype::EvoDevoMetadata::finalCellCount</qualifiedname>
+        <briefdescription>
+<para>Nombre final de cellules. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="84" column="13" bodyfile="src/core/Phenotype.h" bodystart="84" bodyend="-1"/>
+        <referencedby refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1aafedc0261eac6a71740a48d52675ab90" compoundref="db/df6/_phenotype_8h" startline="90" endline="95">EvoDevoMetadata</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a88c50f86c195e2fe1ae55751a53444e2" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int PhenoLab::Phenotype::EvoDevoMetadata::developmentSteps</definition>
+        <argsstring></argsstring>
+        <name>developmentSteps</name>
+        <qualifiedname>PhenoLab::Phenotype::EvoDevoMetadata::developmentSteps</qualifiedname>
+        <briefdescription>
+<para>Nombre d&apos;étapes de développement. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="85" column="13" bodyfile="src/core/Phenotype.h" bodystart="85" bodyend="-1"/>
+        <referencedby refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1aafedc0261eac6a71740a48d52675ab90" compoundref="db/df6/_phenotype_8h" startline="90" endline="95">EvoDevoMetadata</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a3a573ee4b9bd33d5d9711e03a827f1b6" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float PhenoLab::Phenotype::EvoDevoMetadata::developmentTime</definition>
+        <argsstring></argsstring>
+        <name>developmentTime</name>
+        <qualifiedname>PhenoLab::Phenotype::EvoDevoMetadata::developmentTime</qualifiedname>
+        <briefdescription>
+<para>Temps de développement en secondes. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="86" column="15" bodyfile="src/core/Phenotype.h" bodystart="86" bodyend="-1"/>
+        <referencedby refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1aafedc0261eac6a71740a48d52675ab90" compoundref="db/df6/_phenotype_8h" startline="90" endline="95">EvoDevoMetadata</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a1dec8b1ce0be4b7fd9c42f28f7734248" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool PhenoLab::Phenotype::EvoDevoMetadata::completedSuccessfully</definition>
+        <argsstring></argsstring>
+        <name>completedSuccessfully</name>
+        <qualifiedname>PhenoLab::Phenotype::EvoDevoMetadata::completedSuccessfully</qualifiedname>
+        <briefdescription>
+<para>Développement terminé sans erreur. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="87" column="14" bodyfile="src/core/Phenotype.h" bodystart="87" bodyend="-1"/>
+        <referencedby refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1aafedc0261eac6a71740a48d52675ab90" compoundref="db/df6/_phenotype_8h" startline="90" endline="95">EvoDevoMetadata</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a05cf82339b4a091aef7fa532df4d8dde" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string PhenoLab::Phenotype::EvoDevoMetadata::errorMessage</definition>
+        <argsstring></argsstring>
+        <name>errorMessage</name>
+        <qualifiedname>PhenoLab::Phenotype::EvoDevoMetadata::errorMessage</qualifiedname>
+        <briefdescription>
+<para>Message d&apos;erreur si échec. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="88" column="21" bodyfile="src/core/Phenotype.h" bodystart="88" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1aafedc0261eac6a71740a48d52675ab90" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>PhenoLab::Phenotype::EvoDevoMetadata::EvoDevoMetadata</definition>
+        <argsstring>()</argsstring>
+        <name>EvoDevoMetadata</name>
+        <qualifiedname>PhenoLab::Phenotype::EvoDevoMetadata::EvoDevoMetadata</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/Phenotype.h" line="90" column="9" bodyfile="src/core/Phenotype.h" bodystart="90" bodyend="95"/>
+        <references refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a1dec8b1ce0be4b7fd9c42f28f7734248" compoundref="db/df6/_phenotype_8h" startline="87">completedSuccessfully</references>
+        <references refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a88c50f86c195e2fe1ae55751a53444e2" compoundref="db/df6/_phenotype_8h" startline="85">developmentSteps</references>
+        <references refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a3a573ee4b9bd33d5d9711e03a827f1b6" compoundref="db/df6/_phenotype_8h" startline="86">developmentTime</references>
+        <references refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1abefdc039605cf83d43015b4b7823bc3f" compoundref="db/df6/_phenotype_8h" startline="84">finalCellCount</references>
+        <references refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1ad3016d1a3d0bfa98e36a19d503aba851" compoundref="db/df6/_phenotype_8h" startline="82">generation</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Structure contenant les métadonnées de développement Evo-Devo. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/core/Phenotype.h" line="80" column="5" bodyfile="src/core/Phenotype.h" bodystart="80" bodyend="96"/>
+    <listofallmembers>
+      <member refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a1dec8b1ce0be4b7fd9c42f28f7734248" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype::EvoDevoMetadata</scope><name>completedSuccessfully</name></member>
+      <member refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a88c50f86c195e2fe1ae55751a53444e2" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype::EvoDevoMetadata</scope><name>developmentSteps</name></member>
+      <member refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a3a573ee4b9bd33d5d9711e03a827f1b6" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype::EvoDevoMetadata</scope><name>developmentTime</name></member>
+      <member refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a05cf82339b4a091aef7fa532df4d8dde" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype::EvoDevoMetadata</scope><name>errorMessage</name></member>
+      <member refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1aafedc0261eac6a71740a48d52675ab90" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype::EvoDevoMetadata</scope><name>EvoDevoMetadata</name></member>
+      <member refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1abefdc039605cf83d43015b4b7823bc3f" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype::EvoDevoMetadata</scope><name>finalCellCount</name></member>
+      <member refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1ad3016d1a3d0bfa98e36a19d503aba851" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype::EvoDevoMetadata</scope><name>generation</name></member>
+      <member refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a0972f4eba0bf4e8d77239ce48437c390" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype::EvoDevoMetadata</scope><name>genomeId</name></member>
+      <member refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a9887ba9d498d186cb6de263f7e7f6f9d" prot="public" virt="non-virtual"><scope>PhenoLab::Phenotype::EvoDevoMetadata</scope><name>parents</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

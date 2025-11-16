@@ -1,0 +1,553 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d3/db0/test__editor__evo__buttons_8cpp" kind="file" language="C++">
+    <compoundname>test_editor_evo_buttons.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="d2/d21/_editor_panel_8h" local="yes">ui/EditorPanel.h</includes>
+    <includes refid="d4/de0/_genome_evo_parser_8h" local="yes">core/evo/GenomeEvoParser.h</includes>
+    <incdepgraph>
+      <node id="9">
+        <label>GenomeEvo.h</label>
+        <link refid="d7/d35/_genome_evo_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>core/evo/GenomeEvoParser.h</label>
+        <link refid="d4/de0/_genome_evo_parser_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ui/EditorPanel.h</label>
+        <link refid="d2/d21/_editor_panel_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/ui/test_editor_evo_buttons.cpp</label>
+        <link refid="d3/db0/test__editor__evo__buttons_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>functional</label>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+      <node id="10">
+        <label>map</label>
+      </node>
+      <node id="7">
+        <label>memory</label>
+      </node>
+      <node id="12">
+        <label>nlohmann/json.hpp</label>
+      </node>
+      <node id="11">
+        <label>optional</label>
+      </node>
+      <node id="13">
+        <label>stdexcept</label>
+      </node>
+      <node id="4">
+        <label>string</label>
+      </node>
+      <node id="5">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="d3/db0/test__editor__evo__buttons_8cpp_1a553df05e013855c80cd313d3e29aa4bf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoButtons, ValidateCallbackWorks)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoButtons</type>
+        </param>
+        <param>
+          <type>ValidateCallbackWorks</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_buttons.cpp" line="8" column="1" bodyfile="tests/ui/test_editor_evo_buttons.cpp" bodystart="8" bodyend="35"/>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="31" endline="40">phenolab::GenomeEvoParser::parseString</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a76403d31a862555c75004c56be3d5157" compoundref="d9/d64/_editor_panel_8cpp" startline="445" endline="447">PhenoLab::EditorPanel::setValidateCallback</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/db0/test__editor__evo__buttons_8cpp_1a93cc43f8147f6881b60caafafb024e5b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoButtons, GenerateEmbryoCallbackWorks)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoButtons</type>
+        </param>
+        <param>
+          <type>GenerateEmbryoCallbackWorks</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_buttons.cpp" line="38" column="1" bodyfile="tests/ui/test_editor_evo_buttons.cpp" bodystart="38" bodyend="50"/>
+      </memberdef>
+      <memberdef kind="function" id="d3/db0/test__editor__evo__buttons_8cpp_1a35e3cc8c05d53ec5307928a753890d53" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoButtons, DevelopCallbackWorks)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoButtons</type>
+        </param>
+        <param>
+          <type>DevelopCallbackWorks</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_buttons.cpp" line="53" column="1" bodyfile="tests/ui/test_editor_evo_buttons.cpp" bodystart="53" bodyend="67"/>
+      </memberdef>
+      <memberdef kind="function" id="d3/db0/test__editor__evo__buttons_8cpp_1ad5bd130f14e28e6f634b3008b8e0832a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoButtons, ExportPhenotypeCallbackWorks)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoButtons</type>
+        </param>
+        <param>
+          <type>ExportPhenotypeCallbackWorks</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_buttons.cpp" line="70" column="1" bodyfile="tests/ui/test_editor_evo_buttons.cpp" bodystart="70" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="function" id="d3/db0/test__editor__evo__buttons_8cpp_1ad9ce8a5d4720b052b6097a994fcecb53" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoButtons, SaveGenomeCallbackWorks)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoButtons</type>
+        </param>
+        <param>
+          <type>SaveGenomeCallbackWorks</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_buttons.cpp" line="86" column="1" bodyfile="tests/ui/test_editor_evo_buttons.cpp" bodystart="86" bodyend="99"/>
+      </memberdef>
+      <memberdef kind="function" id="d3/db0/test__editor__evo__buttons_8cpp_1aa62af2585cf19d39c390374b78083fe7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoButtons, DevelopmentStates)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoButtons</type>
+        </param>
+        <param>
+          <type>DevelopmentStates</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_buttons.cpp" line="102" column="1" bodyfile="tests/ui/test_editor_evo_buttons.cpp" bodystart="102" bodyend="126"/>
+      </memberdef>
+      <memberdef kind="function" id="d3/db0/test__editor__evo__buttons_8cpp_1a0c2832a44bfb0781296e116a59b3c42c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoButtons, DevelopmentInfo)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoButtons</type>
+        </param>
+        <param>
+          <type>DevelopmentInfo</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_buttons.cpp" line="129" column="1" bodyfile="tests/ui/test_editor_evo_buttons.cpp" bodystart="129" bodyend="137"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da07ca5050e697392c9ed47e6453f1453f" compoundref="d2/d21/_editor_panel_8h" startline="44">PhenoLab::EditorPanel::Completed</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da902b0d55fddef6f8d651fe1035b7d4bd" compoundref="d2/d21/_editor_panel_8h" startline="45">PhenoLab::EditorPanel::Error</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/db0/test__editor__evo__buttons_8cpp_1acf9b35bfdbc297a5cc9accedf633deee" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoButtons, SimulationSpeed)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoButtons</type>
+        </param>
+        <param>
+          <type>SimulationSpeed</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_buttons.cpp" line="140" column="1" bodyfile="tests/ui/test_editor_evo_buttons.cpp" bodystart="140" bodyend="147"/>
+      </memberdef>
+      <memberdef kind="function" id="d3/db0/test__editor__evo__buttons_8cpp_1a46dc4cdaa5c30904d9650395ae8300dc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoButtons, CallbackErrorHandling)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoButtons</type>
+        </param>
+        <param>
+          <type>CallbackErrorHandling</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_buttons.cpp" line="150" column="1" bodyfile="tests/ui/test_editor_evo_buttons.cpp" bodystart="150" bodyend="166"/>
+      </memberdef>
+      <memberdef kind="function" id="d3/db0/test__editor__evo__buttons_8cpp_1a219670d4af753b259e9b7140359c66d4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoButtons, AllCallbacksNull)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoButtons</type>
+        </param>
+        <param>
+          <type>AllCallbacksNull</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_buttons.cpp" line="169" column="1" bodyfile="tests/ui/test_editor_evo_buttons.cpp" bodystart="169" bodyend="180"/>
+      </memberdef>
+      <memberdef kind="function" id="d3/db0/test__editor__evo__buttons_8cpp_1a480b9c129b576097f3d30acaf28ad5bf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoButtons, TypicalWorkflow)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoButtons</type>
+        </param>
+        <param>
+          <type>TypicalWorkflow</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_buttons.cpp" line="183" column="1" bodyfile="tests/ui/test_editor_evo_buttons.cpp" bodystart="183" bodyend="206"/>
+      </memberdef>
+      <memberdef kind="function" id="d3/db0/test__editor__evo__buttons_8cpp_1aa4e99d8dfe7017f0ddbe5c30af8f5862" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoButtons, StateTransitionsDuringDevelopment)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoButtons</type>
+        </param>
+        <param>
+          <type>StateTransitionsDuringDevelopment</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_buttons.cpp" line="209" column="1" bodyfile="tests/ui/test_editor_evo_buttons.cpp" bodystart="209" bodyend="220"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">//<sp/>test_editor_evo_buttons.cpp<sp/>-<sp/>Phase<sp/>3.1:<sp/>Tests<sp/>des<sp/>fonctionnalités<sp/>des<sp/>boutons</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d2/d21/_editor_panel_8h" kindref="compound">ui/EditorPanel.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d4/de0/_genome_evo_parser_8h" kindref="compound">core/evo/GenomeEvoParser.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>du<sp/>callback<sp/>de<sp/>validation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8" refid="d3/db0/test__editor__evo__buttons_8cpp_1a553df05e013855c80cd313d3e29aa4bf" refkind="member"><highlight class="normal"><ref refid="d3/db0/test__editor__evo__buttons_8cpp_1a553df05e013855c80cd313d3e29aa4bf" kindref="member">TEST</ref>(EditorEvoButtons,<sp/>ValidateCallbackWorks)<sp/>{</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>callbackInvoked<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>validationResult<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a76403d31a862555c75004c56be3d5157" kindref="member">setValidateCallback</ref>([&amp;callbackInvoked,<sp/>&amp;validationResult](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref>,<sp/>std::string&amp;<sp/>error)<sp/>-&gt;<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>callbackInvoked<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" kindref="member">phenolab::GenomeEvoParser::parseString</ref>(<ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref>);</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>validationResult<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d6/d8f/classphenolab_1_1_genome_evo_parse_exception" kindref="compound">phenolab::GenomeEvoParseException</ref>&amp;<sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>error<sp/>=<sp/>e.what();</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>validationResult<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Définir<sp/>un<sp/>contenu<sp/>valide</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>validContent<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({</highlight></codeline>
+<codeline lineno="29"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;meta&quot;:<sp/>{&quot;id&quot;:<sp/>&quot;test&quot;,<sp/>&quot;generation&quot;:<sp/>0},</highlight></codeline>
+<codeline lineno="30"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;axes&quot;:<sp/>{&quot;AP&quot;:<sp/>{&quot;source&quot;:<sp/>[0,<sp/>0,<sp/>0],<sp/>&quot;direction&quot;:<sp/>[0,<sp/>1,<sp/>0]}},</highlight></codeline>
+<codeline lineno="31"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;morphogens&quot;:<sp/>{},</highlight></codeline>
+<codeline lineno="32"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;organizers&quot;:<sp/>[],</highlight></codeline>
+<codeline lineno="33"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;cellRules&quot;:<sp/>{&quot;proliferation&quot;:<sp/>{},<sp/>&quot;differentiation&quot;:<sp/>[],<sp/>&quot;polarity&quot;:<sp/>{}},</highlight></codeline>
+<codeline lineno="34"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;mechanics&quot;:<sp/>{&quot;restLength&quot;:<sp/>0.02,<sp/>&quot;stiffness&quot;:<sp/>50.0,<sp/>&quot;damping&quot;:<sp/>0.9},</highlight></codeline>
+<codeline lineno="35"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;render&quot;:<sp/>{&quot;skinThickness&quot;:<sp/>0.02,<sp/>&quot;subdivisions&quot;:<sp/>10}</highlight></codeline>
+<codeline lineno="36"><highlight class="stringliteral">})&quot;;</highlight></codeline>
+<codeline lineno="37"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="38" refid="d3/db0/test__editor__evo__buttons_8cpp_1a93cc43f8147f6881b60caafafb024e5b" refkind="member"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(validContent);</highlight></codeline>
+<codeline lineno="39"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="40"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Le<sp/>callback<sp/>devrait<sp/>être<sp/>appelable<sp/>(on<sp/>ne<sp/>peut<sp/>pas<sp/>le<sp/>tester<sp/>directement<sp/>via<sp/>l&apos;UI)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>mais<sp/>on<sp/>vérifie<sp/>que<sp/>le<sp/>setter<sp/>fonctionne</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NO_THROW(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a76403d31a862555c75004c56be3d5157" kindref="member">setValidateCallback</ref>(</highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="43"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>du<sp/>callback<sp/>de<sp/>génération<sp/>d&apos;embryon</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><ref refid="d3/db0/test__editor__evo__buttons_8cpp_1a553df05e013855c80cd313d3e29aa4bf" kindref="member">TEST</ref>(EditorEvoButtons,<sp/>GenerateEmbryoCallbackWorks)<sp/>{</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>callbackInvoked<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae23facddc5108af0ef7aa7152b934a5d" kindref="member">setGenerateEmbryoCallback</ref>([&amp;callbackInvoked](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref>)<sp/>-&gt;<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>callbackInvoked<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="53" refid="d3/db0/test__editor__evo__buttons_8cpp_1a35e3cc8c05d53ec5307928a753890d53" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Vérifier<sp/>que<sp/>le<sp/>setter<sp/>fonctionne<sp/>sans<sp/>erreur</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/>SUCCEED();</highlight></codeline>
+<codeline lineno="58"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>du<sp/>callback<sp/>de<sp/>développement</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><ref refid="d3/db0/test__editor__evo__buttons_8cpp_1a553df05e013855c80cd313d3e29aa4bf" kindref="member">TEST</ref>(EditorEvoButtons,<sp/>DevelopCallbackWorks)<sp/>{</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>callbackInvoked<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>stepByStepMode<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1adebaf841aba3e56f533093e09890cfc9" kindref="member">setDevelopCallback</ref>([&amp;callbackInvoked,<sp/>&amp;stepByStepMode](</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>stepByStep)<sp/>-&gt;<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>callbackInvoked<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>stepByStepMode<sp/>=<sp/>stepByStep;</highlight></codeline>
+<codeline lineno="70" refid="d3/db0/test__editor__evo__buttons_8cpp_1ad5bd130f14e28e6f634b3008b8e0832a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Vérifier<sp/>que<sp/>le<sp/>setter<sp/>fonctionne<sp/>sans<sp/>erreur</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/>SUCCEED();</highlight></codeline>
+<codeline lineno="75"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>du<sp/>callback<sp/>d&apos;export<sp/>de<sp/>phenotype</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><ref refid="d3/db0/test__editor__evo__buttons_8cpp_1a553df05e013855c80cd313d3e29aa4bf" kindref="member">TEST</ref>(EditorEvoButtons,<sp/>ExportPhenotypeCallbackWorks)<sp/>{</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>callbackInvoked<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>exportPath;</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a3d49ca8085cd69ce60767834205d8f07" kindref="member">setExportPhenotypeCallback</ref>([&amp;callbackInvoked,<sp/>&amp;exportPath](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>filepath)<sp/>-&gt;<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>callbackInvoked<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="86" refid="d3/db0/test__editor__evo__buttons_8cpp_1ad9ce8a5d4720b052b6097a994fcecb53" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>exportPath<sp/>=<sp/>filepath;</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/>SUCCEED();</highlight></codeline>
+<codeline lineno="91"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>du<sp/>callback<sp/>de<sp/>sauvegarde<sp/>de<sp/>génome</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><ref refid="d3/db0/test__editor__evo__buttons_8cpp_1a553df05e013855c80cd313d3e29aa4bf" kindref="member">TEST</ref>(EditorEvoButtons,<sp/>SaveGenomeCallbackWorks)<sp/>{</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>callbackInvoked<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>savePath;</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ad98bde6193b4e4cf162ff1042f476091" kindref="member">setSaveGenomeCallback</ref>([&amp;callbackInvoked,<sp/>&amp;savePath](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>filepath)<sp/>-&gt;<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>callbackInvoked<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="102" refid="d3/db0/test__editor__evo__buttons_8cpp_1aa62af2585cf19d39c390374b78083fe7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>savePath<sp/>=<sp/>filepath;</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/>SUCCEED();</highlight></codeline>
+<codeline lineno="107"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>des<sp/>états<sp/>de<sp/>développement</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><ref refid="d3/db0/test__editor__evo__buttons_8cpp_1a553df05e013855c80cd313d3e29aa4bf" kindref="member">TEST</ref>(EditorEvoButtons,<sp/>DevelopmentStates)<sp/>{</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>État<sp/>initial<sp/>devrait<sp/>être<sp/>Idle</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9a6dc90454ccf932ab601dc1226c766d" kindref="member">getDevelopmentState</ref>(),<sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae599161956d626eda4cb0a5ffb85271c" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Idle</ref>);</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Changer<sp/>l&apos;état</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7c6a034245ec45f6e4d541cedf7efb6d" kindref="member">setDevelopmentState</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dac423b2af9f3f373c6576a8512645da9b" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Validating</ref>);</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9a6dc90454ccf932ab601dc1226c766d" kindref="member">getDevelopmentState</ref>(),<sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dac423b2af9f3f373c6576a8512645da9b" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Validating</ref>);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7c6a034245ec45f6e4d541cedf7efb6d" kindref="member">setDevelopmentState</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da7af17d92a087795e9d952fe34a6938ad" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Generating</ref>);</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9a6dc90454ccf932ab601dc1226c766d" kindref="member">getDevelopmentState</ref>(),<sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da7af17d92a087795e9d952fe34a6938ad" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Generating</ref>);</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7c6a034245ec45f6e4d541cedf7efb6d" kindref="member">setDevelopmentState</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da144d67164a93c6035d50ae99dd61cf5d" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Developing</ref>);</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9a6dc90454ccf932ab601dc1226c766d" kindref="member">getDevelopmentState</ref>(),<sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da144d67164a93c6035d50ae99dd61cf5d" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Developing</ref>);</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7c6a034245ec45f6e4d541cedf7efb6d" kindref="member">setDevelopmentState</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae99180abf47a8b3a856e0bcb2656990a" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Paused</ref>);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9a6dc90454ccf932ab601dc1226c766d" kindref="member">getDevelopmentState</ref>(),<sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae99180abf47a8b3a856e0bcb2656990a" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Paused</ref>);</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="129" refid="d3/db0/test__editor__evo__buttons_8cpp_1a0c2832a44bfb0781296e116a59b3c42c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7c6a034245ec45f6e4d541cedf7efb6d" kindref="member">setDevelopmentState</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da07ca5050e697392c9ed47e6453f1453f" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Completed</ref>);</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9a6dc90454ccf932ab601dc1226c766d" kindref="member">getDevelopmentState</ref>(),<sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da07ca5050e697392c9ed47e6453f1453f" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Completed</ref>);</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7c6a034245ec45f6e4d541cedf7efb6d" kindref="member">setDevelopmentState</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da902b0d55fddef6f8d651fe1035b7d4bd" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Error</ref>);</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9a6dc90454ccf932ab601dc1226c766d" kindref="member">getDevelopmentState</ref>(),<sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da902b0d55fddef6f8d651fe1035b7d4bd" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Error</ref>);</highlight></codeline>
+<codeline lineno="134"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>des<sp/>informations<sp/>de<sp/>développement</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><ref refid="d3/db0/test__editor__evo__buttons_8cpp_1a553df05e013855c80cd313d3e29aa4bf" kindref="member">TEST</ref>(EditorEvoButtons,<sp/>DevelopmentInfo)<sp/>{</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="140" refid="d3/db0/test__editor__evo__buttons_8cpp_1acf9b35bfdbc297a5cc9accedf633deee" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Définir<sp/>les<sp/>infos<sp/>de<sp/>développement</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a51fa13e8e6f1d0e698aa7ea7e0bafb1a" kindref="member">setDevelopmentInfo</ref>(42,<sp/>10,<sp/>123.45f);</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Pas<sp/>de<sp/>getters<sp/>pour<sp/>ces<sp/>infos,<sp/>mais<sp/>vérifier<sp/>que<sp/>ça<sp/>ne<sp/>crash<sp/>pas</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/>SUCCEED();</highlight></codeline>
+<codeline lineno="145"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>la<sp/>vitesse<sp/>de<sp/>simulation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><ref refid="d3/db0/test__editor__evo__buttons_8cpp_1a553df05e013855c80cd313d3e29aa4bf" kindref="member">TEST</ref>(EditorEvoButtons,<sp/>SimulationSpeed)<sp/>{</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="150" refid="d3/db0/test__editor__evo__buttons_8cpp_1a46dc4cdaa5c30904d9650395ae8300dc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Vitesse<sp/>par<sp/>défaut<sp/>devrait<sp/>être<sp/>10.0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1af2408388b57e6d1eea3dbc47dd9141da" kindref="member">getSimulationSpeed</ref>(),<sp/>10.0f);</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Note:<sp/>Il<sp/>n&apos;y<sp/>a<sp/>pas<sp/>de<sp/>setter<sp/>public<sp/>pour<sp/>la<sp/>vitesse,<sp/>elle<sp/>est<sp/>contrôlée<sp/>via<sp/>l&apos;UI</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="155"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>gestion<sp/>des<sp/>erreurs<sp/>avec<sp/>callbacks</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><ref refid="d3/db0/test__editor__evo__buttons_8cpp_1a553df05e013855c80cd313d3e29aa4bf" kindref="member">TEST</ref>(EditorEvoButtons,<sp/>CallbackErrorHandling)<sp/>{</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Callback<sp/>qui<sp/>échoue</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a76403d31a862555c75004c56be3d5157" kindref="member">setValidateCallback</ref>([](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref>,<sp/>std::string&amp;<sp/>error)<sp/>-&gt;<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>error<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;Erreur<sp/>simulée&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Callback<sp/>de<sp/>développement<sp/>qui<sp/>échoue</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1adebaf841aba3e56f533093e09890cfc9" kindref="member">setDevelopCallback</ref>([](</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>stepByStep)<sp/>-&gt;<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="169" refid="d3/db0/test__editor__evo__buttons_8cpp_1a219670d4af753b259e9b7140359c66d4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Les<sp/>callbacks<sp/>devraient<sp/>être<sp/>définis<sp/>sans<sp/>erreur</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/>SUCCEED();</highlight></codeline>
+<codeline lineno="174"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"></highlight></codeline>
+<codeline lineno="176"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>tous<sp/>les<sp/>callbacks<sp/>à<sp/>null</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><ref refid="d3/db0/test__editor__evo__buttons_8cpp_1a553df05e013855c80cd313d3e29aa4bf" kindref="member">TEST</ref>(EditorEvoButtons,<sp/>AllCallbacksNull)<sp/>{</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a76403d31a862555c75004c56be3d5157" kindref="member">setValidateCallback</ref>(</highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae23facddc5108af0ef7aa7152b934a5d" kindref="member">setGenerateEmbryoCallback</ref>(</highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1adebaf841aba3e56f533093e09890cfc9" kindref="member">setDevelopCallback</ref>(</highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="183" refid="d3/db0/test__editor__evo__buttons_8cpp_1a480b9c129b576097f3d30acaf28ad5bf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a3d49ca8085cd69ce60767834205d8f07" kindref="member">setExportPhenotypeCallback</ref>(</highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ad98bde6193b4e4cf162ff1042f476091" kindref="member">setSaveGenomeCallback</ref>(</highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Tous<sp/>les<sp/>callbacks<sp/>devraient<sp/>pouvoir<sp/>être<sp/>mis<sp/>à<sp/>null<sp/>sans<sp/>erreur</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/>SUCCEED();</highlight></codeline>
+<codeline lineno="188"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"></highlight></codeline>
+<codeline lineno="190"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>séquence<sp/>de<sp/>callbacks<sp/>(workflow<sp/>typique)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><ref refid="d3/db0/test__editor__evo__buttons_8cpp_1a553df05e013855c80cd313d3e29aa4bf" kindref="member">TEST</ref>(EditorEvoButtons,<sp/>TypicalWorkflow)<sp/>{</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;std::string&gt;<sp/>workflow;</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a76403d31a862555c75004c56be3d5157" kindref="member">setValidateCallback</ref>([&amp;workflow](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref>,<sp/>std::string&amp;<sp/>error)<sp/>-&gt;<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>workflow.push_back(</highlight><highlight class="stringliteral">&quot;validate&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae23facddc5108af0ef7aa7152b934a5d" kindref="member">setGenerateEmbryoCallback</ref>([&amp;workflow](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref>)<sp/>-&gt;<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>workflow.push_back(</highlight><highlight class="stringliteral">&quot;generate&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1adebaf841aba3e56f533093e09890cfc9" kindref="member">setDevelopCallback</ref>([&amp;workflow](</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>stepByStep)<sp/>-&gt;<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>workflow.push_back(</highlight><highlight class="stringliteral">&quot;develop&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="209" refid="d3/db0/test__editor__evo__buttons_8cpp_1aa4e99d8dfe7017f0ddbe5c30af8f5862" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Simuler<sp/>le<sp/>workflow<sp/>(les<sp/>callbacks<sp/>seraient<sp/>appelés<sp/>par<sp/>l&apos;UI)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Pour<sp/>l&apos;instant,<sp/>on<sp/>vérifie<sp/>juste<sp/>que<sp/>tout<sp/>est<sp/>défini</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(workflow.size(),<sp/>0);<sp/></highlight><highlight class="comment">//<sp/>Callbacks<sp/>définis<sp/>mais<sp/>pas<sp/>encore<sp/>invoqués</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="214"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"></highlight></codeline>
+<codeline lineno="216"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>changement<sp/>d&apos;état<sp/>pendant<sp/>le<sp/>développement</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><ref refid="d3/db0/test__editor__evo__buttons_8cpp_1a553df05e013855c80cd313d3e29aa4bf" kindref="member">TEST</ref>(EditorEvoButtons,<sp/>StateTransitionsDuringDevelopment)<sp/>{</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Séquence<sp/>d&apos;états<sp/>typique</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7c6a034245ec45f6e4d541cedf7efb6d" kindref="member">setDevelopmentState</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae599161956d626eda4cb0a5ffb85271c" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Idle</ref>);</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7c6a034245ec45f6e4d541cedf7efb6d" kindref="member">setDevelopmentState</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dac423b2af9f3f373c6576a8512645da9b" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Validating</ref>);</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7c6a034245ec45f6e4d541cedf7efb6d" kindref="member">setDevelopmentState</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da7af17d92a087795e9d952fe34a6938ad" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Generating</ref>);</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7c6a034245ec45f6e4d541cedf7efb6d" kindref="member">setDevelopmentState</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da144d67164a93c6035d50ae99dd61cf5d" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Developing</ref>);</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7c6a034245ec45f6e4d541cedf7efb6d" kindref="member">setDevelopmentState</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da07ca5050e697392c9ed47e6453f1453f" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Completed</ref>);</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9a6dc90454ccf932ab601dc1226c766d" kindref="member">getDevelopmentState</ref>(),<sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da07ca5050e697392c9ed47e6453f1453f" kindref="member">PhenoLab::EditorPanel::DevelopmentState::Completed</ref>);</highlight></codeline>
+<codeline lineno="228"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/ui/test_editor_evo_buttons.cpp"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,19 @@
+<map id="phenolab::MeshBuilder::validate" name="phenolab::MeshBuilder::validate">
+<area shape="rect" id="Node000001" title="Valide la cohérence des données du phenotype." alt="" coords="5,235,159,275"/>
+<area shape="rect" id="Node000002" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a149a42bbed767ff5e5f6e6598347d0d3" title=" " alt="" coords="209,5,358,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,233,106,197,131,150,164,101,205,57,214,53,210,57,208,61,168,104,135,152,110,199,94,235"/>
+<area shape="rect" id="Node000003" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#aa1dfe37db0927bd92f4a366ecaca7e3e" title=" " alt="" coords="209,71,358,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="96,233,142,179,172,149,205,122,216,117,212,121,208,126,176,153,146,183,101,236"/>
+<area shape="rect" id="Node000004" href="$d9/d26/classphenolab_1_1_mesh_builder.html#a140d2ca6526e3cc83d4331825925be93" title="Vérifie qu&#39;une valeur n&#39;est pas NaN ou infinie." alt="" coords="207,136,360,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="119,232,205,187,222,182,218,185,208,192,122,236"/>
+<area shape="rect" id="Node000005" href="$d9/d26/classphenolab_1_1_mesh_builder.html#a28560bb2d19c4dca0ad4168330653b95" title="Vérifie qu&#39;une normale est normalisée (longueur ~1.0)." alt="" coords="207,201,360,242"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="158,240,194,235,190,238,160,245"/>
+<area shape="rect" id="Node000006" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a9306d1d4c1b3cfb32b2aac63711bbf4e" title=" " alt="" coords="209,267,358,307"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="158,265,196,272,191,274,160,270"/>
+<area shape="rect" id="Node000007" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a6166ada05f67bddfd2d0e3541e5bba53" title=" " alt="" coords="209,332,358,373"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="122,273,208,317,223,325,217,326,205,321,122,278"/>
+<area shape="rect" id="Node000008" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a994ced2d75b5ee1bd92908a3017ff505" title=" " alt="" coords="209,397,358,438"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="99,273,146,327,176,356,208,382,218,390,212,390,205,386,172,360,142,331,98,278"/>
+<area shape="rect" id="Node000009" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a41fa15b2235ffd9ad138ad3e2e72f2b4" title=" " alt="" coords="209,463,358,503"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="92,273,110,311,136,357,168,405,208,448,215,454,209,453,205,452,164,408,131,360,106,313,91,278"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="PhenoLab::SimulationController::resume" name="PhenoLab::SimulationController::resume">
+<area shape="rect" id="Node000001" title="Reprendre le développement." alt="" coords="5,5,210,46"/>
+<area shape="rect" id="Node000002" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#a079464cbd3b909562d6cc4ed3c457ed0" title="Changer l&#39;état de la simulation." alt="" coords="258,5,462,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,23,245,26,239,26,210,28"/>
+<area shape="rect" id="Node000003" href="$d4/d22/class_pheno_lab_1_1_simulation_controller.html#a30723dfb36448da5b6809943106a0990" title="Mettre à jour l&#39;UI avec les informations actuelles." alt="" coords="510,5,714,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="462,23,497,26,492,26,462,28"/>
+</map>

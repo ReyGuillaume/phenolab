@@ -1,0 +1,11 @@
+<map id="TEST" name="TEST">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,112,61,137"/>
+<area shape="rect" id="Node000002" href="$d8/db0/classphenolab_1_1_orbit_camera.html#a77ab3980d76bc81e2e7f8ece62523c3b" title="Get azimuth angle in degrees." alt="" coords="109,5,264,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="45,109,72,83,107,57,120,52,116,55,110,61,76,87,49,113"/>
+<area shape="rect" id="Node000003" href="$d8/db0/classphenolab_1_1_orbit_camera.html#a5b653c54994a664676f88e1223335b6d" title="Get distance from target." alt="" coords="109,71,264,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="60,116,96,109,92,113,63,121"/>
+<area shape="rect" id="Node000004" href="$d8/db0/classphenolab_1_1_orbit_camera.html#ab8d4e0d4e922e0144088f1d1802082c1" title="Get elevation angle in degrees." alt="" coords="109,136,264,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="61,127,96,135,91,138,62,133"/>
+<area shape="rect" id="Node000005" href="$d8/db0/classphenolab_1_1_orbit_camera.html#a79a340e2d058eec3def9d514cb9817d1" title="Get target point (center of orbit)." alt="" coords="109,201,264,242"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="47,135,76,160,110,186,121,194,115,194,107,191,73,165,47,140"/>
+</map>

@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d2/d21/_editor_panel_8h" kind="file" language="C++">
+    <compoundname>EditorPanel.h</compoundname>
+    <includes local="no">string</includes>
+    <includes local="no">vector</includes>
+    <includes local="no">functional</includes>
+    <includes local="no">memory</includes>
+    <includedby refid="df/d0a/main_8cpp" local="yes">src/main.cpp</includedby>
+    <includedby refid="d9/d64/_editor_panel_8cpp" local="yes">src/ui/EditorPanel.cpp</includedby>
+    <includedby refid="de/d1d/_simulation_controller_8cpp" local="yes">src/ui/SimulationController.cpp</includedby>
+    <includedby refid="d3/db0/test__editor__evo__buttons_8cpp" local="yes">tests/ui/test_editor_evo_buttons.cpp</includedby>
+    <includedby refid="da/d24/test__editor__evo__loading_8cpp" local="yes">tests/ui/test_editor_evo_loading.cpp</includedby>
+    <includedby refid="de/d11/test__editor__evo__validation_8cpp" local="yes">tests/ui/test_editor_evo_validation.cpp</includedby>
+    <includedby refid="d0/dca/test__editor__generation_8cpp" local="yes">tests/ui/test_editor_generation.cpp</includedby>
+    <includedby refid="d7/dd4/test__editor__panel_8cpp" local="yes">tests/ui/test_editor_panel.cpp</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>src/ui/EditorPanel.h</label>
+        <link refid="d2/d21/_editor_panel_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>functional</label>
+      </node>
+      <node id="5">
+        <label>memory</label>
+      </node>
+      <node id="2">
+        <label>string</label>
+      </node>
+      <node id="3">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>src/main.cpp</label>
+        <link refid="df/d0a/main_8cpp"/>
+      </node>
+      <node id="3">
+        <label>src/ui/EditorPanel.cpp</label>
+        <link refid="d9/d64/_editor_panel_8cpp"/>
+      </node>
+      <node id="1">
+        <label>src/ui/EditorPanel.h</label>
+        <link refid="d2/d21/_editor_panel_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>src/ui/SimulationController.cpp</label>
+        <link refid="de/d1d/_simulation_controller_8cpp"/>
+      </node>
+      <node id="5">
+        <label>tests/ui/test_editor_evo_buttons.cpp</label>
+        <link refid="d3/db0/test__editor__evo__buttons_8cpp"/>
+      </node>
+      <node id="6">
+        <label>tests/ui/test_editor_evo_loading.cpp</label>
+        <link refid="da/d24/test__editor__evo__loading_8cpp"/>
+      </node>
+      <node id="7">
+        <label>tests/ui/test_editor_evo_validation.cpp</label>
+        <link refid="de/d11/test__editor__evo__validation_8cpp"/>
+      </node>
+      <node id="8">
+        <label>tests/ui/test_editor_generation.cpp</label>
+        <link refid="d0/dca/test__editor__generation_8cpp"/>
+      </node>
+      <node id="9">
+        <label>tests/ui/test_editor_panel.cpp</label>
+        <link refid="d7/dd4/test__editor__panel_8cpp"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="da/dab/class_pheno_lab_1_1_editor_panel" prot="public">PhenoLab::EditorPanel</innerclass>
+    <innernamespace refid="df/d73/namespacephenolab">phenolab</innernamespace>
+    <innernamespace refid="d3/df1/namespace_pheno_lab">PhenoLab</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;string&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;vector&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;functional&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;memory&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref><sp/>{</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref>;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref>;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref><sp/>{</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="da/dab/class_pheno_lab_1_1_editor_panel" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" kindref="member">EditorPanel</ref><sp/>{</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Callbacks<sp/>pour<sp/>les<sp/>différentes<sp/>actions</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae1ca91d9c46757d0a681b395e777ed47" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae1ca91d9c46757d0a681b395e777ed47" kindref="member">ValidateCallback</ref><sp/>=<sp/>std::function&lt;bool(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>jsonContent,<sp/>std::string&amp;<sp/>error)&gt;;</highlight></codeline>
+<codeline lineno="32" refid="da/dab/class_pheno_lab_1_1_editor_panel_1af9a136fd1a424d2102bc851b85f674f4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1af9a136fd1a424d2102bc851b85f674f4" kindref="member">GenerateEmbryoCallback</ref><sp/>=<sp/>std::function&lt;bool(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>jsonContent)&gt;;</highlight></codeline>
+<codeline lineno="33" refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab4e53e57fecbc88d82a437e374c1f98e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab4e53e57fecbc88d82a437e374c1f98e" kindref="member">DevelopCallback</ref><sp/>=<sp/>std::function&lt;bool(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>stepByStep)&gt;;</highlight></codeline>
+<codeline lineno="34" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a6cd9b75c3c4f8d8726fe70a6301a12d2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a6cd9b75c3c4f8d8726fe70a6301a12d2" kindref="member">ExportPhenotypeCallback</ref><sp/>=<sp/>std::function&lt;bool(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>filepath)&gt;;</highlight></codeline>
+<codeline lineno="35" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a22bf7916059588c3426d76b694a1f2a4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a22bf7916059588c3426d76b694a1f2a4" kindref="member">SaveGenomeCallback</ref><sp/>=<sp/>std::function&lt;bool(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>filepath)&gt;;</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>États<sp/>du<sp/>développement</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">enum<sp/>class</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914d" kindref="member">DevelopmentState</ref><sp/>{</highlight></codeline>
+<codeline lineno="39" refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae599161956d626eda4cb0a5ffb85271c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae599161956d626eda4cb0a5ffb85271c" kindref="member">Idle</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Pas<sp/>de<sp/>développement<sp/>en<sp/>cours</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dac423b2af9f3f373c6576a8512645da9b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dac423b2af9f3f373c6576a8512645da9b" kindref="member">Validating</ref>,<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Validation<sp/>du<sp/>génome</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41" refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da7af17d92a087795e9d952fe34a6938ad" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da7af17d92a087795e9d952fe34a6938ad" kindref="member">Generating</ref>,<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Génération<sp/>de<sp/>l&apos;embryon<sp/>initial</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da144d67164a93c6035d50ae99dd61cf5d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da144d67164a93c6035d50ae99dd61cf5d" kindref="member">Developing</ref>,<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Développement<sp/>en<sp/>cours</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae99180abf47a8b3a856e0bcb2656990a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914dae99180abf47a8b3a856e0bcb2656990a" kindref="member">Paused</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Développement<sp/>en<sp/>pause</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da07ca5050e697392c9ed47e6453f1453f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da07ca5050e697392c9ed47e6453f1453f" kindref="member">Completed</ref>,<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Développement<sp/>terminé</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da902b0d55fddef6f8d651fe1035b7d4bd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914da902b0d55fddef6f8d651fe1035b7d4bd" kindref="member">Error</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Erreur<sp/>durant<sp/>le<sp/>développement</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a490054656ee214c25f37d184a08e0efb" kindref="member">EditorPanel</ref>();</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a0d327785bf08cbc4e8e6f484631c7723" kindref="member">~EditorPanel</ref>();</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a8d937af8bd0e3cd21b262388207394aa" kindref="member">render</ref>();</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a76403d31a862555c75004c56be3d5157" kindref="member">setValidateCallback</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae1ca91d9c46757d0a681b395e777ed47" kindref="member">ValidateCallback</ref><sp/>callback);</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae23facddc5108af0ef7aa7152b934a5d" kindref="member">setGenerateEmbryoCallback</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1af9a136fd1a424d2102bc851b85f674f4" kindref="member">GenerateEmbryoCallback</ref><sp/>callback);</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1adebaf841aba3e56f533093e09890cfc9" kindref="member">setDevelopCallback</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab4e53e57fecbc88d82a437e374c1f98e" kindref="member">DevelopCallback</ref><sp/>callback);</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a3d49ca8085cd69ce60767834205d8f07" kindref="member">setExportPhenotypeCallback</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a6cd9b75c3c4f8d8726fe70a6301a12d2" kindref="member">ExportPhenotypeCallback</ref><sp/>callback);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ad98bde6193b4e4cf162ff1042f476091" kindref="member">setSaveGenomeCallback</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a22bf7916059588c3426d76b694a1f2a4" kindref="member">SaveGenomeCallback</ref><sp/>callback);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>()<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>content);</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" kindref="member">loadFromFile</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>filepath);</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a708f5d06a9aa5f48bb772a44f19dcd16" kindref="member">setError</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>error,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>line<sp/>=<sp/>-1);</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92e6fa80b96b72b4888104aaf40c97a4" kindref="member">clearError</ref>();</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a51fa13e8e6f1d0e698aa7ea7e0bafb1a" kindref="member">setDevelopmentInfo</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>cellCount,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>step,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>computeTime);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7c6a034245ec45f6e4d541cedf7efb6d" kindref="member">setDevelopmentState</ref>(<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914d" kindref="member">DevelopmentState</ref><sp/>state);</highlight></codeline>
+<codeline lineno="91" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9a6dc90454ccf932ab601dc1226c766d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914d" kindref="member">DevelopmentState</ref><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9a6dc90454ccf932ab601dc1226c766d" kindref="member">getDevelopmentState</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9f747f5993fe2f01443920a015f4526e" kindref="member">m_developmentState</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="96" refid="da/dab/class_pheno_lab_1_1_editor_panel_1af2408388b57e6d1eea3dbc47dd9141da" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1af2408388b57e6d1eea3dbc47dd9141da" kindref="member">getSimulationSpeed</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1af42786b5d0f0cfb6405421a591d9b421" kindref="member">m_simulationSpeed</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="101" refid="da/dab/class_pheno_lab_1_1_editor_panel_1af70381a9a54a5b3e8dd9722afdfdd6f0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1af70381a9a54a5b3e8dd9722afdfdd6f0" kindref="member">setSimulationController</ref>(</highlight><highlight class="keyword">class</highlight><highlight class="normal"><sp/><ref refid="d4/d22/class_pheno_lab_1_1_simulation_controller" kindref="compound">SimulationController</ref>*<sp/>controller)<sp/>{<sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae642b4f8acd0901bc9c143b3a13e324a" kindref="member">m_simulationController</ref><sp/>=<sp/>controller;<sp/>}</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab00138803cd875b5c80933d17a21e503" kindref="member">renderToolbar</ref>();</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2f5dbd9fb8547f3c5f3794cf1e55e8e3" kindref="member">renderEditor</ref>();</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac256122e16f113680752433a3d9048b8" kindref="member">renderErrorPanel</ref>();</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2e824d824759026a5e1bb810a2fd8a21" kindref="member">renderDevelopmentInfo</ref>();</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a832857c31287d3e995c8c9c88c87c4e2" kindref="member">renderSimulationControls</ref>();</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a34b6427df88fe5ea972611582ec1cf57" kindref="member">validateJSON</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref>,<sp/>std::string&amp;<sp/>error,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal">&amp;<sp/>errorLine);</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac9881369fc842af6bd6cbbca97614714" kindref="member">validateEvoDevo</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref>,<sp/>std::string&amp;<sp/>error,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal">&amp;<sp/>errorLine);</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac30f6b695ba9c2d86fdb3af8afa27a75" kindref="member">loadExample</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>exampleName);</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4af674396b10e1da375b96f07118495a" kindref="member">renderExampleMenu</ref>();</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Buffer<sp/>pour<sp/>l&apos;éditeur<sp/>de<sp/>texte</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a94433a866527d6dc0c6b4fc4aff85471" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a94433a866527d6dc0c6b4fc4aff85471" kindref="member">BUFFER_SIZE</ref><sp/>=<sp/>131072;<sp/></highlight><highlight class="comment">//<sp/>128KB<sp/>pour<sp/>génomes<sp/>plus<sp/>complexes</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="127" refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac4483fe4f84cf1ce182b09cc3c357985" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;char&gt;<sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac4483fe4f84cf1ce182b09cc3c357985" kindref="member">m_textBuffer</ref>;</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Callbacks</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92df8d529d7c21de5568ebb726d91565" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae1ca91d9c46757d0a681b395e777ed47" kindref="member">ValidateCallback</ref><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92df8d529d7c21de5568ebb726d91565" kindref="member">m_validateCallback</ref>;</highlight></codeline>
+<codeline lineno="131" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9fd9ed14ee9a302acbd6426fd1b32ed9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1af9a136fd1a424d2102bc851b85f674f4" kindref="member">GenerateEmbryoCallback</ref><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9fd9ed14ee9a302acbd6426fd1b32ed9" kindref="member">m_generateEmbryoCallback</ref>;</highlight></codeline>
+<codeline lineno="132" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a893ba1d83c6256ea16f50c480ec6b1b7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab4e53e57fecbc88d82a437e374c1f98e" kindref="member">DevelopCallback</ref><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a893ba1d83c6256ea16f50c480ec6b1b7" kindref="member">m_developCallback</ref>;</highlight></codeline>
+<codeline lineno="133" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a8ec5ccb4e743bdb0688c2c12940957da" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a6cd9b75c3c4f8d8726fe70a6301a12d2" kindref="member">ExportPhenotypeCallback</ref><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a8ec5ccb4e743bdb0688c2c12940957da" kindref="member">m_exportPhenotypeCallback</ref>;</highlight></codeline>
+<codeline lineno="134" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a69826090072dda26c534d300377d77be" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a22bf7916059588c3426d76b694a1f2a4" kindref="member">SaveGenomeCallback</ref><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a69826090072dda26c534d300377d77be" kindref="member">m_saveGenomeCallback</ref>;</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>État<sp/>de<sp/>l&apos;éditeur</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a29d5d353322cb5a970b7a7582cb2f28e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a29d5d353322cb5a970b7a7582cb2f28e" kindref="member">m_errorMessage</ref>;</highlight></codeline>
+<codeline lineno="138" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a3e349a6c4363700429778c89bf0f75fe" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a3e349a6c4363700429778c89bf0f75fe" kindref="member">m_errorLine</ref>;</highlight></codeline>
+<codeline lineno="139" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7b8a39ba7ec0ff919f45e6cbb9653da1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a7b8a39ba7ec0ff919f45e6cbb9653da1" kindref="member">m_hasError</ref>;</highlight></codeline>
+<codeline lineno="140" refid="da/dab/class_pheno_lab_1_1_editor_panel_1aa0b353d1a6d8041b633ddcf347b3f554" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aa0b353d1a6d8041b633ddcf347b3f554" kindref="member">m_autoValidate</ref>;<sp/><sp/></highlight><highlight class="comment">//<sp/>Validation<sp/>en<sp/>temps<sp/>réel</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141" refid="da/dab/class_pheno_lab_1_1_editor_panel_1aa7e946450cd05b5c5087dafd975f093f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aa7e946450cd05b5c5087dafd975f093f" kindref="member">m_lastValidationTime</ref>;</highlight></codeline>
+<codeline lineno="142" refid="da/dab/class_pheno_lab_1_1_editor_panel_1af88d7000783ad51d22b0b48cccbc6ed4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1af88d7000783ad51d22b0b48cccbc6ed4" kindref="member">m_isLoading</ref>;<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Flag<sp/>pour<sp/>éviter<sp/>validation<sp/>pendant<sp/>chargement</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>État<sp/>du<sp/>développement</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="145" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9f747f5993fe2f01443920a015f4526e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ac0b8e40fdf129995ddb61a73eead914d" kindref="member">DevelopmentState</ref><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a9f747f5993fe2f01443920a015f4526e" kindref="member">m_developmentState</ref>;</highlight></codeline>
+<codeline lineno="146" refid="da/dab/class_pheno_lab_1_1_editor_panel_1aec097775a500612a7af074f021fbd7b7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aec097775a500612a7af074f021fbd7b7" kindref="member">m_currentCellCount</ref>;</highlight></codeline>
+<codeline lineno="147" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a1c96343690d1d7815b11fda6b958ad45" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a1c96343690d1d7815b11fda6b958ad45" kindref="member">m_currentDevelopmentStep</ref>;</highlight></codeline>
+<codeline lineno="148" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2d9549bc8ad22a69a92806fff0dca367" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a2d9549bc8ad22a69a92806fff0dca367" kindref="member">m_lastComputeTime</ref>;</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Contrôles<sp/>de<sp/>simulation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="151" refid="da/dab/class_pheno_lab_1_1_editor_panel_1af42786b5d0f0cfb6405421a591d9b421" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1af42786b5d0f0cfb6405421a591d9b421" kindref="member">m_simulationSpeed</ref>;<sp/><sp/></highlight><highlight class="comment">//<sp/>steps/sec</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a5f22fb42416440195fbfaaf89b54c8cc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a5f22fb42416440195fbfaaf89b54c8cc" kindref="member">m_maxDevelopmentSteps</ref>;</highlight></codeline>
+<codeline lineno="153" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a0298da47a8deb8d420c4baf3e3f71685" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a0298da47a8deb8d420c4baf3e3f71685" kindref="member">m_stepByStepMode</ref>;</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Historique<sp/>(pour<sp/>slider<sp/>de<sp/>navigation)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="156" refid="da/dab/class_pheno_lab_1_1_editor_panel_1a825d5febdb56ce59c27b120e74450fe6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;int&gt;<sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a825d5febdb56ce59c27b120e74450fe6" kindref="member">m_cellCountHistory</ref>;</highlight></codeline>
+<codeline lineno="157" refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab6915c9f1b91a527c1d4d64dc04543c6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ab6915c9f1b91a527c1d4d64dc04543c6" kindref="member">m_historyPlaybackIndex</ref>;</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Référence<sp/>au<sp/>contrôleur<sp/>de<sp/>simulation<sp/>(pour<sp/>vitesse<sp/>temps-réel)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160" refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae642b4f8acd0901bc9c143b3a13e324a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="d4/d22/class_pheno_lab_1_1_simulation_controller" kindref="compound">SimulationController</ref>*<sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae642b4f8acd0901bc9c143b3a13e324a" kindref="member">m_simulationController</ref>;</highlight></codeline>
+<codeline lineno="161"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight></codeline>
+<codeline lineno="163"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>PhenoLab</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/ui/EditorPanel.h"/>
+  </compounddef>
+</doxygen>

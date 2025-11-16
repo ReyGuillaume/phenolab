@@ -1,0 +1,7 @@
+<map id="PhenoLab::Viewport3D::isObjectSelected" name="PhenoLab::Viewport3D::isObjectSelected">
+<area shape="rect" id="Node000001" title="Vérifier si un objet est sélectionné" alt="" coords="124,23,279,64"/>
+<area shape="rect" id="Node000002" href="$df/d04/test__picking_8cpp.html#a2258c80d25c725416ebd340f0ab51df7" title=" " alt="" coords="5,5,76,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,30,76,26,76,21,111,28"/>
+<area shape="rect" id="Node000003" href="$df/d04/test__picking_8cpp.html#aa9017728c660a05ccc5df8038267a5d6" title=" " alt="" coords="5,55,76,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="106,58,77,65,76,60,111,57"/>
+</map>

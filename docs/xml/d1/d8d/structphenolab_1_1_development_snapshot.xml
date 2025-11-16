@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d1/d8d/structphenolab_1_1_development_snapshot" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::DevelopmentSnapshot</compoundname>
+    <includes refid="d3/dce/_developer_evo_8h" local="no">DeveloperEvo.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d1/d8d/structphenolab_1_1_development_snapshot_1a3ab39b5effd8cb2266c82bd5e47662e5" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int phenolab::DevelopmentSnapshot::step</definition>
+        <argsstring></argsstring>
+        <name>step</name>
+        <qualifiedname>phenolab::DevelopmentSnapshot::step</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="21" column="9" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="21" bodyend="-1"/>
+        <referencedby refid="d1/d8d/structphenolab_1_1_development_snapshot_1a34d536a099c9bfe0d90748afd0d7cc43" compoundref="d3/dce/_developer_evo_8h" startline="27" endline="28">DevelopmentSnapshot</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1ada4061a822c25ceb15b2207a8f74d726" compoundref="d3/dc2/_developer_evo_8cpp" startline="187" endline="196">phenolab::DeveloperEvo::recordSnapshot</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d8d/structphenolab_1_1_development_snapshot_1a6d2100b7d649c4d01aaa24927bf62ed9" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::DevelopmentSnapshot::time</definition>
+        <argsstring></argsstring>
+        <name>time</name>
+        <qualifiedname>phenolab::DevelopmentSnapshot::time</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="22" column="11" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="22" bodyend="-1"/>
+        <referencedby refid="d1/d8d/structphenolab_1_1_development_snapshot_1a34d536a099c9bfe0d90748afd0d7cc43" compoundref="d3/dce/_developer_evo_8h" startline="27" endline="28">DevelopmentSnapshot</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1ada4061a822c25ceb15b2207a8f74d726" compoundref="d3/dc2/_developer_evo_8cpp" startline="187" endline="196">phenolab::DeveloperEvo::recordSnapshot</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d8d/structphenolab_1_1_development_snapshot_1a9077e4fe8779465e2a4bc28ff9b8a86f" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int phenolab::DevelopmentSnapshot::cellCount</definition>
+        <argsstring></argsstring>
+        <name>cellCount</name>
+        <qualifiedname>phenolab::DevelopmentSnapshot::cellCount</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="23" column="9" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="23" bodyend="-1"/>
+        <referencedby refid="d1/d8d/structphenolab_1_1_development_snapshot_1a34d536a099c9bfe0d90748afd0d7cc43" compoundref="d3/dce/_developer_evo_8h" startline="27" endline="28">DevelopmentSnapshot</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1ada4061a822c25ceb15b2207a8f74d726" compoundref="d3/dc2/_developer_evo_8cpp" startline="187" endline="196">phenolab::DeveloperEvo::recordSnapshot</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d8d/structphenolab_1_1_development_snapshot_1a0890d390b4667c2901a51af7f7d5340a" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string phenolab::DevelopmentSnapshot::stage</definition>
+        <argsstring></argsstring>
+        <name>stage</name>
+        <qualifiedname>phenolab::DevelopmentSnapshot::stage</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="24" column="17" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="24" bodyend="-1"/>
+        <referencedby refid="d1/d8d/structphenolab_1_1_development_snapshot_1a34d536a099c9bfe0d90748afd0d7cc43" compoundref="d3/dce/_developer_evo_8h" startline="27" endline="28">DevelopmentSnapshot</referencedby>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1ada4061a822c25ceb15b2207a8f74d726" compoundref="d3/dc2/_developer_evo_8cpp" startline="187" endline="196">phenolab::DeveloperEvo::recordSnapshot</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d1/d8d/structphenolab_1_1_development_snapshot_1a93219ebe151486062ad3b1559df02aac" prot="public" static="no" mutable="no">
+        <type>std::map&lt; std::string, float &gt;</type>
+        <definition>std::map&lt;std::string, float&gt; phenolab::DevelopmentSnapshot::avgMorphogenConcentrations</definition>
+        <argsstring></argsstring>
+        <name>avgMorphogenConcentrations</name>
+        <qualifiedname>phenolab::DevelopmentSnapshot::avgMorphogenConcentrations</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="25" column="14" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="25" bodyend="-1"/>
+        <referencedby refid="db/dc7/classphenolab_1_1_developer_evo_1ada4061a822c25ceb15b2207a8f74d726" compoundref="d3/dc2/_developer_evo_8cpp" startline="187" endline="196">phenolab::DeveloperEvo::recordSnapshot</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d1/d8d/structphenolab_1_1_development_snapshot_1a34d536a099c9bfe0d90748afd0d7cc43" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::DevelopmentSnapshot::DevelopmentSnapshot</definition>
+        <argsstring>(int s=0, float t=0.0f, int count=0, const std::string &amp;st=&quot;&quot;)</argsstring>
+        <name>DevelopmentSnapshot</name>
+        <qualifiedname>phenolab::DevelopmentSnapshot::DevelopmentSnapshot</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>s</declname>
+          <defval>0</defval>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>t</declname>
+          <defval>0.0f</defval>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>count</declname>
+          <defval>0</defval>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>st</declname>
+          <defval>&quot;&quot;</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/DeveloperEvo.h" line="27" column="5" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="27" bodyend="28"/>
+        <references refid="d1/d8d/structphenolab_1_1_development_snapshot_1a9077e4fe8779465e2a4bc28ff9b8a86f" compoundref="d3/dce/_developer_evo_8h" startline="23">cellCount</references>
+        <references refid="d1/d8d/structphenolab_1_1_development_snapshot_1a0890d390b4667c2901a51af7f7d5340a" compoundref="d3/dce/_developer_evo_8h" startline="24">stage</references>
+        <references refid="d1/d8d/structphenolab_1_1_development_snapshot_1a3ab39b5effd8cb2266c82bd5e47662e5" compoundref="d3/dce/_developer_evo_8h" startline="21">step</references>
+        <references refid="d1/d8d/structphenolab_1_1_development_snapshot_1a6d2100b7d649c4d01aaa24927bf62ed9" compoundref="d3/dce/_developer_evo_8h" startline="22">time</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para><ref refid="d3/d3d/structphenolab_1_1_development" kindref="compound">Development</ref> stage snapshot for logging. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/core/evo/DeveloperEvo.h" line="20" column="1" bodyfile="src/core/evo/DeveloperEvo.h" bodystart="20" bodyend="29"/>
+    <listofallmembers>
+      <member refid="d1/d8d/structphenolab_1_1_development_snapshot_1a93219ebe151486062ad3b1559df02aac" prot="public" virt="non-virtual"><scope>phenolab::DevelopmentSnapshot</scope><name>avgMorphogenConcentrations</name></member>
+      <member refid="d1/d8d/structphenolab_1_1_development_snapshot_1a9077e4fe8779465e2a4bc28ff9b8a86f" prot="public" virt="non-virtual"><scope>phenolab::DevelopmentSnapshot</scope><name>cellCount</name></member>
+      <member refid="d1/d8d/structphenolab_1_1_development_snapshot_1a34d536a099c9bfe0d90748afd0d7cc43" prot="public" virt="non-virtual"><scope>phenolab::DevelopmentSnapshot</scope><name>DevelopmentSnapshot</name></member>
+      <member refid="d1/d8d/structphenolab_1_1_development_snapshot_1a0890d390b4667c2901a51af7f7d5340a" prot="public" virt="non-virtual"><scope>phenolab::DevelopmentSnapshot</scope><name>stage</name></member>
+      <member refid="d1/d8d/structphenolab_1_1_development_snapshot_1a3ab39b5effd8cb2266c82bd5e47662e5" prot="public" virt="non-virtual"><scope>phenolab::DevelopmentSnapshot</scope><name>step</name></member>
+      <member refid="d1/d8d/structphenolab_1_1_development_snapshot_1a6d2100b7d649c4d01aaa24927bf62ed9" prot="public" virt="non-virtual"><scope>phenolab::DevelopmentSnapshot</scope><name>time</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

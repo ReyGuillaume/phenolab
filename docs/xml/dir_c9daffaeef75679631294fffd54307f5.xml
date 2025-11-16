@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dir_c9daffaeef75679631294fffd54307f5" kind="dir">
+    <compoundname>tests/renderer</compoundname>
+    <innerfile refid="d0/d10/test__camera__imgui__integration_8cpp">test_camera_imgui_integration.cpp</innerfile>
+    <innerfile refid="d3/d78/test__glmesh_8cpp">test_glmesh.cpp</innerfile>
+    <innerfile refid="dc/d5f/test__inputmanager_8cpp">test_inputmanager.cpp</innerfile>
+    <innerfile refid="d2/df3/test__meshbuilder_8cpp">test_meshbuilder.cpp</innerfile>
+    <innerfile refid="da/d79/test__mvp__matrices_8cpp">test_mvp_matrices.cpp</innerfile>
+    <innerfile refid="dc/db1/test__orbitcamera_8cpp">test_orbitcamera.cpp</innerfile>
+    <innerfile refid="df/d04/test__picking_8cpp">test_picking.cpp</innerfile>
+    <innerfile refid="dc/d6d/test__shader_8cpp">test_shader.cpp</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="tests/renderer/"/>
+  </compounddef>
+</doxygen>

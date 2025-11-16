@@ -1,0 +1,49 @@
+<map id="PhenoLab::Viewport3D::render" name="PhenoLab::Viewport3D::render">
+<area shape="rect" id="Node000001" title="Afficher le viewport dans ImGui." alt="" coords="5,397,161,438"/>
+<area shape="rect" id="Node000002" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#aca126f51fa40f40cfabca9f9afc29ba1" title="Créer ou recréer le framebuffer." alt="" coords="222,5,378,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,396,91,332,110,241,126,192,147,144,174,98,207,57,214,53,211,58,211,61,178,101,152,146,131,194,115,243,96,333,88,397"/>
+<area shape="rect" id="Node000004" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#ab01b60d0f39f9130e7f985d1939101ed" title="Dessiner la bounding box." alt="" coords="222,71,378,111"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="85,396,96,342,118,269,134,230,154,191,178,155,207,122,215,118,212,123,211,126,182,158,159,194,139,232,123,271,101,343,90,397"/>
+<area shape="rect" id="Node000005" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#afe0ed23e464e62495ac21f5aab968298" title="Dessiner les cellules individuelles (mode Cells)." alt="" coords="222,136,378,177"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="88,396,102,353,127,297,161,239,183,212,207,188,216,183,213,187,210,192,187,215,166,242,132,300,107,355,93,398"/>
+<area shape="rect" id="Node000006" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#aafafbe5d875b17b7aa59dc3431a3fce6" title="Dessiner les axes de développement (mode Axes)." alt="" coords="218,201,382,242"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="92,396,137,327,169,287,207,253,218,247,215,252,210,257,173,291,141,330,97,398"/>
+<area shape="rect" id="Node000007" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a24c2ace5823ce34ce7540a90a7edcca4" title="Dessiner la grille embryonnaire." alt="" coords="222,267,378,307"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="104,395,150,356,207,318,223,312,219,316,210,323,154,361,109,398"/>
+<area shape="rect" id="Node000008" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#ae8d519a0948fe1420adf44fe6f32af74" title="Dessiner heatmap de morphogènes." alt="" coords="213,332,387,373"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="151,395,217,376,214,380,154,399"/>
+<area shape="rect" id="Node000009" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a32e232a7adfc559b4f3ccbbd55a6bceb" title="Dessiner les normales (debug)." alt="" coords="222,397,378,438"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="160,415,209,416,204,419,162,420"/>
+<area shape="rect" id="Node000010" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a1b2496dd2dc01c2e4d68f85d85634229" title="Dessiner un cube de test avec shaders modernes." alt="" coords="222,463,378,503"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="152,436,218,456,213,459,153,441"/>
+<area shape="rect" id="Node000013" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a39f5bec0f81e3d3796e4b91f6d0bd0d7" title="Dessiner le mesh en wireframe." alt="" coords="222,528,378,569"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="106,436,154,475,210,513,223,521,218,522,207,517,150,479,107,441"/>
+<area shape="rect" id="Node000014" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a583af34364d29d94fdcc67e66d666dc2" title="Traiter les événements d&#39;input GLFW." alt="" coords="222,659,378,699"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="90,436,107,480,132,536,166,593,187,620,210,644,217,650,212,651,207,648,183,624,161,596,127,538,102,482,90,441"/>
+<area shape="rect" id="Node000021" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#ad0b0d1844fed754ad513d8588e14b7c8" title="Afficher le panneau de debug de la caméra." alt="" coords="209,724,391,765"/>
+<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="88,436,101,492,123,564,139,603,159,642,182,677,211,709,216,715,210,715,207,713,178,681,154,644,134,606,118,566,96,493,87,441"/>
+<area shape="rect" id="Node000022" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a8f00f82e250a1a9d6a62d617ff154e13" title="Mettre à jour l&#39;état de hover basé sur la position de la souris." alt="" coords="222,593,378,634"/>
+<area shape="poly" id="edge21_Node000001_Node000022" title=" " alt="" coords="95,435,141,506,173,544,210,578,219,585,214,586,207,582,169,548,137,509,95,441"/>
+<area shape="rect" id="Node000023" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a441a02c8c4fbbb36079c0814a271a88b" title="Calculer et uploader les matrices MVP vers les shaders." alt="" coords="220,789,380,830"/>
+<area shape="poly" id="edge24_Node000001_Node000023" title=" " alt="" coords="86,436,96,503,115,593,131,641,152,689,178,734,211,775,215,780,210,779,207,778,174,737,147,692,126,643,110,594,91,504,85,441"/>
+<area shape="rect" id="Node000003" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#aeae475ae41a1d81d4b39f62616fa2424" title="Détruire le framebuffer." alt="" coords="446,5,601,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="376,23,432,24,428,27,379,28"/>
+<area shape="rect" id="Node000011" href="$d7/dc2/classphenolab_1_1_g_l_mesh.html#a65c4608b6474f0ca2e54a3c64901ffef" title="Bind le VAO pour le rendu." alt="" coords="442,496,604,521"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="377,489,429,497,424,498,378,494"/>
+<area shape="rect" id="Node000012" href="$d7/dc2/classphenolab_1_1_g_l_mesh.html#a1597a02a3d14f0d495dea77aa17792d8" title="Dessine le mesh." alt="" coords="440,446,606,472"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="377,472,427,468,422,471,379,477"/>
+<area shape="rect" id="Node000015" href="$d2/d5e/structphenolab_1_1_ray_hit.html#a5cf60d62c8a896d7afed2409325b08b1" title=" " alt="" coords="439,664,607,689"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="377,675,426,677,421,678,378,681"/>
+<area shape="rect" id="Node000016" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a430706c74988bf2f17c5d05a29cbb922" title="Effectuer un test de picking à la position de la souris." alt="" coords="446,597,601,638"/>
+<area shape="poly" id="edge15_Node000014_Node000016" title=" " alt="" coords="376,656,434,642,429,644,377,661"/>
+<area shape="rect" id="Node000017" href="$d4/dd7/classphenolab_1_1_ray_caster.html#a0667084dd6f36511a0b43e118b66c9e1" title="Create ray from screen coordinates." alt="" coords="655,565,816,606"/>
+<area shape="poly" id="edge16_Node000016_Node000017" title=" " alt="" coords="601,603,642,599,637,601,602,609"/>
+<area shape="rect" id="Node000018" href="$d4/dd7/classphenolab_1_1_ray_caster.html#aa03531721576bb10a3b9875bfa3fa2e4" title="Test ray intersection with mesh." alt="" coords="663,631,808,671"/>
+<area shape="poly" id="edge17_Node000016_Node000018" title=" " alt="" coords="601,627,650,637,645,638,602,633"/>
+<area shape="rect" id="Node000019" href="$d3/da0/structphenolab_1_1_ray.html#ac66ac66f1400183d4566583388ae85c2" title="Get point along ray at distance t." alt="" coords="874,609,998,634"/>
+<area shape="poly" id="edge18_Node000018_Node000019" title=" " alt="" coords="808,638,861,632,856,633,809,643"/>
+<area shape="rect" id="Node000020" href="$d4/dd7/classphenolab_1_1_ray_caster.html#af430f4eba3976a6b00ad6fbf947d01f9" title="Test ray intersection with a single triangle Uses Möller&#45;Trumbore algorithm." alt="" coords="864,659,1008,699"/>
+<area shape="poly" id="edge19_Node000018_Node000020" title=" " alt="" coords="808,658,851,667,846,667,808,664"/>
+<area shape="poly" id="edge22_Node000022_Node000015" title=" " alt="" coords="375,632,462,658,457,659,375,637"/>
+<area shape="poly" id="edge23_Node000022_Node000016" title=" " alt="" coords="377,612,433,615,427,617,378,618"/>
+</map>

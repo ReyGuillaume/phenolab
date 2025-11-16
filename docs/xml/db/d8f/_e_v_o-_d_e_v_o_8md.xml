@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="db/d8f/_e_v_o-_d_e_v_o_8md" kind="file" language="Markdown">
+    <compoundname>EVO-DEVO.md</compoundname>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline><highlight class="normal">#<sp/>PhenoLab<sp/>—<sp/>Système<sp/>Evo-Devo</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>1.<sp/>Introduction</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">PhenoLab<sp/>adopte<sp/>désormais<sp/>un<sp/>**système<sp/>Evo-Devo**<sp/>pour<sp/>générer<sp/>des<sp/>créatures<sp/>biologiquement<sp/>réalistes.<sp/>Contrairement<sp/>au<sp/>modèle<sp/>précédent<sp/>&quot;assemblage<sp/>de<sp/>segments&quot;,<sp/>Evo-Devo<sp/>simule<sp/>le<sp/>**développement<sp/>embryonnaire**<sp/>à<sp/>partir<sp/>d’un<sp/>génome,<sp/>en<sp/>appliquant<sp/>des<sp/>règles<sp/>morphogénétiques<sp/>et<sp/>des<sp/>interactions<sp/>cellulaires.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Ce<sp/>document<sp/>décrit<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>La<sp/>structure<sp/>de<sp/>données<sp/>du<sp/>nouveau<sp/>système.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Les<sp/>concepts<sp/>clés<sp/>Evo-Devo.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Les<sp/>algorithmes<sp/>de<sp/>développement<sp/>utilisés.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>2.<sp/>Concepts<sp/>clés</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>2.1<sp/>Génome<sp/>Evo-Devo<sp/>(`GenomeEvo`)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Le<sp/>génome<sp/>Evo-Devo<sp/>contient<sp/>**toutes<sp/>les<sp/>informations<sp/>nécessaires<sp/>pour<sp/>générer<sp/>un<sp/>organisme**<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>**Morphogènes**<sp/>:<sp/>substances<sp/>diffusant<sp/>dans<sp/>l’embryon,<sp/>influençant<sp/>la<sp/>différenciation<sp/>des<sp/>cellules.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>**Organisateurs**<sp/>:<sp/>points<sp/>ou<sp/>régions<sp/>qui<sp/>émettent<sp/>des<sp/>morphogènes<sp/>et<sp/>coordonnent<sp/>le<sp/>développement.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>**Règles<sp/>de<sp/>différenciation**<sp/>:<sp/>logiques<sp/>qui<sp/>dictent<sp/>comment<sp/>les<sp/>cellules<sp/>changent<sp/>de<sp/>type<sp/>en<sp/>fonction<sp/>des<sp/>morphogènes.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>**Paramètres<sp/>évolutifs**<sp/>:<sp/>taux<sp/>de<sp/>division,<sp/>diffusion,<sp/>taille<sp/>des<sp/>cellules,<sp/>contraintes<sp/>biologiques.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Structure<sp/>simplifiée<sp/>:**</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">```cpp</highlight></codeline>
+<codeline><highlight class="normal">struct<sp/>GenomeEvo<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;MorphogenRule&gt;<sp/>morphogens;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;Organizer&gt;<sp/>organizers;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;DifferentiationRule&gt;<sp/>differentiationRules;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>EvolutionParams<sp/>evolutionParams;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>2.2<sp/>Embryon<sp/>(`Embryo`)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">L’embryon<sp/>est<sp/>une<sp/>**grille<sp/>de<sp/>cellules**<sp/>ou<sp/>une<sp/>structure<sp/>cellulaire<sp/>dynamique<sp/>qui<sp/>évolue<sp/>dans<sp/>le<sp/>temps<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>Chaque<sp/>cellule<sp/>est<sp/>représentée<sp/>par<sp/>la<sp/>classe<sp/>`Cell`<sp/>avec<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Type<sp/>cellulaire</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>État<sp/>génétique</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Récepteurs<sp/>pour<sp/>morphogènes</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>L’embryon<sp/>applique<sp/>les<sp/>morphogènes<sp/>et<sp/>les<sp/>règles<sp/>du<sp/>génome<sp/>pour<sp/>se<sp/>développer<sp/>étape<sp/>par<sp/>étape.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">```cpp</highlight></codeline>
+<codeline><highlight class="normal">struct<sp/>Cell<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>CellType<sp/>type;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Vector3<sp/>position;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::map&lt;MorphogenType,<sp/>float&gt;<sp/>receptors;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>2.3<sp/>Morphogènes</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>Les<sp/>morphogènes<sp/>sont<sp/>des<sp/>substances<sp/>chimiques<sp/>diffusant<sp/>à<sp/>travers<sp/>l’embryon.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Ils<sp/>influencent<sp/>la<sp/>**différenciation<sp/>et<sp/>la<sp/>croissance**<sp/>des<sp/>cellules.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Chaque<sp/>morphogène<sp/>a<sp/>des<sp/>propriétés<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Taux<sp/>de<sp/>diffusion</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Dégradation</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Concentration<sp/>initiale</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Influence<sp/>sur<sp/>les<sp/>types<sp/>cellulaires</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>2.4<sp/>Développeur<sp/>Evo-Devo<sp/>(`DeveloperEvo`)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">`DeveloperEvo`<sp/>est<sp/>le<sp/>moteur<sp/>qui<sp/>transforme<sp/>un<sp/>`GenomeEvo`<sp/>en<sp/>`Phenotype`<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">1.<sp/>Initialisation<sp/>de<sp/>l’embryon<sp/>avec<sp/>une<sp/>ou<sp/>plusieurs<sp/>cellules<sp/>initiales.</highlight></codeline>
+<codeline><highlight class="normal">2.<sp/>Boucle<sp/>de<sp/>développement<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/>*<sp/>Diffusion<sp/>des<sp/>morphogènes</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/>*<sp/>Division<sp/>et<sp/>différenciation<sp/>des<sp/>cellules<sp/>selon<sp/>les<sp/>règles</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/>*<sp/>Application<sp/>des<sp/>contraintes<sp/>biologiques</highlight></codeline>
+<codeline><highlight class="normal">3.<sp/>Transformation<sp/>finale<sp/>de<sp/>la<sp/>structure<sp/>cellulaire<sp/>en<sp/>**géométrie<sp/>3D**<sp/>(`Phenotype`)<sp/>pour<sp/>le<sp/>rendu.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>3.<sp/>Algorithmes<sp/>clés</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>3.1<sp/>Diffusion<sp/>de<sp/>morphogènes</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>La<sp/>concentration<sp/>d’un<sp/>morphogène<sp/>`M`<sp/>dans<sp/>une<sp/>cellule<sp/>`c`<sp/>à<sp/>l’itération<sp/>`t+1`<sp/>est<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">[</highlight></codeline>
+<codeline><highlight class="normal">M_c^{t+1}<sp/>=<sp/>M_c^t<sp/>+<sp/>D<sp/>\sum_{n<sp/>\in<sp/>voisins(c)}<sp/>(M_n^t<sp/>-<sp/>M_c^t)<sp/>-<sp/>\lambda<sp/>M_c^t</highlight></codeline>
+<codeline><highlight class="normal">]</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">où<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>`D`<sp/>=<sp/>coefficient<sp/>de<sp/>diffusion</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>`λ`<sp/>=<sp/>taux<sp/>de<sp/>dégradation</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>`voisins(c)`<sp/>=<sp/>cellules<sp/>voisines<sp/>de<sp/>`c`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>3.2<sp/>Division<sp/>et<sp/>différenciation<sp/>des<sp/>cellules</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">1.<sp/>Chaque<sp/>cellule<sp/>évalue<sp/>les<sp/>morphogènes<sp/>présents.</highlight></codeline>
+<codeline><highlight class="normal">2.<sp/>Si<sp/>les<sp/>conditions<sp/>de<sp/>division<sp/>sont<sp/>remplies<sp/>→<sp/>la<sp/>cellule<sp/>se<sp/>divise.</highlight></codeline>
+<codeline><highlight class="normal">3.<sp/>La<sp/>nouvelle<sp/>cellule<sp/>peut<sp/>changer<sp/>de<sp/>type<sp/>selon<sp/>une<sp/>**table<sp/>de<sp/>différenciation**<sp/>définie<sp/>dans<sp/>le<sp/>génome.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>3.3<sp/>Génération<sp/>de<sp/>la<sp/>géométrie<sp/>3D</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>Une<sp/>fois<sp/>le<sp/>développement<sp/>terminé,<sp/>chaque<sp/>cellule<sp/>ou<sp/>groupe<sp/>de<sp/>cellules<sp/>est<sp/>converti<sp/>en<sp/>**mesh<sp/>3D**.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Les<sp/>règles<sp/>Evo-Devo<sp/>permettent<sp/>d’obtenir<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Branches</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Appendices</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Formes<sp/>organiques<sp/>naturelles</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Le<sp/>résultat<sp/>est<sp/>stocké<sp/>dans<sp/>`Phenotype`<sp/>pour<sp/>être<sp/>rendu<sp/>avec<sp/>OpenGL<sp/>via<sp/>`MeshBuilder`<sp/>et<sp/>`GLMesh`.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>4.<sp/>Pipeline<sp/>global</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">```text</highlight></codeline>
+<codeline><highlight class="normal">GenomeEvo<sp/>(JSON)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>│</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>▼</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>Embryo<sp/>initial</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>│</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>▼</highlight></codeline>
+<codeline><highlight class="normal"><sp/>DeveloperEvo<sp/>(diffusion,<sp/>division,<sp/>différenciation)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>│</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>▼</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>Phenotype<sp/>(vertices,<sp/>couleurs,<sp/>normals)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>│</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>▼</highlight></codeline>
+<codeline><highlight class="normal"><sp/>MeshBuilder<sp/>→<sp/>GLMesh<sp/>→<sp/>Viewport3D</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>5.<sp/>Avantages<sp/>du<sp/>système<sp/>Evo-Devo</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>Créatures<sp/>**biologiquement<sp/>cohérentes**<sp/>et<sp/>variées.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Évolution<sp/>plus<sp/>réaliste<sp/>via<sp/>mutations<sp/>sur<sp/>morphogènes<sp/>et<sp/>règles<sp/>de<sp/>différenciation.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Possibilité<sp/>d’implémenter<sp/>**interactions<sp/>développementales<sp/>complexes**<sp/>(patterning,<sp/>asymétrie,<sp/>appendices<sp/>dynamiques).</highlight></codeline>
+    </programlisting>
+    <location file="EVO-DEVO.md"/>
+  </compounddef>
+</doxygen>

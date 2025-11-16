@@ -1,0 +1,825 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dd/d51/classphenolab_1_1_mesh_generator" kind="class" language="C++" prot="public">
+    <compoundname>phenolab::MeshGenerator</compoundname>
+    <includes refid="d4/d0d/_mesh_generator_8h" local="no">MeshGenerator.h</includes>
+    <innerclass refid="d4/dfc/structphenolab_1_1_mesh_generator_1_1_grid_cube" prot="private">phenolab::MeshGenerator::GridCube</innerclass>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="dd/d51/classphenolab_1_1_mesh_generator_1ae72160baeed353faa9c671a51b7a9605" prot="private" static="yes" mutable="no">
+        <type>const int</type>
+        <definition>const int phenolab::MeshGenerator::edgeTable</definition>
+        <argsstring>[256]</argsstring>
+        <name>edgeTable</name>
+        <qualifiedname>phenolab::MeshGenerator::edgeTable</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="192" column="22" bodyfile="src/biology/MeshGenerator.h" bodystart="192" bodyend="-1"/>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1ac09d018e2c20457eda9877ed4a8c632b" compoundref="d4/d71/_mesh_generator_8cpp" startline="205" endline="300">marchCube</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="dd/d51/classphenolab_1_1_mesh_generator_1a8b3672ae615d94fbbb555cb0e3dd38b3" prot="private" static="yes" mutable="no">
+        <type>const int</type>
+        <definition>const int phenolab::MeshGenerator::triTable</definition>
+        <argsstring>[256][16]</argsstring>
+        <name>triTable</name>
+        <qualifiedname>phenolab::MeshGenerator::triTable</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="193" column="22" bodyfile="src/biology/MeshGenerator.h" bodystart="193" bodyend="-1"/>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1ac09d018e2c20457eda9877ed4a8c632b" compoundref="d4/d71/_mesh_generator_8cpp" startline="205" endline="300">marchCube</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1a0f22b93eb46d3c93ed537883c7aec820" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::MeshGenerator::MeshGenerator</definition>
+        <argsstring>()=default</argsstring>
+        <name>MeshGenerator</name>
+        <qualifiedname>phenolab::MeshGenerator::MeshGenerator</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="28" column="5"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1a6734ffe5a5726f1e891b2be97430d9c6" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref></type>
+        <definition>PhenoLab::Phenotype phenolab::MeshGenerator::generateFromEmbryo</definition>
+        <argsstring>(const Embryo &amp;embryo, const GenomeEvo &amp;genome)</argsstring>
+        <name>generateFromEmbryo</name>
+        <qualifiedname>phenolab::MeshGenerator::generateFromEmbryo</qualifiedname>
+        <param>
+          <type>const <ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref> &amp;</type>
+          <declname>embryo</declname>
+        </param>
+        <param>
+          <type>const <ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref> &amp;</type>
+          <declname>genome</declname>
+        </param>
+        <briefdescription>
+<para>Génère un <ref refid="df/d73/namespacephenolab_1a80948345aacb82ab6704cd9556c66e58" kindref="member">Phenotype</ref> à partir d&apos;un embryon développé </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>embryo</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>L&apos;embryon source contenant les cellules </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>genome</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Le génome définissant les paramètres de rendu </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Un <ref refid="df/d73/namespacephenolab_1a80948345aacb82ab6704cd9556c66e58" kindref="member">Phenotype</ref> prêt pour le rendu </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="37" column="32" bodyfile="src/biology/MeshGenerator.cpp" bodystart="18" bodyend="33"/>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1a4c4e772f914940ed2712a33c3b1dd719" compoundref="d7/d35/_genome_evo_8h" startline="181">phenolab::RenderParams::algorithm</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1a638edeaee4def437f47e344b7b499006" compoundref="d4/d71/_mesh_generator_8cpp" startline="162" endline="169">generateWithConvexHull</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">generateWithMetaballs</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <referencedby refid="d4/d22/class_pheno_lab_1_1_simulation_controller_1a6380ba98ba1386e535535f6459fc3bdd" compoundref="de/d1d/_simulation_controller_8cpp" startline="367" endline="467">PhenoLab::SimulationController::generateMesh</referencedby>
+        <referencedby refid="d3/d80/test__meshgenerator__colors_8cpp_1a2bb263a5e34f77810759843b00f3853e" compoundref="d3/d80/test__meshgenerator__colors_8cpp" startline="84" endline="120">TEST</referencedby>
+        <referencedby refid="d3/d80/test__meshgenerator__colors_8cpp_1a168be2327b01be1de51a4f4b9fe75113" compoundref="d3/d80/test__meshgenerator__colors_8cpp" startline="122" endline="150">TEST</referencedby>
+        <referencedby refid="d3/d80/test__meshgenerator__colors_8cpp_1ac86b34f7fc1e87d62fb4269a05ee2a40" compoundref="d3/d80/test__meshgenerator__colors_8cpp" startline="13" endline="36">TEST</referencedby>
+        <referencedby refid="d3/d80/test__meshgenerator__colors_8cpp_1add448c1bf2fd550382d4bee930d03648" compoundref="d3/d80/test__meshgenerator__colors_8cpp" startline="38" endline="82">TEST</referencedby>
+        <referencedby refid="d3/d80/test__meshgenerator__colors_8cpp_1a2b3532d5acf2fb2f9ee174420bf78529" compoundref="d3/d80/test__meshgenerator__colors_8cpp" startline="152" endline="179">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1ab7af6b26d5a4198a20af7e58c3edd3cf" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="122" endline="152">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1a9a4e633e4fb1fd288daaf128cfdf3203" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="98" endline="120">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1a861532cc7e8e4ee98f6da8013916fe96" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="78" endline="96">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1aafbdf5ddb1693ee53c3d31f1b7ec3b99" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="14" endline="42">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1a3a683c03b5ddedbe7a9863a009cd044e" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="102" endline="159">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1a24729f195fb56e84491754a09886cdf8" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="85" endline="100">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1abfeed0901df0047ca6a51cad9653a69f" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="44" endline="83">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1a4c019f0ddd12a982a46de4d78ac38350" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="161" endline="179">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1aabe83e5c39204c1291cbed39893ee76e" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="13" endline="25">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1ac1757f8739362e608fd82b8000a91540" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="89" endline="120">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1a8a445e146a799004df334e8ea27f387c" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="57" endline="87">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1ab328dc23945c4610382d05432a54efa8" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="122" endline="142">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1a9715a34d9daf3c854861d297733794fe" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="27" endline="55">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a07bd83c0f671501fb69949a42c31119d" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="72" endline="102">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a70b89c90343c13aa21faa5cf7c893804" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="104" endline="131">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a7c15bee944915fc67c8c6f2deecd4fb1" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="41" endline="70">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a1e2d94c0a0256b551af43a8b649f0fc0" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="15" endline="39">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref></type>
+        <definition>PhenoLab::Phenotype phenolab::MeshGenerator::generateWithMetaballs</definition>
+        <argsstring>(const Embryo &amp;embryo, const GenomeEvo &amp;genome)</argsstring>
+        <name>generateWithMetaballs</name>
+        <qualifiedname>phenolab::MeshGenerator::generateWithMetaballs</qualifiedname>
+        <param>
+          <type>const <ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref> &amp;</type>
+          <declname>embryo</declname>
+        </param>
+        <param>
+          <type>const <ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref> &amp;</type>
+          <declname>genome</declname>
+        </param>
+        <briefdescription>
+<para>Génère un mesh par metaballs/marching cubes Crée une surface organique fluide autour des cellules. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="49" column="32" bodyfile="src/biology/MeshGenerator.cpp" bodystart="39" bodyend="156"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a460ae495b54ba3686303960789681d23" compoundref="d0/dcd/_phenotype_8cpp" startline="10" endline="30">PhenoLab::Phenotype::addMesh</references>
+        <references refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a1dec8b1ce0be4b7fd9c42f28f7734248" compoundref="db/df6/_phenotype_8h" startline="87">PhenoLab::Phenotype::EvoDevoMetadata::completedSuccessfully</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1aad8c064eb801f1479a248291d4085371" compoundref="d4/d71/_mesh_generator_8cpp" startline="306" endline="329">computeBoundingBox</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1a66abfe9153dd2cbfca6dafeefcf8a444" compoundref="d4/d71/_mesh_generator_8cpp" startline="397" endline="446">computeNormals</references>
+        <references refid="d4/dfc/structphenolab_1_1_mesh_generator_1_1_grid_cube_1a87443475b1dcf4282a37796ea81cd452" compoundref="d4/d0d/_mesh_generator_8h" startline="69">phenolab::MeshGenerator::GridCube::corners</references>
+        <references refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a88c50f86c195e2fe1ae55751a53444e2" compoundref="db/df6/_phenotype_8h" startline="85">PhenoLab::Phenotype::EvoDevoMetadata::developmentSteps</references>
+        <references refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a3a573ee4b9bd33d5d9711e03a827f1b6" compoundref="db/df6/_phenotype_8h" startline="86">PhenoLab::Phenotype::EvoDevoMetadata::developmentTime</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1a198ecac190b23e1d373b2e5022339c66" compoundref="d4/d71/_mesh_generator_8cpp" startline="175" endline="199">evaluateMetaballField</references>
+        <references refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1abefdc039605cf83d43015b4b7823bc3f" compoundref="db/df6/_phenotype_8h" startline="84">PhenoLab::Phenotype::EvoDevoMetadata::finalCellCount</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1a72d4b241e522a201cba48867affcc96c" compoundref="d7/d35/_genome_evo_8h" startline="17">phenolab::MetaData::generation</references>
+        <references refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1ad3016d1a3d0bfa98e36a19d503aba851" compoundref="db/df6/_phenotype_8h" startline="82">PhenoLab::Phenotype::EvoDevoMetadata::generation</references>
+        <references refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a0972f4eba0bf4e8d77239ce48437c390" compoundref="db/df6/_phenotype_8h" startline="81">PhenoLab::Phenotype::EvoDevoMetadata::genomeId</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1adec5b5dd64cd69549a5a32fbc731e63e" compoundref="d4/d0b/_embryo_8h" startline="31" endline="31">phenolab::Embryo::getCellCount</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a1b28745c0bcffb1825857ff8645d03d0" compoundref="d4/d0b/_embryo_8h" startline="30" endline="30">phenolab::Embryo::getCells</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1ace63ddc45a604b22cd03d10cab53270a" compoundref="d4/d0b/_embryo_8h" startline="32" endline="32">phenolab::Embryo::getCurrentStep</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a0b257ab451f849a0722d3637952d7202" compoundref="d4/d0b/_embryo_8h" startline="33" endline="33">phenolab::Embryo::getCurrentTime</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1a86879ee43392f2fa0d44e25178e86c85" compoundref="d4/d71/_mesh_generator_8cpp" startline="349" endline="391">interpolateColor</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1ac09d018e2c20457eda9877ed4a8c632b" compoundref="d4/d71/_mesh_generator_8cpp" startline="205" endline="300">marchCube</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1a60dc81224850fffbb515efd687a8aac3" compoundref="d7/d35/_genome_evo_8h" startline="18">phenolab::MetaData::parents</references>
+        <references refid="d1/d7f/struct_pheno_lab_1_1_phenotype_1_1_evo_devo_metadata_1a9887ba9d498d186cb6de263f7e7f6f9d" compoundref="db/df6/_phenotype_8h" startline="83">PhenoLab::Phenotype::EvoDevoMetadata::parents</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1a0bd2e78c095993c522ca3b068d90e484" compoundref="d4/d71/_mesh_generator_8cpp" startline="470" endline="517">removeDuplicateVertices</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a1485557799c6f3d9b31dd1cda42df8dd" compoundref="db/df6/_phenotype_8h" startline="99" endline="99">PhenoLab::Phenotype::setEvoDevoMetadata</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1a7dd50209f08ddc876c3fb9cca9bdb074" compoundref="d7/d35/_genome_evo_8h" startline="179">phenolab::RenderParams::skinThickness</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" compoundref="d7/d35/_genome_evo_8h" startline="180">phenolab::RenderParams::subdivisions</references>
+        <references refid="d4/dfc/structphenolab_1_1_mesh_generator_1_1_grid_cube_1a8b677599edec531d0d98d0d7cbeea031" compoundref="d4/d0d/_mesh_generator_8h" startline="70">phenolab::MeshGenerator::GridCube::values</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a6734ffe5a5726f1e891b2be97430d9c6" compoundref="d4/d71/_mesh_generator_8cpp" startline="18" endline="33">generateFromEmbryo</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a638edeaee4def437f47e344b7b499006" compoundref="d4/d71/_mesh_generator_8cpp" startline="162" endline="169">generateWithConvexHull</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1a638edeaee4def437f47e344b7b499006" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref></type>
+        <definition>PhenoLab::Phenotype phenolab::MeshGenerator::generateWithConvexHull</definition>
+        <argsstring>(const Embryo &amp;embryo, const GenomeEvo &amp;genome)</argsstring>
+        <name>generateWithConvexHull</name>
+        <qualifiedname>phenolab::MeshGenerator::generateWithConvexHull</qualifiedname>
+        <param>
+          <type>const <ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref> &amp;</type>
+          <declname>embryo</declname>
+        </param>
+        <param>
+          <type>const <ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref> &amp;</type>
+          <declname>genome</declname>
+        </param>
+        <briefdescription>
+<para>Génère un mesh par enveloppe convexe Plus rapide mais moins organique. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="58" column="32" bodyfile="src/biology/MeshGenerator.cpp" bodystart="162" bodyend="169"/>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">generateWithMetaballs</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a6734ffe5a5726f1e891b2be97430d9c6" compoundref="d4/d71/_mesh_generator_8cpp" startline="18" endline="33">generateFromEmbryo</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1a198ecac190b23e1d373b2e5022339c66" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float phenolab::MeshGenerator::evaluateMetaballField</definition>
+        <argsstring>(const Vec3 &amp;position, const std::vector&lt; std::shared_ptr&lt; Cell &gt; &gt; &amp;cells, float radius)</argsstring>
+        <name>evaluateMetaballField</name>
+        <qualifiedname>phenolab::MeshGenerator::evaluateMetaballField</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>position</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; std::shared_ptr&lt; <ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref> &gt; &gt; &amp;</type>
+          <declname>cells</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>radius</declname>
+        </param>
+        <briefdescription>
+<para>Calcule la valeur du champ métaball à une position donnée. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>position</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Position où évaluer le champ </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>cells</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Liste des cellules contribuant au champ </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>radius</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Rayon d&apos;influence de chaque cellule </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Valeur du champ (0 = loin, 1+ = proche d&apos;une cellule) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="81" column="18" bodyfile="src/biology/MeshGenerator.cpp" bodystart="175" bodyend="199"/>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">generateWithMetaballs</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1ac09d018e2c20457eda9877ed4a8c632b" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::MeshGenerator::marchCube</definition>
+        <argsstring>(const GridCube &amp;cube, float threshold, std::vector&lt; PhenoLab::Vec3 &gt; &amp;vertices, std::vector&lt; uint32_t &gt; &amp;indices)</argsstring>
+        <name>marchCube</name>
+        <qualifiedname>phenolab::MeshGenerator::marchCube</qualifiedname>
+        <param>
+          <type>const <ref refid="d4/dfc/structphenolab_1_1_mesh_generator_1_1_grid_cube" kindref="compound">GridCube</ref> &amp;</type>
+          <declname>cube</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>threshold</declname>
+        </param>
+        <param>
+          <type>std::vector&lt; <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">PhenoLab::Vec3</ref> &gt; &amp;</type>
+          <declname>vertices</declname>
+        </param>
+        <param>
+          <type>std::vector&lt; uint32_t &gt; &amp;</type>
+          <declname>indices</declname>
+        </param>
+        <briefdescription>
+<para>Effectue le marching cubes sur un cube de la grille. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>cube</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Le cube à traiter </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>threshold</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Seuil d&apos;isosurface (typiquement 0.5) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>vertices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Output: vertices générés </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>indices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Output: indices des triangles </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="95" column="17" bodyfile="src/biology/MeshGenerator.cpp" bodystart="205" bodyend="300"/>
+        <references refid="d4/dfc/structphenolab_1_1_mesh_generator_1_1_grid_cube_1a87443475b1dcf4282a37796ea81cd452" compoundref="d4/d0d/_mesh_generator_8h" startline="69">phenolab::MeshGenerator::GridCube::corners</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1ae72160baeed353faa9c671a51b7a9605" compoundref="d4/d0d/_mesh_generator_8h" startline="192">edgeTable</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1a3d0168a817acd11a5bd663e1eced89ac" compoundref="d4/d71/_mesh_generator_8cpp" startline="556" endline="562">lerp</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1a8b3672ae615d94fbbb555cb0e3dd38b3" compoundref="d4/d0d/_mesh_generator_8h" startline="193">triTable</references>
+        <references refid="d4/dfc/structphenolab_1_1_mesh_generator_1_1_grid_cube_1a8b677599edec531d0d98d0d7cbeea031" compoundref="d4/d0d/_mesh_generator_8h" startline="70">phenolab::MeshGenerator::GridCube::values</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">generateWithMetaballs</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1aad8c064eb801f1479a248291d4085371" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::MeshGenerator::computeBoundingBox</definition>
+        <argsstring>(const std::vector&lt; std::shared_ptr&lt; Cell &gt; &gt; &amp;cells, Vec3 &amp;minBounds, Vec3 &amp;maxBounds)</argsstring>
+        <name>computeBoundingBox</name>
+        <qualifiedname>phenolab::MeshGenerator::computeBoundingBox</qualifiedname>
+        <param>
+          <type>const std::vector&lt; std::shared_ptr&lt; <ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref> &gt; &gt; &amp;</type>
+          <declname>cells</declname>
+        </param>
+        <param>
+          <type><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>minBounds</declname>
+        </param>
+        <param>
+          <type><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>maxBounds</declname>
+        </param>
+        <briefdescription>
+<para>Calcule la bounding box de toutes les cellules. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="105" column="17" bodyfile="src/biology/MeshGenerator.cpp" bodystart="306" bodyend="329"/>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">generateWithMetaballs</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1a291277a1be45986efcfbb0e4a66f14f4" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="df/d03/struct_pheno_lab_1_1_color" kindref="compound">PhenoLab::Color</ref></type>
+        <definition>PhenoLab::Color phenolab::MeshGenerator::getCellColor</definition>
+        <argsstring>(const std::string &amp;cellType, const GenomeEvo &amp;genome)</argsstring>
+        <name>getCellColor</name>
+        <qualifiedname>phenolab::MeshGenerator::getCellColor</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>cellType</declname>
+        </param>
+        <param>
+          <type>const <ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref> &amp;</type>
+          <declname>genome</declname>
+        </param>
+        <briefdescription>
+<para>Obtient la couleur d&apos;un type de cellule depuis le génome. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>cellType</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Type de cellule (ex: &quot;stem&quot;, &quot;fin_cell&quot;) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>genome</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Génome contenant les règles de rendu </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Couleur RGB </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="120" column="28" bodyfile="src/biology/MeshGenerator.cpp" bodystart="335" bodyend="347"/>
+        <references refid="d8/d55/structphenolab_1_1_color_1a6ca50a3c028552a3443b052a154f59fb" compoundref="d7/d35/_genome_evo_8h" startline="165">phenolab::Color::b</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" compoundref="d7/d35/_genome_evo_8h" startline="183">phenolab::RenderParams::colors</references>
+        <references refid="d8/d55/structphenolab_1_1_color_1aae54ff32ccff4532102660b52b9721a7" compoundref="d7/d35/_genome_evo_8h" startline="165">phenolab::Color::g</references>
+        <references refid="d8/d55/structphenolab_1_1_color_1ab6d4809d2ebc18a96260e7d893e0624a" compoundref="d7/d35/_genome_evo_8h" startline="165">phenolab::Color::r</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a86879ee43392f2fa0d44e25178e86c85" compoundref="d4/d71/_mesh_generator_8cpp" startline="349" endline="391">interpolateColor</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1a86879ee43392f2fa0d44e25178e86c85" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="df/d03/struct_pheno_lab_1_1_color" kindref="compound">PhenoLab::Color</ref></type>
+        <definition>PhenoLab::Color phenolab::MeshGenerator::interpolateColor</definition>
+        <argsstring>(const Vec3 &amp;position, const std::vector&lt; std::shared_ptr&lt; Cell &gt; &gt; &amp;cells, const GenomeEvo &amp;genome, float influenceRadius)</argsstring>
+        <name>interpolateColor</name>
+        <qualifiedname>phenolab::MeshGenerator::interpolateColor</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>position</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; std::shared_ptr&lt; <ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref> &gt; &gt; &amp;</type>
+          <declname>cells</declname>
+        </param>
+        <param>
+          <type>const <ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref> &amp;</type>
+          <declname>genome</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>influenceRadius</declname>
+        </param>
+        <briefdescription>
+<para>Calcule la couleur interpolée à une position donnée Basé sur les cellules proches et leurs types. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>position</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Position où calculer la couleur </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>cells</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Liste des cellules </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>genome</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Génome pour les règles de couleur </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>influenceRadius</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Rayon d&apos;influence pour l&apos;interpolation </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Couleur interpolée </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="135" column="28" bodyfile="src/biology/MeshGenerator.cpp" bodystart="349" bodyend="391"/>
+        <references refid="df/d03/struct_pheno_lab_1_1_color_1aa3f45730f56557375757284cded3fba7" compoundref="d5/ddc/_basic_types_8h" startline="70">PhenoLab::Color::b</references>
+        <references refid="df/d03/struct_pheno_lab_1_1_color_1a405527c850fb3da4fd8f89115ce01237" compoundref="d5/ddc/_basic_types_8h" startline="70">PhenoLab::Color::g</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1a291277a1be45986efcfbb0e4a66f14f4" compoundref="d4/d71/_mesh_generator_8cpp" startline="335" endline="347">getCellColor</references>
+        <references refid="df/d03/struct_pheno_lab_1_1_color_1a2a75146d1100e8e2c951ad092788fbd2" compoundref="d5/ddc/_basic_types_8h" startline="70">PhenoLab::Color::r</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">generateWithMetaballs</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1a66abfe9153dd2cbfca6dafeefcf8a444" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::vector&lt; <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">PhenoLab::Vec3</ref> &gt;</type>
+        <definition>std::vector&lt; PhenoLab::Vec3 &gt; phenolab::MeshGenerator::computeNormals</definition>
+        <argsstring>(const std::vector&lt; PhenoLab::Vec3 &gt; &amp;vertices, const std::vector&lt; uint32_t &gt; &amp;indices)</argsstring>
+        <name>computeNormals</name>
+        <qualifiedname>phenolab::MeshGenerator::computeNormals</qualifiedname>
+        <param>
+          <type>const std::vector&lt; <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">PhenoLab::Vec3</ref> &gt; &amp;</type>
+          <declname>vertices</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; uint32_t &gt; &amp;</type>
+          <declname>indices</declname>
+        </param>
+        <briefdescription>
+<para>Calcule les normales des vertices par interpolation. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>vertices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Liste des vertices </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>indices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Liste des indices </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Vecteur de normales (une par vertex) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="151" column="24" bodyfile="src/biology/MeshGenerator.cpp" bodystart="397" bodyend="446"/>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1aaa9c223703b32d9eebc490c1f2c192f9" compoundref="d4/d71/_mesh_generator_8cpp" startline="448" endline="464">computeTriangleNormal</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" compoundref="d5/ddc/_basic_types_8h" startline="20">PhenoLab::Vec3::x</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" compoundref="d5/ddc/_basic_types_8h" startline="20">PhenoLab::Vec3::y</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" compoundref="d5/ddc/_basic_types_8h" startline="20">PhenoLab::Vec3::z</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">generateWithMetaballs</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1aaa9c223703b32d9eebc490c1f2c192f9" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">PhenoLab::Vec3</ref></type>
+        <definition>PhenoLab::Vec3 phenolab::MeshGenerator::computeTriangleNormal</definition>
+        <argsstring>(const PhenoLab::Vec3 &amp;v0, const PhenoLab::Vec3 &amp;v1, const PhenoLab::Vec3 &amp;v2)</argsstring>
+        <name>computeTriangleNormal</name>
+        <qualifiedname>phenolab::MeshGenerator::computeTriangleNormal</qualifiedname>
+        <param>
+          <type>const <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">PhenoLab::Vec3</ref> &amp;</type>
+          <declname>v0</declname>
+        </param>
+        <param>
+          <type>const <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">PhenoLab::Vec3</ref> &amp;</type>
+          <declname>v1</declname>
+        </param>
+        <param>
+          <type>const <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">PhenoLab::Vec3</ref> &amp;</type>
+          <declname>v2</declname>
+        </param>
+        <briefdescription>
+<para>Calcule la normale d&apos;un triangle. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="159" column="27" bodyfile="src/biology/MeshGenerator.cpp" bodystart="448" bodyend="464"/>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1afe6dc132e3e78fedbfd324586c27eb6b" compoundref="d5/ddc/_basic_types_8h" startline="20">PhenoLab::Vec3::x</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1acd20dbe678c3ff90a21f265aa7fd3bc5" compoundref="d5/ddc/_basic_types_8h" startline="20">PhenoLab::Vec3::y</references>
+        <references refid="d6/d8b/struct_pheno_lab_1_1_vec3_1a982dc3a1c6d3811086cd7f3e67be48d5" compoundref="d5/ddc/_basic_types_8h" startline="20">PhenoLab::Vec3::z</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a66abfe9153dd2cbfca6dafeefcf8a444" compoundref="d4/d71/_mesh_generator_8cpp" startline="397" endline="446">computeNormals</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1a0bd2e78c095993c522ca3b068d90e484" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::MeshGenerator::removeDuplicateVertices</definition>
+        <argsstring>(std::vector&lt; PhenoLab::Vec3 &gt; &amp;vertices, std::vector&lt; PhenoLab::Vec3 &gt; &amp;normals, std::vector&lt; PhenoLab::Color &gt; &amp;colors, std::vector&lt; uint32_t &gt; &amp;indices)</argsstring>
+        <name>removeDuplicateVertices</name>
+        <qualifiedname>phenolab::MeshGenerator::removeDuplicateVertices</qualifiedname>
+        <param>
+          <type>std::vector&lt; <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">PhenoLab::Vec3</ref> &gt; &amp;</type>
+          <declname>vertices</declname>
+        </param>
+        <param>
+          <type>std::vector&lt; <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">PhenoLab::Vec3</ref> &gt; &amp;</type>
+          <declname>normals</declname>
+        </param>
+        <param>
+          <type>std::vector&lt; <ref refid="df/d03/struct_pheno_lab_1_1_color" kindref="compound">PhenoLab::Color</ref> &gt; &amp;</type>
+          <declname>colors</declname>
+        </param>
+        <param>
+          <type>std::vector&lt; uint32_t &gt; &amp;</type>
+          <declname>indices</declname>
+        </param>
+        <briefdescription>
+<para>Supprime les vertices dupliqués. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>vertices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Liste des vertices (sera modifiée) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>normals</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Liste des normales (sera modifiée) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>colors</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Liste des couleurs (sera modifiée) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>indices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Liste des indices (sera mise à jour) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="175" column="17" bodyfile="src/biology/MeshGenerator.cpp" bodystart="470" bodyend="517"/>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">generateWithMetaballs</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1ae545bf99dbf2881df5aad35be4d52d17" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::MeshGenerator::simplifyMesh</definition>
+        <argsstring>(std::vector&lt; PhenoLab::Vec3 &gt; &amp;vertices, std::vector&lt; uint32_t &gt; &amp;indices, float threshold=0.01f)</argsstring>
+        <name>simplifyMesh</name>
+        <qualifiedname>phenolab::MeshGenerator::simplifyMesh</qualifiedname>
+        <param>
+          <type>std::vector&lt; <ref refid="d6/d8b/struct_pheno_lab_1_1_vec3" kindref="compound">PhenoLab::Vec3</ref> &gt; &amp;</type>
+          <declname>vertices</declname>
+        </param>
+        <param>
+          <type>std::vector&lt; uint32_t &gt; &amp;</type>
+          <declname>indices</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>threshold</declname>
+          <defval>0.01f</defval>
+        </param>
+        <briefdescription>
+<para>Simplifie le mesh en fusionnant triangles coplanaires. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="185" column="17" bodyfile="src/biology/MeshGenerator.cpp" bodystart="519" bodyend="526"/>
+      </memberdef>
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1a4205b0db27901a47f2d9419c575f3cc6" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float phenolab::MeshGenerator::length</definition>
+        <argsstring>(const Vec3 &amp;v)</argsstring>
+        <name>length</name>
+        <qualifiedname>phenolab::MeshGenerator::length</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="196" column="18" bodyfile="src/biology/MeshGenerator.cpp" bodystart="532" bodyend="534"/>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1aabff6d3e0e9f5377ac4fcdf0038464db" compoundref="d4/d71/_mesh_generator_8cpp" startline="536" endline="542">normalize</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1aabff6d3e0e9f5377ac4fcdf0038464db" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref></type>
+        <definition>Vec3 phenolab::MeshGenerator::normalize</definition>
+        <argsstring>(const Vec3 &amp;v)</argsstring>
+        <name>normalize</name>
+        <qualifiedname>phenolab::MeshGenerator::normalize</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="197" column="17" bodyfile="src/biology/MeshGenerator.cpp" bodystart="536" bodyend="542"/>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1a4205b0db27901a47f2d9419c575f3cc6" compoundref="d4/d71/_mesh_generator_8cpp" startline="532" endline="534">length</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+      </memberdef>
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1a1e5919e0c7bd635c3a3703dbff2f8fd0" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float phenolab::MeshGenerator::dot</definition>
+        <argsstring>(const Vec3 &amp;a, const Vec3 &amp;b)</argsstring>
+        <name>dot</name>
+        <qualifiedname>phenolab::MeshGenerator::dot</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>a</declname>
+        </param>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="198" column="18" bodyfile="src/biology/MeshGenerator.cpp" bodystart="544" bodyend="546"/>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+      </memberdef>
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1a515875bdd08dece58ac6fa65163246d5" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref></type>
+        <definition>Vec3 phenolab::MeshGenerator::cross</definition>
+        <argsstring>(const Vec3 &amp;a, const Vec3 &amp;b)</argsstring>
+        <name>cross</name>
+        <qualifiedname>phenolab::MeshGenerator::cross</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>a</declname>
+        </param>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="199" column="17" bodyfile="src/biology/MeshGenerator.cpp" bodystart="548" bodyend="554"/>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+      </memberdef>
+      <memberdef kind="function" id="dd/d51/classphenolab_1_1_mesh_generator_1a3d0168a817acd11a5bd663e1eced89ac" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref></type>
+        <definition>Vec3 phenolab::MeshGenerator::lerp</definition>
+        <argsstring>(const Vec3 &amp;a, const Vec3 &amp;b, float t)</argsstring>
+        <name>lerp</name>
+        <qualifiedname>phenolab::MeshGenerator::lerp</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>a</declname>
+        </param>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>b</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>t</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/biology/MeshGenerator.h" line="200" column="17" bodyfile="src/biology/MeshGenerator.cpp" bodystart="556" bodyend="562"/>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1ac09d018e2c20457eda9877ed4a8c632b" compoundref="d4/d71/_mesh_generator_8cpp" startline="205" endline="300">marchCube</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Générateur de mesh à partir d&apos;un embryon. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Convertit la structure cellulaire d&apos;un embryon en géométrie 3D pour le rendu. Supporte plusieurs algorithmes de génération. </para>
+    </detaileddescription>
+    <location file="src/biology/MeshGenerator.h" line="26" column="1" bodyfile="src/biology/MeshGenerator.h" bodystart="26" bodyend="201"/>
+    <listofallmembers>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1aad8c064eb801f1479a248291d4085371" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>computeBoundingBox</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1a66abfe9153dd2cbfca6dafeefcf8a444" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>computeNormals</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1aaa9c223703b32d9eebc490c1f2c192f9" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>computeTriangleNormal</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1a515875bdd08dece58ac6fa65163246d5" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>cross</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1a1e5919e0c7bd635c3a3703dbff2f8fd0" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>dot</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1ae72160baeed353faa9c671a51b7a9605" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>edgeTable</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1a198ecac190b23e1d373b2e5022339c66" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>evaluateMetaballField</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1a6734ffe5a5726f1e891b2be97430d9c6" prot="public" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>generateFromEmbryo</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1a638edeaee4def437f47e344b7b499006" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>generateWithConvexHull</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>generateWithMetaballs</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1a291277a1be45986efcfbb0e4a66f14f4" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>getCellColor</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1a86879ee43392f2fa0d44e25178e86c85" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>interpolateColor</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1a4205b0db27901a47f2d9419c575f3cc6" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>length</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1a3d0168a817acd11a5bd663e1eced89ac" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>lerp</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1ac09d018e2c20457eda9877ed4a8c632b" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>marchCube</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1a0f22b93eb46d3c93ed537883c7aec820" prot="public" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>MeshGenerator</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1aabff6d3e0e9f5377ac4fcdf0038464db" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>normalize</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1a0bd2e78c095993c522ca3b068d90e484" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>removeDuplicateVertices</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1ae545bf99dbf2881df5aad35be4d52d17" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>simplifyMesh</name></member>
+      <member refid="dd/d51/classphenolab_1_1_mesh_generator_1a8b3672ae615d94fbbb555cb0e3dd38b3" prot="private" virt="non-virtual"><scope>phenolab::MeshGenerator</scope><name>triTable</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

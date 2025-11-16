@@ -1,0 +1,7 @@
+<map id="phenolab::OrbitCamera::pan" name="phenolab::OrbitCamera::pan">
+<area shape="rect" id="Node000001" title="Pan camera (move target in screen space)." alt="" coords="5,46,190,72"/>
+<area shape="rect" id="Node000002" href="$d8/db0/classphenolab_1_1_orbit_camera.html#a8bc2b9dd22a2fa00ced50b14552fb05e" title="Calculate up vector to avoid gimbal lock." alt="" coords="238,5,393,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="185,43,225,39,220,41,186,48"/>
+<area shape="rect" id="Node000003" href="$d8/db0/classphenolab_1_1_orbit_camera.html#a4723cee89f9ecdd573e067b06449bf37" title="Get camera position in world space." alt="" coords="238,71,393,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="190,70,225,77,219,77,189,75"/>
+</map>

@@ -1,0 +1,424 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="de/d11/test__editor__evo__validation_8cpp" kind="file" language="C++">
+    <compoundname>test_editor_evo_validation.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="d2/d21/_editor_panel_8h" local="yes">ui/EditorPanel.h</includes>
+    <includes refid="d4/de0/_genome_evo_parser_8h" local="yes">core/evo/GenomeEvoParser.h</includes>
+    <incdepgraph>
+      <node id="9">
+        <label>GenomeEvo.h</label>
+        <link refid="d7/d35/_genome_evo_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>core/evo/GenomeEvoParser.h</label>
+        <link refid="d4/de0/_genome_evo_parser_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ui/EditorPanel.h</label>
+        <link refid="d2/d21/_editor_panel_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/ui/test_editor_evo_validation.cpp</label>
+        <link refid="de/d11/test__editor__evo__validation_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>functional</label>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+      <node id="10">
+        <label>map</label>
+      </node>
+      <node id="7">
+        <label>memory</label>
+      </node>
+      <node id="12">
+        <label>nlohmann/json.hpp</label>
+      </node>
+      <node id="11">
+        <label>optional</label>
+      </node>
+      <node id="13">
+        <label>stdexcept</label>
+      </node>
+      <node id="4">
+        <label>string</label>
+      </node>
+      <node id="5">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="de/d11/test__editor__evo__validation_8cpp_1a281f20f62367b97c2b6a60124380432a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoValidation, ValidJSON)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoValidation</type>
+        </param>
+        <param>
+          <type>ValidJSON</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_validation.cpp" line="8" column="1" bodyfile="tests/ui/test_editor_evo_validation.cpp" bodystart="8" bodyend="25"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" compoundref="d9/d64/_editor_panel_8cpp" startline="465" endline="470">PhenoLab::EditorPanel::getContent</references>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="31" endline="40">phenolab::GenomeEvoParser::parseString</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d11/test__editor__evo__validation_8cpp_1a41260b806fec4a690d04c2aa2733b8d9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoValidation, InvalidJSONBraces)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoValidation</type>
+        </param>
+        <param>
+          <type>InvalidJSONBraces</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_validation.cpp" line="28" column="1" bodyfile="tests/ui/test_editor_evo_validation.cpp" bodystart="28" bodyend="44"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" compoundref="d9/d64/_editor_panel_8cpp" startline="465" endline="470">PhenoLab::EditorPanel::getContent</references>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="31" endline="40">phenolab::GenomeEvoParser::parseString</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" compoundref="d9/d64/_editor_panel_8cpp" startline="472" endline="476">PhenoLab::EditorPanel::setContent</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d11/test__editor__evo__validation_8cpp_1a164d53c172e54e926474a76465f7045e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoValidation, InvalidJSONComma)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoValidation</type>
+        </param>
+        <param>
+          <type>InvalidJSONComma</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_validation.cpp" line="47" column="1" bodyfile="tests/ui/test_editor_evo_validation.cpp" bodystart="47" bodyend="63"/>
+      </memberdef>
+      <memberdef kind="function" id="de/d11/test__editor__evo__validation_8cpp_1ae735ba0443451eb68163a9c93aa6c167" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoValidation, IncompleteEvoDevoStructure)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoValidation</type>
+        </param>
+        <param>
+          <type>IncompleteEvoDevoStructure</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_validation.cpp" line="66" column="1" bodyfile="tests/ui/test_editor_evo_validation.cpp" bodystart="66" bodyend="82"/>
+      </memberdef>
+      <memberdef kind="function" id="de/d11/test__editor__evo__validation_8cpp_1a49c4994166361de44c8f3ebc567f971a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoValidation, InvalidMorphogen)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoValidation</type>
+        </param>
+        <param>
+          <type>InvalidMorphogen</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_validation.cpp" line="85" column="1" bodyfile="tests/ui/test_editor_evo_validation.cpp" bodystart="85" bodyend="101"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" compoundref="d9/d64/_editor_panel_8cpp" startline="465" endline="470">PhenoLab::EditorPanel::getContent</references>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="31" endline="40">phenolab::GenomeEvoParser::parseString</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d11/test__editor__evo__validation_8cpp_1acb317adcfd379e3492190d70a98608d9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoValidation, CustomValidationCallback)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoValidation</type>
+        </param>
+        <param>
+          <type>CustomValidationCallback</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_validation.cpp" line="104" column="1" bodyfile="tests/ui/test_editor_evo_validation.cpp" bodystart="104" bodyend="127"/>
+        <references refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" compoundref="d6/d57/_genome_evo_parser_8cpp" startline="31" endline="40">phenolab::GenomeEvoParser::parseString</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d11/test__editor__evo__validation_8cpp_1aac9505f397254588e351d16b4d33dc26" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoValidation, ErrorWithLineNumber)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoValidation</type>
+        </param>
+        <param>
+          <type>ErrorWithLineNumber</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_validation.cpp" line="130" column="1" bodyfile="tests/ui/test_editor_evo_validation.cpp" bodystart="130" bodyend="137"/>
+      </memberdef>
+      <memberdef kind="function" id="de/d11/test__editor__evo__validation_8cpp_1a7796c8dfd345c69c1ae339fb86f536bc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(EditorEvoValidation, EmptyJSON)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>EditorEvoValidation</type>
+        </param>
+        <param>
+          <type>EmptyJSON</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_evo_validation.cpp" line="140" column="1" bodyfile="tests/ui/test_editor_evo_validation.cpp" bodystart="140" bodyend="157"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">//<sp/>test_editor_evo_validation.cpp<sp/>-<sp/>Phase<sp/>3.1:<sp/>Tests<sp/>de<sp/>validation<sp/>JSON<sp/>et<sp/>Evo-Devo</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d2/d21/_editor_panel_8h" kindref="compound">ui/EditorPanel.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d4/de0/_genome_evo_parser_8h" kindref="compound">core/evo/GenomeEvoParser.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>validation<sp/>JSON<sp/>de<sp/>base</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8" refid="de/d11/test__editor__evo__validation_8cpp_1a281f20f62367b97c2b6a60124380432a" refkind="member"><highlight class="normal"><ref refid="de/d11/test__editor__evo__validation_8cpp_1a281f20f62367b97c2b6a60124380432a" kindref="member">TEST</ref>(EditorEvoValidation,<sp/>ValidJSON)<sp/>{</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Utiliser<sp/>le<sp/>template<sp/>minimal<sp/>chargé<sp/>automatiquement</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>content<sp/>=<sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>();</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Le<sp/>template<sp/>minimal<sp/>devrait<sp/>être<sp/>parsable</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" kindref="member">phenolab::GenomeEvoParser::parseString</ref>(content);</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(...)<sp/>{</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Le<sp/>template<sp/>par<sp/>défaut<sp/>devrait<sp/>être<sp/>valide</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(result);</highlight></codeline>
+<codeline lineno="25"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>validation<sp/>JSON<sp/>invalide<sp/>(accolades<sp/>non<sp/>fermées)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="de/d11/test__editor__evo__validation_8cpp_1a41260b806fec4a690d04c2aa2733b8d9" refkind="member"><highlight class="normal"><ref refid="de/d11/test__editor__evo__validation_8cpp_1a281f20f62367b97c2b6a60124380432a" kindref="member">TEST</ref>(EditorEvoValidation,<sp/>InvalidJSONBraces)<sp/>{</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>invalidJSON<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({</highlight></codeline>
+<codeline lineno="32"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;meta&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="33"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;id&quot;:<sp/>&quot;test&quot;,</highlight></codeline>
+<codeline lineno="34"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;generation&quot;:<sp/>0</highlight></codeline>
+<codeline lineno="35"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="36"><highlight class="stringliteral">)&quot;;<sp/></highlight><highlight class="comment">//<sp/>Accolade<sp/>fermante<sp/>manquante</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(invalidJSON);</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" kindref="member">phenolab::GenomeEvoParser::parseString</ref>(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>());</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(...)<sp/>{</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="47" refid="de/d11/test__editor__evo__validation_8cpp_1a164d53c172e54e926474a76465f7045e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(result);</highlight></codeline>
+<codeline lineno="49"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>validation<sp/>JSON<sp/>invalide<sp/>(virgule<sp/>en<sp/>trop)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><ref refid="de/d11/test__editor__evo__validation_8cpp_1a281f20f62367b97c2b6a60124380432a" kindref="member">TEST</ref>(EditorEvoValidation,<sp/>InvalidJSONComma)<sp/>{</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>invalidJSON<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({</highlight></codeline>
+<codeline lineno="56"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;meta&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="57"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;id&quot;:<sp/>&quot;test&quot;,</highlight></codeline>
+<codeline lineno="58"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;generation&quot;:<sp/>0,</highlight></codeline>
+<codeline lineno="59"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="60"><highlight class="stringliteral">})&quot;;<sp/></highlight><highlight class="comment">//<sp/>Virgule<sp/>en<sp/>trop<sp/>avant<sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(invalidJSON);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="66" refid="de/d11/test__editor__evo__validation_8cpp_1ae735ba0443451eb68163a9c93aa6c167" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" kindref="member">phenolab::GenomeEvoParser::parseString</ref>(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>());</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(...)<sp/>{</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(result);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>structure<sp/>Evo-Devo<sp/>incomplète<sp/>(champs<sp/>manquants)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><ref refid="de/d11/test__editor__evo__validation_8cpp_1a281f20f62367b97c2b6a60124380432a" kindref="member">TEST</ref>(EditorEvoValidation,<sp/>IncompleteEvoDevoStructure)<sp/>{</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>incompleteJSON<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({</highlight></codeline>
+<codeline lineno="80"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;meta&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="81"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;id&quot;:<sp/>&quot;test&quot;</highlight></codeline>
+<codeline lineno="82"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="83"><highlight class="stringliteral">})&quot;;<sp/></highlight><highlight class="comment">//<sp/>Manque<sp/>tous<sp/>les<sp/>champs<sp/>requis</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="85" refid="de/d11/test__editor__evo__validation_8cpp_1a49c4994166361de44c8f3ebc567f971a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(incompleteJSON);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" kindref="member">phenolab::GenomeEvoParser::parseString</ref>(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>());</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(...)<sp/>{</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(result);</highlight></codeline>
+<codeline lineno="96"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>validation<sp/>avec<sp/>morphogène<sp/>-<sp/>teste<sp/>juste<sp/>que<sp/>le<sp/>mécanisme<sp/>fonctionne</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><ref refid="de/d11/test__editor__evo__validation_8cpp_1a281f20f62367b97c2b6a60124380432a" kindref="member">TEST</ref>(EditorEvoValidation,<sp/>InvalidMorphogen)<sp/>{</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Le<sp/>template<sp/>minimal<sp/>chargé<sp/>par<sp/>défaut<sp/>devrait<sp/>être<sp/>valide</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>content<sp/>=<sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>();</highlight></codeline>
+<codeline lineno="104" refid="de/d11/test__editor__evo__validation_8cpp_1acb317adcfd379e3492190d70a98608d9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Vérifier<sp/>que<sp/>le<sp/>contenu<sp/>par<sp/>défaut<sp/>est<sp/>parsable</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>parsed<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" kindref="member">phenolab::GenomeEvoParser::parseString</ref>(content);</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>parsed<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(...)<sp/>{</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>parsed<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(parsed);</highlight></codeline>
+<codeline lineno="115"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>callback<sp/>de<sp/>validation<sp/>personnalisé</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><ref refid="de/d11/test__editor__evo__validation_8cpp_1a281f20f62367b97c2b6a60124380432a" kindref="member">TEST</ref>(EditorEvoValidation,<sp/>CustomValidationCallback)<sp/>{</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>callbackCalled<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>callbackError;</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a76403d31a862555c75004c56be3d5157" kindref="member">setValidateCallback</ref>([&amp;callbackCalled,<sp/>&amp;callbackError](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref>,<sp/>std::string&amp;<sp/>error)<sp/>-&gt;<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>callbackCalled<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref>.find(</highlight><highlight class="stringliteral">&quot;forbidden&quot;</highlight><highlight class="normal">)<sp/>!=<sp/>std::string::npos)<sp/>{</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>error<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;Contenu<sp/>interdit<sp/>détecté&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>callbackError<sp/>=<sp/>error;</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="130" refid="de/d11/test__editor__evo__validation_8cpp_1aac9505f397254588e351d16b4d33dc26" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Simuler<sp/>une<sp/>validation<sp/>avec<sp/>contenu<sp/>interdit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>testContent<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({&quot;forbidden&quot;:<sp/>true})&quot;;</highlight></codeline>
+<codeline lineno="136"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>std::string<sp/>error;</highlight></codeline>
+<codeline lineno="137"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="138"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Ce<sp/>test<sp/>vérifie<sp/>juste<sp/>que<sp/>le<sp/>mécanisme<sp/>de<sp/>callback<sp/>fonctionne</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>On<sp/>ne<sp/>peut<sp/>pas<sp/>accéder<sp/>au<sp/>callback<sp/>directement,<sp/>donc<sp/>on<sp/>vérifie<sp/>juste<sp/>qu&apos;il<sp/>est<sp/>défini</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140" refid="de/d11/test__editor__evo__validation_8cpp_1a7796c8dfd345c69c1ae339fb86f536bc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>SUCCEED();</highlight></codeline>
+<codeline lineno="141"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>d&apos;erreur<sp/>avec<sp/>numéro<sp/>de<sp/>ligne</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><ref refid="de/d11/test__editor__evo__validation_8cpp_1a281f20f62367b97c2b6a60124380432a" kindref="member">TEST</ref>(EditorEvoValidation,<sp/>ErrorWithLineNumber)<sp/>{</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a708f5d06a9aa5f48bb772a44f19dcd16" kindref="member">setError</ref>(</highlight><highlight class="stringliteral">&quot;Erreur<sp/>à<sp/>la<sp/>ligne&quot;</highlight><highlight class="normal">,<sp/>10);</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Vérifier<sp/>que<sp/>l&apos;erreur<sp/>a<sp/>été<sp/>définie<sp/>(pas<sp/>d&apos;exception)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/>SUCCEED();</highlight></codeline>
+<codeline lineno="151"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>JSON<sp/>vide</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><ref refid="de/d11/test__editor__evo__validation_8cpp_1a281f20f62367b97c2b6a60124380432a" kindref="member">TEST</ref>(EditorEvoValidation,<sp/>EmptyJSON)<sp/>{</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">PhenoLab::EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(</highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>().empty())<sp/>{</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>genome<sp/>=<sp/><ref refid="d6/d45/classphenolab_1_1_genome_evo_parser_1aa1c3fd253a26f87f4f8f976c7775a1a7" kindref="member">phenolab::GenomeEvoParser::parseString</ref>(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>());</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(...)<sp/>{</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(result);</highlight></codeline>
+<codeline lineno="171"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/ui/test_editor_evo_validation.cpp"/>
+  </compounddef>
+</doxygen>

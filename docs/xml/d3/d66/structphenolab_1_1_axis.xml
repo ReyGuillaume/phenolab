@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d3/d66/structphenolab_1_1_axis" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::Axis</compoundname>
+    <includes refid="d7/d35/_genome_evo_8h" local="no">GenomeEvo.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d3/d66/structphenolab_1_1_axis_1a16b2a228213d83d37be144e7ffda94b4" prot="public" static="no" mutable="no">
+        <type><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref></type>
+        <definition>Vec3 phenolab::Axis::source</definition>
+        <argsstring></argsstring>
+        <name>source</name>
+        <qualifiedname>phenolab::Axis::source</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="41" column="10" bodyfile="src/core/evo/GenomeEvo.h" bodystart="41" bodyend="-1"/>
+        <referencedby refid="d3/d66/structphenolab_1_1_axis_1a58d703b2de4782d2b5ae18167d5fcd0e" compoundref="d7/d35/_genome_evo_8h" startline="44" endline="44">Axis</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a2fc5f0219de9d402efa9791bf55f2c19" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="37" endline="44">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d3/d66/structphenolab_1_1_axis_1a37b09b24de7fb82bdde793461e9050dc" prot="public" static="no" mutable="no">
+        <type><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref></type>
+        <definition>Vec3 phenolab::Axis::direction</definition>
+        <argsstring></argsstring>
+        <name>direction</name>
+        <qualifiedname>phenolab::Axis::direction</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="42" column="10" bodyfile="src/core/evo/GenomeEvo.h" bodystart="42" bodyend="-1"/>
+        <referencedby refid="d3/d66/structphenolab_1_1_axis_1a58d703b2de4782d2b5ae18167d5fcd0e" compoundref="d7/d35/_genome_evo_8h" startline="44" endline="44">Axis</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</referencedby>
+        <referencedby refid="d0/d6f/test__genomeevo__serialization_8cpp_1a263cf6857f2d9a786d6b381fee71160a" compoundref="d0/d6f/test__genomeevo__serialization_8cpp" startline="9" endline="117">createTestGenome</referencedby>
+        <referencedby refid="db/d31/classphenolab_1_1_genome_evo_1a540f2906f9aa55497a952a7afed62d6f" compoundref="dc/db0/_genome_evo_8cpp" startline="513" endline="684">phenolab::GenomeEvo::fromJson</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a22660810cd14b819fba3f17b5baad098" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="47" endline="56">TEST</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a2fc5f0219de9d402efa9791bf55f2c19" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="37" endline="44">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d3/d66/structphenolab_1_1_axis_1a58d703b2de4782d2b5ae18167d5fcd0e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::Axis::Axis</definition>
+        <argsstring>()</argsstring>
+        <name>Axis</name>
+        <qualifiedname>phenolab::Axis::Axis</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="44" column="5" bodyfile="src/core/evo/GenomeEvo.h" bodystart="44" bodyend="44"/>
+        <references refid="d3/d66/structphenolab_1_1_axis_1a37b09b24de7fb82bdde793461e9050dc" compoundref="d7/d35/_genome_evo_8h" startline="42">direction</references>
+        <references refid="d3/d66/structphenolab_1_1_axis_1a16b2a228213d83d37be144e7ffda94b4" compoundref="d7/d35/_genome_evo_8h" startline="41">source</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>phenolab::Axis</label>
+        <link refid="d3/d66/structphenolab_1_1_axis"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>direction</edgelabel>
+          <edgelabel>source</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>phenolab::Vec3</label>
+        <link refid="d1/d74/structphenolab_1_1_vec3"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/core/evo/GenomeEvo.h" line="40" column="1" bodyfile="src/core/evo/GenomeEvo.h" bodystart="40" bodyend="45"/>
+    <listofallmembers>
+      <member refid="d3/d66/structphenolab_1_1_axis_1a58d703b2de4782d2b5ae18167d5fcd0e" prot="public" virt="non-virtual"><scope>phenolab::Axis</scope><name>Axis</name></member>
+      <member refid="d3/d66/structphenolab_1_1_axis_1a37b09b24de7fb82bdde793461e9050dc" prot="public" virt="non-virtual"><scope>phenolab::Axis</scope><name>direction</name></member>
+      <member refid="d3/d66/structphenolab_1_1_axis_1a16b2a228213d83d37be144e7ffda94b4" prot="public" virt="non-virtual"><scope>phenolab::Axis</scope><name>source</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

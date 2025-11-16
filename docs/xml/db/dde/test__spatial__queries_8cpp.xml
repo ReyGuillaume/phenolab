@@ -1,0 +1,730 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="db/dde/test__spatial__queries_8cpp" kind="file" language="C++">
+    <compoundname>test_spatial_queries.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="d4/d0b/_embryo_8h" local="yes">../../src/core/evo/Embryo.h</includes>
+    <includes refid="dd/dcf/_cell_8h" local="yes">../../src/biology/Cell.h</includes>
+    <includes local="no">memory</includes>
+    <incdepgraph>
+      <node id="8">
+        <label>../../biology/Cell.h</label>
+        <link refid="dd/dcf/_cell_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>../../biology/Morphogen.h</label>
+        <link refid="d6/d2b/_morphogen_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>../../src/core/evo/Embryo.h</label>
+        <link refid="d4/d0b/_embryo_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>../core/evo/GenomeEvo.h</label>
+        <link refid="d7/d35/_genome_evo_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/biology/test_spatial_queries.cpp</label>
+        <link refid="db/dde/test__spatial__queries_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+      <node id="5">
+        <label>map</label>
+      </node>
+      <node id="6">
+        <label>memory</label>
+      </node>
+      <node id="11">
+        <label>nlohmann/json.hpp</label>
+      </node>
+      <node id="10">
+        <label>optional</label>
+      </node>
+      <node id="7">
+        <label>string</label>
+      </node>
+      <node id="4">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(SpatialQueriesTest, GetNeighborsNoNeighbors)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>SpatialQueriesTest</type>
+        </param>
+        <param>
+          <type>GetNeighborsNoNeighbors</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_spatial_queries.cpp" line="12" column="1" bodyfile="tests/biology/test_spatial_queries.cpp" bodystart="12" bodyend="27"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" compoundref="d7/d35/_genome_evo_8h" startline="239">phenolab::GenomeEvo::development</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a1b28745c0bcffb1825857ff8645d03d0" compoundref="d4/d0b/_embryo_8h" startline="30" endline="30">phenolab::Embryo::getCells</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1abf179fb6d939663c5e56bd6263fa3228" compoundref="d2/dfd/_embryo_8cpp" startline="347" endline="349">phenolab::Embryo::getNeighbors</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="d3/d3d/structphenolab_1_1_development_1accc6b87948f55aeea4c8a8ded555a9be" compoundref="d7/d35/_genome_evo_8h" startline="215">phenolab::Development::initialCells</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+      </memberdef>
+      <memberdef kind="function" id="db/dde/test__spatial__queries_8cpp_1aba5ef245f6690b7da3e2cbbdb0254407" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(SpatialQueriesTest, GetNeighborsSingleNeighbor)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>SpatialQueriesTest</type>
+        </param>
+        <param>
+          <type>GetNeighborsSingleNeighbor</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_spatial_queries.cpp" line="29" column="1" bodyfile="tests/biology/test_spatial_queries.cpp" bodystart="29" bodyend="46"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" compoundref="d2/dfd/_embryo_8cpp" startline="368" endline="370">phenolab::Embryo::addCell</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1abf179fb6d939663c5e56bd6263fa3228" compoundref="d2/dfd/_embryo_8cpp" startline="347" endline="349">phenolab::Embryo::getNeighbors</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+      </memberdef>
+      <memberdef kind="function" id="db/dde/test__spatial__queries_8cpp_1a2ba63e353852dc18a35f9700c3d7414e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(SpatialQueriesTest, GetNeighborsMultiple)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>SpatialQueriesTest</type>
+        </param>
+        <param>
+          <type>GetNeighborsMultiple</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_spatial_queries.cpp" line="48" column="1" bodyfile="tests/biology/test_spatial_queries.cpp" bodystart="48" bodyend="71"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" compoundref="d2/dfd/_embryo_8cpp" startline="368" endline="370">phenolab::Embryo::addCell</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1abf179fb6d939663c5e56bd6263fa3228" compoundref="d2/dfd/_embryo_8cpp" startline="347" endline="349">phenolab::Embryo::getNeighbors</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+      </memberdef>
+      <memberdef kind="function" id="db/dde/test__spatial__queries_8cpp_1af5ca58bae13cfdebe5200db64ec57fc7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(SpatialQueriesTest, GetNeighborsExcludesDistant)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>SpatialQueriesTest</type>
+        </param>
+        <param>
+          <type>GetNeighborsExcludesDistant</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_spatial_queries.cpp" line="73" column="1" bodyfile="tests/biology/test_spatial_queries.cpp" bodystart="73" bodyend="91"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" compoundref="d2/dfd/_embryo_8cpp" startline="368" endline="370">phenolab::Embryo::addCell</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1abf179fb6d939663c5e56bd6263fa3228" compoundref="d2/dfd/_embryo_8cpp" startline="347" endline="349">phenolab::Embryo::getNeighbors</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+      </memberdef>
+      <memberdef kind="function" id="db/dde/test__spatial__queries_8cpp_1aa163fd2a26c556489c29c42e4b5aa5dd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(SpatialQueriesTest, GetCellsInRadiusFromPoint)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>SpatialQueriesTest</type>
+        </param>
+        <param>
+          <type>GetCellsInRadiusFromPoint</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_spatial_queries.cpp" line="97" column="1" bodyfile="tests/biology/test_spatial_queries.cpp" bodystart="97" bodyend="116"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" compoundref="d2/dfd/_embryo_8cpp" startline="368" endline="370">phenolab::Embryo::addCell</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" compoundref="d2/dfd/_embryo_8cpp" startline="351" endline="362">phenolab::Embryo::getCellsInRadius</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+      </memberdef>
+      <memberdef kind="function" id="db/dde/test__spatial__queries_8cpp_1ad3179432b3b63922b2c6c610231f11b2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(SpatialQueriesTest, GetCellsInRadiusEmptyResult)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>SpatialQueriesTest</type>
+        </param>
+        <param>
+          <type>GetCellsInRadiusEmptyResult</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_spatial_queries.cpp" line="118" column="1" bodyfile="tests/biology/test_spatial_queries.cpp" bodystart="118" bodyend="132"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" compoundref="d2/dfd/_embryo_8cpp" startline="368" endline="370">phenolab::Embryo::addCell</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" compoundref="d2/dfd/_embryo_8cpp" startline="351" endline="362">phenolab::Embryo::getCellsInRadius</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+      </memberdef>
+      <memberdef kind="function" id="db/dde/test__spatial__queries_8cpp_1a7cf373967080887d920084925f76b52a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(SpatialQueriesTest, GetCellsInRadiusAllCells)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>SpatialQueriesTest</type>
+        </param>
+        <param>
+          <type>GetCellsInRadiusAllCells</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_spatial_queries.cpp" line="134" column="1" bodyfile="tests/biology/test_spatial_queries.cpp" bodystart="134" bodyend="151"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" compoundref="d2/dfd/_embryo_8cpp" startline="368" endline="370">phenolab::Embryo::addCell</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" compoundref="d2/dfd/_embryo_8cpp" startline="351" endline="362">phenolab::Embryo::getCellsInRadius</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+      </memberdef>
+      <memberdef kind="function" id="db/dde/test__spatial__queries_8cpp_1ac05a6b74b697c8f52e6e92f757ba0bb8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(SpatialQueriesTest, GetCellsInRadius3D)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>SpatialQueriesTest</type>
+        </param>
+        <param>
+          <type>GetCellsInRadius3D</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_spatial_queries.cpp" line="153" column="1" bodyfile="tests/biology/test_spatial_queries.cpp" bodystart="153" bodyend="178"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" compoundref="d2/dfd/_embryo_8cpp" startline="368" endline="370">phenolab::Embryo::addCell</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" compoundref="d2/dfd/_embryo_8cpp" startline="351" endline="362">phenolab::Embryo::getCellsInRadius</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+      </memberdef>
+      <memberdef kind="function" id="db/dde/test__spatial__queries_8cpp_1ad2444f708f801b1a7ebc1568e7ab366e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(SpatialQueriesTest, NeighborhoodUpdatesAfterStep)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>SpatialQueriesTest</type>
+        </param>
+        <param>
+          <type>NeighborhoodUpdatesAfterStep</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_spatial_queries.cpp" line="184" column="1" bodyfile="tests/biology/test_spatial_queries.cpp" bodystart="184" bodyend="203"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" compoundref="d7/d35/_genome_evo_8h" startline="239">phenolab::GenomeEvo::development</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a1b28745c0bcffb1825857ff8645d03d0" compoundref="d4/d0b/_embryo_8h" startline="30" endline="30">phenolab::Embryo::getCells</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="d3/d3d/structphenolab_1_1_development_1accc6b87948f55aeea4c8a8ded555a9be" compoundref="d7/d35/_genome_evo_8h" startline="215">phenolab::Development::initialCells</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" compoundref="d2/dfd/_embryo_8cpp" startline="86" endline="118">phenolab::Embryo::step</references>
+      </memberdef>
+      <memberdef kind="function" id="db/dde/test__spatial__queries_8cpp_1a0a91def07eb95b629ba799138a1b697b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(SpatialQueriesTest, NeighborConnectionsEstablished)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>SpatialQueriesTest</type>
+        </param>
+        <param>
+          <type>NeighborConnectionsEstablished</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_spatial_queries.cpp" line="205" column="1" bodyfile="tests/biology/test_spatial_queries.cpp" bodystart="205" bodyend="227"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" compoundref="d7/d35/_genome_evo_8h" startline="239">phenolab::GenomeEvo::development</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a1b28745c0bcffb1825857ff8645d03d0" compoundref="d4/d0b/_embryo_8h" startline="30" endline="30">phenolab::Embryo::getCells</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="d3/d3d/structphenolab_1_1_development_1accc6b87948f55aeea4c8a8ded555a9be" compoundref="d7/d35/_genome_evo_8h" startline="215">phenolab::Development::initialCells</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" compoundref="d7/d35/_genome_evo_8h" startline="237">phenolab::GenomeEvo::mechanics</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1af58256c2719a9bc4986537b44796e842" compoundref="d7/d35/_genome_evo_8h" startline="140">phenolab::Mechanics::restLength</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" compoundref="d2/dfd/_embryo_8cpp" startline="86" endline="118">phenolab::Embryo::step</references>
+      </memberdef>
+      <memberdef kind="function" id="db/dde/test__spatial__queries_8cpp_1ae88868921123d4d74765b2ec7f4fa281" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(SpatialQueriesTest, DistanceCalculation)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>SpatialQueriesTest</type>
+        </param>
+        <param>
+          <type>DistanceCalculation</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_spatial_queries.cpp" line="233" column="1" bodyfile="tests/biology/test_spatial_queries.cpp" bodystart="233" bodyend="254"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" compoundref="d2/dfd/_embryo_8cpp" startline="368" endline="370">phenolab::Embryo::addCell</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1abf179fb6d939663c5e56bd6263fa3228" compoundref="d2/dfd/_embryo_8cpp" startline="347" endline="349">phenolab::Embryo::getNeighbors</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+      </memberdef>
+      <memberdef kind="function" id="db/dde/test__spatial__queries_8cpp_1a19d104e3b59402730875eea467344fc1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(SpatialQueriesTest, SphericalQuery)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>SpatialQueriesTest</type>
+        </param>
+        <param>
+          <type>SphericalQuery</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_spatial_queries.cpp" line="256" column="1" bodyfile="tests/biology/test_spatial_queries.cpp" bodystart="256" bodyend="282"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" compoundref="d2/dfd/_embryo_8cpp" startline="368" endline="370">phenolab::Embryo::addCell</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" compoundref="d2/dfd/_embryo_8cpp" startline="351" endline="362">phenolab::Embryo::getCellsInRadius</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+      </memberdef>
+      <memberdef kind="function" id="db/dde/test__spatial__queries_8cpp_1a92b15841ca5e522d108603839855d645" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(SpatialQueriesTest, QueryManyClls)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>SpatialQueriesTest</type>
+        </param>
+        <param>
+          <type>QueryManyClls</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_spatial_queries.cpp" line="288" column="1" bodyfile="tests/biology/test_spatial_queries.cpp" bodystart="288" bodyend="309"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" compoundref="d2/dfd/_embryo_8cpp" startline="368" endline="370">phenolab::Embryo::addCell</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" compoundref="d2/dfd/_embryo_8cpp" startline="351" endline="362">phenolab::Embryo::getCellsInRadius</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d4/d0b/_embryo_8h" kindref="compound">../../src/core/evo/Embryo.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="dd/dcf/_cell_8h" kindref="compound">../../src/biology/Cell.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;memory&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref>;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="comment">//<sp/>GetNeighbors<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" refkind="member"><highlight class="normal"><ref refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" kindref="member">TEST</ref>(SpatialQueriesTest,<sp/>GetNeighborsNoNeighbors)<sp/>{</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/d3d/structphenolab_1_1_development" kindref="compound">Development</ref><sp/>dev;<sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" kindref="member">development</ref>)<sp/>dev<sp/>=<sp/>*genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" kindref="member">development</ref>;<sp/>dev.<ref refid="d3/d3d/structphenolab_1_1_development_1accc6b87948f55aeea4c8a8ded555a9be" kindref="member">initialCells</ref><sp/>=<sp/>1;<sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" kindref="member">development</ref><sp/>=<sp/>dev;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryo(genome);</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cells<sp/>=<sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a1b28745c0bcffb1825857ff8645d03d0" kindref="member">getCells</ref>();</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/>ASSERT_EQ(cells.size(),<sp/>1);</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Query<sp/>with<sp/>small<sp/>radius<sp/>-<sp/>should<sp/>find<sp/>only<sp/>itself</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>neighbors<sp/>=<sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1abf179fb6d939663c5e56bd6263fa3228" kindref="member">getNeighbors</ref>(*cells[0],<sp/>0.1f);</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(neighbors.size(),<sp/>1);</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(neighbors[0]-&gt;getId(),<sp/>cells[0]-&gt;getId());</highlight></codeline>
+<codeline lineno="27"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="db/dde/test__spatial__queries_8cpp_1aba5ef245f6690b7da3e2cbbdb0254407" refkind="member"><highlight class="normal"><ref refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" kindref="member">TEST</ref>(SpatialQueriesTest,<sp/>GetNeighborsSingleNeighbor)<sp/>{</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryo(genome);</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Add<sp/>two<sp/>cells<sp/>close<sp/>together</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell1<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell2<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0.5f,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell1);</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell2);</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Query<sp/>with<sp/>radius<sp/>that<sp/>includes<sp/>both</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>neighbors<sp/>=<sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1abf179fb6d939663c5e56bd6263fa3228" kindref="member">getNeighbors</ref>(*cell1,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(neighbors.size(),<sp/>2);</highlight></codeline>
+<codeline lineno="46"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="db/dde/test__spatial__queries_8cpp_1a2ba63e353852dc18a35f9700c3d7414e" refkind="member"><highlight class="normal"><ref refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" kindref="member">TEST</ref>(SpatialQueriesTest,<sp/>GetNeighborsMultiple)<sp/>{</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryo(genome);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Create<sp/>center<sp/>cell<sp/>and<sp/>4<sp/>neighbors</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>center<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>north<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>1,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>south<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>-1,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>east<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(1,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>west<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(-1,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(center);</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(north);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(south);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(east);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(west);</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Query<sp/>with<sp/>radius<sp/>1.5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>neighbors<sp/>=<sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1abf179fb6d939663c5e56bd6263fa3228" kindref="member">getNeighbors</ref>(*center,<sp/>1.5f);</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(neighbors.size(),<sp/>5);<sp/></highlight><highlight class="comment">//<sp/>Center<sp/>+<sp/>4<sp/>neighbors</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73" refid="db/dde/test__spatial__queries_8cpp_1af5ca58bae13cfdebe5200db64ec57fc7" refkind="member"><highlight class="normal"><ref refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" kindref="member">TEST</ref>(SpatialQueriesTest,<sp/>GetNeighborsExcludesDistant)<sp/>{</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryo(genome);</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell1<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell2<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0.5f,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell3<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(10.0f,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);<sp/></highlight><highlight class="comment">//<sp/>Far<sp/>away</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell1);</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell2);</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell3);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Query<sp/>with<sp/>small<sp/>radius</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>neighbors<sp/>=<sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1abf179fb6d939663c5e56bd6263fa3228" kindref="member">getNeighbors</ref>(*cell1,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(neighbors.size(),<sp/>2);<sp/></highlight><highlight class="comment">//<sp/>Only<sp/>cell1<sp/>and<sp/>cell2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="comment">//<sp/>GetCellsInRadius<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight></codeline>
+<codeline lineno="97" refid="db/dde/test__spatial__queries_8cpp_1aa163fd2a26c556489c29c42e4b5aa5dd" refkind="member"><highlight class="normal"><ref refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" kindref="member">TEST</ref>(SpatialQueriesTest,<sp/>GetCellsInRadiusFromPoint)<sp/>{</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryo(genome);</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell1<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell2<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(1,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell3<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(2,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell1);</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell2);</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell3);</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Query<sp/>from<sp/>origin<sp/>with<sp/>radius<sp/>1.5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>queryPoint(0,<sp/>0,<sp/>0);</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cells<sp/>=<sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" kindref="member">getCellsInRadius</ref>(queryPoint,<sp/>1.5f);</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cells.size(),<sp/>2);<sp/></highlight><highlight class="comment">//<sp/>cell1<sp/>and<sp/>cell2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118" refid="db/dde/test__spatial__queries_8cpp_1ad3179432b3b63922b2c6c610231f11b2" refkind="member"><highlight class="normal"><ref refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" kindref="member">TEST</ref>(SpatialQueriesTest,<sp/>GetCellsInRadiusEmptyResult)<sp/>{</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryo(genome);</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell);</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Query<sp/>far<sp/>away</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>queryPoint(100,<sp/>100,<sp/>100);</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cells<sp/>=<sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" kindref="member">getCellsInRadius</ref>(queryPoint,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cells.size(),<sp/>0);</highlight></codeline>
+<codeline lineno="132"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight></codeline>
+<codeline lineno="134" refid="db/dde/test__spatial__queries_8cpp_1a7cf373967080887d920084925f76b52a" refkind="member"><highlight class="normal"><ref refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" kindref="member">TEST</ref>(SpatialQueriesTest,<sp/>GetCellsInRadiusAllCells)<sp/>{</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryo(genome);</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Add<sp/>cells<sp/>in<sp/>a<sp/>small<sp/>cluster</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>5;<sp/>++i)<sp/>{</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(i<sp/>*<sp/>0.1f,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell);</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Query<sp/>with<sp/>large<sp/>radius</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>queryPoint(0,<sp/>0,<sp/>0);</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cells<sp/>=<sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" kindref="member">getCellsInRadius</ref>(queryPoint,<sp/>10.0f);</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cells.size(),<sp/>5);</highlight></codeline>
+<codeline lineno="151"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight></codeline>
+<codeline lineno="153" refid="db/dde/test__spatial__queries_8cpp_1ac05a6b74b697c8f52e6e92f757ba0bb8" refkind="member"><highlight class="normal"><ref refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" kindref="member">TEST</ref>(SpatialQueriesTest,<sp/>GetCellsInRadius3D)<sp/>{</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryo(genome);</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Create<sp/>3D<sp/>distribution</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell1<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell2<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(1,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell3<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>1,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell4<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>1),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell5<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(2,<sp/>2,<sp/>2),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);<sp/></highlight><highlight class="comment">//<sp/>Far<sp/>corner</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell1);</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell2);</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell3);</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell4);</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell5);</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Query<sp/>from<sp/>origin</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>queryPoint(0,<sp/>0,<sp/>0);</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cells<sp/>=<sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" kindref="member">getCellsInRadius</ref>(queryPoint,<sp/>1.5f);</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Should<sp/>include<sp/>first<sp/>4<sp/>cells,<sp/>exclude<sp/>cell5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cells.size(),<sp/>4);</highlight></codeline>
+<codeline lineno="178"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight></codeline>
+<codeline lineno="180"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Neighborhood<sp/>Update<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="182"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="183"><highlight class="normal"></highlight></codeline>
+<codeline lineno="184" refid="db/dde/test__spatial__queries_8cpp_1ad2444f708f801b1a7ebc1568e7ab366e" refkind="member"><highlight class="normal"><ref refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" kindref="member">TEST</ref>(SpatialQueriesTest,<sp/>NeighborhoodUpdatesAfterStep)<sp/>{</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/d3d/structphenolab_1_1_development" kindref="compound">Development</ref><sp/>dev;<sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" kindref="member">development</ref>)<sp/>dev<sp/>=<sp/>*genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" kindref="member">development</ref>;<sp/>dev.<ref refid="d3/d3d/structphenolab_1_1_development_1accc6b87948f55aeea4c8a8ded555a9be" kindref="member">initialCells</ref><sp/>=<sp/>2;<sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" kindref="member">development</ref><sp/>=<sp/>dev;</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryo(genome);</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cells<sp/>=<sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a1b28745c0bcffb1825857ff8645d03d0" kindref="member">getCells</ref>();</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/>ASSERT_EQ(cells.size(),<sp/>2);</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Initial<sp/>step<sp/>should<sp/>update<sp/>neighborhoods</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" kindref="member">step</ref>(1.0f);</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Check<sp/>that<sp/>cells<sp/>have<sp/>neighbors</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>neighbors<sp/>=<sp/>cells[0]-&gt;getNeighbors();</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Depending<sp/>on<sp/>initial<sp/>positions,<sp/>they<sp/>might<sp/>be<sp/>neighbors</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>This<sp/>tests<sp/>that<sp/>the<sp/>mechanism<sp/>works</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GE(neighbors.size(),<sp/>0);</highlight></codeline>
+<codeline lineno="203"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"></highlight></codeline>
+<codeline lineno="205" refid="db/dde/test__spatial__queries_8cpp_1a0a91def07eb95b629ba799138a1b697b" refkind="member"><highlight class="normal"><ref refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" kindref="member">TEST</ref>(SpatialQueriesTest,<sp/>NeighborConnectionsEstablished)<sp/>{</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="209"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Set<sp/>mechanics<sp/>with<sp/>small<sp/>rest<sp/>length</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1af58256c2719a9bc4986537b44796e842" kindref="member">restLength</ref><sp/>=<sp/>0.5f;</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/d3d/structphenolab_1_1_development" kindref="compound">Development</ref><sp/>dev;<sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" kindref="member">development</ref>)<sp/>dev<sp/>=<sp/>*genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" kindref="member">development</ref>;<sp/>dev.<ref refid="d3/d3d/structphenolab_1_1_development_1accc6b87948f55aeea4c8a8ded555a9be" kindref="member">initialCells</ref><sp/>=<sp/>3;<sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" kindref="member">development</ref><sp/>=<sp/>dev;</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryo(genome);</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Step<sp/>to<sp/>update<sp/>neighborhoods</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" kindref="member">step</ref>(1.0f);</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cells<sp/>=<sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a1b28745c0bcffb1825857ff8645d03d0" kindref="member">getCells</ref>();</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Check<sp/>that<sp/>at<sp/>least<sp/>some<sp/>cells<sp/>have<sp/>neighbors</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>totalNeighborCount<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>cell<sp/>:<sp/>cells)<sp/>{</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>totalNeighborCount<sp/>+=<sp/>cell-&gt;getNeighbors().size();</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(totalNeighborCount,<sp/>0);</highlight></codeline>
+<codeline lineno="227"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"></highlight></codeline>
+<codeline lineno="229"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="230"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Distance<sp/>Queries<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="231"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight></codeline>
+<codeline lineno="233" refid="db/dde/test__spatial__queries_8cpp_1ae88868921123d4d74765b2ec7f4fa281" refkind="member"><highlight class="normal"><ref refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" kindref="member">TEST</ref>(SpatialQueriesTest,<sp/>DistanceCalculation)<sp/>{</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryo(genome);</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell1<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell2<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(3,<sp/>4,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);<sp/></highlight><highlight class="comment">//<sp/>Distance<sp/>=<sp/>5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell1);</highlight></codeline>
+<codeline lineno="243"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell2);</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="245"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Query<sp/>with<sp/>radius<sp/>exactly<sp/>5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="246"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>neighbors<sp/>=<sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1abf179fb6d939663c5e56bd6263fa3228" kindref="member">getNeighbors</ref>(*cell1,<sp/>5.0f);</highlight></codeline>
+<codeline lineno="247"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(neighbors.size(),<sp/>2);<sp/></highlight><highlight class="comment">//<sp/>Both<sp/>cells</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="249"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="250"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Query<sp/>with<sp/>radius<sp/>&lt;<sp/>5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/><sp/><sp/>neighbors<sp/>=<sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1abf179fb6d939663c5e56bd6263fa3228" kindref="member">getNeighbors</ref>(*cell1,<sp/>4.9f);</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(neighbors.size(),<sp/>1);<sp/></highlight><highlight class="comment">//<sp/>Only<sp/>cell1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="254"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="255"><highlight class="normal"></highlight></codeline>
+<codeline lineno="256" refid="db/dde/test__spatial__queries_8cpp_1a19d104e3b59402730875eea467344fc1" refkind="member"><highlight class="normal"><ref refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" kindref="member">TEST</ref>(SpatialQueriesTest,<sp/>SphericalQuery)<sp/>{</highlight></codeline>
+<codeline lineno="257"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="258"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="259"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="260"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryo(genome);</highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="262"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Create<sp/>cells<sp/>in<sp/>a<sp/>spherical<sp/>pattern</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="263"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>center<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="264"><highlight class="normal"><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(center);</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="266"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Add<sp/>6<sp/>cells<sp/>at<sp/>distance<sp/>1.0<sp/>on<sp/>each<sp/>axis</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;Vec3&gt;<sp/>positions<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(1,<sp/>0,<sp/>0),<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(-1,<sp/>0,<sp/>0),</highlight></codeline>
+<codeline lineno="269"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>1,<sp/>0),<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>-1,<sp/>0),</highlight></codeline>
+<codeline lineno="270"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>1),<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>-1)</highlight></codeline>
+<codeline lineno="271"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="272"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="273"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>pos<sp/>:<sp/>positions)<sp/>{</highlight></codeline>
+<codeline lineno="274"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell<sp/>=<sp/>std::make_shared&lt;Cell&gt;(pos,<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="275"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell);</highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="277"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="278"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Query<sp/>with<sp/>radius<sp/>1.0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="279"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cells<sp/>=<sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" kindref="member">getCellsInRadius</ref>(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0),<sp/>1.0f);</highlight></codeline>
+<codeline lineno="280"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="281"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cells.size(),<sp/>7);<sp/></highlight><highlight class="comment">//<sp/>Center<sp/>+<sp/>6<sp/>neighbors</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="282"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"></highlight></codeline>
+<codeline lineno="284"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="285"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Performance<sp/>Test<sp/>(basic)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="286"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="287"><highlight class="normal"></highlight></codeline>
+<codeline lineno="288" refid="db/dde/test__spatial__queries_8cpp_1a92b15841ca5e522d108603839855d645" refkind="member"><highlight class="normal"><ref refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" kindref="member">TEST</ref>(SpatialQueriesTest,<sp/>QueryManyClls)<sp/>{</highlight></codeline>
+<codeline lineno="289"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="290"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="291"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="292"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryo(genome);</highlight></codeline>
+<codeline lineno="293"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="294"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Add<sp/>100<sp/>cells</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="295"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>100;<sp/>++i)<sp/>{</highlight></codeline>
+<codeline lineno="296"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>x<sp/>=<sp/>(i<sp/>%<sp/>10)<sp/>*<sp/>1.0f;</highlight></codeline>
+<codeline lineno="297"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>y<sp/>=<sp/>(i<sp/>/<sp/>10)<sp/>*<sp/>1.0f;</highlight></codeline>
+<codeline lineno="298"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(x,<sp/>y,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="299"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell);</highlight></codeline>
+<codeline lineno="300"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="301"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="302"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Query<sp/>should<sp/>complete<sp/>quickly</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="303"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>queryPoint(5,<sp/>5,<sp/>0);</highlight></codeline>
+<codeline lineno="304"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cells<sp/>=<sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" kindref="member">getCellsInRadius</ref>(queryPoint,<sp/>2.0f);</highlight></codeline>
+<codeline lineno="305"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="306"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Should<sp/>find<sp/>cells<sp/>in<sp/>2-unit<sp/>radius</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="307"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(cells.size(),<sp/>0);</highlight></codeline>
+<codeline lineno="308"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_LT(cells.size(),<sp/>100);</highlight></codeline>
+<codeline lineno="309"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/biology/test_spatial_queries.cpp"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,1141 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="de/d32/classphenolab_1_1_input_manager" kind="class" language="C++" prot="public">
+    <compoundname>phenolab::InputManager</compoundname>
+    <includes refid="da/d09/_input_manager_8h" local="no">InputManager.h</includes>
+    <sectiondef kind="public-type">
+      <memberdef kind="enum" id="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>MouseButton</name>
+        <qualifiedname>phenolab::InputManager::MouseButton</qualifiedname>
+        <enumvalue id="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" prot="public">
+          <name>Left</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847ab1ca34f82e83c52b010f86955f264e05" prot="public">
+          <name>Middle</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a92b09c7c48c520c3c55e497875da437c" prot="public">
+          <name>Right</name>
+          <initializer>= 2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Mouse button enumeration. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="19" column="5" bodyfile="src/renderer/InputManager.h" bodystart="19" bodyend="23"/>
+      </memberdef>
+      <memberdef kind="enum" id="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36d" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>ControlMode</name>
+        <qualifiedname>phenolab::InputManager::ControlMode</qualifiedname>
+        <enumvalue id="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" prot="public">
+          <name>None</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da8d2de5368588552fbae54044ac5c7b3d" prot="public">
+          <name>Rotate</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36daf6d4a17b27da35c2d90ce13801f36782" prot="public">
+          <name>Pan</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da4252b72e6ebcd4d4b4c2e46a786f03d2" prot="public">
+          <name>Zoom</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Control mode enumeration. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="28" column="5" bodyfile="src/renderer/InputManager.h" bodystart="28" bodyend="33"/>
+      </memberdef>
+      <memberdef kind="typedef" id="de/d32/classphenolab_1_1_input_manager_1a88b53cd1059384e8dd514c59d50d683d" prot="public" static="no">
+        <type>std::function&lt; void(double deltaAzimuth, double deltaElevation)&gt;</type>
+        <definition>using phenolab::InputManager::RotateCallback =  std::function&lt;void(double deltaAzimuth, double deltaElevation)&gt;</definition>
+        <argsstring></argsstring>
+        <name>RotateCallback</name>
+        <qualifiedname>phenolab::InputManager::RotateCallback</qualifiedname>
+        <briefdescription>
+<para>Callback types for camera controls. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="38" column="5" bodyfile="src/renderer/InputManager.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="de/d32/classphenolab_1_1_input_manager_1aff0637dc06d04e88eb45a60ca38cb95d" prot="public" static="no">
+        <type>std::function&lt; void(double delta)&gt;</type>
+        <definition>using phenolab::InputManager::ZoomCallback =  std::function&lt;void(double delta)&gt;</definition>
+        <argsstring></argsstring>
+        <name>ZoomCallback</name>
+        <qualifiedname>phenolab::InputManager::ZoomCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="39" column="5" bodyfile="src/renderer/InputManager.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="de/d32/classphenolab_1_1_input_manager_1a7f2e609fbb24c4a1c53e7ea0b0bc82b8" prot="public" static="no">
+        <type>std::function&lt; void(double deltaX, double deltaY)&gt;</type>
+        <definition>using phenolab::InputManager::PanCallback =  std::function&lt;void(double deltaX, double deltaY)&gt;</definition>
+        <argsstring></argsstring>
+        <name>PanCallback</name>
+        <qualifiedname>phenolab::InputManager::PanCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="40" column="5" bodyfile="src/renderer/InputManager.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="de/d32/classphenolab_1_1_input_manager_1aae5f0aac607f24fb5b6c1e4443aa6fe8" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool phenolab::InputManager::leftButtonDown_</definition>
+        <argsstring></argsstring>
+        <name>leftButtonDown_</name>
+        <qualifiedname>phenolab::InputManager::leftButtonDown_</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="169" column="10" bodyfile="src/renderer/InputManager.h" bodystart="169" bodyend="-1"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a56772446ad69504b2a006770325eb0c8" compoundref="d3/dee/_input_manager_8cpp" startline="8" endline="31">onMouseButtonDown</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a5bce5c9f88c0ce8c7850b075da2dd70d" compoundref="d3/dee/_input_manager_8cpp" startline="33" endline="54">onMouseButtonUp</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a4d33d100125ec9da046ecdf4a76b3af9" compoundref="d3/dee/_input_manager_8cpp" startline="123" endline="130">reset</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a3d720fc40aaf162a5d97c1fb93c80fc3" compoundref="d3/dee/_input_manager_8cpp" startline="109" endline="121">setViewportFocused</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a6ce210f50a3f959982f454e20624c86f" compoundref="d3/dee/_input_manager_8cpp" startline="132" endline="143">updateControlMode</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="de/d32/classphenolab_1_1_input_manager_1a8987931c0920dc54aed60fa3aa5221da" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool phenolab::InputManager::middleButtonDown_</definition>
+        <argsstring></argsstring>
+        <name>middleButtonDown_</name>
+        <qualifiedname>phenolab::InputManager::middleButtonDown_</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="170" column="10" bodyfile="src/renderer/InputManager.h" bodystart="170" bodyend="-1"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a56772446ad69504b2a006770325eb0c8" compoundref="d3/dee/_input_manager_8cpp" startline="8" endline="31">onMouseButtonDown</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a5bce5c9f88c0ce8c7850b075da2dd70d" compoundref="d3/dee/_input_manager_8cpp" startline="33" endline="54">onMouseButtonUp</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a4d33d100125ec9da046ecdf4a76b3af9" compoundref="d3/dee/_input_manager_8cpp" startline="123" endline="130">reset</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a3d720fc40aaf162a5d97c1fb93c80fc3" compoundref="d3/dee/_input_manager_8cpp" startline="109" endline="121">setViewportFocused</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a6ce210f50a3f959982f454e20624c86f" compoundref="d3/dee/_input_manager_8cpp" startline="132" endline="143">updateControlMode</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="de/d32/classphenolab_1_1_input_manager_1aafde5f480a70e0a8804ce240fcb3ae90" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool phenolab::InputManager::rightButtonDown_</definition>
+        <argsstring></argsstring>
+        <name>rightButtonDown_</name>
+        <qualifiedname>phenolab::InputManager::rightButtonDown_</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="171" column="10" bodyfile="src/renderer/InputManager.h" bodystart="171" bodyend="-1"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a56772446ad69504b2a006770325eb0c8" compoundref="d3/dee/_input_manager_8cpp" startline="8" endline="31">onMouseButtonDown</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a5bce5c9f88c0ce8c7850b075da2dd70d" compoundref="d3/dee/_input_manager_8cpp" startline="33" endline="54">onMouseButtonUp</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a4d33d100125ec9da046ecdf4a76b3af9" compoundref="d3/dee/_input_manager_8cpp" startline="123" endline="130">reset</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a3d720fc40aaf162a5d97c1fb93c80fc3" compoundref="d3/dee/_input_manager_8cpp" startline="109" endline="121">setViewportFocused</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="de/d32/classphenolab_1_1_input_manager_1a85da449a068973e412fe8e46bc15cc3d" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool phenolab::InputManager::shiftPressed_</definition>
+        <argsstring></argsstring>
+        <name>shiftPressed_</name>
+        <qualifiedname>phenolab::InputManager::shiftPressed_</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="172" column="10" bodyfile="src/renderer/InputManager.h" bodystart="172" bodyend="-1"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a56772446ad69504b2a006770325eb0c8" compoundref="d3/dee/_input_manager_8cpp" startline="8" endline="31">onMouseButtonDown</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a4d33d100125ec9da046ecdf4a76b3af9" compoundref="d3/dee/_input_manager_8cpp" startline="123" endline="130">reset</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a3d720fc40aaf162a5d97c1fb93c80fc3" compoundref="d3/dee/_input_manager_8cpp" startline="109" endline="121">setViewportFocused</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a6ce210f50a3f959982f454e20624c86f" compoundref="d3/dee/_input_manager_8cpp" startline="132" endline="143">updateControlMode</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="de/d32/classphenolab_1_1_input_manager_1a3fe528edb8d808dcc5450c44c3944557" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double phenolab::InputManager::lastMouseX_</definition>
+        <argsstring></argsstring>
+        <name>lastMouseX_</name>
+        <qualifiedname>phenolab::InputManager::lastMouseX_</qualifiedname>
+        <initializer>= 0.0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="175" column="12" bodyfile="src/renderer/InputManager.h" bodystart="175" bodyend="-1"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a56772446ad69504b2a006770325eb0c8" compoundref="d3/dee/_input_manager_8cpp" startline="8" endline="31">onMouseButtonDown</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a93e0a2f33978d7546f7943e72f94120e" compoundref="d3/dee/_input_manager_8cpp" startline="56" endline="91">onMouseMove</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="de/d32/classphenolab_1_1_input_manager_1a84969728c537b06d9dbacbb552a2b968" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double phenolab::InputManager::lastMouseY_</definition>
+        <argsstring></argsstring>
+        <name>lastMouseY_</name>
+        <qualifiedname>phenolab::InputManager::lastMouseY_</qualifiedname>
+        <initializer>= 0.0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="176" column="12" bodyfile="src/renderer/InputManager.h" bodystart="176" bodyend="-1"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a56772446ad69504b2a006770325eb0c8" compoundref="d3/dee/_input_manager_8cpp" startline="8" endline="31">onMouseButtonDown</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a93e0a2f33978d7546f7943e72f94120e" compoundref="d3/dee/_input_manager_8cpp" startline="56" endline="91">onMouseMove</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="de/d32/classphenolab_1_1_input_manager_1af0b3dd314242eb192c3a84496378e8f5" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool phenolab::InputManager::hasLastPosition_</definition>
+        <argsstring></argsstring>
+        <name>hasLastPosition_</name>
+        <qualifiedname>phenolab::InputManager::hasLastPosition_</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="177" column="10" bodyfile="src/renderer/InputManager.h" bodystart="177" bodyend="-1"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a56772446ad69504b2a006770325eb0c8" compoundref="d3/dee/_input_manager_8cpp" startline="8" endline="31">onMouseButtonDown</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a5bce5c9f88c0ce8c7850b075da2dd70d" compoundref="d3/dee/_input_manager_8cpp" startline="33" endline="54">onMouseButtonUp</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a93e0a2f33978d7546f7943e72f94120e" compoundref="d3/dee/_input_manager_8cpp" startline="56" endline="91">onMouseMove</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a4d33d100125ec9da046ecdf4a76b3af9" compoundref="d3/dee/_input_manager_8cpp" startline="123" endline="130">reset</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a3d720fc40aaf162a5d97c1fb93c80fc3" compoundref="d3/dee/_input_manager_8cpp" startline="109" endline="121">setViewportFocused</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="de/d32/classphenolab_1_1_input_manager_1ab2659034293883027909d7229566cbea" prot="private" static="no" mutable="no">
+        <type><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36d" kindref="member">ControlMode</ref></type>
+        <definition>ControlMode phenolab::InputManager::mode_</definition>
+        <argsstring></argsstring>
+        <name>mode_</name>
+        <qualifiedname>phenolab::InputManager::mode_</qualifiedname>
+        <initializer>= <ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" kindref="member">ControlMode::None</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="180" column="17" bodyfile="src/renderer/InputManager.h" bodystart="180" bodyend="-1"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a86caf0c8d8582b32e959be7874e08849" compoundref="da/d09/_input_manager_8h" startline="106" endline="106">getControlMode</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a93e0a2f33978d7546f7943e72f94120e" compoundref="d3/dee/_input_manager_8cpp" startline="56" endline="91">onMouseMove</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a4d33d100125ec9da046ecdf4a76b3af9" compoundref="d3/dee/_input_manager_8cpp" startline="123" endline="130">reset</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a6ce210f50a3f959982f454e20624c86f" compoundref="d3/dee/_input_manager_8cpp" startline="132" endline="143">updateControlMode</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="de/d32/classphenolab_1_1_input_manager_1a14553303bac0ab4be92d0c835bff823b" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool phenolab::InputManager::viewportFocused_</definition>
+        <argsstring></argsstring>
+        <name>viewportFocused_</name>
+        <qualifiedname>phenolab::InputManager::viewportFocused_</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="181" column="10" bodyfile="src/renderer/InputManager.h" bodystart="181" bodyend="-1"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1acfc6488f287a362b7e96f68859601524" compoundref="da/d09/_input_manager_8h" startline="100" endline="100">isViewportFocused</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a93e0a2f33978d7546f7943e72f94120e" compoundref="d3/dee/_input_manager_8cpp" startline="56" endline="91">onMouseMove</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a3ae89b32b22b009b0b9a28316d5791cf" compoundref="d3/dee/_input_manager_8cpp" startline="93" endline="107">onMouseScroll</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a3d720fc40aaf162a5d97c1fb93c80fc3" compoundref="d3/dee/_input_manager_8cpp" startline="109" endline="121">setViewportFocused</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="de/d32/classphenolab_1_1_input_manager_1aea47e91598c080b03ccccb73d348027f" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double phenolab::InputManager::rotateSensitivity_</definition>
+        <argsstring></argsstring>
+        <name>rotateSensitivity_</name>
+        <qualifiedname>phenolab::InputManager::rotateSensitivity_</qualifiedname>
+        <initializer>= 0.5</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="184" column="12" bodyfile="src/renderer/InputManager.h" bodystart="184" bodyend="-1"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a9f6b6cf56651bff9330fe220ca596ee3" compoundref="da/d09/_input_manager_8h" startline="148" endline="148">getRotateSensitivity</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a93e0a2f33978d7546f7943e72f94120e" compoundref="d3/dee/_input_manager_8cpp" startline="56" endline="91">onMouseMove</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1af73176f805cd8defc818ac6f189a7dc6" compoundref="da/d09/_input_manager_8h" startline="130" endline="130">setRotateSensitivity</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="de/d32/classphenolab_1_1_input_manager_1a712b1fb6fe2e8b882b6872348a952549" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double phenolab::InputManager::zoomSensitivity_</definition>
+        <argsstring></argsstring>
+        <name>zoomSensitivity_</name>
+        <qualifiedname>phenolab::InputManager::zoomSensitivity_</qualifiedname>
+        <initializer>= 0.1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="185" column="12" bodyfile="src/renderer/InputManager.h" bodystart="185" bodyend="-1"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a00bb3f123c563b14c96df89289341128" compoundref="da/d09/_input_manager_8h" startline="154" endline="154">getZoomSensitivity</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a3ae89b32b22b009b0b9a28316d5791cf" compoundref="d3/dee/_input_manager_8cpp" startline="93" endline="107">onMouseScroll</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a96fe9339eb31ba3e99056c7430eb69b8" compoundref="da/d09/_input_manager_8h" startline="136" endline="136">setZoomSensitivity</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="de/d32/classphenolab_1_1_input_manager_1abf57904a8a18795bf9b920dabb7624ef" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double phenolab::InputManager::panSensitivity_</definition>
+        <argsstring></argsstring>
+        <name>panSensitivity_</name>
+        <qualifiedname>phenolab::InputManager::panSensitivity_</qualifiedname>
+        <initializer>= 0.002</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="186" column="12" bodyfile="src/renderer/InputManager.h" bodystart="186" bodyend="-1"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1aaa20aa23cd69764f61c895c2920727ce" compoundref="da/d09/_input_manager_8h" startline="160" endline="160">getPanSensitivity</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a93e0a2f33978d7546f7943e72f94120e" compoundref="d3/dee/_input_manager_8cpp" startline="56" endline="91">onMouseMove</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1ad9f979732bece5d0d875fd7804540d2b" compoundref="da/d09/_input_manager_8h" startline="142" endline="142">setPanSensitivity</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="de/d32/classphenolab_1_1_input_manager_1a4407a8f8113798ae41ba384ec5526719" prot="private" static="no" mutable="no">
+        <type><ref refid="de/d32/classphenolab_1_1_input_manager_1a88b53cd1059384e8dd514c59d50d683d" kindref="member">RotateCallback</ref></type>
+        <definition>RotateCallback phenolab::InputManager::rotateCallback_</definition>
+        <argsstring></argsstring>
+        <name>rotateCallback_</name>
+        <qualifiedname>phenolab::InputManager::rotateCallback_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="189" column="20" bodyfile="src/renderer/InputManager.h" bodystart="189" bodyend="-1"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a93e0a2f33978d7546f7943e72f94120e" compoundref="d3/dee/_input_manager_8cpp" startline="56" endline="91">onMouseMove</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a1a692b5e5007f88418e10766a14c87a5" compoundref="da/d09/_input_manager_8h" startline="112" endline="112">setRotateCallback</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="de/d32/classphenolab_1_1_input_manager_1a4335ad3cf27dcc0de5766aa5dfed68af" prot="private" static="no" mutable="no">
+        <type><ref refid="de/d32/classphenolab_1_1_input_manager_1aff0637dc06d04e88eb45a60ca38cb95d" kindref="member">ZoomCallback</ref></type>
+        <definition>ZoomCallback phenolab::InputManager::zoomCallback_</definition>
+        <argsstring></argsstring>
+        <name>zoomCallback_</name>
+        <qualifiedname>phenolab::InputManager::zoomCallback_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="190" column="18" bodyfile="src/renderer/InputManager.h" bodystart="190" bodyend="-1"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a3ae89b32b22b009b0b9a28316d5791cf" compoundref="d3/dee/_input_manager_8cpp" startline="93" endline="107">onMouseScroll</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1afd8ee2f3aba0451ccc78c763f7d60ad6" compoundref="da/d09/_input_manager_8h" startline="118" endline="118">setZoomCallback</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="de/d32/classphenolab_1_1_input_manager_1aa4bcefd5089678d309526cecf28bbc30" prot="private" static="no" mutable="no">
+        <type><ref refid="de/d32/classphenolab_1_1_input_manager_1a7f2e609fbb24c4a1c53e7ea0b0bc82b8" kindref="member">PanCallback</ref></type>
+        <definition>PanCallback phenolab::InputManager::panCallback_</definition>
+        <argsstring></argsstring>
+        <name>panCallback_</name>
+        <qualifiedname>phenolab::InputManager::panCallback_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="191" column="17" bodyfile="src/renderer/InputManager.h" bodystart="191" bodyend="-1"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a93e0a2f33978d7546f7943e72f94120e" compoundref="d3/dee/_input_manager_8cpp" startline="56" endline="91">onMouseMove</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a4091383d7ce5ea4dc6da169832d0663e" compoundref="da/d09/_input_manager_8h" startline="124" endline="124">setPanCallback</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a29c077c56310ff0e0631b686df41ea48" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::InputManager::InputManager</definition>
+        <argsstring>()</argsstring>
+        <name>InputManager</name>
+        <qualifiedname>phenolab::InputManager::InputManager</qualifiedname>
+        <briefdescription>
+<para>Constructor. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="45" column="5"/>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1ad5f762c0952cf361f57887450d7a1c37">InputManager</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1ac092f00cf9c56ab1d06b7dd2ec683a2d">InputManager</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a2e93da6b5c7aadfb3fe7d875d2c82613">operator=</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a7e76531bb6d6931f601ca1dda2d97cf6">operator=</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1acbc4f021714b7ee96a47bf0647e792d7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::InputManager::~InputManager</definition>
+        <argsstring>()=default</argsstring>
+        <name>~InputManager</name>
+        <qualifiedname>phenolab::InputManager::~InputManager</qualifiedname>
+        <briefdescription>
+<para>Destructor. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="50" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1ad5f762c0952cf361f57887450d7a1c37" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::InputManager::InputManager</definition>
+        <argsstring>(const InputManager &amp;)=delete</argsstring>
+        <name>InputManager</name>
+        <qualifiedname>phenolab::InputManager::InputManager</qualifiedname>
+        <param>
+          <type>const InputManager &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="53" column="5"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a29c077c56310ff0e0631b686df41ea48">InputManager</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a2e93da6b5c7aadfb3fe7d875d2c82613" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="de/d32/classphenolab_1_1_input_manager_1a29c077c56310ff0e0631b686df41ea48" kindref="member">InputManager</ref> &amp;</type>
+        <definition>InputManager &amp; phenolab::InputManager::operator=</definition>
+        <argsstring>(const InputManager &amp;)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>phenolab::InputManager::operator=</qualifiedname>
+        <param>
+          <type>const <ref refid="de/d32/classphenolab_1_1_input_manager_1a29c077c56310ff0e0631b686df41ea48" kindref="member">InputManager</ref> &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="54" column="18"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a29c077c56310ff0e0631b686df41ea48">InputManager</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1ac092f00cf9c56ab1d06b7dd2ec683a2d" prot="public" static="no" const="no" explicit="no" inline="no" noexcept="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::InputManager::InputManager</definition>
+        <argsstring>(InputManager &amp;&amp;) noexcept=default</argsstring>
+        <name>InputManager</name>
+        <qualifiedname>phenolab::InputManager::InputManager</qualifiedname>
+        <param>
+          <type>InputManager &amp;&amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="57" column="5"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a29c077c56310ff0e0631b686df41ea48">InputManager</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a7e76531bb6d6931f601ca1dda2d97cf6" prot="public" static="no" const="no" explicit="no" inline="no" noexcept="yes" virt="non-virtual">
+        <type><ref refid="de/d32/classphenolab_1_1_input_manager_1a29c077c56310ff0e0631b686df41ea48" kindref="member">InputManager</ref> &amp;</type>
+        <definition>InputManager &amp; phenolab::InputManager::operator=</definition>
+        <argsstring>(InputManager &amp;&amp;) noexcept=default</argsstring>
+        <name>operator=</name>
+        <qualifiedname>phenolab::InputManager::operator=</qualifiedname>
+        <param>
+          <type><ref refid="de/d32/classphenolab_1_1_input_manager_1a29c077c56310ff0e0631b686df41ea48" kindref="member">InputManager</ref> &amp;&amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="58" column="18"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a29c077c56310ff0e0631b686df41ea48">InputManager</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a56772446ad69504b2a006770325eb0c8" compoundref="d3/dee/_input_manager_8cpp" startline="8" endline="31">onMouseButtonDown</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a5bce5c9f88c0ce8c7850b075da2dd70d" compoundref="d3/dee/_input_manager_8cpp" startline="33" endline="54">onMouseButtonUp</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a93e0a2f33978d7546f7943e72f94120e" compoundref="d3/dee/_input_manager_8cpp" startline="56" endline="91">onMouseMove</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a3ae89b32b22b009b0b9a28316d5791cf" compoundref="d3/dee/_input_manager_8cpp" startline="93" endline="107">onMouseScroll</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a3d720fc40aaf162a5d97c1fb93c80fc3" compoundref="d3/dee/_input_manager_8cpp" startline="109" endline="121">setViewportFocused</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a56772446ad69504b2a006770325eb0c8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::InputManager::onMouseButtonDown</definition>
+        <argsstring>(MouseButton button, double x, double y, bool shiftPressed=false)</argsstring>
+        <name>onMouseButtonDown</name>
+        <qualifiedname>phenolab::InputManager::onMouseButtonDown</qualifiedname>
+        <param>
+          <type><ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847" kindref="member">MouseButton</ref></type>
+          <declname>button</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>shiftPressed</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+<para>Handle mouse button press. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>button</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Button that was pressed </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>x</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Current mouse X position </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>y</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Current mouse Y position </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>shiftPressed</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Whether Shift key is pressed </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="67" column="10" bodyfile="src/renderer/InputManager.cpp" bodystart="8" bodyend="31"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1af0b3dd314242eb192c3a84496378e8f5" compoundref="da/d09/_input_manager_8h" startline="177">hasLastPosition_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a3fe528edb8d808dcc5450c44c3944557" compoundref="da/d09/_input_manager_8h" startline="175">lastMouseX_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a84969728c537b06d9dbacbb552a2b968" compoundref="da/d09/_input_manager_8h" startline="176">lastMouseY_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" compoundref="da/d09/_input_manager_8h" startline="20">Left</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1aae5f0aac607f24fb5b6c1e4443aa6fe8" compoundref="da/d09/_input_manager_8h" startline="169">leftButtonDown_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847ab1ca34f82e83c52b010f86955f264e05" compoundref="da/d09/_input_manager_8h" startline="21">Middle</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a8987931c0920dc54aed60fa3aa5221da" compoundref="da/d09/_input_manager_8h" startline="170">middleButtonDown_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a92b09c7c48c520c3c55e497875da437c" compoundref="da/d09/_input_manager_8h" startline="22">Right</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1aafde5f480a70e0a8804ce240fcb3ae90" compoundref="da/d09/_input_manager_8h" startline="171">rightButtonDown_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a85da449a068973e412fe8e46bc15cc3d" compoundref="da/d09/_input_manager_8h" startline="172">shiftPressed_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a6ce210f50a3f959982f454e20624c86f" compoundref="d3/dee/_input_manager_8cpp" startline="132" endline="143">updateControlMode</references>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a7e76531bb6d6931f601ca1dda2d97cf6">operator=</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a5bce5c9f88c0ce8c7850b075da2dd70d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::InputManager::onMouseButtonUp</definition>
+        <argsstring>(MouseButton button)</argsstring>
+        <name>onMouseButtonUp</name>
+        <qualifiedname>phenolab::InputManager::onMouseButtonUp</qualifiedname>
+        <param>
+          <type><ref refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847" kindref="member">MouseButton</ref></type>
+          <declname>button</declname>
+        </param>
+        <briefdescription>
+<para>Handle mouse button release. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>button</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Button that was released </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="73" column="10" bodyfile="src/renderer/InputManager.cpp" bodystart="33" bodyend="54"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1af0b3dd314242eb192c3a84496378e8f5" compoundref="da/d09/_input_manager_8h" startline="177">hasLastPosition_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a945d5e233cf7d6240f6b783b36a374ff" compoundref="da/d09/_input_manager_8h" startline="20">Left</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1aae5f0aac607f24fb5b6c1e4443aa6fe8" compoundref="da/d09/_input_manager_8h" startline="169">leftButtonDown_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847ab1ca34f82e83c52b010f86955f264e05" compoundref="da/d09/_input_manager_8h" startline="21">Middle</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a8987931c0920dc54aed60fa3aa5221da" compoundref="da/d09/_input_manager_8h" startline="170">middleButtonDown_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847a92b09c7c48c520c3c55e497875da437c" compoundref="da/d09/_input_manager_8h" startline="22">Right</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1aafde5f480a70e0a8804ce240fcb3ae90" compoundref="da/d09/_input_manager_8h" startline="171">rightButtonDown_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a6ce210f50a3f959982f454e20624c86f" compoundref="d3/dee/_input_manager_8cpp" startline="132" endline="143">updateControlMode</references>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a7e76531bb6d6931f601ca1dda2d97cf6">operator=</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a93e0a2f33978d7546f7943e72f94120e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::InputManager::onMouseMove</definition>
+        <argsstring>(double x, double y)</argsstring>
+        <name>onMouseMove</name>
+        <qualifiedname>phenolab::InputManager::onMouseMove</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <briefdescription>
+<para>Handle mouse motion. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>x</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Current mouse X position </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>y</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Current mouse Y position </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>True if input was handled (camera moved) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="81" column="10" bodyfile="src/renderer/InputManager.cpp" bodystart="56" bodyend="91"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1af0b3dd314242eb192c3a84496378e8f5" compoundref="da/d09/_input_manager_8h" startline="177">hasLastPosition_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a3fe528edb8d808dcc5450c44c3944557" compoundref="da/d09/_input_manager_8h" startline="175">lastMouseX_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a84969728c537b06d9dbacbb552a2b968" compoundref="da/d09/_input_manager_8h" startline="176">lastMouseY_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ab2659034293883027909d7229566cbea" compoundref="da/d09/_input_manager_8h" startline="180">mode_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36daf6d4a17b27da35c2d90ce13801f36782" compoundref="da/d09/_input_manager_8h" startline="31">Pan</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1aa4bcefd5089678d309526cecf28bbc30" compoundref="da/d09/_input_manager_8h" startline="191">panCallback_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1abf57904a8a18795bf9b920dabb7624ef" compoundref="da/d09/_input_manager_8h" startline="186">panSensitivity_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da8d2de5368588552fbae54044ac5c7b3d" compoundref="da/d09/_input_manager_8h" startline="30">Rotate</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a4407a8f8113798ae41ba384ec5526719" compoundref="da/d09/_input_manager_8h" startline="189">rotateCallback_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1aea47e91598c080b03ccccb73d348027f" compoundref="da/d09/_input_manager_8h" startline="184">rotateSensitivity_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a14553303bac0ab4be92d0c835bff823b" compoundref="da/d09/_input_manager_8h" startline="181">viewportFocused_</references>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a7e76531bb6d6931f601ca1dda2d97cf6">operator=</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a3ae89b32b22b009b0b9a28316d5791cf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::InputManager::onMouseScroll</definition>
+        <argsstring>(double yOffset)</argsstring>
+        <name>onMouseScroll</name>
+        <qualifiedname>phenolab::InputManager::onMouseScroll</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>yOffset</declname>
+        </param>
+        <briefdescription>
+<para>Handle mouse scroll. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>yOffset</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Scroll offset (positive = zoom in, negative = zoom out) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>True if input was handled </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="88" column="10" bodyfile="src/renderer/InputManager.cpp" bodystart="93" bodyend="107"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a14553303bac0ab4be92d0c835bff823b" compoundref="da/d09/_input_manager_8h" startline="181">viewportFocused_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a4335ad3cf27dcc0de5766aa5dfed68af" compoundref="da/d09/_input_manager_8h" startline="190">zoomCallback_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a712b1fb6fe2e8b882b6872348a952549" compoundref="da/d09/_input_manager_8h" startline="185">zoomSensitivity_</references>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a7e76531bb6d6931f601ca1dda2d97cf6">operator=</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a3d720fc40aaf162a5d97c1fb93c80fc3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::InputManager::setViewportFocused</definition>
+        <argsstring>(bool focused)</argsstring>
+        <name>setViewportFocused</name>
+        <qualifiedname>phenolab::InputManager::setViewportFocused</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>focused</declname>
+        </param>
+        <briefdescription>
+<para>Set viewport focus state. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>focused</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>True if mouse is over viewport </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="94" column="10" bodyfile="src/renderer/InputManager.cpp" bodystart="109" bodyend="121"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1af0b3dd314242eb192c3a84496378e8f5" compoundref="da/d09/_input_manager_8h" startline="177">hasLastPosition_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1aae5f0aac607f24fb5b6c1e4443aa6fe8" compoundref="da/d09/_input_manager_8h" startline="169">leftButtonDown_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a8987931c0920dc54aed60fa3aa5221da" compoundref="da/d09/_input_manager_8h" startline="170">middleButtonDown_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1aafde5f480a70e0a8804ce240fcb3ae90" compoundref="da/d09/_input_manager_8h" startline="171">rightButtonDown_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a85da449a068973e412fe8e46bc15cc3d" compoundref="da/d09/_input_manager_8h" startline="172">shiftPressed_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a6ce210f50a3f959982f454e20624c86f" compoundref="d3/dee/_input_manager_8cpp" startline="132" endline="143">updateControlMode</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a14553303bac0ab4be92d0c835bff823b" compoundref="da/d09/_input_manager_8h" startline="181">viewportFocused_</references>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a7e76531bb6d6931f601ca1dda2d97cf6">operator=</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1acfc6488f287a362b7e96f68859601524" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::InputManager::isViewportFocused</definition>
+        <argsstring>() const</argsstring>
+        <name>isViewportFocused</name>
+        <qualifiedname>phenolab::InputManager::isViewportFocused</qualifiedname>
+        <briefdescription>
+<para>Check if viewport is focused. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>True if viewport is focused </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="100" column="10" bodyfile="src/renderer/InputManager.h" bodystart="100" bodyend="100"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1acfc6488f287a362b7e96f68859601524" compoundref="da/d09/_input_manager_8h" startline="100" endline="100">isViewportFocused</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a14553303bac0ab4be92d0c835bff823b" compoundref="da/d09/_input_manager_8h" startline="181">viewportFocused_</references>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1acfc6488f287a362b7e96f68859601524" compoundref="da/d09/_input_manager_8h" startline="100" endline="100">isViewportFocused</referencedby>
+        <referencedby refid="dc/d5f/test__inputmanager_8cpp_1a624a0dfd3a75dfe7e309e37a64cfc7a0" compoundref="dc/d5f/test__inputmanager_8cpp" startline="246" endline="260">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a86caf0c8d8582b32e959be7874e08849" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36d" kindref="member">ControlMode</ref></type>
+        <definition>ControlMode phenolab::InputManager::getControlMode</definition>
+        <argsstring>() const</argsstring>
+        <name>getControlMode</name>
+        <qualifiedname>phenolab::InputManager::getControlMode</qualifiedname>
+        <briefdescription>
+<para>Get current control mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Current control mode </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="106" column="17" bodyfile="src/renderer/InputManager.h" bodystart="106" bodyend="106"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ab2659034293883027909d7229566cbea" compoundref="da/d09/_input_manager_8h" startline="180">mode_</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a1a692b5e5007f88418e10766a14c87a5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::InputManager::setRotateCallback</definition>
+        <argsstring>(RotateCallback callback)</argsstring>
+        <name>setRotateCallback</name>
+        <qualifiedname>phenolab::InputManager::setRotateCallback</qualifiedname>
+        <param>
+          <type><ref refid="de/d32/classphenolab_1_1_input_manager_1a88b53cd1059384e8dd514c59d50d683d" kindref="member">RotateCallback</ref></type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+<para>Set rotation callback. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>callback</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Function to call on rotation (deltaAzimuth, deltaElevation in degrees) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="112" column="10" bodyfile="src/renderer/InputManager.h" bodystart="112" bodyend="112"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a4407a8f8113798ae41ba384ec5526719" compoundref="da/d09/_input_manager_8h" startline="189">rotateCallback_</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1afd8ee2f3aba0451ccc78c763f7d60ad6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::InputManager::setZoomCallback</definition>
+        <argsstring>(ZoomCallback callback)</argsstring>
+        <name>setZoomCallback</name>
+        <qualifiedname>phenolab::InputManager::setZoomCallback</qualifiedname>
+        <param>
+          <type><ref refid="de/d32/classphenolab_1_1_input_manager_1aff0637dc06d04e88eb45a60ca38cb95d" kindref="member">ZoomCallback</ref></type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+<para>Set zoom callback. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>callback</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Function to call on zoom (delta distance) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="118" column="10" bodyfile="src/renderer/InputManager.h" bodystart="118" bodyend="118"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a4335ad3cf27dcc0de5766aa5dfed68af" compoundref="da/d09/_input_manager_8h" startline="190">zoomCallback_</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a4091383d7ce5ea4dc6da169832d0663e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::InputManager::setPanCallback</definition>
+        <argsstring>(PanCallback callback)</argsstring>
+        <name>setPanCallback</name>
+        <qualifiedname>phenolab::InputManager::setPanCallback</qualifiedname>
+        <param>
+          <type><ref refid="de/d32/classphenolab_1_1_input_manager_1a7f2e609fbb24c4a1c53e7ea0b0bc82b8" kindref="member">PanCallback</ref></type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+<para>Set pan callback. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>callback</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Function to call on pan (deltaX, deltaY in normalized viewport coords) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="124" column="10" bodyfile="src/renderer/InputManager.h" bodystart="124" bodyend="124"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1aa4bcefd5089678d309526cecf28bbc30" compoundref="da/d09/_input_manager_8h" startline="191">panCallback_</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1af73176f805cd8defc818ac6f189a7dc6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::InputManager::setRotateSensitivity</definition>
+        <argsstring>(double sensitivity)</argsstring>
+        <name>setRotateSensitivity</name>
+        <qualifiedname>phenolab::InputManager::setRotateSensitivity</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>sensitivity</declname>
+        </param>
+        <briefdescription>
+<para>Set rotation sensitivity. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>sensitivity</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Sensitivity factor (default 0.5 degrees per pixel) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="130" column="10" bodyfile="src/renderer/InputManager.h" bodystart="130" bodyend="130"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1aea47e91598c080b03ccccb73d348027f" compoundref="da/d09/_input_manager_8h" startline="184">rotateSensitivity_</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a96fe9339eb31ba3e99056c7430eb69b8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::InputManager::setZoomSensitivity</definition>
+        <argsstring>(double sensitivity)</argsstring>
+        <name>setZoomSensitivity</name>
+        <qualifiedname>phenolab::InputManager::setZoomSensitivity</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>sensitivity</declname>
+        </param>
+        <briefdescription>
+<para>Set zoom sensitivity. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>sensitivity</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Sensitivity factor (default 0.1) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="136" column="10" bodyfile="src/renderer/InputManager.h" bodystart="136" bodyend="136"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a712b1fb6fe2e8b882b6872348a952549" compoundref="da/d09/_input_manager_8h" startline="185">zoomSensitivity_</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1ad9f979732bece5d0d875fd7804540d2b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::InputManager::setPanSensitivity</definition>
+        <argsstring>(double sensitivity)</argsstring>
+        <name>setPanSensitivity</name>
+        <qualifiedname>phenolab::InputManager::setPanSensitivity</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>sensitivity</declname>
+        </param>
+        <briefdescription>
+<para>Set pan sensitivity. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>sensitivity</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Sensitivity factor (default 0.002) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="142" column="10" bodyfile="src/renderer/InputManager.h" bodystart="142" bodyend="142"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1abf57904a8a18795bf9b920dabb7624ef" compoundref="da/d09/_input_manager_8h" startline="186">panSensitivity_</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a9f6b6cf56651bff9330fe220ca596ee3" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double phenolab::InputManager::getRotateSensitivity</definition>
+        <argsstring>() const</argsstring>
+        <name>getRotateSensitivity</name>
+        <qualifiedname>phenolab::InputManager::getRotateSensitivity</qualifiedname>
+        <briefdescription>
+<para>Get rotation sensitivity. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Current rotation sensitivity </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="148" column="12" bodyfile="src/renderer/InputManager.h" bodystart="148" bodyend="148"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1aea47e91598c080b03ccccb73d348027f" compoundref="da/d09/_input_manager_8h" startline="184">rotateSensitivity_</references>
+        <referencedby refid="dc/d5f/test__inputmanager_8cpp_1a624a0dfd3a75dfe7e309e37a64cfc7a0" compoundref="dc/d5f/test__inputmanager_8cpp" startline="246" endline="260">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a00bb3f123c563b14c96df89289341128" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double phenolab::InputManager::getZoomSensitivity</definition>
+        <argsstring>() const</argsstring>
+        <name>getZoomSensitivity</name>
+        <qualifiedname>phenolab::InputManager::getZoomSensitivity</qualifiedname>
+        <briefdescription>
+<para>Get zoom sensitivity. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Current zoom sensitivity </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="154" column="12" bodyfile="src/renderer/InputManager.h" bodystart="154" bodyend="154"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a712b1fb6fe2e8b882b6872348a952549" compoundref="da/d09/_input_manager_8h" startline="185">zoomSensitivity_</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1aaa20aa23cd69764f61c895c2920727ce" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double phenolab::InputManager::getPanSensitivity</definition>
+        <argsstring>() const</argsstring>
+        <name>getPanSensitivity</name>
+        <qualifiedname>phenolab::InputManager::getPanSensitivity</qualifiedname>
+        <briefdescription>
+<para>Get pan sensitivity. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Current pan sensitivity </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="160" column="12" bodyfile="src/renderer/InputManager.h" bodystart="160" bodyend="160"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1abf57904a8a18795bf9b920dabb7624ef" compoundref="da/d09/_input_manager_8h" startline="186">panSensitivity_</references>
+      </memberdef>
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a4d33d100125ec9da046ecdf4a76b3af9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::InputManager::reset</definition>
+        <argsstring>()</argsstring>
+        <name>reset</name>
+        <qualifiedname>phenolab::InputManager::reset</qualifiedname>
+        <briefdescription>
+<para>Reset input state (release all buttons, clear mode). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="165" column="10" bodyfile="src/renderer/InputManager.cpp" bodystart="123" bodyend="130"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1af0b3dd314242eb192c3a84496378e8f5" compoundref="da/d09/_input_manager_8h" startline="177">hasLastPosition_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1aae5f0aac607f24fb5b6c1e4443aa6fe8" compoundref="da/d09/_input_manager_8h" startline="169">leftButtonDown_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a8987931c0920dc54aed60fa3aa5221da" compoundref="da/d09/_input_manager_8h" startline="170">middleButtonDown_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ab2659034293883027909d7229566cbea" compoundref="da/d09/_input_manager_8h" startline="180">mode_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" compoundref="da/d09/_input_manager_8h" startline="29">None</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1aafde5f480a70e0a8804ce240fcb3ae90" compoundref="da/d09/_input_manager_8h" startline="171">rightButtonDown_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a85da449a068973e412fe8e46bc15cc3d" compoundref="da/d09/_input_manager_8h" startline="172">shiftPressed_</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="de/d32/classphenolab_1_1_input_manager_1a6ce210f50a3f959982f454e20624c86f" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::InputManager::updateControlMode</definition>
+        <argsstring>()</argsstring>
+        <name>updateControlMode</name>
+        <qualifiedname>phenolab::InputManager::updateControlMode</qualifiedname>
+        <briefdescription>
+<para>Update control mode based on button states. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/InputManager.h" line="196" column="10" bodyfile="src/renderer/InputManager.cpp" bodystart="132" bodyend="143"/>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1aae5f0aac607f24fb5b6c1e4443aa6fe8" compoundref="da/d09/_input_manager_8h" startline="169">leftButtonDown_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a8987931c0920dc54aed60fa3aa5221da" compoundref="da/d09/_input_manager_8h" startline="170">middleButtonDown_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1ab2659034293883027909d7229566cbea" compoundref="da/d09/_input_manager_8h" startline="180">mode_</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da6adf97f83acf6453d4a6a4b1070f3754" compoundref="da/d09/_input_manager_8h" startline="29">None</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36daf6d4a17b27da35c2d90ce13801f36782" compoundref="da/d09/_input_manager_8h" startline="31">Pan</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36da8d2de5368588552fbae54044ac5c7b3d" compoundref="da/d09/_input_manager_8h" startline="30">Rotate</references>
+        <references refid="de/d32/classphenolab_1_1_input_manager_1a85da449a068973e412fe8e46bc15cc3d" compoundref="da/d09/_input_manager_8h" startline="172">shiftPressed_</references>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a56772446ad69504b2a006770325eb0c8" compoundref="d3/dee/_input_manager_8cpp" startline="8" endline="31">onMouseButtonDown</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a5bce5c9f88c0ce8c7850b075da2dd70d" compoundref="d3/dee/_input_manager_8cpp" startline="33" endline="54">onMouseButtonUp</referencedby>
+        <referencedby refid="de/d32/classphenolab_1_1_input_manager_1a3d720fc40aaf162a5d97c1fb93c80fc3" compoundref="d3/dee/_input_manager_8cpp" startline="109" endline="121">setViewportFocused</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Manages mouse and keyboard input for camera controls. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Handles mouse button states, motion tracking, and scroll events. Provides callbacks for rotation, zoom, and pan operations. </para>
+    </detaileddescription>
+    <location file="src/renderer/InputManager.h" line="14" column="1" bodyfile="src/renderer/InputManager.h" bodystart="14" bodyend="197"/>
+    <listofallmembers>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a47594a038dfba7f60f8c021d2526b36d" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>ControlMode</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a86caf0c8d8582b32e959be7874e08849" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>getControlMode</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1aaa20aa23cd69764f61c895c2920727ce" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>getPanSensitivity</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a9f6b6cf56651bff9330fe220ca596ee3" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>getRotateSensitivity</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a00bb3f123c563b14c96df89289341128" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>getZoomSensitivity</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1af0b3dd314242eb192c3a84496378e8f5" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>hasLastPosition_</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a29c077c56310ff0e0631b686df41ea48" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>InputManager</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1ad5f762c0952cf361f57887450d7a1c37" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>InputManager</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1ac092f00cf9c56ab1d06b7dd2ec683a2d" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>InputManager</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1acfc6488f287a362b7e96f68859601524" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>isViewportFocused</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a3fe528edb8d808dcc5450c44c3944557" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>lastMouseX_</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a84969728c537b06d9dbacbb552a2b968" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>lastMouseY_</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1aae5f0aac607f24fb5b6c1e4443aa6fe8" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>leftButtonDown_</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a8987931c0920dc54aed60fa3aa5221da" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>middleButtonDown_</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1ab2659034293883027909d7229566cbea" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>mode_</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1ac89f377841850111617ccbc0aaeb0847" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>MouseButton</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a56772446ad69504b2a006770325eb0c8" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>onMouseButtonDown</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a5bce5c9f88c0ce8c7850b075da2dd70d" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>onMouseButtonUp</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a93e0a2f33978d7546f7943e72f94120e" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>onMouseMove</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a3ae89b32b22b009b0b9a28316d5791cf" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>onMouseScroll</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a2e93da6b5c7aadfb3fe7d875d2c82613" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>operator=</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a7e76531bb6d6931f601ca1dda2d97cf6" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>operator=</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a7f2e609fbb24c4a1c53e7ea0b0bc82b8" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>PanCallback</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1aa4bcefd5089678d309526cecf28bbc30" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>panCallback_</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1abf57904a8a18795bf9b920dabb7624ef" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>panSensitivity_</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a4d33d100125ec9da046ecdf4a76b3af9" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>reset</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1aafde5f480a70e0a8804ce240fcb3ae90" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>rightButtonDown_</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a88b53cd1059384e8dd514c59d50d683d" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>RotateCallback</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a4407a8f8113798ae41ba384ec5526719" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>rotateCallback_</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1aea47e91598c080b03ccccb73d348027f" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>rotateSensitivity_</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a4091383d7ce5ea4dc6da169832d0663e" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>setPanCallback</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1ad9f979732bece5d0d875fd7804540d2b" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>setPanSensitivity</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a1a692b5e5007f88418e10766a14c87a5" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>setRotateCallback</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1af73176f805cd8defc818ac6f189a7dc6" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>setRotateSensitivity</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a3d720fc40aaf162a5d97c1fb93c80fc3" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>setViewportFocused</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1afd8ee2f3aba0451ccc78c763f7d60ad6" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>setZoomCallback</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a96fe9339eb31ba3e99056c7430eb69b8" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>setZoomSensitivity</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a85da449a068973e412fe8e46bc15cc3d" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>shiftPressed_</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a6ce210f50a3f959982f454e20624c86f" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>updateControlMode</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a14553303bac0ab4be92d0c835bff823b" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>viewportFocused_</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1aff0637dc06d04e88eb45a60ca38cb95d" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>ZoomCallback</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a4335ad3cf27dcc0de5766aa5dfed68af" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>zoomCallback_</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1a712b1fb6fe2e8b882b6872348a952549" prot="private" virt="non-virtual"><scope>phenolab::InputManager</scope><name>zoomSensitivity_</name></member>
+      <member refid="de/d32/classphenolab_1_1_input_manager_1acbc4f021714b7ee96a47bf0647e792d7" prot="public" virt="non-virtual"><scope>phenolab::InputManager</scope><name>~InputManager</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

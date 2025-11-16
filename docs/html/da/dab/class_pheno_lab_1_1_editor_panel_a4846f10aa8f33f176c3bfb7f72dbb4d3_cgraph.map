@@ -1,0 +1,9 @@
+<map id="PhenoLab::EditorPanel::loadFromFile" name="PhenoLab::EditorPanel::loadFromFile">
+<area shape="rect" id="Node000001" title="Charger un fichier JSON dans l&#39;éditeur." alt="" coords="5,71,160,111"/>
+<area shape="rect" id="Node000002" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a92e6fa80b96b72b4888104aaf40c97a4" title=" " alt="" coords="208,5,362,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="146,68,207,50,203,53,149,73"/>
+<area shape="rect" id="Node000003" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a70c1a13389dffd78e0dea9142ca039c8" title=" " alt="" coords="208,71,362,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="159,88,195,90,190,92,160,94"/>
+<area shape="rect" id="Node000004" href="$da/dab/class_pheno_lab_1_1_editor_panel.html#a708f5d06a9aa5f48bb772a44f19dcd16" title="Afficher un message d&#39;erreur avec ligne optionnelle." alt="" coords="208,136,362,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="148,109,208,130,202,131,147,115"/>
+</map>

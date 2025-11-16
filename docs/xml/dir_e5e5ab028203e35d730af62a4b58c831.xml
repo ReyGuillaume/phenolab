@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dir_e5e5ab028203e35d730af62a4b58c831" kind="dir">
+    <compoundname>src/core/evo</compoundname>
+    <innerfile refid="d3/dc2/_developer_evo_8cpp">DeveloperEvo.cpp</innerfile>
+    <innerfile refid="d3/dce/_developer_evo_8h">DeveloperEvo.h</innerfile>
+    <innerfile refid="d2/dfd/_embryo_8cpp">Embryo.cpp</innerfile>
+    <innerfile refid="d4/d0b/_embryo_8h">Embryo.h</innerfile>
+    <innerfile refid="dc/db0/_genome_evo_8cpp">GenomeEvo.cpp</innerfile>
+    <innerfile refid="d7/d35/_genome_evo_8h">GenomeEvo.h</innerfile>
+    <innerfile refid="d6/d57/_genome_evo_parser_8cpp">GenomeEvoParser.cpp</innerfile>
+    <innerfile refid="d4/de0/_genome_evo_parser_8h">GenomeEvoParser.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<sect1 id="dir_e5e5ab028203e35d730af62a4b58c831_1autotoc_md11">
+<title>src/core/evo/</title><para>Ce répertoire contient les classes principales du système Evo-Devo de <ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref>.</para>
+</sect1>
+<sect1 id="dir_e5e5ab028203e35d730af62a4b58c831_1autotoc_md12">
+<title>Contenu</title><sect2 id="dir_e5e5ab028203e35d730af62a4b58c831_1autotoc_md13">
+<title>GenomeEvo</title><para><bold>Fichiers</bold>: <computeroutput><ref refid="d7/d35/_genome_evo_8h" kindref="compound">GenomeEvo.h</ref></computeroutput>, <computeroutput><ref refid="dc/db0/_genome_evo_8cpp" kindref="compound">GenomeEvo.cpp</ref></computeroutput></para>
+<para>Représente le génome Evo-Devo complet :<itemizedlist>
+<listitem><para>Morphogènes (diffusion, decay, production)</para>
+</listitem><listitem><para>Organisateurs (sources, puits, gradients)</para>
+</listitem><listitem><para>Règles cellulaires (prolifération, différenciation, polarité)</para>
+</listitem><listitem><para>Paramètres mécaniques et de rendu</para>
+</listitem><listitem><para>Métadonnées (id, génération, parents)</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="dir_e5e5ab028203e35d730af62a4b58c831_1autotoc_md14">
+<title>GenomeEvoParser</title><para><bold>Fichiers</bold>: <computeroutput><ref refid="d4/de0/_genome_evo_parser_8h" kindref="compound">GenomeEvoParser.h</ref></computeroutput>, <computeroutput><ref refid="d6/d57/_genome_evo_parser_8cpp" kindref="compound">GenomeEvoParser.cpp</ref></computeroutput></para>
+<para>Parser robuste pour charger des génomes depuis JSON :<itemizedlist>
+<listitem><para>Parsing avec validation</para>
+</listitem><listitem><para>Messages d&apos;erreur détaillés</para>
+</listitem><listitem><para>Support de valeurs par défaut</para>
+</listitem><listitem><para>Gestion des erreurs de syntaxe</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="dir_e5e5ab028203e35d730af62a4b58c831_1autotoc_md15">
+<title>Embryo</title><para><bold>Fichiers</bold>: <computeroutput><ref refid="d4/d0b/_embryo_8h" kindref="compound">Embryo.h</ref></computeroutput>, <computeroutput><ref refid="d2/dfd/_embryo_8cpp" kindref="compound">Embryo.cpp</ref></computeroutput></para>
+<para>Structure représentant un organisme en développement :<itemizedlist>
+<listitem><para>Grille/graph de cellules</para>
+</listitem><listitem><para>Morphogènes actifs</para>
+</listitem><listitem><para>Horloge de développement</para>
+</listitem><listitem><para>Queries spatiales (voisins, radius)</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="dir_e5e5ab028203e35d730af62a4b58c831_1autotoc_md16">
+<title>DeveloperEvo</title><para><bold>Fichiers</bold>: <computeroutput><ref refid="d3/dce/_developer_evo_8h" kindref="compound">DeveloperEvo.h</ref></computeroutput>, <computeroutput><ref refid="d3/dc2/_developer_evo_8cpp" kindref="compound">DeveloperEvo.cpp</ref></computeroutput></para>
+<para>Moteur de développement transformant un génome en phénotype :<itemizedlist>
+<listitem><para>Initialisation de l&apos;embryon</para>
+</listitem><listitem><para>Boucle de simulation (diffusion, prolifération, différenciation, mécanique)</para>
+</listitem><listitem><para>Génération du Phenotype final</para>
+</listitem><listitem><para>Logs et gestion d&apos;erreurs</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+</sect1>
+<sect1 id="dir_e5e5ab028203e35d730af62a4b58c831_1autotoc_md17">
+<title>Dépendances</title><para><itemizedlist>
+<listitem><para><computeroutput>src/biology/</computeroutput> : Cell, Morphogen</para>
+</listitem><listitem><para><computeroutput><ref refid="db/df6/_phenotype_8h" kindref="compound">src/core/Phenotype.h</ref></computeroutput> : sortie du développement</para>
+</listitem><listitem><para><computeroutput>nlohmann/json</computeroutput> : parsing JSON</para>
+</listitem></itemizedlist>
+</para>
+</sect1>
+<sect1 id="dir_e5e5ab028203e35d730af62a4b58c831_1autotoc_md18">
+<title>Phase de développement</title><para>Ces classes seront implémentées dans la <bold>Phase 2</bold> de la roadmap Evo-Devo. </para>
+</sect1>
+    </detaileddescription>
+    <location file="src/core/evo/"/>
+  </compounddef>
+</doxygen>

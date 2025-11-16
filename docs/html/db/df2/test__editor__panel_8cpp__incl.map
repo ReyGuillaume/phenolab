@@ -1,0 +1,15 @@
+<map id="tests/ui/test_editor_panel.cpp" name="tests/ui/test_editor_panel.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="62,5,192,46"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,94,100,120"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,49,76,84,72,81,110,44"/>
+<area shape="rect" id="Node000003" href="$d2/d21/_editor_panel_8h.html" title=" " alt="" coords="124,94,283,120"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="147,44,184,82,178,83,145,49"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="50,168,103,193"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="184,120,112,162,110,157,179,121"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="128,168,185,193"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="198,119,174,157,171,153,193,121"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="210,168,287,193"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="212,118,235,155,230,154,209,122"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="312,168,380,193"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="228,118,310,160,305,161,227,123"/>
+</map>

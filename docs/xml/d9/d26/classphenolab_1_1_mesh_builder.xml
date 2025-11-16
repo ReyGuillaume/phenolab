@@ -1,0 +1,356 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d9/d26/classphenolab_1_1_mesh_builder" kind="class" language="C++" prot="public">
+    <compoundname>phenolab::MeshBuilder</compoundname>
+    <includes refid="d2/d01/_mesh_builder_8h" local="no">MeshBuilder.h</includes>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="d9/d26/classphenolab_1_1_mesh_builder_1a17c50d521c6485e19962872eecc60a23" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref></type>
+        <definition>GLMesh phenolab::MeshBuilder::buildFromPhenotype</definition>
+        <argsstring>(const PhenoLab::Phenotype &amp;phenotype)</argsstring>
+        <name>buildFromPhenotype</name>
+        <qualifiedname>phenolab::MeshBuilder::buildFromPhenotype</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref> &amp;</type>
+          <declname>phenotype</declname>
+        </param>
+        <briefdescription>
+<para>Construit un <ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref> depuis un <ref refid="df/d73/namespacephenolab_1a80948345aacb82ab6704cd9556c66e58" kindref="member">Phenotype</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Convertit les données séparées du <ref refid="df/d73/namespacephenolab_1a80948345aacb82ab6704cd9556c66e58" kindref="member">Phenotype</ref> (vertices, normals, colors, etc.) en format interleaved pour <ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref>. Effectue validation et calcul de bounding box.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>phenotype</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Le phénotype source avec géométrie générée </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref> prêt à être uploadé et rendu </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>std::runtime_error</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>si données invalides (indices out of bounds, normales NaN, etc.) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="94" column="19" bodyfile="src/renderer/MeshBuilder.cpp" bodystart="77" bodyend="99"/>
+        <references refid="d9/d26/classphenolab_1_1_mesh_builder_1a8887055ad31702596b809f65e8ce9ee1" compoundref="d7/d17/_mesh_builder_8cpp" startline="101" endline="114">calculateBoundingBox</references>
+        <references refid="d9/d26/classphenolab_1_1_mesh_builder_1a6e5da7f8db798c09bced46c1865464e7" compoundref="d7/d17/_mesh_builder_8cpp" startline="7" endline="75">convertPhenotypeToVertices</references>
+        <references refid="d9/d26/classphenolab_1_1_mesh_builder_1a33794cbe4d0597658693ab8cc0582bf6" compoundref="d7/d17/_mesh_builder_8cpp" startline="230" endline="256">logStatistics</references>
+        <references refid="d9/d26/classphenolab_1_1_mesh_builder_1a5c9435e66af29dc5708d0dd417c62094" compoundref="d7/d17/_mesh_builder_8cpp" startline="116" endline="219">validate</references>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a4d7ed696e1a2e235fb4dc08ea841d641" compoundref="d2/df3/test__meshbuilder_8cpp" startline="61" endline="103">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1aa01dbddc1e8a7c0fd670a0ce4c4aed47" compoundref="d2/df3/test__meshbuilder_8cpp" startline="106" endline="151">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a0abb39c7ad7d098f346bb10b62a7938f" compoundref="d2/df3/test__meshbuilder_8cpp" startline="249" endline="258">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1aab56d1ebfd5c0bc2eba68b064cbedba9" compoundref="d2/df3/test__meshbuilder_8cpp" startline="261" endline="284">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a57873815d5a657de2bc33cf64108f0fe" compoundref="d2/df3/test__meshbuilder_8cpp" startline="306" endline="346">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a260be4bca0afb24040e7800122c53636" compoundref="d2/df3/test__meshbuilder_8cpp" startline="185" endline="204">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a7206a8ddbb638764cb2dd5ef71233533" compoundref="d2/df3/test__meshbuilder_8cpp" startline="154" endline="182">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a7132455c55ec9cb10ed088d4ef8a2695" compoundref="d2/df3/test__meshbuilder_8cpp" startline="287" endline="303">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d9/d26/classphenolab_1_1_mesh_builder_1a6e5da7f8db798c09bced46c1865464e7" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::MeshBuilder::convertPhenotypeToVertices</definition>
+        <argsstring>(const PhenoLab::Phenotype &amp;phenotype, std::vector&lt; Vertex &gt; &amp;outVertices, std::vector&lt; uint32_t &gt; &amp;outIndices)</argsstring>
+        <name>convertPhenotypeToVertices</name>
+        <qualifiedname>phenolab::MeshBuilder::convertPhenotypeToVertices</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref> &amp;</type>
+          <declname>phenotype</declname>
+        </param>
+        <param>
+          <type>std::vector&lt; <ref refid="db/d56/structphenolab_1_1_vertex" kindref="compound">Vertex</ref> &gt; &amp;</type>
+          <declname>outVertices</declname>
+        </param>
+        <param>
+          <type>std::vector&lt; uint32_t &gt; &amp;</type>
+          <declname>outIndices</declname>
+        </param>
+        <briefdescription>
+<para>Convertit <ref refid="df/d73/namespacephenolab_1a80948345aacb82ab6704cd9556c66e58" kindref="member">Phenotype</ref> en données <ref refid="db/d56/structphenolab_1_1_vertex" kindref="compound">Vertex</ref> brutes (sans upload OpenGL). </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Utile pour éviter upload OpenGL dans mauvais contexte.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>phenotype</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Le phénotype source </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>outVertices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Vector de vertices interleaved (output) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>outIndices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Vector d&apos;indices (output) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="105" column="17" bodyfile="src/renderer/MeshBuilder.cpp" bodystart="7" bodyend="75"/>
+        <references refid="db/d56/structphenolab_1_1_vertex_1a199a95cd76bac1fc3018bf524d447f7b" compoundref="dc/d5e/_g_l_mesh_8h" startline="21">phenolab::Vertex::color</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a149a42bbed767ff5e5f6e6598347d0d3" compoundref="db/df6/_phenotype_8h" startline="60" endline="60">PhenoLab::Phenotype::colors</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1aa1dfe37db0927bd92f4a366ecaca7e3e" compoundref="db/df6/_phenotype_8h" startline="61" endline="61">PhenoLab::Phenotype::indices</references>
+        <references refid="db/d56/structphenolab_1_1_vertex_1a0a47e5c0eac609105d8a328917736ed6" compoundref="dc/d5e/_g_l_mesh_8h" startline="22">phenolab::Vertex::material</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9306d1d4c1b3cfb32b2aac63711bbf4e" compoundref="db/df6/_phenotype_8h" startline="71" endline="71">PhenoLab::Phenotype::metallic</references>
+        <references refid="db/d56/structphenolab_1_1_vertex_1ad298fd61e793b03ee7b722cfcad61dfe" compoundref="dc/d5e/_g_l_mesh_8h" startline="20">phenolab::Vertex::normal</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a6166ada05f67bddfd2d0e3541e5bba53" compoundref="db/df6/_phenotype_8h" startline="59" endline="59">PhenoLab::Phenotype::normals</references>
+        <references refid="db/d56/structphenolab_1_1_vertex_1a97541e04a072ec9a8416082cfa516d4a" compoundref="dc/d5e/_g_l_mesh_8h" startline="19">phenolab::Vertex::position</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a994ced2d75b5ee1bd92908a3017ff505" compoundref="db/df6/_phenotype_8h" startline="70" endline="70">PhenoLab::Phenotype::roughness</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a41fa15b2235ffd9ad138ad3e2e72f2b4" compoundref="db/df6/_phenotype_8h" startline="58" endline="58">PhenoLab::Phenotype::vertices</references>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a17c50d521c6485e19962872eecc60a23" compoundref="d7/d17/_mesh_builder_8cpp" startline="77" endline="99">buildFromPhenotype</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d9/d26/classphenolab_1_1_mesh_builder_1a8887055ad31702596b809f65e8ce9ee1" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="dc/d50/structphenolab_1_1_bounding_box" kindref="compound">BoundingBox</ref></type>
+        <definition>BoundingBox phenolab::MeshBuilder::calculateBoundingBox</definition>
+        <argsstring>(const PhenoLab::Phenotype &amp;phenotype)</argsstring>
+        <name>calculateBoundingBox</name>
+        <qualifiedname>phenolab::MeshBuilder::calculateBoundingBox</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref> &amp;</type>
+          <declname>phenotype</declname>
+        </param>
+        <briefdescription>
+<para>Calcule la bounding box d&apos;un phenotype. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>phenotype</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Le phénotype à analyser </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><ref refid="dc/d50/structphenolab_1_1_bounding_box" kindref="compound">BoundingBox</ref> englobant tous les vertices </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="115" column="24" bodyfile="src/renderer/MeshBuilder.cpp" bodystart="101" bodyend="114"/>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a30d64c438be1a11c83f77a3eeedddcdb" compoundref="d2/d01/_mesh_builder_8h" startline="35" endline="42">phenolab::BoundingBox::extend</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a41fa15b2235ffd9ad138ad3e2e72f2b4" compoundref="db/df6/_phenotype_8h" startline="58" endline="58">PhenoLab::Phenotype::vertices</references>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a17c50d521c6485e19962872eecc60a23" compoundref="d7/d17/_mesh_builder_8cpp" startline="77" endline="99">buildFromPhenotype</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a1e2d94c0a0256b551af43a8b649f0fc0" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="15" endline="39">TEST</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1ac80010fbaae63427e9033922f788b2e1" compoundref="d2/df3/test__meshbuilder_8cpp" startline="207" endline="246">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d9/d26/classphenolab_1_1_mesh_builder_1a5c9435e66af29dc5708d0dd417c62094" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::MeshBuilder::validate</definition>
+        <argsstring>(const PhenoLab::Phenotype &amp;phenotype)</argsstring>
+        <name>validate</name>
+        <qualifiedname>phenolab::MeshBuilder::validate</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref> &amp;</type>
+          <declname>phenotype</declname>
+        </param>
+        <briefdescription>
+<para>Valide la cohérence des données du phenotype. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Vérifie :<itemizedlist>
+<listitem><para>Indices dans bounds [0, vertexCount)</para>
+</listitem><listitem><para>Normales normalisées (longueur ~1.0)</para>
+</listitem><listitem><para>Pas de NaN dans vertices/normals/colors</para>
+</listitem><listitem><para>Couleurs dans range [0,1]</para>
+</listitem><listitem><para>Material properties dans range [0,1]</para>
+</listitem></itemizedlist>
+</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>phenotype</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Le phénotype à valider </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true si toutes les validations passent </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>std::runtime_error</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>si validation échoue avec message détaillé </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="131" column="17" bodyfile="src/renderer/MeshBuilder.cpp" bodystart="116" bodyend="219"/>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a149a42bbed767ff5e5f6e6598347d0d3" compoundref="db/df6/_phenotype_8h" startline="60" endline="60">PhenoLab::Phenotype::colors</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1aa1dfe37db0927bd92f4a366ecaca7e3e" compoundref="db/df6/_phenotype_8h" startline="61" endline="61">PhenoLab::Phenotype::indices</references>
+        <references refid="d9/d26/classphenolab_1_1_mesh_builder_1a140d2ca6526e3cc83d4331825925be93" compoundref="d7/d17/_mesh_builder_8cpp" startline="226" endline="228">isFinite</references>
+        <references refid="d9/d26/classphenolab_1_1_mesh_builder_1a28560bb2d19c4dca0ad4168330653b95" compoundref="d7/d17/_mesh_builder_8cpp" startline="221" endline="224">isNormalValid</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a9306d1d4c1b3cfb32b2aac63711bbf4e" compoundref="db/df6/_phenotype_8h" startline="71" endline="71">PhenoLab::Phenotype::metallic</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a6166ada05f67bddfd2d0e3541e5bba53" compoundref="db/df6/_phenotype_8h" startline="59" endline="59">PhenoLab::Phenotype::normals</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a994ced2d75b5ee1bd92908a3017ff505" compoundref="db/df6/_phenotype_8h" startline="70" endline="70">PhenoLab::Phenotype::roughness</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a41fa15b2235ffd9ad138ad3e2e72f2b4" compoundref="db/df6/_phenotype_8h" startline="58" endline="58">PhenoLab::Phenotype::vertices</references>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a17c50d521c6485e19962872eecc60a23" compoundref="d7/d17/_mesh_builder_8cpp" startline="77" endline="99">buildFromPhenotype</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="d9/d26/classphenolab_1_1_mesh_builder_1a28560bb2d19c4dca0ad4168330653b95" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::MeshBuilder::isNormalValid</definition>
+        <argsstring>(double nx, double ny, double nz, double tolerance=0.01)</argsstring>
+        <name>isNormalValid</name>
+        <qualifiedname>phenolab::MeshBuilder::isNormalValid</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>nx</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>ny</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>nz</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>tolerance</declname>
+          <defval>0.01</defval>
+        </param>
+        <briefdescription>
+<para>Vérifie qu&apos;une normale est normalisée (longueur ~1.0). </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>nx</parametername>
+<parametername>ny</parametername>
+<parametername>nz</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Composantes de la normale </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>tolerance</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tolérance pour la longueur (défaut: 0.01) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true si longueur dans [1-tol, 1+tol] </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="141" column="17" bodyfile="src/renderer/MeshBuilder.cpp" bodystart="221" bodyend="224"/>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a5c9435e66af29dc5708d0dd417c62094" compoundref="d7/d17/_mesh_builder_8cpp" startline="116" endline="219">validate</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d9/d26/classphenolab_1_1_mesh_builder_1a140d2ca6526e3cc83d4331825925be93" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::MeshBuilder::isFinite</definition>
+        <argsstring>(double value)</argsstring>
+        <name>isFinite</name>
+        <qualifiedname>phenolab::MeshBuilder::isFinite</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Vérifie qu&apos;une valeur n&apos;est pas NaN ou infinie. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="146" column="17" bodyfile="src/renderer/MeshBuilder.cpp" bodystart="226" bodyend="228"/>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a5c9435e66af29dc5708d0dd417c62094" compoundref="d7/d17/_mesh_builder_8cpp" startline="116" endline="219">validate</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d9/d26/classphenolab_1_1_mesh_builder_1a33794cbe4d0597658693ab8cc0582bf6" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::MeshBuilder::logStatistics</definition>
+        <argsstring>(size_t vertexCount, size_t indexCount, const BoundingBox &amp;bbox)</argsstring>
+        <name>logStatistics</name>
+        <qualifiedname>phenolab::MeshBuilder::logStatistics</qualifiedname>
+        <param>
+          <type>size_t</type>
+          <declname>vertexCount</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>indexCount</declname>
+        </param>
+        <param>
+          <type>const <ref refid="dc/d50/structphenolab_1_1_bounding_box" kindref="compound">BoundingBox</ref> &amp;</type>
+          <declname>bbox</declname>
+        </param>
+        <briefdescription>
+<para>Logger les statistiques du mesh. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/MeshBuilder.h" line="151" column="17" bodyfile="src/renderer/MeshBuilder.cpp" bodystart="230" bodyend="256"/>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aed798942d8c247edad11a18e821d7653" compoundref="d2/d01/_mesh_builder_8h" startline="47" endline="51">phenolab::BoundingBox::getCenter</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a348063d700b4de632241a7cd3295e519" compoundref="d2/d01/_mesh_builder_8h" startline="56" endline="63">phenolab::BoundingBox::getRadius</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1ae9ca02569b5a845e49498f27945e268d" compoundref="d2/d01/_mesh_builder_8h" startline="68" endline="70">phenolab::BoundingBox::isValid</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" compoundref="d2/d01/_mesh_builder_8h" startline="21">phenolab::BoundingBox::maxZ</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minX</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minY</references>
+        <references refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" compoundref="d2/d01/_mesh_builder_8h" startline="20">phenolab::BoundingBox::minZ</references>
+        <referencedby refid="d9/d26/classphenolab_1_1_mesh_builder_1a17c50d521c6485e19962872eecc60a23" compoundref="d7/d17/_mesh_builder_8cpp" startline="77" endline="99">buildFromPhenotype</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Classe utilitaire pour convertir <ref refid="df/d73/namespacephenolab_1a80948345aacb82ab6704cd9556c66e58" kindref="member">Phenotype</ref> en <ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref>. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Responsabilités :<itemizedlist>
+<listitem><para>Convertir les données du <ref refid="df/d73/namespacephenolab_1a80948345aacb82ab6704cd9556c66e58" kindref="member">Phenotype</ref> (<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>, <ref refid="d8/d55/structphenolab_1_1_color" kindref="compound">Color</ref>) en format <ref refid="db/d56/structphenolab_1_1_vertex" kindref="compound">Vertex</ref> pour <ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref></para>
+</listitem><listitem><para>Valider la cohérence des données (indices dans bounds, normales normalisées)</para>
+</listitem><listitem><para>Calculer bounding box pour culling/camera positioning</para>
+</listitem><listitem><para>Logger statistiques du mesh (nb vertices, triangles, size mémoire) </para>
+</listitem></itemizedlist>
+</para>
+    </detaileddescription>
+    <location file="src/renderer/MeshBuilder.h" line="82" column="1" bodyfile="src/renderer/MeshBuilder.h" bodystart="82" bodyend="152"/>
+    <listofallmembers>
+      <member refid="d9/d26/classphenolab_1_1_mesh_builder_1a17c50d521c6485e19962872eecc60a23" prot="public" virt="non-virtual"><scope>phenolab::MeshBuilder</scope><name>buildFromPhenotype</name></member>
+      <member refid="d9/d26/classphenolab_1_1_mesh_builder_1a8887055ad31702596b809f65e8ce9ee1" prot="public" virt="non-virtual"><scope>phenolab::MeshBuilder</scope><name>calculateBoundingBox</name></member>
+      <member refid="d9/d26/classphenolab_1_1_mesh_builder_1a6e5da7f8db798c09bced46c1865464e7" prot="public" virt="non-virtual"><scope>phenolab::MeshBuilder</scope><name>convertPhenotypeToVertices</name></member>
+      <member refid="d9/d26/classphenolab_1_1_mesh_builder_1a140d2ca6526e3cc83d4331825925be93" prot="private" virt="non-virtual"><scope>phenolab::MeshBuilder</scope><name>isFinite</name></member>
+      <member refid="d9/d26/classphenolab_1_1_mesh_builder_1a28560bb2d19c4dca0ad4168330653b95" prot="private" virt="non-virtual"><scope>phenolab::MeshBuilder</scope><name>isNormalValid</name></member>
+      <member refid="d9/d26/classphenolab_1_1_mesh_builder_1a33794cbe4d0597658693ab8cc0582bf6" prot="private" virt="non-virtual"><scope>phenolab::MeshBuilder</scope><name>logStatistics</name></member>
+      <member refid="d9/d26/classphenolab_1_1_mesh_builder_1a5c9435e66af29dc5708d0dd417c62094" prot="public" virt="non-virtual"><scope>phenolab::MeshBuilder</scope><name>validate</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

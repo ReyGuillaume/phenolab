@@ -1,0 +1,723 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dc/d31/classphenolab_1_1_shader" kind="class" language="C++" prot="public">
+    <compoundname>phenolab::Shader</compoundname>
+    <includes refid="d8/d34/_shader_8h" local="no">Shader.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="dc/d31/classphenolab_1_1_shader_1a5cd9a1bf0e1caa5ad013c7bc02f8387f" prot="private" static="no" mutable="no">
+        <type>GLuint</type>
+        <definition>GLuint phenolab::Shader::programID_</definition>
+        <argsstring></argsstring>
+        <name>programID_</name>
+        <qualifiedname>phenolab::Shader::programID_</qualifiedname>
+        <briefdescription>
+<para>OpenGL shader program ID. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="92" column="12" bodyfile="src/renderer/Shader.h" bodystart="92" bodyend="-1"/>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a00b6beb4d360aa0165209385b784321f" compoundref="d5/d16/_shader_8cpp" startline="215" endline="220">cleanup</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a0d3f309dc0739bd7129db1fc609e983b" compoundref="d8/d34/_shader_8h" startline="75" endline="75">getProgramID</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a35a385b415cc254ef72adbdefd6348a9" compoundref="d5/d16/_shader_8cpp" startline="201" endline="213">getUniformLocation</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a3e48055bfe0ae66de5b68a51321cbbe0" compoundref="d8/d34/_shader_8h" startline="70" endline="70">isValid</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a0816efb242dede11e0140f46419fc2e5" compoundref="d5/d16/_shader_8cpp" startline="160" endline="186">linkProgram</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1ac00478e37e56b837fc909d19a62fd1c1" compoundref="d5/d16/_shader_8cpp" startline="22" endline="30">operator=</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" compoundref="d5/d16/_shader_8cpp" startline="9" endline="9">Shader</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1ac6e69e7b31601241f75c4fadab449dcd" compoundref="d5/d16/_shader_8cpp" startline="15" endline="20">Shader</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a595b4e9f86e342080de499a0d136f472" compoundref="d5/d16/_shader_8cpp" startline="79" endline="83">use</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="dc/d31/classphenolab_1_1_shader_1a44e3266d10d9c3fdfe51fdac52633969" prot="private" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string phenolab::Shader::errorLog_</definition>
+        <argsstring></argsstring>
+        <name>errorLog_</name>
+        <qualifiedname>phenolab::Shader::errorLog_</qualifiedname>
+        <briefdescription>
+<para>Last error message. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="93" column="17" bodyfile="src/renderer/Shader.h" bodystart="93" bodyend="-1"/>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a42b541a249fbfa33c6a05bffe335e5b0" compoundref="d5/d16/_shader_8cpp" startline="131" endline="158">compileShader</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a34178ad38f26db2b4ba43379196aeaaf" compoundref="d8/d34/_shader_8h" startline="80" endline="80">getErrorLog</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a0816efb242dede11e0140f46419fc2e5" compoundref="d5/d16/_shader_8cpp" startline="160" endline="186">linkProgram</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a4541bce8002d66bebffa36f4e4438184" compoundref="d5/d16/_shader_8cpp" startline="63" endline="77">loadFromFile</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a0909ba5cc0060df3bd7506bf3dcb1e15" compoundref="d5/d16/_shader_8cpp" startline="32" endline="61">loadFromSource</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1ac00478e37e56b837fc909d19a62fd1c1" compoundref="d5/d16/_shader_8cpp" startline="22" endline="30">operator=</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1ac6e69e7b31601241f75c4fadab449dcd" compoundref="d5/d16/_shader_8cpp" startline="15" endline="20">Shader</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::Shader::Shader</definition>
+        <argsstring>()</argsstring>
+        <name>Shader</name>
+        <qualifiedname>phenolab::Shader::Shader</qualifiedname>
+        <briefdescription>
+<para>Default constructor - creates invalid shader. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="26" column="5" bodyfile="src/renderer/Shader.cpp" bodystart="9" bodyend="9"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a5cd9a1bf0e1caa5ad013c7bc02f8387f" compoundref="d8/d34/_shader_8h" startline="92">programID_</references>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a9281b1fe687708d3ee38e4994670eac4">operator=</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1ac00478e37e56b837fc909d19a62fd1c1" compoundref="d5/d16/_shader_8cpp" startline="22" endline="30">operator=</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a189626c9ac0e74b55a61e36e926f70d7">Shader</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1ac6e69e7b31601241f75c4fadab449dcd" compoundref="d5/d16/_shader_8cpp" startline="15" endline="20">Shader</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a8a1ebe352a6dc6bd4caacd4e64fe3df3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::Shader::~Shader</definition>
+        <argsstring>()</argsstring>
+        <name>~Shader</name>
+        <qualifiedname>phenolab::Shader::~Shader</qualifiedname>
+        <briefdescription>
+<para>Destructor - cleans up shader program. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="31" column="5" bodyfile="src/renderer/Shader.cpp" bodystart="11" bodyend="13"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a00b6beb4d360aa0165209385b784321f" compoundref="d5/d16/_shader_8cpp" startline="215" endline="220">cleanup</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a189626c9ac0e74b55a61e36e926f70d7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::Shader::Shader</definition>
+        <argsstring>(const Shader &amp;)=delete</argsstring>
+        <name>Shader</name>
+        <qualifiedname>phenolab::Shader::Shader</qualifiedname>
+        <param>
+          <type>const Shader &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="34" column="5"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" compoundref="d5/d16/_shader_8cpp" startline="9" endline="9">Shader</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a9281b1fe687708d3ee38e4994670eac4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" kindref="member">Shader</ref> &amp;</type>
+        <definition>Shader &amp; phenolab::Shader::operator=</definition>
+        <argsstring>(const Shader &amp;)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>phenolab::Shader::operator=</qualifiedname>
+        <param>
+          <type>const <ref refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" kindref="member">Shader</ref> &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="35" column="12"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" compoundref="d5/d16/_shader_8cpp" startline="9" endline="9">Shader</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1ac6e69e7b31601241f75c4fadab449dcd" prot="public" static="no" const="no" explicit="no" inline="no" noexcept="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::Shader::Shader</definition>
+        <argsstring>(Shader &amp;&amp;other) noexcept</argsstring>
+        <name>Shader</name>
+        <qualifiedname>phenolab::Shader::Shader</qualifiedname>
+        <param>
+          <type>Shader &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="38" column="5" bodyfile="src/renderer/Shader.cpp" bodystart="15" bodyend="20"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a44e3266d10d9c3fdfe51fdac52633969" compoundref="d8/d34/_shader_8h" startline="93">errorLog_</references>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a5cd9a1bf0e1caa5ad013c7bc02f8387f" compoundref="d8/d34/_shader_8h" startline="92">programID_</references>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" compoundref="d5/d16/_shader_8cpp" startline="9" endline="9">Shader</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1ac00478e37e56b837fc909d19a62fd1c1" prot="public" static="no" const="no" explicit="no" inline="no" noexcept="yes" virt="non-virtual">
+        <type><ref refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" kindref="member">Shader</ref> &amp;</type>
+        <definition>Shader &amp; phenolab::Shader::operator=</definition>
+        <argsstring>(Shader &amp;&amp;other) noexcept</argsstring>
+        <name>operator=</name>
+        <qualifiedname>phenolab::Shader::operator=</qualifiedname>
+        <param>
+          <type><ref refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" kindref="member">Shader</ref> &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="39" column="12" bodyfile="src/renderer/Shader.cpp" bodystart="22" bodyend="30"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a00b6beb4d360aa0165209385b784321f" compoundref="d5/d16/_shader_8cpp" startline="215" endline="220">cleanup</references>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a44e3266d10d9c3fdfe51fdac52633969" compoundref="d8/d34/_shader_8h" startline="93">errorLog_</references>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a5cd9a1bf0e1caa5ad013c7bc02f8387f" compoundref="d8/d34/_shader_8h" startline="92">programID_</references>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" compoundref="d5/d16/_shader_8cpp" startline="9" endline="9">Shader</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a0909ba5cc0060df3bd7506bf3dcb1e15" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::Shader::loadFromSource</definition>
+        <argsstring>(const std::string &amp;vertexSource, const std::string &amp;fragmentSource)</argsstring>
+        <name>loadFromSource</name>
+        <qualifiedname>phenolab::Shader::loadFromSource</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>vertexSource</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>fragmentSource</declname>
+        </param>
+        <briefdescription>
+<para>Load and compile shader from source code strings. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>vertexSource</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="db/d56/structphenolab_1_1_vertex" kindref="compound">Vertex</ref> shader GLSL source code </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>fragmentSource</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Fragment shader GLSL source code </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true if compilation and linking successful, false otherwise </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="47" column="10" bodyfile="src/renderer/Shader.cpp" bodystart="32" bodyend="61"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a00b6beb4d360aa0165209385b784321f" compoundref="d5/d16/_shader_8cpp" startline="215" endline="220">cleanup</references>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a42b541a249fbfa33c6a05bffe335e5b0" compoundref="d5/d16/_shader_8cpp" startline="131" endline="158">compileShader</references>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a44e3266d10d9c3fdfe51fdac52633969" compoundref="d8/d34/_shader_8h" startline="93">errorLog_</references>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a0816efb242dede11e0140f46419fc2e5" compoundref="d5/d16/_shader_8cpp" startline="160" endline="186">linkProgram</references>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a4541bce8002d66bebffa36f4e4438184" compoundref="d5/d16/_shader_8cpp" startline="63" endline="77">loadFromFile</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a4541bce8002d66bebffa36f4e4438184" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::Shader::loadFromFile</definition>
+        <argsstring>(const std::string &amp;vertexPath, const std::string &amp;fragmentPath)</argsstring>
+        <name>loadFromFile</name>
+        <qualifiedname>phenolab::Shader::loadFromFile</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>vertexPath</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>fragmentPath</declname>
+        </param>
+        <briefdescription>
+<para>Load and compile shader from files. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>vertexPath</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Path to vertex shader file </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>fragmentPath</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Path to fragment shader file </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true if loading, compilation and linking successful, false otherwise </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="55" column="10" bodyfile="src/renderer/Shader.cpp" bodystart="63" bodyend="77"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a44e3266d10d9c3fdfe51fdac52633969" compoundref="d8/d34/_shader_8h" startline="93">errorLog_</references>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a0909ba5cc0060df3bd7506bf3dcb1e15" compoundref="d5/d16/_shader_8cpp" startline="32" endline="61">loadFromSource</references>
+        <references refid="dc/d31/classphenolab_1_1_shader_1ae4c3712c26eb07f317954065ac5fe287" compoundref="d5/d16/_shader_8cpp" startline="188" endline="199">readFile</references>
+        <referencedby refid="dc/d6d/test__shader_8cpp_1af77f7df1e4c1ae47f7c5d41eccd6c55b" compoundref="dc/d6d/test__shader_8cpp" startline="146" endline="168">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a595b4e9f86e342080de499a0d136f472" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Shader::use</definition>
+        <argsstring>() const</argsstring>
+        <name>use</name>
+        <qualifiedname>phenolab::Shader::use</qualifiedname>
+        <briefdescription>
+<para>Activate this shader program for rendering. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="60" column="10" bodyfile="src/renderer/Shader.cpp" bodystart="79" bodyend="83"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a5cd9a1bf0e1caa5ad013c7bc02f8387f" compoundref="d8/d34/_shader_8h" startline="92">programID_</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1ae4df2d5dbdb815e4985cd5de407af175" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Shader::unuse</definition>
+        <argsstring>() const</argsstring>
+        <name>unuse</name>
+        <qualifiedname>phenolab::Shader::unuse</qualifiedname>
+        <briefdescription>
+<para>Deactivate shader program. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="65" column="10" bodyfile="src/renderer/Shader.cpp" bodystart="85" bodyend="87"/>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a3e48055bfe0ae66de5b68a51321cbbe0" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::Shader::isValid</definition>
+        <argsstring>() const</argsstring>
+        <name>isValid</name>
+        <qualifiedname>phenolab::Shader::isValid</qualifiedname>
+        <briefdescription>
+<para>Check if shader program is valid and ready to use. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="70" column="10" bodyfile="src/renderer/Shader.h" bodystart="70" bodyend="70"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a5cd9a1bf0e1caa5ad013c7bc02f8387f" compoundref="d8/d34/_shader_8h" startline="92">programID_</references>
+        <referencedby refid="dc/d6d/test__shader_8cpp_1af77f7df1e4c1ae47f7c5d41eccd6c55b" compoundref="dc/d6d/test__shader_8cpp" startline="146" endline="168">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a0d3f309dc0739bd7129db1fc609e983b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>GLuint</type>
+        <definition>GLuint phenolab::Shader::getProgramID</definition>
+        <argsstring>() const</argsstring>
+        <name>getProgramID</name>
+        <qualifiedname>phenolab::Shader::getProgramID</qualifiedname>
+        <briefdescription>
+<para>Get OpenGL program ID. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="75" column="12" bodyfile="src/renderer/Shader.h" bodystart="75" bodyend="75"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a5cd9a1bf0e1caa5ad013c7bc02f8387f" compoundref="d8/d34/_shader_8h" startline="92">programID_</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a34178ad38f26db2b4ba43379196aeaaf" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::string &amp;</type>
+        <definition>const std::string &amp; phenolab::Shader::getErrorLog</definition>
+        <argsstring>() const</argsstring>
+        <name>getErrorLog</name>
+        <qualifiedname>phenolab::Shader::getErrorLog</qualifiedname>
+        <briefdescription>
+<para>Get last compilation/linking error message. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="80" column="23" bodyfile="src/renderer/Shader.h" bodystart="80" bodyend="80"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a44e3266d10d9c3fdfe51fdac52633969" compoundref="d8/d34/_shader_8h" startline="93">errorLog_</references>
+        <referencedby refid="dc/d6d/test__shader_8cpp_1af77f7df1e4c1ae47f7c5d41eccd6c55b" compoundref="dc/d6d/test__shader_8cpp" startline="146" endline="168">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a86374170bdc080967065524988a07d0e" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Shader::setInt</definition>
+        <argsstring>(const std::string &amp;name, int value) const</argsstring>
+        <name>setInt</name>
+        <qualifiedname>phenolab::Shader::setInt</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>name</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="84" column="10" bodyfile="src/renderer/Shader.cpp" bodystart="89" bodyend="94"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a35a385b415cc254ef72adbdefd6348a9" compoundref="d5/d16/_shader_8cpp" startline="201" endline="213">getUniformLocation</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1adb31ec7c2da87540b04f584b14cfb575" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Shader::setFloat</definition>
+        <argsstring>(const std::string &amp;name, float value) const</argsstring>
+        <name>setFloat</name>
+        <qualifiedname>phenolab::Shader::setFloat</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>name</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="85" column="10" bodyfile="src/renderer/Shader.cpp" bodystart="96" bodyend="101"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a35a385b415cc254ef72adbdefd6348a9" compoundref="d5/d16/_shader_8cpp" startline="201" endline="213">getUniformLocation</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1afd0b86db1136393c52a0cdcc0ff79340" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Shader::setVec3</definition>
+        <argsstring>(const std::string &amp;name, const glm::vec3 &amp;value) const</argsstring>
+        <name>setVec3</name>
+        <qualifiedname>phenolab::Shader::setVec3</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>name</declname>
+        </param>
+        <param>
+          <type>const glm::vec3 &amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="86" column="10" bodyfile="src/renderer/Shader.cpp" bodystart="103" bodyend="108"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a35a385b415cc254ef72adbdefd6348a9" compoundref="d5/d16/_shader_8cpp" startline="201" endline="213">getUniformLocation</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a2711493ac8e722d10896880e677946d9" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Shader::setVec3</definition>
+        <argsstring>(const std::string &amp;name, float x, float y, float z) const</argsstring>
+        <name>setVec3</name>
+        <qualifiedname>phenolab::Shader::setVec3</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>name</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>z</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="87" column="10" bodyfile="src/renderer/Shader.cpp" bodystart="110" bodyend="115"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a35a385b415cc254ef72adbdefd6348a9" compoundref="d5/d16/_shader_8cpp" startline="201" endline="213">getUniformLocation</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a3d1c7c3d93c0bdf283a1c2ecb6e386a8" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Shader::setMat3</definition>
+        <argsstring>(const std::string &amp;name, const glm::mat3 &amp;value) const</argsstring>
+        <name>setMat3</name>
+        <qualifiedname>phenolab::Shader::setMat3</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>name</declname>
+        </param>
+        <param>
+          <type>const glm::mat3 &amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="88" column="10" bodyfile="src/renderer/Shader.cpp" bodystart="117" bodyend="122"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a35a385b415cc254ef72adbdefd6348a9" compoundref="d5/d16/_shader_8cpp" startline="201" endline="213">getUniformLocation</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a9180291166fe83f4f1f141b251de6bc8" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Shader::setMat4</definition>
+        <argsstring>(const std::string &amp;name, const glm::mat4 &amp;value) const</argsstring>
+        <name>setMat4</name>
+        <qualifiedname>phenolab::Shader::setMat4</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>name</declname>
+        </param>
+        <param>
+          <type>const glm::mat4 &amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="89" column="10" bodyfile="src/renderer/Shader.cpp" bodystart="124" bodyend="129"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a35a385b415cc254ef72adbdefd6348a9" compoundref="d5/d16/_shader_8cpp" startline="201" endline="213">getUniformLocation</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a42b541a249fbfa33c6a05bffe335e5b0" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::Shader::compileShader</definition>
+        <argsstring>(const std::string &amp;source, GLenum type, GLuint &amp;outShaderID)</argsstring>
+        <name>compileShader</name>
+        <qualifiedname>phenolab::Shader::compileShader</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>source</declname>
+        </param>
+        <param>
+          <type>GLenum</type>
+          <declname>type</declname>
+        </param>
+        <param>
+          <type>GLuint &amp;</type>
+          <declname>outShaderID</declname>
+        </param>
+        <briefdescription>
+<para>Compile a shader from source. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>source</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="dc/d31/classphenolab_1_1_shader" kindref="compound">Shader</ref> source code </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>type</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>GL_VERTEX_SHADER or GL_FRAGMENT_SHADER </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>outShaderID</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Output shader ID if successful </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true if compilation successful </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="102" column="10" bodyfile="src/renderer/Shader.cpp" bodystart="131" bodyend="158"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a44e3266d10d9c3fdfe51fdac52633969" compoundref="d8/d34/_shader_8h" startline="93">errorLog_</references>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a0909ba5cc0060df3bd7506bf3dcb1e15" compoundref="d5/d16/_shader_8cpp" startline="32" endline="61">loadFromSource</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a0816efb242dede11e0140f46419fc2e5" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::Shader::linkProgram</definition>
+        <argsstring>(GLuint vertexShaderID, GLuint fragmentShaderID)</argsstring>
+        <name>linkProgram</name>
+        <qualifiedname>phenolab::Shader::linkProgram</qualifiedname>
+        <param>
+          <type>GLuint</type>
+          <declname>vertexShaderID</declname>
+        </param>
+        <param>
+          <type>GLuint</type>
+          <declname>fragmentShaderID</declname>
+        </param>
+        <briefdescription>
+<para>Link vertex and fragment shaders into program. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>vertexShaderID</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Compiled vertex shader ID </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>fragmentShaderID</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Compiled fragment shader ID </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true if linking successful </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="110" column="10" bodyfile="src/renderer/Shader.cpp" bodystart="160" bodyend="186"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a44e3266d10d9c3fdfe51fdac52633969" compoundref="d8/d34/_shader_8h" startline="93">errorLog_</references>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a5cd9a1bf0e1caa5ad013c7bc02f8387f" compoundref="d8/d34/_shader_8h" startline="92">programID_</references>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a0909ba5cc0060df3bd7506bf3dcb1e15" compoundref="d5/d16/_shader_8cpp" startline="32" endline="61">loadFromSource</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1ae4c3712c26eb07f317954065ac5fe287" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::Shader::readFile</definition>
+        <argsstring>(const std::string &amp;filePath, std::string &amp;outContent)</argsstring>
+        <name>readFile</name>
+        <qualifiedname>phenolab::Shader::readFile</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>filePath</declname>
+        </param>
+        <param>
+          <type>std::string &amp;</type>
+          <declname>outContent</declname>
+        </param>
+        <briefdescription>
+<para>Read file content into string. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>filePath</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Path to file </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>outContent</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Output content string </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true if file read successfully </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="118" column="10" bodyfile="src/renderer/Shader.cpp" bodystart="188" bodyend="199"/>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a4541bce8002d66bebffa36f4e4438184" compoundref="d5/d16/_shader_8cpp" startline="63" endline="77">loadFromFile</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a35a385b415cc254ef72adbdefd6348a9" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>GLint</type>
+        <definition>GLint phenolab::Shader::getUniformLocation</definition>
+        <argsstring>(const std::string &amp;name) const</argsstring>
+        <name>getUniformLocation</name>
+        <qualifiedname>phenolab::Shader::getUniformLocation</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>name</declname>
+        </param>
+        <briefdescription>
+<para>Get uniform location with caching and error checking. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="123" column="11" bodyfile="src/renderer/Shader.cpp" bodystart="201" bodyend="213"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a5cd9a1bf0e1caa5ad013c7bc02f8387f" compoundref="d8/d34/_shader_8h" startline="92">programID_</references>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1adb31ec7c2da87540b04f584b14cfb575" compoundref="d5/d16/_shader_8cpp" startline="96" endline="101">setFloat</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a86374170bdc080967065524988a07d0e" compoundref="d5/d16/_shader_8cpp" startline="89" endline="94">setInt</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a3d1c7c3d93c0bdf283a1c2ecb6e386a8" compoundref="d5/d16/_shader_8cpp" startline="117" endline="122">setMat3</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a9180291166fe83f4f1f141b251de6bc8" compoundref="d5/d16/_shader_8cpp" startline="124" endline="129">setMat4</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1afd0b86db1136393c52a0cdcc0ff79340" compoundref="d5/d16/_shader_8cpp" startline="103" endline="108">setVec3</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a2711493ac8e722d10896880e677946d9" compoundref="d5/d16/_shader_8cpp" startline="110" endline="115">setVec3</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="dc/d31/classphenolab_1_1_shader_1a00b6beb4d360aa0165209385b784321f" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Shader::cleanup</definition>
+        <argsstring>()</argsstring>
+        <name>cleanup</name>
+        <qualifiedname>phenolab::Shader::cleanup</qualifiedname>
+        <briefdescription>
+<para>Clean up shader program. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/Shader.h" line="128" column="10" bodyfile="src/renderer/Shader.cpp" bodystart="215" bodyend="220"/>
+        <references refid="dc/d31/classphenolab_1_1_shader_1a5cd9a1bf0e1caa5ad013c7bc02f8387f" compoundref="d8/d34/_shader_8h" startline="92">programID_</references>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a0909ba5cc0060df3bd7506bf3dcb1e15" compoundref="d5/d16/_shader_8cpp" startline="32" endline="61">loadFromSource</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1ac00478e37e56b837fc909d19a62fd1c1" compoundref="d5/d16/_shader_8cpp" startline="22" endline="30">operator=</referencedby>
+        <referencedby refid="dc/d31/classphenolab_1_1_shader_1a8a1ebe352a6dc6bd4caacd4e64fe3df3" compoundref="d5/d16/_shader_8cpp" startline="11" endline="13">~Shader</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para><ref refid="dc/d31/classphenolab_1_1_shader" kindref="compound">Shader</ref> program wrapper for loading, compiling, and managing OpenGL shaders. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class handles vertex and fragment shader compilation, linking, and uniform management. It provides a clean interface for shader operations with detailed error reporting. </para>
+    </detaileddescription>
+    <location file="src/renderer/Shader.h" line="21" column="1" bodyfile="src/renderer/Shader.h" bodystart="21" bodyend="129"/>
+    <listofallmembers>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a00b6beb4d360aa0165209385b784321f" prot="private" virt="non-virtual"><scope>phenolab::Shader</scope><name>cleanup</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a42b541a249fbfa33c6a05bffe335e5b0" prot="private" virt="non-virtual"><scope>phenolab::Shader</scope><name>compileShader</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a44e3266d10d9c3fdfe51fdac52633969" prot="private" virt="non-virtual"><scope>phenolab::Shader</scope><name>errorLog_</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a34178ad38f26db2b4ba43379196aeaaf" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>getErrorLog</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a0d3f309dc0739bd7129db1fc609e983b" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>getProgramID</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a35a385b415cc254ef72adbdefd6348a9" prot="private" virt="non-virtual"><scope>phenolab::Shader</scope><name>getUniformLocation</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a3e48055bfe0ae66de5b68a51321cbbe0" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>isValid</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a0816efb242dede11e0140f46419fc2e5" prot="private" virt="non-virtual"><scope>phenolab::Shader</scope><name>linkProgram</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a4541bce8002d66bebffa36f4e4438184" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>loadFromFile</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a0909ba5cc0060df3bd7506bf3dcb1e15" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>loadFromSource</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a9281b1fe687708d3ee38e4994670eac4" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>operator=</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1ac00478e37e56b837fc909d19a62fd1c1" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>operator=</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a5cd9a1bf0e1caa5ad013c7bc02f8387f" prot="private" virt="non-virtual"><scope>phenolab::Shader</scope><name>programID_</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1ae4c3712c26eb07f317954065ac5fe287" prot="private" virt="non-virtual"><scope>phenolab::Shader</scope><name>readFile</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1adb31ec7c2da87540b04f584b14cfb575" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>setFloat</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a86374170bdc080967065524988a07d0e" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>setInt</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a3d1c7c3d93c0bdf283a1c2ecb6e386a8" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>setMat3</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a9180291166fe83f4f1f141b251de6bc8" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>setMat4</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1afd0b86db1136393c52a0cdcc0ff79340" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>setVec3</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a2711493ac8e722d10896880e677946d9" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>setVec3</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a1a678005825bedc2ab582682f9fe23fb" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>Shader</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a189626c9ac0e74b55a61e36e926f70d7" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>Shader</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1ac6e69e7b31601241f75c4fadab449dcd" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>Shader</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1ae4df2d5dbdb815e4985cd5de407af175" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>unuse</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a595b4e9f86e342080de499a0d136f472" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>use</name></member>
+      <member refid="dc/d31/classphenolab_1_1_shader_1a8a1ebe352a6dc6bd4caacd4e64fe3df3" prot="public" virt="non-virtual"><scope>phenolab::Shader</scope><name>~Shader</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

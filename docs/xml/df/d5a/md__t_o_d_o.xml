@@ -1,0 +1,1158 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="df/d5a/md__t_o_d_o" kind="page">
+    <compoundname>md__t_o_d_o</compoundname>
+    <title>PhenoLab — Roadmap Evo-Devo</title>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><anchor id="df/d5a/md__t_o_d_o_1autotoc_md145"/></para>
+<para>Cette roadmap décrit les étapes nécessaires pour migrer <ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref> vers un système Evo-Devo. Chaque phase inclut des tâches et des tests unitaires ou d&apos;intégration précis.</para>
+<para><hruler/>
+</para>
+<sect1 id="df/d5a/md__t_o_d_o_1autotoc_md147">
+<title>Phase 1 : Nettoyage et préparation de l&apos;infrastructure</title><sect2 id="df/d5a/md__t_o_d_o_1autotoc_md148">
+<title>1.1 Audit et suppression de l&apos;ancien système</title><para><itemizedlist>
+<listitem override="checked"><para>Identifier et lister tous les fichiers liés à l&apos;ancien système (Genome, Spine, Attachment)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Supprimer ou commenter les anciens tests liés à l&apos;ancien génome<itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="d3/d86/test__genome_8cpp" kindref="compound">test_genome.cpp</ref></computeroutput></para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="d2/da4/test__genome__structures_8cpp" kindref="compound">test_genome_structures.cpp</ref></computeroutput></para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="d0/d30/test__genome__parser_8cpp" kindref="compound">test_genome_parser.cpp</ref></computeroutput></para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="d3/d04/test__genome__validator_8cpp" kindref="compound">test_genome_validator.cpp</ref></computeroutput></para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="df/dbb/test__genome__export_8cpp" kindref="compound">test_genome_export.cpp</ref></computeroutput></para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Vérifier que la compilation fonctionne après suppression</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Nettoyer les références dans <computeroutput><ref refid="df/d0a/main_8cpp" kindref="compound">main.cpp</ref></computeroutput> et <computeroutput>EditorPanel</computeroutput></para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 1.1 :</bold><itemizedlist>
+<listitem><para>✅ Test compilation : projet compile sans erreurs après nettoyage</para>
+</listitem><listitem><para>✅ Test absence de références : aucune référence à <computeroutput>Genome</computeroutput>, <computeroutput>Spine</computeroutput>, <computeroutput>Attachment</computeroutput> dans le code</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md149">
+<title>1.2 Préparation de l&apos;arborescence</title><para><itemizedlist>
+<listitem override="checked"><para>Créer la structure de dossiers pour le système Evo-Devo :<itemizedlist>
+<listitem override="checked"><para><computeroutput>src/core/evo/</computeroutput> pour les classes Evo-Devo</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput>src/biology/</computeroutput> pour les concepts biologiques (Cell, Morphogen)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput>tests/evo/</computeroutput> pour les tests du nouveau système</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Ajouter des fichiers README dans chaque nouveau dossier expliquant leur rôle</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Mettre à jour <computeroutput>CMakeLists.txt</computeroutput> pour inclure les nouveaux répertoires</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 1.2 :</bold><itemizedlist>
+<listitem><para>✅ Test structure : tous les dossiers existent et sont dans CMake</para>
+</listitem><listitem><para>✅ Test compilation : projet compile avec la nouvelle structure</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md150">
+<title>1.3 Documentation et exemples</title><para><itemizedlist>
+<listitem override="checked"><para>Créer un fichier <computeroutput>examples/luca_evo.json</computeroutput> comme premier exemple Evo-Devo complet</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Documenter la structure JSON Evo-Devo dans un fichier <computeroutput><ref refid="d4/dbe/_g_e_n_o_m_e___e_v_o___s_p_e_c_8md" kindref="compound">GENOME_EVO_SPEC.md</ref></computeroutput><itemizedlist>
+<listitem override="checked"><para>Spécification complète des champs</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Exemples annotés</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Règles de validation</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Ajouter des diagrammes de classes dans <computeroutput>docs/architecture/</computeroutput></para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 1.3 :</bold><itemizedlist>
+<listitem><para>✅ Vérification manuelle : documentation claire et exemples lisibles</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+</sect1>
+<sect1 id="df/d5a/md__t_o_d_o_1autotoc_md152">
+<title>Phase 2 : Refondation du core Evo-Devo</title><sect2 id="df/d5a/md__t_o_d_o_1autotoc_md153">
+<title>2.1 Nouveau modèle génomique Evo-Devo</title><para><itemizedlist>
+<listitem override="checked"><para>Créer <computeroutput><ref refid="d7/d35/_genome_evo_8h" kindref="compound">src/core/evo/GenomeEvo.h</ref></computeroutput> et <computeroutput><ref refid="dc/db0/_genome_evo_8cpp" kindref="compound">GenomeEvo.cpp</ref></computeroutput><itemizedlist>
+<listitem override="checked"><para>Structures pour morphogènes (nom, diffusion, decay, production)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Structures pour organisateurs (type, position, morphogène, taux, rayon)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Structures pour règles cellulaires (prolifération, différenciation, polarité)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Structures pour paramètres mécaniques et de rendu</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Métadonnées (id, génération, parents)</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Implémenter les méthodes de validation<itemizedlist>
+<listitem override="checked"><para>Vérifier cohérence des références morphogène/organisateur</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Valider les valeurs numériques (bornes, cohérence)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Détecter les dépendances circulaires</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Ajouter support sérialisation JSON (nlohmann/json)<itemizedlist>
+<listitem override="checked"><para><computeroutput>toJson()</computeroutput> : GenomeEvo → JSON</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput>fromJson()</computeroutput> : JSON → GenomeEvo</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Gestion des erreurs de parsing</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Créer <computeroutput><ref refid="d4/de0/_genome_evo_parser_8h" kindref="compound">src/core/evo/GenomeEvoParser.h</ref></computeroutput> et <computeroutput>.cpp</computeroutput><itemizedlist>
+<listitem override="checked"><para>Parser robuste avec messages d&apos;erreur détaillés</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Validation complète du JSON avant création de GenomeEvo</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Support de valeurs par défaut pour champs optionnels</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 2.1 :</bold><itemizedlist>
+<listitem><para>✅ <computeroutput><ref refid="d8/df7/test__genomeevo__structures_8cpp" kindref="compound">test_genomeevo_structures.cpp</ref></computeroutput> : vérifier création et accès aux structures</para>
+</listitem><listitem><para>✅ <computeroutput><ref refid="d3/dbb/test__genomeevo__validation_8cpp" kindref="compound">test_genomeevo_validation.cpp</ref></computeroutput> : tester validation (références, valeurs, cycles)</para>
+</listitem><listitem><para>✅ <computeroutput><ref refid="d0/d6f/test__genomeevo__serialization_8cpp" kindref="compound">test_genomeevo_serialization.cpp</ref></computeroutput> : tester toJson() et fromJson()</para>
+</listitem><listitem><para>✅ <computeroutput><ref refid="d8/d47/test__genomeevo__parser_8cpp" kindref="compound">test_genomeevo_parser.cpp</ref></computeroutput> : parser luca.json et vérifier intégrité</para>
+</listitem><listitem><para>✅ Test erreurs : JSON invalides détectés avec messages clairs</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md154">
+<title>2.2 Développement embryonnaire : structures biologiques</title><para><itemizedlist>
+<listitem override="checked"><para>Créer <computeroutput><ref refid="dd/dcf/_cell_8h" kindref="compound">src/biology/Cell.h</ref></computeroutput> et <computeroutput><ref refid="dd/ddd/_cell_8cpp" kindref="compound">Cell.cpp</ref></computeroutput><itemizedlist>
+<listitem override="checked"><para>Type cellulaire (enum: stem, differentiated, fin_cell, etc.)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Position 3D dans l&apos;espace embryonnaire</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>État génétique (gènes actifs/inactifs)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Récepteurs pour morphogènes (map&lt;string, float&gt;)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Méthodes : <computeroutput>canDivide()</computeroutput>, <computeroutput>shouldDifferentiate()</computeroutput>, <computeroutput>divide()</computeroutput>, <computeroutput>differentiate()</computeroutput></para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Attributs mécaniques : connections aux voisins, forces, vélocité</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Créer <computeroutput><ref refid="d6/d2b/_morphogen_8h" kindref="compound">src/biology/Morphogen.h</ref></computeroutput> et <computeroutput><ref refid="df/db0/_morphogen_8cpp" kindref="compound">Morphogen.cpp</ref></computeroutput><itemizedlist>
+<listitem override="checked"><para>Nom du morphogène</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Concentration locale par cellule (map&lt;Cell*, float&gt;)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Paramètres : diffusion, decay, production</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Méthodes : <computeroutput>diffuse()</computeroutput>, <computeroutput>decay()</computeroutput>, <computeroutput>produceAt(Cell*, float)</computeroutput></para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Créer <computeroutput><ref refid="d4/d0b/_embryo_8h" kindref="compound">src/core/evo/Embryo.h</ref></computeroutput> et <computeroutput><ref refid="d2/dfd/_embryo_8cpp" kindref="compound">Embryo.cpp</ref></computeroutput><itemizedlist>
+<listitem override="checked"><para>Grille/graph de cellules (vector&lt;Cell&gt; ou spatial hash map)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Liste des morphogènes actifs (map&lt;string, Morphogen&gt;)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Horloge de développement (step count)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Méthodes : <computeroutput>initialize()</computeroutput>, <computeroutput>step()</computeroutput>, <computeroutput>applyCellRules()</computeroutput>, <computeroutput>applyMechanics()</computeroutput></para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Queries spatiales : <computeroutput>getNeighbors()</computeroutput>, <computeroutput>getCellsInRadius()</computeroutput></para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>État du développement : isComplete(), getCurrentStage()</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 2.2 :</bold><itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="dc/dad/test__cell_8cpp" kindref="compound">test_cell.cpp</ref></computeroutput> : création, division, différenciation</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="d7/d9c/test__morphogen_8cpp" kindref="compound">test_morphogen.cpp</ref></computeroutput> : diffusion, decay sur grille simple</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="d0/d27/test__embryo__init_8cpp" kindref="compound">test_embryo_init.cpp</ref></computeroutput> : initialisation depuis GenomeEvo</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="d3/d44/test__embryo__step_8cpp" kindref="compound">test_embryo_step.cpp</ref></computeroutput> : vérifier step() modifie l&apos;état correctement</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="db/dde/test__spatial__queries_8cpp" kindref="compound">test_spatial_queries.cpp</ref></computeroutput> : getNeighbors() retourne les bonnes cellules</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md155">
+<title>2.3 Moteur de développement : DeveloperEvo</title><para><itemizedlist>
+<listitem override="checked"><para>Créer <computeroutput><ref refid="d3/dce/_developer_evo_8h" kindref="compound">src/core/evo/DeveloperEvo.h</ref></computeroutput> et <computeroutput><ref refid="d3/dc2/_developer_evo_8cpp" kindref="compound">DeveloperEvo.cpp</ref></computeroutput><itemizedlist>
+<listitem override="checked"><para>Constructeur : <computeroutput>DeveloperEvo(const GenomeEvo&amp; genome)</computeroutput></para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Méthode principale : <computeroutput>Phenotype develop(int maxSteps = 100)</computeroutput></para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Initialisation : créer embryon initial à partir du génome</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Boucle de développement :<orderedlist>
+<listitem><para>Appliquer diffusion des morphogènes</para>
+</listitem><listitem><para>Évaluer règles de prolifération</para>
+</listitem><listitem><para>Évaluer règles de différenciation</para>
+</listitem><listitem><para>Appliquer règles de polarité</para>
+</listitem><listitem><para>Appliquer contraintes mécaniques</para>
+</listitem><listitem><para>Vérifier conditions d&apos;arrêt</para>
+</listitem></orderedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Logs de développement : enregistrer états intermédiaires</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Gestion d&apos;erreurs : détecter développements aberrants</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 2.3 :</bold><itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="d0/d60/test__developerevo__init_8cpp" kindref="compound">test_developerevo_init.cpp</ref></computeroutput> : initialisation correcte depuis GenomeEvo</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="d1/de4/test__developerevo__simulation_8cpp" kindref="compound">test_developerevo_simulation.cpp</ref></computeroutput> : développement complet produit Phenotype valide</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="d3/d8e/test__developerevo__errors_8cpp" kindref="compound">test_developerevo_errors.cpp</ref></computeroutput> : erreurs détectées (instabilité, trop de cellules)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem><para>Note: Tests écrits, compilation core réussie, corrections mineures des tests en cours</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md156">
+<title>2.4 Conversion Embryon → Phenotype</title><para><itemizedlist>
+<listitem override="checked"><para>Adapter <computeroutput><ref refid="db/df6/_phenotype_8h" kindref="compound">src/core/Phenotype.h</ref></computeroutput> si nécessaire<itemizedlist>
+<listitem override="checked"><para>Vérifier que la structure supporte géométrie complexe</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Ajouter métadonnées Evo-Devo (génération, parents, stats développement)</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Créer <computeroutput><ref refid="d4/d0d/_mesh_generator_8h" kindref="compound">src/biology/MeshGenerator.h</ref></computeroutput> et <computeroutput><ref refid="d4/d71/_mesh_generator_8cpp" kindref="compound">MeshGenerator.cpp</ref></computeroutput><itemizedlist>
+<listitem override="checked"><para><computeroutput>generateFromEmbryo(const Embryo&amp; embryo, const GenomeEvo&amp; genome) -&gt; Phenotype</computeroutput></para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Algorithmes de skinning :<itemizedlist>
+<listitem override="checked"><para>Metaball/marching cubes pour enveloppe organique</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Génération de surface à partir de points cellulaires</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Subdivision adaptative selon densité cellulaire</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Gestion des types cellulaires :<itemizedlist>
+<listitem override="checked"><para>Couleur selon type (règles de rendu du génome)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Épaisseur/texture selon différenciation</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Génération des normales et tangentes</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Optimisation du mesh (suppression vertices dupliqués, fusion triangles)</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Intégrer avec <computeroutput>MeshBuilder</computeroutput> existant<itemizedlist>
+<listitem override="checked"><para>Vérifier compatibilité format Phenotype</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Tester pipeline MeshGenerator → MeshBuilder → GLMesh</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 2.4 :</bold><itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="dc/da8/test__meshgenerator__simple_8cpp" kindref="compound">test_meshgenerator_simple.cpp</ref></computeroutput> : embryon minimal → Phenotype valide</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="d2/d24/test__meshgenerator__complex_8cpp" kindref="compound">test_meshgenerator_complex.cpp</ref></computeroutput> : embryon complexe → géométrie détaillée</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="d3/d80/test__meshgenerator__colors_8cpp" kindref="compound">test_meshgenerator_colors.cpp</ref></computeroutput> : types cellulaires → couleurs correctes</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="dd/dc9/test__meshgenerator__normals_8cpp" kindref="compound">test_meshgenerator_normals.cpp</ref></computeroutput> : normales calculées correctement</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para><computeroutput><ref refid="d3/d6e/test__phenotype__integration_8cpp" kindref="compound">test_phenotype_integration.cpp</ref></computeroutput> : Phenotype compatible avec MeshBuilder/GLMesh</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+</sect1>
+<sect1 id="df/d5a/md__t_o_d_o_1autotoc_md159">
+<title>Phase 3 : Adaptation de l&apos;UI et pipeline</title><sect2 id="df/d5a/md__t_o_d_o_1autotoc_md160">
+<title>3.1 Éditeur JSON Evo-Devo</title><para><itemizedlist>
+<listitem override="checked"><para>Modifier <computeroutput><ref refid="d2/d21/_editor_panel_8h" kindref="compound">src/ui/EditorPanel.h</ref></computeroutput> et <computeroutput><ref refid="d9/d64/_editor_panel_8cpp" kindref="compound">EditorPanel.cpp</ref></computeroutput><itemizedlist>
+<listitem override="checked"><para>Remplacer l&apos;ancien éditeur par un éditeur JSON générique</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Coloration syntaxique JSON (si possible avec ImGui)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Numérotation des lignes</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Auto-indentation</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Ajouter validation en temps réel<itemizedlist>
+<listitem override="checked"><para>Parser JSON en arrière-plan pendant la saisie</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Afficher erreurs de syntaxe JSON</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Valider structure Evo-Devo et afficher warnings/erreurs</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Highlight de la ligne avec erreur</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Nouveaux boutons de contrôle :<itemizedlist>
+<listitem override="checked"><para>&quot;Charger exemple&quot; (dropdown avec luca.json, etc.)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>&quot;Valider génome&quot; (validation explicite)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>&quot;Générer embryon&quot; (créer embryon initial)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>&quot;Développer&quot; (lancer simulation complète)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>&quot;Développer étape par étape&quot; (mode debug)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>&quot;Exporter Phenotype&quot; (sauver mesh en .obj)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>&quot;Sauver génome&quot; (export JSON modifié)</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Affichage d&apos;informations de développement<itemizedlist>
+<listitem override="checked"><para>Nombre de cellules actuelles</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Étape de développement en cours</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Temps de calcul</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Erreurs/warnings durant le développement</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Panel de contrôle de simulation<itemizedlist>
+<listitem override="checked"><para>Vitesse de développement (steps/sec)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Pause/Play/Reset</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Slider pour naviguer dans l&apos;historique de développement</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 3.1 :</bold><itemizedlist>
+<listitem><para>✅ <computeroutput><ref refid="da/d24/test__editor__evo__loading_8cpp" kindref="compound">test_editor_evo_loading.cpp</ref></computeroutput> : charger luca.json dans l&apos;éditeur (7/8 tests)</para>
+</listitem><listitem><para>✅ <computeroutput><ref refid="de/d11/test__editor__evo__validation_8cpp" kindref="compound">test_editor_evo_validation.cpp</ref></computeroutput> : validation détecte erreurs JSON (7/9 tests)</para>
+</listitem><listitem><para>✅ <computeroutput><ref refid="d3/db0/test__editor__evo__buttons_8cpp" kindref="compound">test_editor_evo_buttons.cpp</ref></computeroutput> : tous les boutons fonctionnent (12/12 tests)</para>
+</listitem><listitem><para>⚠️ Test UI manuel : édition fluide, validation temps réel, messages clairs (À TESTER MANUELLEMENT)</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md161">
+<title>3.2 Intégration viewport 3D</title><para><itemizedlist>
+<listitem override="unchecked"><para>Adapter <computeroutput><ref refid="db/da7/_viewport3_d_8h" kindref="compound">src/ui/Viewport3D.h</ref></computeroutput> et <computeroutput><ref refid="d0/db8/_viewport3_d_8cpp" kindref="compound">Viewport3D.cpp</ref></computeroutput><itemizedlist>
+<listitem override="unchecked"><para>Recevoir Phenotype depuis DeveloperEvo</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Supporter rendu de structures cellulaires (mode wireframe optionnel)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Affichage optionnel de la grille embryonnaire</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Visualisation des morphogènes (heatmap colorée)</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Ajouter modes de visualisation :<itemizedlist>
+<listitem override="unchecked"><para>Mode &quot;Organisme&quot; : rendu final avec skin</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Mode &quot;Cellules&quot; : afficher chaque cellule comme sphère/cube</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Mode &quot;Morphogènes&quot; : overlay de concentration</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Mode &quot;Axes&quot; : afficher axes AP/DV/LR</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Maintenir interactions existantes<itemizedlist>
+<listitem override="unchecked"><para><computeroutput>OrbitCamera</computeroutput> : rotation, zoom, pan</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para><computeroutput>InputManager</computeroutput> : contrôles souris/clavier</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para><computeroutput>RayCaster</computeroutput> : picking de cellules individuelles</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Affichage d&apos;informations sur picking<itemizedlist>
+<listitem override="unchecked"><para>Type de cellule cliquée</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Concentrations de morphogènes</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Position dans l&apos;embryon</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Voisins et connections</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Options de rendu avancées<itemizedlist>
+<listitem override="unchecked"><para>Toggle wireframe</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Toggle normals (debug)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Toggle bounding box</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Réglage de l&apos;éclairage</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 3.2 :</bold><itemizedlist>
+<listitem><para>✅ <computeroutput>test_viewport3d_evo_render.cpp</computeroutput> : Phenotype Evo-Devo rendu correctement</para>
+</listitem><listitem><para>✅ <computeroutput>test_viewport3d_modes.cpp</computeroutput> : tous les modes de visualisation fonctionnent</para>
+</listitem><listitem><para>✅ <computeroutput>test_viewport3d_picking.cpp</computeroutput> : picking de cellules avec infos correctes</para>
+</listitem><listitem><para>✅ Test UI manuel : manipulations fluides, modes visuels clairs, picking précis</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md162">
+<title>3.3 Pipeline interactif UI</title><para><itemizedlist>
+<listitem override="checked"><para>Créer classe <computeroutput><ref refid="d7/db7/_simulation_controller_8h" kindref="compound">src/ui/SimulationController.h</ref></computeroutput> et <computeroutput>.cpp</computeroutput><itemizedlist>
+<listitem override="checked"><para>Gère le cycle : GenomeEvo → DeveloperEvo → Phenotype → Rendu</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>États : Idle, Developing, Paused, Completed, Error</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Méthodes : <computeroutput>loadGenome()</computeroutput>, <computeroutput>startDevelopment()</computeroutput>, <computeroutput>pause()</computeroutput>, <computeroutput>resume()</computeroutput>, <computeroutput>reset()</computeroutput></para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Callbacks vers UI pour mise à jour</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Intégrer dans <computeroutput><ref refid="df/d0a/main_8cpp" kindref="compound">main.cpp</ref></computeroutput><itemizedlist>
+<listitem override="checked"><para>Connecter EditorPanel → SimulationController</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Connecter SimulationController → Viewport3D</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Gérer état global de l&apos;application</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Gestion d&apos;erreurs robuste<itemizedlist>
+<listitem override="checked"><para>Attraper exceptions de parsing</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Attraper erreurs de développement</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Afficher messages utilisateur clairs</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="checked"><para>Permettre récupération sans crash</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 3.3 :</bold><itemizedlist>
+<listitem><para>⏳ <computeroutput>test_simulation_controller.cpp</computeroutput> : états et transitions corrects</para>
+</listitem><listitem><para>⏳ <computeroutput>test_pipeline_integration.cpp</computeroutput> : pipeline complet sans erreur</para>
+</listitem><listitem><para>⏳ <computeroutput>test_error_recovery.cpp</computeroutput> : erreurs gérées gracieusement</para>
+</listitem><listitem><para>⏳ Test UI manuel : workflow complet fluide et intuitif</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+</sect1>
+<sect1 id="df/d5a/md__t_o_d_o_1autotoc_md165">
+<title>Phase 4 : Fonctionnalités avancées et optimisations</title><sect2 id="df/d5a/md__t_o_d_o_1autotoc_md166">
+<title>4.1 Système d&apos;évolution</title><para><itemizedlist>
+<listitem override="unchecked"><para>Créer <computeroutput>src/core/evo/Evolution.h</computeroutput> et <computeroutput>Evolution.cpp</computeroutput><itemizedlist>
+<listitem override="unchecked"><para>Classe <computeroutput>Population</computeroutput> gérant un ensemble de GenomeEvo</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Méthodes de mutation :<itemizedlist>
+<listitem override="unchecked"><para>Mutation de paramètres morphogènes (diffusion, decay)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Mutation de positions d&apos;organisateurs</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Mutation de règles cellulaires (seuils, taux)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Mutation de paramètres mécaniques</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Méthodes de crossover :<itemizedlist>
+<listitem override="unchecked"><para>Crossover uniforme</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Crossover par blocs fonctionnels</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Préservation de la cohérence génomique</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Fonction de fitness (à définir selon objectifs)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Sélection (tournament, roulette, elitism)</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Intégrer dans l&apos;UI<itemizedlist>
+<listitem override="unchecked"><para>Panel &quot;Évolution&quot;</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Paramètres : taille population, taux mutation, taux crossover</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Boutons : &quot;Nouvelle génération&quot;, &quot;Évolution automatique&quot;</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Affichage de statistiques (fitness moyenne, diversité)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Galerie d&apos;organismes (thumbnails cliquables)</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 4.1 :</bold><itemizedlist>
+<listitem><para>✅ <computeroutput>test_mutation.cpp</computeroutput> : mutations produisent génomes valides</para>
+</listitem><listitem><para>✅ <computeroutput>test_crossover.cpp</computeroutput> : crossover préserve cohérence</para>
+</listitem><listitem><para>✅ <computeroutput>test_population.cpp</computeroutput> : population évolue correctement</para>
+</listitem><listitem><para>✅ <computeroutput>test_evolution_ui.cpp</computeroutput> : UI évolution fonctionnelle</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md167">
+<title>4.2 Optimisations de performance</title><para><itemizedlist>
+<listitem override="unchecked"><para>Profiler le code et identifier bottlenecks<itemizedlist>
+<listitem override="unchecked"><para>Diffusion de morphogènes</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Recherche de voisins</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Génération de mesh</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Optimiser diffusion<itemizedlist>
+<listitem override="unchecked"><para>Sparse matrix pour grandes grilles</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Cache des voisins</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Skip cellules inactives</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Optimiser génération de mesh<itemizedlist>
+<listitem override="unchecked"><para>Parallel mesh generation (threads)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>LOD (Level of Detail) adaptatif</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Instancing pour cellules similaires</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Optimiser mémoire<itemizedlist>
+<listitem override="unchecked"><para>Pool allocator pour cellules</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Compression des données historiques</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Garbage collection des cellules mortes</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 4.2 :</bold><itemizedlist>
+<listitem><para>✅ Benchmark : développement embryon 1000 cellules &lt; 1s</para>
+</listitem><listitem><para>✅ Benchmark : génération mesh complexe &lt; 0.5s</para>
+</listitem><listitem><para>✅ Test stabilité : simulation longue (10000 steps) sans crash ni leak</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md168">
+<title>4.3 Export et persistance</title><para><itemizedlist>
+<listitem override="unchecked"><para>Implémenter export mesh<itemizedlist>
+<listitem override="unchecked"><para>Format .obj (avec matériaux)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Format .stl (pour impression 3D)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Format .ply (avec couleurs)</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Implémenter export génome<itemizedlist>
+<listitem override="unchecked"><para>JSON formaté (pretty-print)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Validation avant export</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Métadonnées complètes</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Système de sauvegarde/chargement de session<itemizedlist>
+<listitem override="unchecked"><para>Sauver état complet (génome + développement + rendu)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Charger et restaurer état</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Historique de développement (replay)</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Base de données d&apos;organismes<itemizedlist>
+<listitem override="unchecked"><para>SQLite pour stocker génomes et métadonnées</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Recherche par caractéristiques</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Arbre généalogique</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 4.3 :</bold><itemizedlist>
+<listitem><para>✅ <computeroutput>test_export_obj.cpp</computeroutput> : export .obj valide et importable</para>
+</listitem><listitem><para>✅ <computeroutput>test_export_genome.cpp</computeroutput> : export JSON réimportable identique</para>
+</listitem><listitem><para>✅ <computeroutput>test_session.cpp</computeroutput> : sauvegarde et restauration d&apos;état</para>
+</listitem><listitem><para>✅ Test manuel : exports utilisables dans Blender/MeshLab</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md169">
+<title>4.4 Visualisation scientifique</title><para><itemizedlist>
+<listitem override="unchecked"><para>Graphiques de développement<itemizedlist>
+<listitem override="unchecked"><para>Courbe du nombre de cellules vs temps</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Évolution des concentrations de morphogènes</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Distribution spatiale des types cellulaires</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Outils d&apos;analyse<itemizedlist>
+<listitem override="unchecked"><para>Mesure de symétrie</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Analyse de complexité morphologique</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Détection de patterns récurrents</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Export de données pour analyse externe<itemizedlist>
+<listitem override="unchecked"><para>CSV de statistiques de développement</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Images de heatmaps</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Vidéos de time-lapse du développement</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 4.4 :</bold><itemizedlist>
+<listitem><para>✅ <computeroutput>test_analytics.cpp</computeroutput> : statistiques calculées correctement</para>
+</listitem><listitem><para>✅ Test UI : graphiques affichés et mis à jour</para>
+</listitem><listitem><para>✅ Test export : données CSV valides et complètes</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+</sect1>
+<sect1 id="df/d5a/md__t_o_d_o_1autotoc_md171">
+<title>Phase 5 : Tests, documentation et polish</title><sect2 id="df/d5a/md__t_o_d_o_1autotoc_md172">
+<title>5.1 Tests unitaires complets</title><para><itemizedlist>
+<listitem override="unchecked"><para>Atteindre &gt;80% de couverture de code</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Tests pour tous les modules Evo-Devo<itemizedlist>
+<listitem override="unchecked"><para>GenomeEvo, Cell, Morphogen, Embryo</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>DeveloperEvo, MeshGenerator</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Evolution, Population</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Tests d&apos;edge cases<itemizedlist>
+<listitem override="unchecked"><para>Génomes minimaux/maximaux</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Développements très courts/très longs</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Erreurs de parsing diverses</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Tests de régression<itemizedlist>
+<listitem override="unchecked"><para>Suite de génomes de référence</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Vérifier résultats stables entre versions</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 5.1 :</bold><itemizedlist>
+<listitem><para>✅ Coverage report : &gt;80% couverture</para>
+</listitem><listitem><para>✅ Tous tests passent sur CI/CD</para>
+</listitem><listitem><para>✅ Tests de régression : aucune régression détectée</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md173">
+<title>5.2 Tests d&apos;intégration</title><para><itemizedlist>
+<listitem override="unchecked"><para>Test pipeline complet<itemizedlist>
+<listitem override="unchecked"><para>Charger luca.json → développer → rendre → exporter</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Test évolution multi-générations<itemizedlist>
+<listitem override="unchecked"><para>10 générations sans crash</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Cohérence génomique maintenue</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Test stress<itemizedlist>
+<listitem override="unchecked"><para>Embryons très grands (10000+ cellules)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Simulations très longues (100000+ steps)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Populations importantes (100+ individus)</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Test UI complète<itemizedlist>
+<listitem override="unchecked"><para>Workflow utilisateur complet sans blocage</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Tous les modes de visualisation</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Toutes les fonctionnalités d&apos;export</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 5.2 :</bold><itemizedlist>
+<listitem><para>✅ Test intégration : pipeline complet sans erreur</para>
+</listitem><listitem><para>✅ Test évolution : 10 générations stables</para>
+</listitem><listitem><para>✅ Test stress : simulation grande échelle stable</para>
+</listitem><listitem><para>✅ Test UI : workflow complet fluide</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md174">
+<title>5.3 Documentation</title><para><itemizedlist>
+<listitem override="unchecked"><para>Documenter l&apos;API C++<itemizedlist>
+<listitem override="unchecked"><para>Doxygen pour toutes les classes publiques</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Exemples de code inline</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Génération HTML de la doc</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Guide utilisateur<itemizedlist>
+<listitem override="unchecked"><para><computeroutput>docs/USER_GUIDE.md</computeroutput> : comment utiliser <ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref></para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Tutoriels pas-à-pas</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Exemples annotés</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Guide développeur<itemizedlist>
+<listitem override="unchecked"><para><computeroutput>docs/DEVELOPER_GUIDE.md</computeroutput> : architecture, contribution</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Diagrammes de classes et de séquence</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Guide de contribution (coding style, tests, PR)</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Documentation scientifique<itemizedlist>
+<listitem override="unchecked"><para><computeroutput>docs/SCIENTIFIC_BACKGROUND.md</computeroutput> : concepts Evo-Devo</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Références bibliographiques</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Explication des algorithmes</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 5.3 :</bold><itemizedlist>
+<listitem><para>✅ Vérification manuelle : documentation complète et claire</para>
+</listitem><listitem><para>✅ Test génération Doxygen : HTML généré sans erreur</para>
+</listitem><listitem><para>✅ Review : documentation validée par beta-testeurs</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md175">
+<title>5.4 Polish et UX</title><para><itemizedlist>
+<listitem override="unchecked"><para>Améliorer interface utilisateur<itemizedlist>
+<listitem override="unchecked"><para>Thème sombre/clair</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Raccourcis clavier</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Tooltips explicatifs</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Animations de transitions</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Messages utilisateur<itemizedlist>
+<listitem override="unchecked"><para>Notifications non-intrusives</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Confirmations pour actions destructives</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Progression détaillée pour opérations longues</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Performance UI<itemizedlist>
+<listitem override="unchecked"><para>Rendu async pour ne pas bloquer UI</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Responsive même durant développement</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Accessibilité<itemizedlist>
+<listitem override="unchecked"><para>Support clavier complet</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Contraste suffisant</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Tailles de police réglables</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 5.4 :</bold><itemizedlist>
+<listitem><para>✅ Test UX : beta-testeurs valident l&apos;ergonomie</para>
+</listitem><listitem><para>✅ Test performance UI : pas de freeze même durant calculs</para>
+</listitem><listitem><para>✅ Test accessibilité : utilisation possible sans souris</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md176">
+<title>5.5 CI/CD et release</title><para><itemizedlist>
+<listitem override="unchecked"><para>Configurer GitHub Actions<itemizedlist>
+<listitem override="unchecked"><para>Build automatique (Linux, macOS, Windows)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Tests automatiques</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Coverage reporting</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Linting (clang-format, clang-tidy)</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Packaging<itemizedlist>
+<listitem override="unchecked"><para>Binaires standalone pour chaque OS</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Installation simplifiée</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>README avec instructions d&apos;installation</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Release process<itemizedlist>
+<listitem override="unchecked"><para>Versioning sémantique (semver)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Changelog automatique</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>GitHub releases avec assets</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Documentation versionnée</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Tests Phase 5.5 :</bold><itemizedlist>
+<listitem><para>✅ CI : tous builds passent sur toutes plateformes</para>
+</listitem><listitem><para>✅ Test packaging : binaires fonctionnent sur machines tierces</para>
+</listitem><listitem><para>✅ Test installation : procédure simple et documentée</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+</sect1>
+<sect1 id="df/d5a/md__t_o_d_o_1autotoc_md178">
+<title>Phase 6 : Extensions futures (optionnel)</title><sect2 id="df/d5a/md__t_o_d_o_1autotoc_md179">
+<title>6.1 Environnement et interactions</title><para><itemizedlist>
+<listitem override="unchecked"><para>Simuler environnement externe<itemizedlist>
+<listitem override="unchecked"><para>Gravité, fluide, lumière</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Ressources (nourriture, toxines)</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Interactions entre organismes<itemizedlist>
+<listitem override="unchecked"><para>Prédation, symbiose</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Communication chimique</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Co-évolution<itemizedlist>
+<listitem override="unchecked"><para>Évolution de plusieurs espèces simultanément</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md180">
+<title>6.2 Génétique avancée</title><para><itemizedlist>
+<listitem override="unchecked"><para>Réseau de régulation génétique<itemizedlist>
+<listitem override="unchecked"><para>Gènes activent/inhibent d&apos;autres gènes</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Boucles de rétroaction</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Épigénétique<itemizedlist>
+<listitem override="unchecked"><para>Modifications non génétiques héritables</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Plasticité phénotypique</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="df/d5a/md__t_o_d_o_1autotoc_md181">
+<title>6.3 Export vers moteurs externes</title><para><itemizedlist>
+<listitem override="unchecked"><para>Export Unity (préfab avec scripts)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Export Unreal (blueprint)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Export Blender (add-on)</para>
+</listitem></itemizedlist>
+<itemizedlist>
+<listitem override="unchecked"><para>Format GLTF/GLB pour web (Three.js) </para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+</sect1>
+    </detaileddescription>
+    <location file="TODO.md"/>
+  </compounddef>
+</doxygen>

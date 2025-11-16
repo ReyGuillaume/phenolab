@@ -1,0 +1,1183 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d3/dbb/test__genomeevo__validation_8cpp" kind="file" language="C++">
+    <compoundname>test_genomeevo_validation.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="d7/d35/_genome_evo_8h" local="yes">core/evo/GenomeEvo.h</includes>
+    <incdepgraph>
+      <node id="3">
+        <label>core/evo/GenomeEvo.h</label>
+        <link refid="d7/d35/_genome_evo_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/evo/test_genomeevo_validation.cpp</label>
+        <link refid="d3/dbb/test__genomeevo__validation_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+      <node id="6">
+        <label>map</label>
+      </node>
+      <node id="8">
+        <label>nlohmann/json.hpp</label>
+      </node>
+      <node id="7">
+        <label>optional</label>
+      </node>
+      <node id="4">
+        <label>string</label>
+      </node>
+      <node id="5">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref></type>
+        <definition>GenomeEvo createMinimalValidGenome</definition>
+        <argsstring>()</argsstring>
+        <name>createMinimalValidGenome</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="7" column="11" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="7" bodyend="46"/>
+        <references refid="d5/db1/structphenolab_1_1_axes_1a0552ce9af70a539d93fd2aa2226af35f" compoundref="d7/d35/_genome_evo_8h" startline="48">phenolab::Axes::AP</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1aa3be29c2465f936cdf5f9d9464a474d8" compoundref="d7/d35/_genome_evo_8h" startline="233">phenolab::GenomeEvo::axes</references>
+        <references refid="d7/d05/structphenolab_1_1_polarity_rule_1a880ea4e7ffb887ec587502a895dbd42a" compoundref="d7/d35/_genome_evo_8h" startline="122">phenolab::PolarityRule::axis</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" compoundref="d7/d35/_genome_evo_8h" startline="236">phenolab::GenomeEvo::cellRules</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" compoundref="d7/d35/_genome_evo_8h" startline="183">phenolab::RenderParams::colors</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a8b3b3142e0f4b09ad96c2612dfcb526a" compoundref="d7/d35/_genome_evo_8h" startline="142">phenolab::Mechanics::damping</references>
+        <references refid="d7/d88/structphenolab_1_1_morphogen_def_1af8eeb89ea26c3a643e6f24fd5982e0bb" compoundref="d7/d35/_genome_evo_8h" startline="59">phenolab::MorphogenDef::decay</references>
+        <references refid="d7/d88/structphenolab_1_1_morphogen_def_1a8b8ed9b6ffd416c24d854ab73ef53ed1" compoundref="d7/d35/_genome_evo_8h" startline="58">phenolab::MorphogenDef::diffusion</references>
+        <references refid="d3/d66/structphenolab_1_1_axis_1a37b09b24de7fb82bdde793461e9050dc" compoundref="d7/d35/_genome_evo_8h" startline="42">phenolab::Axis::direction</references>
+        <references refid="d5/db1/structphenolab_1_1_axes_1a9a3b6b8cde17b12ea0054417bbfedc6e" compoundref="d7/d35/_genome_evo_8h" startline="49">phenolab::Axes::DV</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1a72d4b241e522a201cba48867affcc96c" compoundref="d7/d35/_genome_evo_8h" startline="17">phenolab::MetaData::generation</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="d5/db1/structphenolab_1_1_axes_1ad0b5dbcdb8ca9bbc4b08d0121e03a32e" compoundref="d7/d35/_genome_evo_8h" startline="50">phenolab::Axes::LR</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" compoundref="d7/d35/_genome_evo_8h" startline="237">phenolab::GenomeEvo::mechanics</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1abea4d0d36aa1a0e13cb97ea6be9d66ee" compoundref="d7/d35/_genome_evo_8h" startline="73">phenolab::Organizer::morphogen</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" compoundref="d7/d35/_genome_evo_8h" startline="86">phenolab::ProliferationRule::morphogen</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" compoundref="d7/d35/_genome_evo_8h" startline="234">phenolab::GenomeEvo::morphogens</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" compoundref="d7/d35/_genome_evo_8h" startline="235">phenolab::GenomeEvo::organizers</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1ac9b305ac279519591d0ff7de02e16232" compoundref="d7/d35/_genome_evo_8h" startline="132">phenolab::CellRules::polarity</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1a62fa844919479fd968113eaf2117af35" compoundref="d7/d35/_genome_evo_8h" startline="74">phenolab::Organizer::pos</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" compoundref="d7/d35/_genome_evo_8h" startline="130">phenolab::CellRules::proliferation</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1ade52d77584654708bc6ef8913e88f9b2" compoundref="d7/d35/_genome_evo_8h" startline="76">phenolab::Organizer::radius</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1af5022ae5677e3e25aacce5c031b93e64" compoundref="d7/d35/_genome_evo_8h" startline="75">phenolab::Organizer::rate</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" compoundref="d7/d35/_genome_evo_8h" startline="88">phenolab::ProliferationRule::rate</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1af58256c2719a9bc4986537b44796e842" compoundref="d7/d35/_genome_evo_8h" startline="140">phenolab::Mechanics::restLength</references>
+        <references refid="d7/d05/structphenolab_1_1_polarity_rule_1a9c15db936a72d687a50523eef781ded0" compoundref="d7/d35/_genome_evo_8h" startline="123">phenolab::PolarityRule::sensitivity</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1a7dd50209f08ddc876c3fb9cca9bdb074" compoundref="d7/d35/_genome_evo_8h" startline="179">phenolab::RenderParams::skinThickness</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1acdf48963d1e44c785ffe3d5cd1d93c56ae60b4854b44ccfb2d92aa6f035171bb4" compoundref="d7/d35/_genome_evo_8h" startline="70">phenolab::Organizer::SOURCE</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a83453dc49c7121274dae0e70780aefe9" compoundref="d7/d35/_genome_evo_8h" startline="141">phenolab::Mechanics::stiffness</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" compoundref="d7/d35/_genome_evo_8h" startline="180">phenolab::RenderParams::subdivisions</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" compoundref="d7/d35/_genome_evo_8h" startline="87">phenolab::ProliferationRule::threshold</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1a8b731e3a4f9992cf3a0aecffbc76cf0e" compoundref="d7/d35/_genome_evo_8h" startline="72">phenolab::Organizer::type</references>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1afbc870e7e7360895c68257bb92967995" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="225" endline="240">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a6bfe0ac4f6e8c516b7b6791326fc5960" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="243" endline="259">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a7032cda89f67c8a024a6fb8742cc1b10" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="332" endline="348">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a4ca7facdd1d848f5ce1d0f5d7145babd" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="56" endline="63">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2cfd42db1bd68e039ca287b0f1dfb7c8" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="145" endline="152">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a0a2c5210659561dc326434e8c8a075be" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="124" endline="142">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a2015cfd701dd2fae6e3fac97cd316387" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="106" endline="121">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a8687e6d5258b85669c6b6793f486f3d5" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="86" endline="93">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1ae535330c96cfce1a944d725c3ebc9de0" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="96" endline="103">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1ade008cd1472007199343c2e73abc48e6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="292" endline="299">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a170278b4f2772286e4190178d2d41232" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="272" endline="279">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1afec1dc93b16b65a0290e8f86623fd3b9" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="282" endline="289">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="49" endline="53">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1ac47078bbe3081cc6090d5f0f2c99a93e" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="322" endline="329">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a077deda3a3d41b3e542c9d9677fa242c" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="165" endline="172">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1abe9b740eb9f0372f4155cd51d1567e35" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="155" endline="162">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a7b45319b79938f84d1d81f8401eba1bc" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="66" endline="73">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a1ec19439c973cc4d186dc8f1017b353f" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="175" endline="182">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1af1274ab35c21f97b4b22446183a75d42" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="76" endline="83">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a8db753c62f4803b0e49d208a7a3931e6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="195" endline="202">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a0b1e331c16a0b51addd77cfd98bab085" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="185" endline="192">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1aa8eba2be046b57b25fce8873b53c9fb1" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="262" endline="269">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1af106d5096bec7d9c9a1638fd58c5bb96" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="215" endline="222">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a51e3bb8338fc3cf3d6bdcba554287b4d" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="205" endline="212">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a5a2a01a16f4102e05d3e7112a4bf74ca" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="302" endline="309">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a85bf83cbb9ace22251739b8d675fa77c" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="312" endline="319">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1ae4e5c1e175b3350be4aa2800c0aa369e" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="368" endline="382">TEST</referencedby>
+        <referencedby refid="d3/dbb/test__genomeevo__validation_8cpp_1a8ad55e7ba8f39e40d305cd34823e6ccc" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="351" endline="365">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, MinimalValidGenome)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>MinimalValidGenome</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="49" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="49" bodyend="53"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a4ca7facdd1d848f5ce1d0f5d7145babd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, EmptyIdFails)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>EmptyIdFails</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="56" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="56" bodyend="63"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a7b45319b79938f84d1d81f8401eba1bc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, NegativeGenerationFails)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>NegativeGenerationFails</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="66" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="66" bodyend="73"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1a72d4b241e522a201cba48867affcc96c" compoundref="d7/d35/_genome_evo_8h" startline="17">phenolab::MetaData::generation</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1af1274ab35c21f97b4b22446183a75d42" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, NoMorphogensFails)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>NoMorphogensFails</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="76" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="76" bodyend="83"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" compoundref="d7/d35/_genome_evo_8h" startline="234">phenolab::GenomeEvo::morphogens</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a8687e6d5258b85669c6b6793f486f3d5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, InvalidMorphogenReferenceInOrganizer)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>InvalidMorphogenReferenceInOrganizer</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="86" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="86" bodyend="93"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" compoundref="d7/d35/_genome_evo_8h" startline="235">phenolab::GenomeEvo::organizers</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1ae535330c96cfce1a944d725c3ebc9de0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, InvalidMorphogenReferenceInProliferation)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>InvalidMorphogenReferenceInProliferation</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="96" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="96" bodyend="103"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" compoundref="d7/d35/_genome_evo_8h" startline="236">phenolab::GenomeEvo::cellRules</references>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" compoundref="d7/d35/_genome_evo_8h" startline="86">phenolab::ProliferationRule::morphogen</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" compoundref="d7/d35/_genome_evo_8h" startline="130">phenolab::CellRules::proliferation</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a2015cfd701dd2fae6e3fac97cd316387" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, InvalidMorphogenReferenceInDifferentiation)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>InvalidMorphogenReferenceInDifferentiation</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="106" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="106" bodyend="121"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" compoundref="d7/d35/_genome_evo_8h" startline="236">phenolab::GenomeEvo::cellRules</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" compoundref="d7/d35/_genome_evo_8h" startline="183">phenolab::RenderParams::colors</references>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" compoundref="d7/d35/_genome_evo_8h" startline="131">phenolab::CellRules::differentiation</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" compoundref="d7/d35/_genome_evo_8h" startline="108">phenolab::DifferentiationRule::max</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" compoundref="d7/d35/_genome_evo_8h" startline="107">phenolab::DifferentiationRule::min</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" compoundref="d7/d35/_genome_evo_8h" startline="106">phenolab::DifferentiationRule::morphogen</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" compoundref="d7/d35/_genome_evo_8h" startline="103">phenolab::DifferentiationRule::target</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a0a2c5210659561dc326434e8c8a075be" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, InvalidMorphogenReferenceInComplexDifferentiation)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>InvalidMorphogenReferenceInComplexDifferentiation</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="124" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="124" bodyend="142"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" compoundref="d7/d35/_genome_evo_8h" startline="236">phenolab::GenomeEvo::cellRules</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" compoundref="d7/d35/_genome_evo_8h" startline="183">phenolab::RenderParams::colors</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a5ab65167d73b8c8b839a9978f8876a67" compoundref="d7/d35/_genome_evo_8h" startline="111">phenolab::DifferentiationRule::conditions</references>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" compoundref="d7/d35/_genome_evo_8h" startline="131">phenolab::CellRules::differentiation</references>
+        <references refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a0468164d291785986e65f54de8eac4c0" compoundref="d7/d35/_genome_evo_8h" startline="97">phenolab::MorphogenCondition::max</references>
+        <references refid="d3/dbb/structphenolab_1_1_morphogen_condition_1aa0181be5fe9a0909d62167b25a7f508e" compoundref="d7/d35/_genome_evo_8h" startline="96">phenolab::MorphogenCondition::min</references>
+        <references refid="d3/dbb/structphenolab_1_1_morphogen_condition_1ac50a0c7beb2a6504a64b8f44e05d9a9c" compoundref="d7/d35/_genome_evo_8h" startline="95">phenolab::MorphogenCondition::morphogen</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" compoundref="d7/d35/_genome_evo_8h" startline="103">phenolab::DifferentiationRule::target</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a2cfd42db1bd68e039ca287b0f1dfb7c8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, InvalidAxisReference)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>InvalidAxisReference</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="145" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="145" bodyend="152"/>
+        <references refid="d7/d05/structphenolab_1_1_polarity_rule_1a880ea4e7ffb887ec587502a895dbd42a" compoundref="d7/d35/_genome_evo_8h" startline="122">phenolab::PolarityRule::axis</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" compoundref="d7/d35/_genome_evo_8h" startline="236">phenolab::GenomeEvo::cellRules</references>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1ac9b305ac279519591d0ff7de02e16232" compoundref="d7/d35/_genome_evo_8h" startline="132">phenolab::CellRules::polarity</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1abe9b740eb9f0372f4155cd51d1567e35" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, MorphogenDiffusionOutOfBounds)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>MorphogenDiffusionOutOfBounds</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="155" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="155" bodyend="162"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" compoundref="d7/d35/_genome_evo_8h" startline="234">phenolab::GenomeEvo::morphogens</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a077deda3a3d41b3e542c9d9677fa242c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, MorphogenDecayOutOfBounds)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>MorphogenDecayOutOfBounds</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="165" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="165" bodyend="172"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" compoundref="d7/d35/_genome_evo_8h" startline="234">phenolab::GenomeEvo::morphogens</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a1ec19439c973cc4d186dc8f1017b353f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, NegativeProductionFails)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>NegativeProductionFails</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="175" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="175" bodyend="182"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" compoundref="d7/d35/_genome_evo_8h" startline="234">phenolab::GenomeEvo::morphogens</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a0b1e331c16a0b51addd77cfd98bab085" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, OrganizerNegativeRate)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>OrganizerNegativeRate</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="185" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="185" bodyend="192"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" compoundref="d7/d35/_genome_evo_8h" startline="235">phenolab::GenomeEvo::organizers</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a8db753c62f4803b0e49d208a7a3931e6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, OrganizerNegativeRadius)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>OrganizerNegativeRadius</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="195" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="195" bodyend="202"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" compoundref="d7/d35/_genome_evo_8h" startline="235">phenolab::GenomeEvo::organizers</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a51e3bb8338fc3cf3d6bdcba554287b4d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, ProliferationThresholdOutOfBounds)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>ProliferationThresholdOutOfBounds</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="205" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="205" bodyend="212"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" compoundref="d7/d35/_genome_evo_8h" startline="236">phenolab::GenomeEvo::cellRules</references>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" compoundref="d7/d35/_genome_evo_8h" startline="130">phenolab::CellRules::proliferation</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" compoundref="d7/d35/_genome_evo_8h" startline="87">phenolab::ProliferationRule::threshold</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1af106d5096bec7d9c9a1638fd58c5bb96" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, ProliferationRateOutOfBounds)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>ProliferationRateOutOfBounds</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="215" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="215" bodyend="222"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" compoundref="d7/d35/_genome_evo_8h" startline="236">phenolab::GenomeEvo::cellRules</references>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" compoundref="d7/d35/_genome_evo_8h" startline="130">phenolab::CellRules::proliferation</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" compoundref="d7/d35/_genome_evo_8h" startline="88">phenolab::ProliferationRule::rate</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1afbc870e7e7360895c68257bb92967995" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, DifferentiationMinGreaterThanMax)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>DifferentiationMinGreaterThanMax</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="225" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="225" bodyend="240"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" compoundref="d7/d35/_genome_evo_8h" startline="236">phenolab::GenomeEvo::cellRules</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" compoundref="d7/d35/_genome_evo_8h" startline="183">phenolab::RenderParams::colors</references>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" compoundref="d7/d35/_genome_evo_8h" startline="131">phenolab::CellRules::differentiation</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" compoundref="d7/d35/_genome_evo_8h" startline="108">phenolab::DifferentiationRule::max</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" compoundref="d7/d35/_genome_evo_8h" startline="107">phenolab::DifferentiationRule::min</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" compoundref="d7/d35/_genome_evo_8h" startline="106">phenolab::DifferentiationRule::morphogen</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" compoundref="d7/d35/_genome_evo_8h" startline="103">phenolab::DifferentiationRule::target</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a6bfe0ac4f6e8c516b7b6791326fc5960" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, DifferentiationProbabilityOutOfBounds)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>DifferentiationProbabilityOutOfBounds</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="243" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="243" bodyend="259"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" compoundref="d7/d35/_genome_evo_8h" startline="236">phenolab::GenomeEvo::cellRules</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" compoundref="d7/d35/_genome_evo_8h" startline="183">phenolab::RenderParams::colors</references>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" compoundref="d7/d35/_genome_evo_8h" startline="131">phenolab::CellRules::differentiation</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" compoundref="d7/d35/_genome_evo_8h" startline="108">phenolab::DifferentiationRule::max</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" compoundref="d7/d35/_genome_evo_8h" startline="107">phenolab::DifferentiationRule::min</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" compoundref="d7/d35/_genome_evo_8h" startline="106">phenolab::DifferentiationRule::morphogen</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1abd7bda00fb000893d55a95966501e4e5" compoundref="d7/d35/_genome_evo_8h" startline="113">phenolab::DifferentiationRule::probability</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" compoundref="d7/d35/_genome_evo_8h" startline="103">phenolab::DifferentiationRule::target</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1aa8eba2be046b57b25fce8873b53c9fb1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, PolaritySensitivityOutOfBounds)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>PolaritySensitivityOutOfBounds</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="262" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="262" bodyend="269"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" compoundref="d7/d35/_genome_evo_8h" startline="236">phenolab::GenomeEvo::cellRules</references>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1ac9b305ac279519591d0ff7de02e16232" compoundref="d7/d35/_genome_evo_8h" startline="132">phenolab::CellRules::polarity</references>
+        <references refid="d7/d05/structphenolab_1_1_polarity_rule_1a9c15db936a72d687a50523eef781ded0" compoundref="d7/d35/_genome_evo_8h" startline="123">phenolab::PolarityRule::sensitivity</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a170278b4f2772286e4190178d2d41232" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, MechanicsRestLengthInvalid)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>MechanicsRestLengthInvalid</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="272" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="272" bodyend="279"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" compoundref="d7/d35/_genome_evo_8h" startline="237">phenolab::GenomeEvo::mechanics</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1af58256c2719a9bc4986537b44796e842" compoundref="d7/d35/_genome_evo_8h" startline="140">phenolab::Mechanics::restLength</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1afec1dc93b16b65a0290e8f86623fd3b9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, MechanicsStiffnessInvalid)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>MechanicsStiffnessInvalid</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="282" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="282" bodyend="289"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" compoundref="d7/d35/_genome_evo_8h" startline="237">phenolab::GenomeEvo::mechanics</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a83453dc49c7121274dae0e70780aefe9" compoundref="d7/d35/_genome_evo_8h" startline="141">phenolab::Mechanics::stiffness</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1ade008cd1472007199343c2e73abc48e6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, MechanicsDampingOutOfBounds)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>MechanicsDampingOutOfBounds</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="292" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="292" bodyend="299"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="d4/dd8/structphenolab_1_1_mechanics_1a8b3b3142e0f4b09ad96c2612dfcb526a" compoundref="d7/d35/_genome_evo_8h" startline="142">phenolab::Mechanics::damping</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" compoundref="d7/d35/_genome_evo_8h" startline="237">phenolab::GenomeEvo::mechanics</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a5a2a01a16f4102e05d3e7112a4bf74ca" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, RenderSkinThicknessInvalid)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>RenderSkinThicknessInvalid</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="302" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="302" bodyend="309"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1a7dd50209f08ddc876c3fb9cca9bdb074" compoundref="d7/d35/_genome_evo_8h" startline="179">phenolab::RenderParams::skinThickness</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a85bf83cbb9ace22251739b8d675fa77c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, RenderSubdivisionsOutOfBounds)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>RenderSubdivisionsOutOfBounds</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="312" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="312" bodyend="319"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" compoundref="d7/d35/_genome_evo_8h" startline="180">phenolab::RenderParams::subdivisions</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1ac47078bbe3081cc6090d5f0f2c99a93e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, MissingStemColor)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>MissingStemColor</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="322" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="322" bodyend="329"/>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" compoundref="d7/d35/_genome_evo_8h" startline="183">phenolab::RenderParams::colors</references>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a7032cda89f67c8a024a6fb8742cc1b10" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, DifferentiationTargetWithoutColor)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>DifferentiationTargetWithoutColor</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="332" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="332" bodyend="348"/>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" compoundref="d7/d35/_genome_evo_8h" startline="236">phenolab::GenomeEvo::cellRules</references>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" compoundref="d7/d35/_genome_evo_8h" startline="131">phenolab::CellRules::differentiation</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" compoundref="d7/d35/_genome_evo_8h" startline="108">phenolab::DifferentiationRule::max</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" compoundref="d7/d35/_genome_evo_8h" startline="107">phenolab::DifferentiationRule::min</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" compoundref="d7/d35/_genome_evo_8h" startline="106">phenolab::DifferentiationRule::morphogen</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" compoundref="d7/d35/_genome_evo_8h" startline="103">phenolab::DifferentiationRule::target</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" compoundref="dc/db0/_genome_evo_8cpp" startline="26" endline="66">phenolab::GenomeEvo::validate</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1a8ad55e7ba8f39e40d305cd34823e6ccc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, WarningNoOrganizers)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>WarningNoOrganizers</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="351" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="351" bodyend="365"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab0ed06ae2a052b47d0bb4dd78b87bea2" compoundref="dc/db0/_genome_evo_8cpp" startline="307" endline="344">phenolab::GenomeEvo::getWarnings</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" compoundref="d7/d35/_genome_evo_8h" startline="235">phenolab::GenomeEvo::organizers</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/dbb/test__genomeevo__validation_8cpp_1ae4e5c1e175b3350be4aa2800c0aa369e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(GenomeEvoValidation, WarningNoDifferentiation)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>GenomeEvoValidation</type>
+        </param>
+        <param>
+          <type>WarningNoDifferentiation</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/evo/test_genomeevo_validation.cpp" line="368" column="1" bodyfile="tests/evo/test_genomeevo_validation.cpp" bodystart="368" bodyend="382"/>
+        <references refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" compoundref="d3/dbb/test__genomeevo__validation_8cpp" startline="7" endline="46">createMinimalValidGenome</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab0ed06ae2a052b47d0bb4dd78b87bea2" compoundref="dc/db0/_genome_evo_8cpp" startline="307" endline="344">phenolab::GenomeEvo::getWarnings</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d7/d35/_genome_evo_8h" kindref="compound">core/evo/GenomeEvo.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref>;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Helper<sp/>to<sp/>create<sp/>a<sp/>minimal<sp/>valid<sp/>genome</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7" refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" refkind="member"><highlight class="normal"><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;minimal&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1a72d4b241e522a201cba48867affcc96c" kindref="member">generation</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1aa3be29c2465f936cdf5f9d9464a474d8" kindref="member">axes</ref>.<ref refid="d5/db1/structphenolab_1_1_axes_1a0552ce9af70a539d93fd2aa2226af35f" kindref="member">AP</ref>.<ref refid="d3/d66/structphenolab_1_1_axis_1a37b09b24de7fb82bdde793461e9050dc" kindref="member">direction</ref><sp/>=<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0.0f,<sp/>1.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1aa3be29c2465f936cdf5f9d9464a474d8" kindref="member">axes</ref>.<ref refid="d5/db1/structphenolab_1_1_axes_1a9a3b6b8cde17b12ea0054417bbfedc6e" kindref="member">DV</ref>.<ref refid="d3/d66/structphenolab_1_1_axis_1a37b09b24de7fb82bdde793461e9050dc" kindref="member">direction</ref><sp/>=<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0.0f,<sp/>0.0f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1aa3be29c2465f936cdf5f9d9464a474d8" kindref="member">axes</ref>.<ref refid="d5/db1/structphenolab_1_1_axes_1ad0b5dbcdb8ca9bbc4b08d0121e03a32e" kindref="member">LR</ref>.<ref refid="d3/d66/structphenolab_1_1_axis_1a37b09b24de7fb82bdde793461e9050dc" kindref="member">direction</ref><sp/>=<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(1.0f,<sp/>0.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/d88/structphenolab_1_1_morphogen_def" kindref="compound">MorphogenDef</ref><sp/>morph;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/>morph.<ref refid="d7/d88/structphenolab_1_1_morphogen_def_1a8b8ed9b6ffd416c24d854ab73ef53ed1" kindref="member">diffusion</ref><sp/>=<sp/>0.5f;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/>morph.<ref refid="d7/d88/structphenolab_1_1_morphogen_def_1af8eeb89ea26c3a643e6f24fd5982e0bb" kindref="member">decay</ref><sp/>=<sp/>0.02f;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>[</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">]<sp/>=<sp/>morph;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dc9/structphenolab_1_1_organizer" kindref="compound">Organizer</ref><sp/>org;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/>org.<ref refid="dd/dc9/structphenolab_1_1_organizer_1a8b731e3a4f9992cf3a0aecffbc76cf0e" kindref="member">type</ref><sp/>=<sp/><ref refid="dd/dc9/structphenolab_1_1_organizer_1acdf48963d1e44c785ffe3d5cd1d93c56ae60b4854b44ccfb2d92aa6f035171bb4" kindref="member">Organizer::Type::SOURCE</ref>;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/>org.<ref refid="dd/dc9/structphenolab_1_1_organizer_1abea4d0d36aa1a0e13cb97ea6be9d66ee" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/>org.<ref refid="dd/dc9/structphenolab_1_1_organizer_1a62fa844919479fd968113eaf2117af35" kindref="member">pos</ref><sp/>=<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0.0f,<sp/>0.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/>org.<ref refid="dd/dc9/structphenolab_1_1_organizer_1af5022ae5677e3e25aacce5c031b93e64" kindref="member">rate</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/>org.<ref refid="dd/dc9/structphenolab_1_1_organizer_1ade52d77584654708bc6ef8913e88f9b2" kindref="member">radius</ref><sp/>=<sp/>0.2f;</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" kindref="member">organizers</ref>.push_back(org);</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" kindref="member">threshold</ref><sp/>=<sp/>0.3f;</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" kindref="member">rate</ref><sp/>=<sp/>0.05f;</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1ac9b305ac279519591d0ff7de02e16232" kindref="member">polarity</ref>.<ref refid="d7/d05/structphenolab_1_1_polarity_rule_1a880ea4e7ffb887ec587502a895dbd42a" kindref="member">axis</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;AP&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1ac9b305ac279519591d0ff7de02e16232" kindref="member">polarity</ref>.<ref refid="d7/d05/structphenolab_1_1_polarity_rule_1a9c15db936a72d687a50523eef781ded0" kindref="member">sensitivity</ref><sp/>=<sp/>0.8f;</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1af58256c2719a9bc4986537b44796e842" kindref="member">restLength</ref><sp/>=<sp/>0.02f;</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1a83453dc49c7121274dae0e70780aefe9" kindref="member">stiffness</ref><sp/>=<sp/>50.0f;</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1a8b3b3142e0f4b09ad96c2612dfcb526a" kindref="member">damping</ref><sp/>=<sp/>0.9f;</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1a7dd50209f08ddc876c3fb9cca9bdb074" kindref="member">skinThickness</ref><sp/>=<sp/>0.02f;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" kindref="member">subdivisions</ref><sp/>=<sp/>12;</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>[</highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">]<sp/>=<sp/><ref refid="d8/d55/structphenolab_1_1_color" kindref="compound">Color</ref>(0.8f,<sp/>0.8f,<sp/>0.8f);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>genome;</highlight></codeline>
+<codeline lineno="46"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Valid<sp/>minimal<sp/>genome<sp/>passes<sp/>validation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>MinimalValidGenome)<sp/>{</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg))<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Error:<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="53"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Empty<sp/>ID<sp/>fails<sp/>validation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="d3/dbb/test__genomeevo__validation_8cpp_1a4ca7facdd1d848f5ce1d0f5d7145babd" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>EmptyIdFails)<sp/>{</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;id&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Negative<sp/>generation<sp/>fails</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66" refid="d3/dbb/test__genomeevo__validation_8cpp_1a7b45319b79938f84d1d81f8401eba1bc" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>NegativeGenerationFails)<sp/>{</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1a72d4b241e522a201cba48867affcc96c" kindref="member">generation</ref><sp/>=<sp/>-1;</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;generation&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>No<sp/>morphogens<sp/>fails</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="d3/dbb/test__genomeevo__validation_8cpp_1af1274ab35c21f97b4b22446183a75d42" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>NoMorphogensFails)<sp/>{</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>.clear();</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;morphogen&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="83"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Invalid<sp/>morphogen<sp/>reference<sp/>in<sp/>organizer</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="d3/dbb/test__genomeevo__validation_8cpp_1a8687e6d5258b85669c6b6793f486f3d5" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>InvalidMorphogenReferenceInOrganizer)<sp/>{</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" kindref="member">organizers</ref>[0].morphogen<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;NonExistent&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;NonExistent&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="93"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Invalid<sp/>morphogen<sp/>reference<sp/>in<sp/>proliferation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="96" refid="d3/dbb/test__genomeevo__validation_8cpp_1ae535330c96cfce1a944d725c3ebc9de0" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>InvalidMorphogenReferenceInProliferation)<sp/>{</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;NonExistent&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;NonExistent&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="103"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Invalid<sp/>morphogen<sp/>reference<sp/>in<sp/>differentiation<sp/>(simple)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106" refid="d3/dbb/test__genomeevo__validation_8cpp_1a2015cfd701dd2fae6e3fac97cd316387" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>InvalidMorphogenReferenceInDifferentiation)<sp/>{</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="df/de0/structphenolab_1_1_differentiation_rule" kindref="compound">DifferentiationRule</ref><sp/>rule;</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" kindref="member">target</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;NonExistent&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" kindref="member">min</ref><sp/>=<sp/>0.5f;</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" kindref="member">max</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" kindref="member">differentiation</ref>.push_back(rule);</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>[</highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">]<sp/>=<sp/><ref refid="d8/d55/structphenolab_1_1_color" kindref="compound">Color</ref>(0.3f,<sp/>0.6f,<sp/>0.9f);</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;NonExistent&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="121"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Invalid<sp/>morphogen<sp/>reference<sp/>in<sp/>complex<sp/>differentiation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124" refid="d3/dbb/test__genomeevo__validation_8cpp_1a0a2c5210659561dc326434e8c8a075be" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>InvalidMorphogenReferenceInComplexDifferentiation)<sp/>{</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="df/de0/structphenolab_1_1_differentiation_rule" kindref="compound">DifferentiationRule</ref><sp/>rule;</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" kindref="member">target</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;head_cell&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/dbb/structphenolab_1_1_morphogen_condition" kindref="compound">MorphogenCondition</ref><sp/>cond;</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/>cond.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1ac50a0c7beb2a6504a64b8f44e05d9a9c" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;NonExistent&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/>cond.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1aa0181be5fe9a0909d62167b25a7f508e" kindref="member">min</ref><sp/>=<sp/>0.6f;</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/>cond.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a0468164d291785986e65f54de8eac4c0" kindref="member">max</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a5ab65167d73b8c8b839a9978f8876a67" kindref="member">conditions</ref>.push_back(cond);</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" kindref="member">differentiation</ref>.push_back(rule);</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>[</highlight><highlight class="stringliteral">&quot;head_cell&quot;</highlight><highlight class="normal">]<sp/>=<sp/><ref refid="d8/d55/structphenolab_1_1_color" kindref="compound">Color</ref>(0.9f,<sp/>0.5f,<sp/>0.2f);</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;NonExistent&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="142"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Invalid<sp/>axis<sp/>reference</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="145" refid="d3/dbb/test__genomeevo__validation_8cpp_1a2cfd42db1bd68e039ca287b0f1dfb7c8" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>InvalidAxisReference)<sp/>{</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1ac9b305ac279519591d0ff7de02e16232" kindref="member">polarity</ref>.<ref refid="d7/d05/structphenolab_1_1_polarity_rule_1a880ea4e7ffb887ec587502a895dbd42a" kindref="member">axis</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;XY&quot;</highlight><highlight class="normal">;<sp/><sp/></highlight><highlight class="comment">//<sp/>Invalid</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;axis&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="152"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>MorphogenDef<sp/>diffusion<sp/>out<sp/>of<sp/>bounds</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="155" refid="d3/dbb/test__genomeevo__validation_8cpp_1abe9b740eb9f0372f4155cd51d1567e35" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>MorphogenDiffusionOutOfBounds)<sp/>{</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>[</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">].diffusion<sp/>=<sp/>1.5f;<sp/><sp/></highlight><highlight class="comment">//<sp/>&gt;<sp/>1.0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;diffusion&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="162"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>MorphogenDef<sp/>decay<sp/>out<sp/>of<sp/>bounds</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="165" refid="d3/dbb/test__genomeevo__validation_8cpp_1a077deda3a3d41b3e542c9d9677fa242c" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>MorphogenDecayOutOfBounds)<sp/>{</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>[</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">].decay<sp/>=<sp/>-0.1f;<sp/><sp/></highlight><highlight class="comment">//<sp/>&lt;<sp/>0.0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;decay&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="172"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Negative<sp/>production<sp/>fails</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="175" refid="d3/dbb/test__genomeevo__validation_8cpp_1a1ec19439c973cc4d186dc8f1017b353f" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>NegativeProductionFails)<sp/>{</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>[</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">].production<sp/>=<sp/>-0.1f;</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;production&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="182"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"></highlight></codeline>
+<codeline lineno="184"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Organizer<sp/>negative<sp/>rate</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="185" refid="d3/dbb/test__genomeevo__validation_8cpp_1a0b1e331c16a0b51addd77cfd98bab085" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>OrganizerNegativeRate)<sp/>{</highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" kindref="member">organizers</ref>[0].rate<sp/>=<sp/>-1.0f;</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;rate&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="192"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"></highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Organizer<sp/>negative<sp/>radius</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="195" refid="d3/dbb/test__genomeevo__validation_8cpp_1a8db753c62f4803b0e49d208a7a3931e6" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>OrganizerNegativeRadius)<sp/>{</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" kindref="member">organizers</ref>[0].radius<sp/>=<sp/>-0.1f;</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;radius&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="202"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"></highlight></codeline>
+<codeline lineno="204"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Proliferation<sp/>threshold<sp/>out<sp/>of<sp/>bounds</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="205" refid="d3/dbb/test__genomeevo__validation_8cpp_1a51e3bb8338fc3cf3d6bdcba554287b4d" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>ProliferationThresholdOutOfBounds)<sp/>{</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" kindref="member">threshold</ref><sp/>=<sp/>1.5f;</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="209"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;threshold&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="212"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"></highlight></codeline>
+<codeline lineno="214"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Proliferation<sp/>rate<sp/>out<sp/>of<sp/>bounds</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="215" refid="d3/dbb/test__genomeevo__validation_8cpp_1af106d5096bec7d9c9a1638fd58c5bb96" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>ProliferationRateOutOfBounds)<sp/>{</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" kindref="member">rate</ref><sp/>=<sp/>-0.1f;</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;rate&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="222"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"></highlight></codeline>
+<codeline lineno="224"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Differentiation<sp/>min<sp/>&gt;=<sp/>max</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="225" refid="d3/dbb/test__genomeevo__validation_8cpp_1afbc870e7e7360895c68257bb92967995" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>DifferentiationMinGreaterThanMax)<sp/>{</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="df/de0/structphenolab_1_1_differentiation_rule" kindref="compound">DifferentiationRule</ref><sp/>rule;</highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" kindref="member">target</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" kindref="member">min</ref><sp/>=<sp/>0.8f;</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" kindref="member">max</ref><sp/>=<sp/>0.5f;<sp/><sp/></highlight><highlight class="comment">//<sp/>min<sp/>&gt;<sp/>max</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" kindref="member">differentiation</ref>.push_back(rule);</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>[</highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">]<sp/>=<sp/><ref refid="d8/d55/structphenolab_1_1_color" kindref="compound">Color</ref>(0.3f,<sp/>0.6f,<sp/>0.9f);</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;min&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="240"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"></highlight></codeline>
+<codeline lineno="242"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Differentiation<sp/>probability<sp/>out<sp/>of<sp/>bounds</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="243" refid="d3/dbb/test__genomeevo__validation_8cpp_1a6bfe0ac4f6e8c516b7b6791326fc5960" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>DifferentiationProbabilityOutOfBounds)<sp/>{</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="245"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="246"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="df/de0/structphenolab_1_1_differentiation_rule" kindref="compound">DifferentiationRule</ref><sp/>rule;</highlight></codeline>
+<codeline lineno="247"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" kindref="member">target</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="249"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" kindref="member">min</ref><sp/>=<sp/>0.5f;</highlight></codeline>
+<codeline lineno="250"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" kindref="member">max</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1abd7bda00fb000893d55a95966501e4e5" kindref="member">probability</ref><sp/>=<sp/>1.5f;<sp/><sp/></highlight><highlight class="comment">//<sp/>&gt;<sp/>1.0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" kindref="member">differentiation</ref>.push_back(rule);</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="254"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>[</highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">]<sp/>=<sp/><ref refid="d8/d55/structphenolab_1_1_color" kindref="compound">Color</ref>(0.3f,<sp/>0.6f,<sp/>0.9f);</highlight></codeline>
+<codeline lineno="255"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="256"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="257"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="258"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;probability&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="259"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="260"><highlight class="normal"></highlight></codeline>
+<codeline lineno="261"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Polarity<sp/>sensitivity<sp/>out<sp/>of<sp/>bounds</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="262" refid="d3/dbb/test__genomeevo__validation_8cpp_1aa8eba2be046b57b25fce8873b53c9fb1" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>PolaritySensitivityOutOfBounds)<sp/>{</highlight></codeline>
+<codeline lineno="263"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="264"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1ac9b305ac279519591d0ff7de02e16232" kindref="member">polarity</ref>.<ref refid="d7/d05/structphenolab_1_1_polarity_rule_1a9c15db936a72d687a50523eef781ded0" kindref="member">sensitivity</ref><sp/>=<sp/>1.2f;</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="266"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;sensitivity&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="269"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="270"><highlight class="normal"></highlight></codeline>
+<codeline lineno="271"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Mechanics<sp/>restLength<sp/>&lt;=<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="272" refid="d3/dbb/test__genomeevo__validation_8cpp_1a170278b4f2772286e4190178d2d41232" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>MechanicsRestLengthInvalid)<sp/>{</highlight></codeline>
+<codeline lineno="273"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="274"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1af58256c2719a9bc4986537b44796e842" kindref="member">restLength</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="275"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="277"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="278"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;restLength&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="279"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="280"><highlight class="normal"></highlight></codeline>
+<codeline lineno="281"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Mechanics<sp/>stiffness<sp/>&lt;=<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="282" refid="d3/dbb/test__genomeevo__validation_8cpp_1afec1dc93b16b65a0290e8f86623fd3b9" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>MechanicsStiffnessInvalid)<sp/>{</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="284"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1a83453dc49c7121274dae0e70780aefe9" kindref="member">stiffness</ref><sp/>=<sp/>-10.0f;</highlight></codeline>
+<codeline lineno="285"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="286"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="287"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="288"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;stiffness&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="289"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="290"><highlight class="normal"></highlight></codeline>
+<codeline lineno="291"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Mechanics<sp/>damping<sp/>out<sp/>of<sp/>bounds</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="292" refid="d3/dbb/test__genomeevo__validation_8cpp_1ade008cd1472007199343c2e73abc48e6" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>MechanicsDampingOutOfBounds)<sp/>{</highlight></codeline>
+<codeline lineno="293"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="294"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a4d49db5e54c29e04b84748074f4dd251" kindref="member">mechanics</ref>.<ref refid="d4/dd8/structphenolab_1_1_mechanics_1a8b3b3142e0f4b09ad96c2612dfcb526a" kindref="member">damping</ref><sp/>=<sp/>1.5f;</highlight></codeline>
+<codeline lineno="295"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="296"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="297"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="298"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;damping&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="299"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="300"><highlight class="normal"></highlight></codeline>
+<codeline lineno="301"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Render<sp/>skinThickness<sp/>&lt;=<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="302" refid="d3/dbb/test__genomeevo__validation_8cpp_1a5a2a01a16f4102e05d3e7112a4bf74ca" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>RenderSkinThicknessInvalid)<sp/>{</highlight></codeline>
+<codeline lineno="303"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="304"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1a7dd50209f08ddc876c3fb9cca9bdb074" kindref="member">skinThickness</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="305"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="306"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="307"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="308"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;skinThickness&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="309"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="310"><highlight class="normal"></highlight></codeline>
+<codeline lineno="311"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Render<sp/>subdivisions<sp/>out<sp/>of<sp/>bounds</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="312" refid="d3/dbb/test__genomeevo__validation_8cpp_1a85bf83cbb9ace22251739b8d675fa77c" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>RenderSubdivisionsOutOfBounds)<sp/>{</highlight></codeline>
+<codeline lineno="313"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="314"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" kindref="member">subdivisions</ref><sp/>=<sp/>50;<sp/><sp/></highlight><highlight class="comment">//<sp/>&gt;<sp/>32</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="315"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="316"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="317"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="318"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;subdivisions&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="319"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="320"><highlight class="normal"></highlight></codeline>
+<codeline lineno="321"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Missing<sp/>stem<sp/>color</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="322" refid="d3/dbb/test__genomeevo__validation_8cpp_1ac47078bbe3081cc6090d5f0f2c99a93e" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>MissingStemColor)<sp/>{</highlight></codeline>
+<codeline lineno="323"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="324"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>.clear();</highlight></codeline>
+<codeline lineno="325"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="326"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="327"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="328"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="329"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="330"><highlight class="normal"></highlight></codeline>
+<codeline lineno="331"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Differentiation<sp/>target<sp/>without<sp/>color</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="332" refid="d3/dbb/test__genomeevo__validation_8cpp_1a7032cda89f67c8a024a6fb8742cc1b10" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>DifferentiationTargetWithoutColor)<sp/>{</highlight></codeline>
+<codeline lineno="333"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="334"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="335"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="df/de0/structphenolab_1_1_differentiation_rule" kindref="compound">DifferentiationRule</ref><sp/>rule;</highlight></codeline>
+<codeline lineno="336"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" kindref="member">target</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="337"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="338"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" kindref="member">min</ref><sp/>=<sp/>0.5f;</highlight></codeline>
+<codeline lineno="339"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" kindref="member">max</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="340"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a95472a5550970560769611a1ab1becca" kindref="member">differentiation</ref>.push_back(rule);</highlight></codeline>
+<codeline lineno="341"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="342"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Don&apos;t<sp/>add<sp/>color<sp/>for<sp/>fin_cell</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="343"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="344"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>errorMsg;</highlight></codeline>
+<codeline lineno="345"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae8196b96fed28e9c53d2e661f1e215e8" kindref="member">validate</ref>(errorMsg));</highlight></codeline>
+<codeline lineno="346"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="347"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(errorMsg.find(</highlight><highlight class="stringliteral">&quot;color&quot;</highlight><highlight class="normal">),<sp/>std::string::npos);</highlight></codeline>
+<codeline lineno="348"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="349"><highlight class="normal"></highlight></codeline>
+<codeline lineno="350"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Warnings<sp/>for<sp/>no<sp/>organizers</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="351" refid="d3/dbb/test__genomeevo__validation_8cpp_1a8ad55e7ba8f39e40d305cd34823e6ccc" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>WarningNoOrganizers)<sp/>{</highlight></codeline>
+<codeline lineno="352"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="353"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" kindref="member">organizers</ref>.clear();</highlight></codeline>
+<codeline lineno="354"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="355"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>warnings<sp/>=<sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab0ed06ae2a052b47d0bb4dd78b87bea2" kindref="member">getWarnings</ref>();</highlight></codeline>
+<codeline lineno="356"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(warnings.size(),<sp/>0);</highlight></codeline>
+<codeline lineno="357"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>foundWarning<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="358"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>w<sp/>:<sp/>warnings)<sp/>{</highlight></codeline>
+<codeline lineno="359"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(w.find(</highlight><highlight class="stringliteral">&quot;organizer&quot;</highlight><highlight class="normal">)<sp/>!=<sp/>std::string::npos)<sp/>{</highlight></codeline>
+<codeline lineno="360"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>foundWarning<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="361"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="362"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="363"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="364"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(foundWarning);</highlight></codeline>
+<codeline lineno="365"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="366"><highlight class="normal"></highlight></codeline>
+<codeline lineno="367"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Warnings<sp/>for<sp/>no<sp/>differentiation<sp/>rules</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="368" refid="d3/dbb/test__genomeevo__validation_8cpp_1ae4e5c1e175b3350be4aa2800c0aa369e" refkind="member"><highlight class="normal"><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1af9bc58c631091da8117335b9f604cdf5" kindref="member">TEST</ref>(GenomeEvoValidation,<sp/>WarningNoDifferentiation)<sp/>{</highlight></codeline>
+<codeline lineno="369"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d3/dbb/test__genomeevo__validation_8cpp_1a2ec426c90c1078badfadfb102055fbe6" kindref="member">createMinimalValidGenome</ref>();</highlight></codeline>
+<codeline lineno="370"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>No<sp/>differentiation<sp/>rules<sp/>by<sp/>default</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="371"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="372"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>warnings<sp/>=<sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab0ed06ae2a052b47d0bb4dd78b87bea2" kindref="member">getWarnings</ref>();</highlight></codeline>
+<codeline lineno="373"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(warnings.size(),<sp/>0);</highlight></codeline>
+<codeline lineno="374"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>foundWarning<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="375"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>w<sp/>:<sp/>warnings)<sp/>{</highlight></codeline>
+<codeline lineno="376"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(w.find(</highlight><highlight class="stringliteral">&quot;differentiation&quot;</highlight><highlight class="normal">)<sp/>!=<sp/>std::string::npos)<sp/>{</highlight></codeline>
+<codeline lineno="377"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>foundWarning<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="378"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="379"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="380"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="381"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(foundWarning);</highlight></codeline>
+<codeline lineno="382"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/evo/test_genomeevo_validation.cpp"/>
+  </compounddef>
+</doxygen>

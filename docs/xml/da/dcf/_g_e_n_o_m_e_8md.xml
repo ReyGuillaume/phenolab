@@ -1,0 +1,499 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="da/dcf/_g_e_n_o_m_e_8md" kind="file" language="Markdown">
+    <compoundname>GENOME.md</compoundname>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline><highlight class="normal">#<sp/>**Genome<sp/>V7<sp/>–<sp/>Système<sp/>Générique<sp/>et<sp/>Évolutif<sp/>(Détaillé)**</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">```json</highlight></codeline>
+<codeline><highlight class="normal">{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;meta&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;id&quot;:<sp/>&quot;ind-0001&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;generation&quot;:<sp/>0,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;lineage&quot;:<sp/>[&quot;root-0001&quot;]</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>},</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;evolution&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;heritability&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;parameterWeight&quot;:<sp/>0.95,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;structuralMutationProb&quot;:<sp/>0.08,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;crossoverProb&quot;:<sp/>0.7,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;asexualProb&quot;:<sp/>0.1,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;elitismRate&quot;:<sp/>0.05</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;mutationOperators&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;numericPerturb&quot;:<sp/>{<sp/>&quot;type&quot;:<sp/>&quot;gaussian&quot;,<sp/>&quot;sigmaFactor&quot;:<sp/>1.0<sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;vectorPerturb&quot;:<sp/>{<sp/>&quot;type&quot;:<sp/>&quot;gaussian&quot;,<sp/>&quot;sigmaFactor&quot;:<sp/>0.8<sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;swapProb&quot;:<sp/>0.02,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;duplicateProb&quot;:<sp/>0.01,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;deleteProb&quot;:<sp/>0.01,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;typeMutateProb&quot;:<sp/>0.02</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;recombination&quot;:<sp/>{<sp/>&quot;method&quot;:<sp/>&quot;twoPoint&quot;,<sp/>&quot;mixingRate&quot;:<sp/>0.5<sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>},</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;globalGradients&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;AP&quot;:<sp/>{<sp/>&quot;value&quot;:<sp/>0.5,<sp/>&quot;mutationRate&quot;:<sp/>0.02,<sp/>&quot;mutationMagnitude&quot;:<sp/>0.05<sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;DV&quot;:<sp/>{<sp/>&quot;value&quot;:<sp/>0.5,<sp/>&quot;mutationRate&quot;:<sp/>0.02,<sp/>&quot;mutationMagnitude&quot;:<sp/>0.05<sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;LR&quot;:<sp/>{<sp/>&quot;value&quot;:<sp/>0.5,<sp/>&quot;mutationRate&quot;:<sp/>0.02,<sp/>&quot;mutationMagnitude&quot;:<sp/>0.05<sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>},</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;organizers&quot;:<sp/>[</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;id&quot;:<sp/>&quot;org-anterior&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;position&quot;:<sp/>[0,0,-0.5],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;radius&quot;:<sp/>0.3,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;intensity&quot;:<sp/>0.8,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;falloff&quot;:<sp/>0.5,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;persistence&quot;:<sp/>0.9</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;id&quot;:<sp/>&quot;org-posterior&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;position&quot;:<sp/>[0,0,0.5],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;radius&quot;:<sp/>0.25,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;intensity&quot;:<sp/>0.7,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;falloff&quot;:<sp/>0.5,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;persistence&quot;:<sp/>0.9</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>],</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;spines&quot;:<sp/>[</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;id&quot;:<sp/>&quot;spine-main&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;nodes&quot;:<sp/>[</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>&quot;pos&quot;:[0,0,-0.5],<sp/>&quot;radius&quot;:0.3<sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>&quot;pos&quot;:[0,0,0],<sp/>&quot;radius&quot;:0.35<sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/>&quot;pos&quot;:[0,0,0.5],<sp/>&quot;radius&quot;:0.25<sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;growthRules&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;elongationRate&quot;:<sp/>0.8,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;radiusShrinkRate&quot;:<sp/>0.7,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;curvatureSensitivity&quot;:<sp/>0.5,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;neighborInfluence&quot;:<sp/>0.3,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;branchingProbability&quot;:<sp/>0.5,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;branchingAngleRange&quot;:<sp/>[10,90],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;radialRepetition&quot;:<sp/>true</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;physicalConstraints&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;rigidity&quot;:0.5,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;elasticity&quot;:0.6,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;maxBendAngle&quot;:45,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;maxCompression&quot;:0.7,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;breakThreshold&quot;:0.9</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;appearance&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;color&quot;:[0.5,0.7,0.3],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;roughness&quot;:0.2,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;metallic&quot;:0.0,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;colorVariation&quot;:0.15</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;evoMeta&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;mutationRate&quot;:0.02,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;mutationMagnitude&quot;:0.05,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;structuralMutable&quot;:<sp/>true,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;persistence&quot;:0.9</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>],</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;attachments&quot;:<sp/>[</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;id&quot;:<sp/>&quot;limb-front-left&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;type&quot;:<sp/>&quot;planar&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;parentNode&quot;:<sp/>1,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;orientation&quot;:<sp/>[1,0,0],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;size&quot;:<sp/>[0.2,0.05],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;physicalConstraints&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;rigidity&quot;:0.6,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;elasticity&quot;:0.5,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;maxBendAngle&quot;:30,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;breakThreshold&quot;:0.85</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;appearance&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;color&quot;:[0.6,0.4,0.3],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;roughness&quot;:0.25,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;metallic&quot;:0.0</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;evoMeta&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;mutationRate&quot;:0.03,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;mutationMagnitude&quot;:0.05,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;structuralMutable&quot;:true,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;persistence&quot;:0.85</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>],</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;correlatedBlocks&quot;:<sp/>[</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;id&quot;:0,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;members&quot;:[&quot;spine-main&quot;,&quot;organizers[0]&quot;,&quot;organizers[1]&quot;,&quot;attachments[0]&quot;],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;mutationCoupling&quot;:0.3,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;persistence&quot;:0.85</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>],</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;multiScale&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;macro&quot;:[&quot;spine-main&quot;],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;meso&quot;:[&quot;attachments[0]&quot;],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;micro&quot;:[]</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">```cpp</highlight></codeline>
+<codeline><highlight class="normal">namespace<sp/>phenolab<sp/>{</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">using<sp/>json<sp/>=<sp/>nlohmann::json;</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>Types<sp/>de<sp/>base</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">struct<sp/>Vec3<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>x<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>y<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>z<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">inline<sp/>void<sp/>to_json(json&amp;<sp/>j,<sp/>Vec3<sp/>const&amp;<sp/>v)<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>j<sp/>=<sp/>json::array({v.x,<sp/>v.y,<sp/>v.z});</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+<codeline><highlight class="normal">inline<sp/>void<sp/>from_json(json<sp/>const&amp;<sp/>j,<sp/>Vec3&amp;<sp/>v)<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.is_array()<sp/>&amp;&amp;<sp/>j.size()<sp/>&gt;=<sp/>3)<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>v.x<sp/>=<sp/>j[0].get&lt;double&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>v.y<sp/>=<sp/>j[1].get&lt;double&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>v.z<sp/>=<sp/>j[2].get&lt;double&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">using<sp/>Color<sp/>=<sp/>Vec3;<sp/>//<sp/>RGB<sp/>dans<sp/>[0,1]</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>Meta</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">struct<sp/>Meta<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>id;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>int<sp/>generation<sp/>=<sp/>0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;std::string&gt;<sp/>lineage;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Meta,<sp/>id,<sp/>generation,<sp/>lineage)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>Evolution</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">struct<sp/>Heritability<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>parameterWeight<sp/>=<sp/>1.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>structuralMutationProb<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>crossoverProb<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>asexualProb<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>elitismRate<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Heritability,<sp/>parameterWeight,<sp/>structuralMutationProb,<sp/>crossoverProb,<sp/>asexualProb,<sp/>elitismRate)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">struct<sp/>NumericPerturb<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>type<sp/>=<sp/>&quot;gaussian&quot;;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>sigmaFactor<sp/>=<sp/>1.0;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(NumericPerturb,<sp/>type,<sp/>sigmaFactor)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">struct<sp/>MutationOperators<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>NumericPerturb<sp/>numericPerturb;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>NumericPerturb<sp/>vectorPerturb;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>swapProb<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>duplicateProb<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>deleteProb<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>typeMutateProb<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(MutationOperators,<sp/>numericPerturb,<sp/>vectorPerturb,<sp/>swapProb,<sp/>duplicateProb,<sp/>deleteProb,<sp/>typeMutateProb)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">struct<sp/>Recombination<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>method<sp/>=<sp/>&quot;twoPoint&quot;;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>mixingRate<sp/>=<sp/>0.5;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Recombination,<sp/>method,<sp/>mixingRate)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">struct<sp/>Evolution<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Heritability<sp/>heritability;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>MutationOperators<sp/>mutationOperators;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Recombination<sp/>recombination;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Evolution,<sp/>heritability,<sp/>mutationOperators,<sp/>recombination)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>Gradients<sp/>globaux</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">struct<sp/>GradientParam<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>value<sp/>=<sp/>0.5;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>mutationRate<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>mutationMagnitude<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(GradientParam,<sp/>value,<sp/>mutationRate,<sp/>mutationMagnitude)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">struct<sp/>GlobalGradients<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>GradientParam<sp/>AP;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>GradientParam<sp/>DV;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>GradientParam<sp/>LR;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(GlobalGradients,<sp/>AP,<sp/>DV,<sp/>LR)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>Organizers</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">struct<sp/>Organizer<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>id;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Vec3<sp/>position;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>radius<sp/>=<sp/>0.1;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>intensity<sp/>=<sp/>1.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>falloff<sp/>=<sp/>1.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>persistence<sp/>=<sp/>1.0;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Organizer,<sp/>id,<sp/>position,<sp/>radius,<sp/>intensity,<sp/>falloff,<sp/>persistence)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>Spine<sp/>/<sp/>node<sp/>/<sp/>rules</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">struct<sp/>SpineNode<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Vec3<sp/>pos;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>radius<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">inline<sp/>void<sp/>to_json(json&amp;<sp/>j,<sp/>SpineNode<sp/>const&amp;<sp/>n)<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>j<sp/>=<sp/>json{{&quot;pos&quot;,<sp/>n.pos},<sp/>{&quot;radius&quot;,<sp/>n.radius}};</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+<codeline><highlight class="normal">inline<sp/>void<sp/>from_json(json<sp/>const&amp;<sp/>j,<sp/>SpineNode&amp;<sp/>n)<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;pos&quot;))<sp/>n.pos<sp/>=<sp/>j.at(&quot;pos&quot;).get&lt;Vec3&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;radius&quot;))<sp/>n.radius<sp/>=<sp/>j.at(&quot;radius&quot;).get&lt;double&gt;();</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">struct<sp/>GrowthRules<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>elongationRate<sp/>=<sp/>1.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>radiusShrinkRate<sp/>=<sp/>1.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>curvatureSensitivity<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>neighborInfluence<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>branchingProbability<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::array&lt;double,2&gt;<sp/>branchingAngleRange<sp/>=<sp/>{0.0,<sp/>0.0};</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>bool<sp/>radialRepetition<sp/>=<sp/>false;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(GrowthRules,<sp/>elongationRate,<sp/>radiusShrinkRate,<sp/>curvatureSensitivity,<sp/>neighborInfluence,<sp/>branchingProbability,<sp/>branchingAngleRange,<sp/>radialRepetition)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">struct<sp/>PhysicalConstraints<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>rigidity<sp/>=<sp/>0.5;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>elasticity<sp/>=<sp/>0.5;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>maxBendAngle<sp/>=<sp/>180.0;<sp/>//<sp/>degrés</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>maxCompression<sp/>=<sp/>1.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>breakThreshold<sp/>=<sp/>1.0;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(PhysicalConstraints,<sp/>rigidity,<sp/>elasticity,<sp/>maxBendAngle,<sp/>maxCompression,<sp/>breakThreshold)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">struct<sp/>Appearance<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Color<sp/>color<sp/>=<sp/>{0.5,0.5,0.5};</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>roughness<sp/>=<sp/>0.5;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>metallic<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>colorVariation<sp/>=<sp/>0.0;<sp/>//<sp/>proportionnel</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Appearance,<sp/>color,<sp/>roughness,<sp/>metallic,<sp/>colorVariation)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">struct<sp/>EvoMeta<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>mutationRate<sp/>=<sp/>0.01;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>mutationMagnitude<sp/>=<sp/>0.01;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>bool<sp/>structuralMutable<sp/>=<sp/>true;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>persistence<sp/>=<sp/>1.0;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(EvoMeta,<sp/>mutationRate,<sp/>mutationMagnitude,<sp/>structuralMutable,<sp/>persistence)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">struct<sp/>Spine<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>id;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;SpineNode&gt;<sp/>nodes;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>GrowthRules<sp/>growthRules;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>PhysicalConstraints<sp/>physicalConstraints;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Appearance<sp/>appearance;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>EvoMeta<sp/>evoMeta;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">inline<sp/>void<sp/>to_json(json&amp;<sp/>j,<sp/>Spine<sp/>const&amp;<sp/>s)<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>j<sp/>=<sp/>json{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;id&quot;,<sp/>s.id},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;nodes&quot;,<sp/>s.nodes},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;growthRules&quot;,<sp/>s.growthRules},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;physicalConstraints&quot;,<sp/>s.physicalConstraints},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;appearance&quot;,<sp/>s.appearance},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;evoMeta&quot;,<sp/>s.evoMeta}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+<codeline><highlight class="normal">inline<sp/>void<sp/>from_json(json<sp/>const&amp;<sp/>j,<sp/>Spine&amp;<sp/>s)<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;id&quot;))<sp/>s.id<sp/>=<sp/>j.at(&quot;id&quot;).get&lt;std::string&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;nodes&quot;))<sp/>s.nodes<sp/>=<sp/>j.at(&quot;nodes&quot;).get&lt;std::vector&lt;SpineNode&gt;&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;growthRules&quot;))<sp/>s.growthRules<sp/>=<sp/>j.at(&quot;growthRules&quot;).get&lt;GrowthRules&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;physicalConstraints&quot;))<sp/>s.physicalConstraints<sp/>=<sp/>j.at(&quot;physicalConstraints&quot;).get&lt;PhysicalConstraints&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;appearance&quot;))<sp/>s.appearance<sp/>=<sp/>j.at(&quot;appearance&quot;).get&lt;Appearance&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;evoMeta&quot;))<sp/>s.evoMeta<sp/>=<sp/>j.at(&quot;evoMeta&quot;).get&lt;EvoMeta&gt;();</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>Attachments</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">struct<sp/>Attachment<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>id;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>type;<sp/>//<sp/>&quot;planar&quot;<sp/>|<sp/>&quot;cylindrical&quot;<sp/>|<sp/>etc.</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>int<sp/>parentNode<sp/>=<sp/>-1;<sp/>//<sp/>index<sp/>dans<sp/>spine.nodes</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Vec3<sp/>orientation<sp/>=<sp/>{1,0,0};</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::array&lt;double,2&gt;<sp/>size<sp/>=<sp/>{0.1,<sp/>0.1};</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>PhysicalConstraints<sp/>physicalConstraints;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Appearance<sp/>appearance;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>EvoMeta<sp/>evoMeta;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Attachment,<sp/>id,<sp/>type,<sp/>parentNode,<sp/>orientation,<sp/>size,<sp/>physicalConstraints,<sp/>appearance,<sp/>evoMeta)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>Correlated<sp/>blocks</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">struct<sp/>CorrelatedBlock<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>int<sp/>id<sp/>=<sp/>0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;std::string&gt;<sp/>members;<sp/>//<sp/>références<sp/>textuelles:<sp/>&quot;spine-main&quot;,<sp/>&quot;organizers[0]&quot;<sp/>...</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>mutationCoupling<sp/>=<sp/>0.0;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>double<sp/>persistence<sp/>=<sp/>1.0;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(CorrelatedBlock,<sp/>id,<sp/>members,<sp/>mutationCoupling,<sp/>persistence)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>MultiScale</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">struct<sp/>MultiScale<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;std::string&gt;<sp/>macro;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;std::string&gt;<sp/>meso;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;std::string&gt;<sp/>micro;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal">NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(MultiScale,<sp/>macro,<sp/>meso,<sp/>micro)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>Genome<sp/>root</highlight></codeline>
+<codeline><highlight class="normal">//<sp/>-----------------------------</highlight></codeline>
+<codeline><highlight class="normal">struct<sp/>Genome<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Meta<sp/>meta;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Evolution<sp/>evolution;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>GlobalGradients<sp/>globalGradients;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;Organizer&gt;<sp/>organizers;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;Spine&gt;<sp/>spines;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;Attachment&gt;<sp/>attachments;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;CorrelatedBlock&gt;<sp/>correlatedBlocks;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>MultiScale<sp/>multiScale;</highlight></codeline>
+<codeline><highlight class="normal">};</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">inline<sp/>void<sp/>to_json(json&amp;<sp/>j,<sp/>Genome<sp/>const&amp;<sp/>g)<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>j<sp/>=<sp/>json{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;meta&quot;,<sp/>g.meta},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;evolution&quot;,<sp/>g.evolution},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;globalGradients&quot;,<sp/>g.globalGradients},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;organizers&quot;,<sp/>g.organizers},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;spines&quot;,<sp/>g.spines},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;attachments&quot;,<sp/>g.attachments},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;correlatedBlocks&quot;,<sp/>g.correlatedBlocks},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;multiScale&quot;,<sp/>g.multiScale}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+<codeline><highlight class="normal">inline<sp/>void<sp/>from_json(json<sp/>const&amp;<sp/>j,<sp/>Genome&amp;<sp/>g)<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;meta&quot;))<sp/>g.meta<sp/>=<sp/>j.at(&quot;meta&quot;).get&lt;Meta&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;evolution&quot;))<sp/>g.evolution<sp/>=<sp/>j.at(&quot;evolution&quot;).get&lt;Evolution&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;globalGradients&quot;))<sp/>g.globalGradients<sp/>=<sp/>j.at(&quot;globalGradients&quot;).get&lt;GlobalGradients&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;organizers&quot;))<sp/>g.organizers<sp/>=<sp/>j.at(&quot;organizers&quot;).get&lt;std::vector&lt;Organizer&gt;&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;spines&quot;))<sp/>g.spines<sp/>=<sp/>j.at(&quot;spines&quot;).get&lt;std::vector&lt;Spine&gt;&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;attachments&quot;))<sp/>g.attachments<sp/>=<sp/>j.at(&quot;attachments&quot;).get&lt;std::vector&lt;Attachment&gt;&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;correlatedBlocks&quot;))<sp/>g.correlatedBlocks<sp/>=<sp/>j.at(&quot;correlatedBlocks&quot;).get&lt;std::vector&lt;CorrelatedBlock&gt;&gt;();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>if<sp/>(j.contains(&quot;multiScale&quot;))<sp/>g.multiScale<sp/>=<sp/>j.at(&quot;multiScale&quot;).get&lt;MultiScale&gt;();</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">}<sp/>//<sp/>namespace<sp/>phenolab</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>**Détails<sp/>conceptuels**</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>**1.<sp/>Spines**</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>Constituent<sp/>le<sp/>**squelette<sp/>ou<sp/>tronc<sp/>principal**.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Chaque<sp/>**node**<sp/>définit<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Position<sp/>et<sp/>rayon</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Propriétés<sp/>physiques<sp/>locales<sp/>(rigidité,<sp/>flexibilité,<sp/>seuil<sp/>de<sp/>casse)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Couleur,<sp/>rugosité<sp/>et<sp/>variations<sp/>naturelles</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>**GrowthRules**<sp/>contrôlent<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Élancement,<sp/>rétrécissement,<sp/>courbure</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Probabilité<sp/>et<sp/>angle<sp/>de<sp/>branching</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Influence<sp/>locale<sp/>des<sp/>nodes<sp/>voisins</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Répétition<sp/>radiale<sp/>pour<sp/>appendices<sp/>multiples</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>**2.<sp/>Attachments**</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>Appendices<sp/>simples<sp/>:<sp/>planaires<sp/>ou<sp/>cylindriques.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Chaque<sp/>appendice<sp/>a<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>**ParentNode**<sp/>→<sp/>origine<sp/>sur<sp/>le<sp/>spine</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Orientation<sp/>et<sp/>taille</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Contraintes<sp/>physiques<sp/>(limite<sp/>de<sp/>pli,<sp/>seuil<sp/>de<sp/>rupture)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Apparence<sp/>(couleur,<sp/>rugosité)</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Peut<sp/>évoluer<sp/>via<sp/>mutation<sp/>ou<sp/>duplication.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>**3.<sp/>Organizers**</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>Points<sp/>d’influence<sp/>globale<sp/>sur<sp/>la<sp/>morphogenèse.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Contrôlent<sp/>rayon,<sp/>orientation,<sp/>branching<sp/>des<sp/>spines<sp/>et<sp/>appendices.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Persistence<sp/>permet<sp/>cohérence<sp/>inter-générationnelle.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>**4.<sp/>PhysicalConstraints**</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>Limites<sp/>locales<sp/>par<sp/>node/appendice<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>rigidité,<sp/>élasticité</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>maxBendAngle<sp/>→<sp/>limite<sp/>de<sp/>pliabilité</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>breakThreshold<sp/>→<sp/>seuil<sp/>de<sp/>casse</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Permet<sp/>**simulation<sp/>réaliste<sp/>de<sp/>posture<sp/>et<sp/>mouvements**.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>**5.<sp/>Appearance**</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>Couleur,<sp/>rugosité,<sp/>métallisation,<sp/>variation<sp/>naturelle.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Chaque<sp/>node/appendice<sp/>peut<sp/>avoir<sp/>sa<sp/>propre<sp/>apparence.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>**6.<sp/>Evolution<sp/>et<sp/>Mutation**</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>Mutation<sp/>paramétrique<sp/>ou<sp/>structurelle<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>*<sp/>Modifie<sp/>node,<sp/>appendices,<sp/>spine,<sp/>growthRules</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Duplication,<sp/>suppression,<sp/>swap<sp/>ou<sp/>type<sp/>mutation</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Blocs<sp/>corrélés<sp/>assurent<sp/>cohérence<sp/>morphologique<sp/>et<sp/>physique</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>**7.<sp/>MultiScale**</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>Macro<sp/>→<sp/>corps<sp/>principal<sp/>(spines)</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Meso<sp/>→<sp/>appendices<sp/>planaires</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Micro<sp/>→<sp/>inutilisé<sp/>pour<sp/>simplification<sp/>(optionnel<sp/>pour<sp/>détails<sp/>fins)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>**Pourquoi<sp/>ce<sp/>système<sp/>peut<sp/>générer<sp/>toutes<sp/>vos<sp/>formes**</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">1.<sp/>**Volumes<sp/>simples**<sp/>:<sp/>planaires<sp/>ou<sp/>cylindriques<sp/>→<sp/>suffisent<sp/>pour<sp/>algues,<sp/>poissons,<sp/>lapins,<sp/>oiseaux.</highlight></codeline>
+<codeline><highlight class="normal">2.<sp/>**Branching<sp/>et<sp/>Spine<sp/>nodes**<sp/>:<sp/>permettent<sp/>corps<sp/>fusiforme,<sp/>membres,<sp/>nageoires,<sp/>feuilles.</highlight></codeline>
+<codeline><highlight class="normal">3.<sp/>**Contraintes<sp/>physiques<sp/>locales**<sp/>:<sp/>chaque<sp/>appendice<sp/>ou<sp/>spine<sp/>respecte<sp/>ses<sp/>limites<sp/>→<sp/>réalisme<sp/>mécanique.</highlight></codeline>
+<codeline><highlight class="normal">4.<sp/>**Appearance**<sp/>:<sp/>couleur<sp/>et<sp/>texture<sp/>locales<sp/>pour<sp/>diversité<sp/>visuelle.</highlight></codeline>
+<codeline><highlight class="normal">5.<sp/>**Évolutivité<sp/>et<sp/>corrélation**<sp/>:<sp/>mutations<sp/>locales<sp/>+<sp/>blocs<sp/>corrélés<sp/>→<sp/>formes<sp/>émergentes<sp/>cohérentes.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">---</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">💡<sp/>**Conclusion**</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Avec<sp/>ce<sp/>modèle,<sp/>vous<sp/>pouvez<sp/>:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">*<sp/>Simuler<sp/>**évolution<sp/>émergente**<sp/>à<sp/>partir<sp/>d’un<sp/>génome<sp/>primitif.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Faire<sp/>apparaître<sp/>**algues,<sp/>méduses,<sp/>poissons,<sp/>lapins,<sp/>oiseaux**.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Garantir<sp/>**cohérence<sp/>physique<sp/>et<sp/>apparence**.</highlight></codeline>
+<codeline><highlight class="normal">*<sp/>Limiter<sp/>la<sp/>simulation<sp/>à<sp/>des<sp/>**surfaces<sp/>planes**<sp/>pour<sp/>performance.</highlight></codeline>
+    </programlisting>
+    <location file="GENOME.md"/>
+  </compounddef>
+</doxygen>

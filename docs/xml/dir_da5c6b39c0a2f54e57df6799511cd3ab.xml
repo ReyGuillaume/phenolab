@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dir_da5c6b39c0a2f54e57df6799511cd3ab" kind="dir">
+    <compoundname>src/ui</compoundname>
+    <innerfile refid="d9/d64/_editor_panel_8cpp">EditorPanel.cpp</innerfile>
+    <innerfile refid="d2/d21/_editor_panel_8h">EditorPanel.h</innerfile>
+    <innerfile refid="de/d1d/_simulation_controller_8cpp">SimulationController.cpp</innerfile>
+    <innerfile refid="d7/db7/_simulation_controller_8h">SimulationController.h</innerfile>
+    <innerfile refid="d0/db8/_viewport3_d_8cpp">Viewport3D.cpp</innerfile>
+    <innerfile refid="db/da7/_viewport3_d_8h">Viewport3D.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/ui/"/>
+  </compounddef>
+</doxygen>

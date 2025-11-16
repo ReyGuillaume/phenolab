@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dir_aebb8dcc11953d78e620bbef0b9e2183" kind="dir">
+    <compoundname>src/core</compoundname>
+    <innerdir refid="dir_e5e5ab028203e35d730af62a4b58c831">src/core/evo</innerdir>
+    <innerfile refid="d5/ddc/_basic_types_8h">BasicTypes.h</innerfile>
+    <innerfile refid="d0/dcd/_phenotype_8cpp">Phenotype.cpp</innerfile>
+    <innerfile refid="db/df6/_phenotype_8h">Phenotype.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/core/"/>
+  </compounddef>
+</doxygen>

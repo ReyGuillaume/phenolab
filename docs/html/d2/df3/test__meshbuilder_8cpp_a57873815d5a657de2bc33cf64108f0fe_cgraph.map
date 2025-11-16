@@ -1,0 +1,57 @@
+<map id="TEST_F" name="TEST_F">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,544,76,569"/>
+<area shape="rect" id="Node000002" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a460ae495b54ba3686303960789681d23" title="Ajoute un mesh au phénotype." alt="" coords="398,320,548,361"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="41,542,47,507,61,460,85,411,102,390,122,372,152,353,184,340,253,324,321,320,385,324,381,327,321,325,253,329,186,345,154,358,125,376,106,393,89,414,66,462,52,508,46,543"/>
+<area shape="rect" id="Node000007" href="$d9/d26/classphenolab_1_1_mesh_builder.html#a17c50d521c6485e19962872eecc60a23" title="Construit un GLMesh depuis un Phenotype." alt="" coords="149,385,302,426"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="56,541,188,433,187,439,60,545"/>
+<area shape="rect" id="Node000011" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a9306d1d4c1b3cfb32b2aac63711bbf4e" title=" " alt="" coords="624,512,773,553"/>
+<area shape="poly" id="edge33_Node000001_Node000011" title=" " alt="" coords="76,552,609,533,608,538,76,558"/>
+<area shape="rect" id="Node000012" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a994ced2d75b5ee1bd92908a3017ff505" title=" " alt="" coords="624,708,773,749"/>
+<area shape="poly" id="edge34_Node000001_Node000012" title=" " alt="" coords="76,558,189,576,328,604,490,652,630,702,625,702,489,657,326,610,188,581,76,563"/>
+<area shape="rect" id="Node000020" href="$d7/dc2/classphenolab_1_1_g_l_mesh.html#a4511be66094ab666443404140826bcfb" title="Récupère le nombre de vertices." alt="" coords="128,619,322,659"/>
+<area shape="poly" id="edge31_Node000001_Node000020" title=" " alt="" coords="65,567,125,598,155,612,150,613,123,603,65,572"/>
+<area shape="rect" id="Node000021" href="$d7/dc2/classphenolab_1_1_g_l_mesh.html#a3b0c093e95fe2bd55978252fbc5a0605" title="Vérifie si le mesh a des données uploadées." alt="" coords="124,684,327,709"/>
+<area shape="poly" id="edge32_Node000001_Node000021" title=" " alt="" coords="48,567,77,618,99,646,125,669,136,677,130,677,122,673,95,649,73,621,47,572"/>
+<area shape="rect" id="Node000003" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a149a42bbed767ff5e5f6e6598347d0d3" title=" " alt="" coords="624,381,773,422"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="548,358,611,377,606,378,548,363"/>
+<area shape="rect" id="Node000004" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#aa1dfe37db0927bd92f4a366ecaca7e3e" title=" " alt="" coords="624,447,773,487"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="548,358,573,372,589,387,598,402,606,417,621,432,629,439,624,438,618,436,602,420,593,405,585,390,570,376,548,363"/>
+<area shape="rect" id="Node000005" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a6166ada05f67bddfd2d0e3541e5bba53" title=" " alt="" coords="624,316,773,357"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="547,336,611,337,606,339,549,342"/>
+<area shape="rect" id="Node000006" href="$d1/d3b/class_pheno_lab_1_1_phenotype.html#a41fa15b2235ffd9ad138ad3e2e72f2b4" title=" " alt="" coords="624,251,773,291"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="541,317,618,295,613,298,543,322"/>
+<area shape="rect" id="Node000008" href="$d9/d26/classphenolab_1_1_mesh_builder.html#a8887055ad31702596b809f65e8ce9ee1" title="Calcule la bounding box d&#39;un phenotype." alt="" coords="394,251,552,291"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="253,383,308,345,374,306,400,296,396,299,376,311,311,349,256,387"/>
+<area shape="rect" id="Node000010" href="$d9/d26/classphenolab_1_1_mesh_builder.html#a6e5da7f8db798c09bced46c1865464e7" title="Convertit Phenotype en données Vertex brutes (sans upload OpenGL)." alt="" coords="375,385,571,426"/>
+<area shape="poly" id="edge10_Node000007_Node000010" title=" " alt="" coords="302,403,362,404,357,407,303,408"/>
+<area shape="rect" id="Node000013" href="$d9/d26/classphenolab_1_1_mesh_builder.html#a33794cbe4d0597658693ab8cc0582bf6" title="Logger les statistiques du mesh." alt="" coords="396,92,550,133"/>
+<area shape="poly" id="edge17_Node000007_Node000013" title=" " alt="" coords="242,383,446,143,443,147,246,387"/>
+<area shape="rect" id="Node000017" href="$d9/d26/classphenolab_1_1_mesh_builder.html#a5c9435e66af29dc5708d0dd417c62094" title="Valide la cohérence des données du phenotype." alt="" coords="396,451,550,491"/>
+<area shape="poly" id="edge22_Node000007_Node000017" title=" " alt="" coords="302,423,384,446,379,448,303,429"/>
+<area shape="poly" id="edge9_Node000008_Node000006" title=" " alt="" coords="552,268,611,270,606,272,553,274"/>
+<area shape="rect" id="Node000009" href="$dc/d50/structphenolab_1_1_bounding_box.html#a30d64c438be1a11c83f77a3eeedddcdb" title="Étend la bounding box pour inclure un point." alt="" coords="619,185,778,226"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="544,248,613,230,609,232,547,253"/>
+<area shape="poly" id="edge11_Node000010_Node000003" title=" " alt="" coords="571,401,611,402,606,404,572,407"/>
+<area shape="poly" id="edge12_Node000010_Node000004" title=" " alt="" coords="550,424,611,442,606,443,551,429"/>
+<area shape="poly" id="edge14_Node000010_Node000005" title=" " alt="" coords="541,382,618,361,613,363,543,387"/>
+<area shape="poly" id="edge16_Node000010_Node000006" title=" " alt="" coords="549,383,570,370,585,354,593,338,602,320,618,302,623,301,628,298,621,306,606,323,598,340,589,357,573,374,552,387"/>
+<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="550,424,573,437,589,452,598,467,606,482,621,497,629,504,624,504,618,501,602,485,593,470,585,455,570,441,550,429"/>
+<area shape="poly" id="edge15_Node000010_Node000012" title=" " alt="" coords="557,424,573,437,595,470,603,503,603,535,599,566,595,598,595,629,602,661,622,693,624,699,619,697,617,697,597,663,589,630,590,597,594,566,598,535,598,504,590,473,569,441,557,429"/>
+<area shape="rect" id="Node000014" href="$dc/d50/structphenolab_1_1_bounding_box.html#aed798942d8c247edad11a18e821d7653" title="Calcule le centre de la bounding box." alt="" coords="826,92,984,133"/>
+<area shape="poly" id="edge18_Node000013_Node000014" title=" " alt="" coords="549,107,619,106,778,106,813,108,807,110,778,111,619,111,551,112"/>
+<area shape="rect" id="Node000015" href="$dc/d50/structphenolab_1_1_bounding_box.html#a348063d700b4de632241a7cd3295e519" title="Calcule le rayon (distance du centre au coin le plus éloigné)." alt="" coords="619,120,778,161"/>
+<area shape="poly" id="edge19_Node000013_Node000015" title=" " alt="" coords="549,119,606,128,601,130,551,124"/>
+<area shape="rect" id="Node000016" href="$dc/d50/structphenolab_1_1_bounding_box.html#ae9ca02569b5a845e49498f27945e268d" title="Vérifie si la bounding box est valide (contient au moins un point)." alt="" coords="619,5,778,46"/>
+<area shape="poly" id="edge21_Node000013_Node000016" title=" " alt="" coords="527,89,632,50,627,54,530,94"/>
+<area shape="poly" id="edge20_Node000015_Node000014" title=" " alt="" coords="777,127,813,124,808,126,779,132"/>
+<area shape="poly" id="edge23_Node000017_Node000003" title=" " alt="" coords="541,448,618,426,613,428,543,452"/>
+<area shape="poly" id="edge24_Node000017_Node000004" title=" " alt="" coords="549,467,611,468,606,469,550,472"/>
+<area shape="poly" id="edge28_Node000017_Node000005" title=" " alt="" coords="549,448,570,436,585,419,593,403,602,386,618,368,623,366,628,364,621,372,606,388,598,405,589,422,573,440,552,452"/>
+<area shape="poly" id="edge30_Node000017_Node000006" title=" " alt="" coords="549,450,569,436,582,420,589,404,593,371,597,338,604,320,617,303,621,303,625,299,621,306,609,323,602,339,599,372,594,405,587,422,573,440,552,455"/>
+<area shape="poly" id="edge27_Node000017_Node000011" title=" " alt="" coords="550,489,611,508,606,508,550,494"/>
+<area shape="poly" id="edge29_Node000017_Node000012" title=" " alt="" coords="503,489,540,521,574,562,590,599,595,631,601,662,609,677,621,693,625,699,620,698,617,697,604,680,596,663,589,632,585,600,569,564,536,525,502,494"/>
+<area shape="rect" id="Node000018" href="$d9/d26/classphenolab_1_1_mesh_builder.html#a140d2ca6526e3cc83d4331825925be93" title="Vérifie qu&#39;une valeur n&#39;est pas NaN ou infinie." alt="" coords="622,577,775,618"/>
+<area shape="poly" id="edge25_Node000017_Node000018" title=" " alt="" coords="504,489,558,525,621,562,634,571,629,570,618,567,555,530,503,494"/>
+<area shape="rect" id="Node000019" href="$d9/d26/classphenolab_1_1_mesh_builder.html#a28560bb2d19c4dca0ad4168330653b95" title="Vérifie qu&#39;une normale est normalisée (longueur ~1.0)." alt="" coords="622,643,775,683"/>
+<area shape="poly" id="edge26_Node000017_Node000019" title=" " alt="" coords="499,489,536,522,573,561,587,580,596,597,605,612,621,628,628,635,623,634,618,632,601,615,591,599,583,583,569,565,532,526,498,494"/>
+</map>

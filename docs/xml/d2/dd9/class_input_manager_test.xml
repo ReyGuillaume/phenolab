@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d2/dd9/class_input_manager_test" kind="class" language="C++" prot="public">
+    <compoundname>InputManagerTest</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">testing::Test</basecompoundref>
+    <innerclass refid="da/d26/struct_input_manager_test_1_1_rotate_tracker" prot="protected">InputManagerTest::RotateTracker</innerclass>
+    <innerclass refid="d1/d58/struct_input_manager_test_1_1_zoom_tracker" prot="protected">InputManagerTest::ZoomTracker</innerclass>
+    <innerclass refid="d1/da5/struct_input_manager_test_1_1_pan_tracker" prot="protected">InputManagerTest::PanTracker</innerclass>
+    <sectiondef kind="protected-attrib">
+      <memberdef kind="variable" id="d2/dd9/class_input_manager_test_1a66867fa61acb6d54ea31f052df85b6bb" prot="protected" static="no" mutable="no">
+        <type>std::unique_ptr&lt; <ref refid="de/d32/classphenolab_1_1_input_manager" kindref="compound">InputManager</ref> &gt;</type>
+        <definition>std::unique_ptr&lt;InputManager&gt; InputManagerTest::inputManager</definition>
+        <argsstring></argsstring>
+        <name>inputManager</name>
+        <qualifiedname>InputManagerTest::inputManager</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="12" column="21" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="12" bodyend="-1"/>
+        <referencedby refid="d2/dd9/class_input_manager_test_1a0f379cff726fb0cb2199feca18cabc28" compoundref="dc/d5f/test__inputmanager_8cpp" startline="8" endline="10">SetUp</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="protected-func">
+      <memberdef kind="function" id="d2/dd9/class_input_manager_test_1a0f379cff726fb0cb2199feca18cabc28" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void InputManagerTest::SetUp</definition>
+        <argsstring>() override</argsstring>
+        <name>SetUp</name>
+        <qualifiedname>InputManagerTest::SetUp</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_inputmanager.cpp" line="8" column="10" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="8" bodyend="10"/>
+        <references refid="d2/dd9/class_input_manager_test_1a66867fa61acb6d54ea31f052df85b6bb" compoundref="dc/d5f/test__inputmanager_8cpp" startline="12">inputManager</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>InputManagerTest</label>
+        <link refid="d2/dd9/class_input_manager_test"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>testing::Test</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>InputManagerTest</label>
+        <link refid="d2/dd9/class_input_manager_test"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>testing::Test</label>
+      </node>
+    </collaborationgraph>
+    <location file="tests/renderer/test_inputmanager.cpp" line="6" column="1" bodyfile="tests/renderer/test_inputmanager.cpp" bodystart="6" bodyend="45"/>
+    <listofallmembers>
+      <member refid="d2/dd9/class_input_manager_test_1a66867fa61acb6d54ea31f052df85b6bb" prot="protected" virt="non-virtual"><scope>InputManagerTest</scope><name>inputManager</name></member>
+      <member refid="d2/dd9/class_input_manager_test_1a0f379cff726fb0cb2199feca18cabc28" prot="protected" virt="non-virtual"><scope>InputManagerTest</scope><name>SetUp</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

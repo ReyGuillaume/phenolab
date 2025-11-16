@@ -1,0 +1,635 @@
+\chapter{Genome\+Evo JSON Specification }
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c}{}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c}\index{GenomeEvo JSON Specification@{GenomeEvo JSON Specification}}
+\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md35}%
+\Hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md35}%
+
+
+{\bfseries{Version\+:}} 1.\+0 ~\newline
+ {\bfseries{Last Updated\+:}} 2025-\/11-\/16 ~\newline
+ {\bfseries{Status\+:}} Draft
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md37}{}\doxysection{\texorpdfstring{Overview}{Overview}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md37}
+This document specifies the JSON format for {\bfseries{Genome\+Evo}}, the genetic representation used in Pheno\+Lab\textquotesingle{}s Evo-\/\+Devo system. A Genome\+Evo file defines a complete developmental program that transforms a single cell into a complex 3D organism through morphogen-\/guided embryogenesis.\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md38}{}\doxysubsection{\texorpdfstring{Key Concepts}{Key Concepts}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md38}
+
+\begin{DoxyItemize}
+\item {\bfseries{Morphogens}}\+: Diffusible signaling molecules that create concentration gradients
+\item {\bfseries{Organizers}}\+: Localized sources/sinks that produce/consume morphogens
+\item {\bfseries{Cell Rules}}\+: Behavioral rules governing proliferation, differentiation, and polarity
+\item {\bfseries{Mechanics}}\+: Physical simulation parameters for spatial organization
+\item {\bfseries{Development}}\+: Simulation control and stopping conditions
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md40}{}\doxysection{\texorpdfstring{JSON Schema}{JSON Schema}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md40}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md41}{}\doxysubsection{\texorpdfstring{Root Object}{Root Object}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md41}
+
+\begin{DoxyTable}{4}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Field  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Type  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Required  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Description  \\
+{\ttfamily meta}  &Object  &Yes  &Metadata about the genome  \\
+{\ttfamily axes}  &Object  &Yes  &Body axis definitions (AP, DV, LR)  \\
+{\ttfamily morphogens}  &Object  &Yes  &Dictionary of morphogen definitions  \\
+{\ttfamily organizers}  &Array  &Yes  &List of morphogen sources/sinks  \\
+{\ttfamily cell\+Rules}  &Object  &Yes  &Rules for cell behavior  \\
+{\ttfamily mechanics}  &Object  &Yes  &Physical simulation parameters  \\
+{\ttfamily render}  &Object  &Yes  &Visualization parameters  \\
+{\ttfamily development}  &Object  &No  &Simulation control (optional)  \\
+\end{DoxyTable}
+
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md43}{}\doxysection{\texorpdfstring{Field Specifications}{Field Specifications}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md43}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md44}{}\doxysubsection{\texorpdfstring{1. {\ttfamily meta} -\/ Metadata}{1. {\ttfamily meta} -\/ Metadata}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md44}
+Identifies and describes the genome for tracking and lineage management.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ "{}meta"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}id"{}:\ "{}string"{},}
+\DoxyCodeLine{\ \ \ \ "{}generation"{}:\ 0,}
+\DoxyCodeLine{\ \ \ \ "{}parents"{}:\ ["{}parent1\_id"{},\ "{}parent2\_id"{}],}
+\DoxyCodeLine{\ \ \ \ "{}description"{}:\ "{}Human-\/readable\ description"{},}
+\DoxyCodeLine{\ \ \ \ "{}author"{}:\ "{}Creator\ name"{},}
+\DoxyCodeLine{\ \ \ \ "{}date"{}:\ "{}YYYY-\/MM-\/DD"{}}
+\DoxyCodeLine{\ \ \}}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+
+
+
+\begin{DoxyTable}{6}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Field  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Type  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Required  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Default  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Validation  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Description  \\
+{\ttfamily id}  &String  &Yes  &-\/  &Unique, alphanumeric  &Unique identifier for this genome  \\
+{\ttfamily generation}  &Integer  &Yes  &0  &≥ 0  &Generation number (0 = hand-\/designed, \texorpdfstring{$>$}{>}0 = evolved)  \\
+{\ttfamily parents}  &Array\mbox{[}String\mbox{]}  &No  &{\ttfamily \mbox{[}\mbox{]}}  &Valid IDs  &List of parent genome IDs  \\
+{\ttfamily description}  &String  &No  &{\ttfamily "{}"{}}  &-\/  &Human-\/readable description  \\
+{\ttfamily author}  &String  &No  &{\ttfamily "{}"{}}  &-\/  &Creator/designer name  \\
+{\ttfamily date}  &String  &No  &Current date  &ISO 8601  &Creation date  \\
+\end{DoxyTable}
+
+
+{\bfseries{Example\+:}} 
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ "{}meta"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}id"{}:\ "{}luca\_v1"{},}
+\DoxyCodeLine{\ \ \ \ "{}generation"{}:\ 0,}
+\DoxyCodeLine{\ \ \ \ "{}description"{}:\ "{}LUCA\ -\/\ simple\ bilateral\ organism"{}}
+\DoxyCodeLine{\ \ \}}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md46}{}\doxysubsection{\texorpdfstring{2. {\ttfamily axes} -\/ Body Axes}{2. {\ttfamily axes} -\/ Body Axes}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md46}
+Defines the three principal body axes that organize spatial development.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ "{}axes"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}AP"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}source"{}:\ [0.0,\ 0.0,\ 0.0],}
+\DoxyCodeLine{\ \ \ \ \ \ "{}direction"{}:\ [0.0,\ 1.0,\ 0.0]}
+\DoxyCodeLine{\ \ \ \ \},}
+\DoxyCodeLine{\ \ \ \ "{}DV"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}direction"{}:\ [0.0,\ 0.0,\ 1.0]}
+\DoxyCodeLine{\ \ \ \ \},}
+\DoxyCodeLine{\ \ \ \ "{}LR"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}direction"{}:\ [1.0,\ 0.0,\ 0.0]}
+\DoxyCodeLine{\ \ \ \ \}}
+\DoxyCodeLine{\ \ \}}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md47}{}\doxysubsubsection{\texorpdfstring{AP (Anterior-\/\+Posterior) Axis}{AP (Anterior-\/\+Posterior) Axis}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md47}
+
+\begin{DoxyTable}{6}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Field  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Type  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Required  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Default  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Validation  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Description  \\
+{\ttfamily source}  &Array\mbox{[}3\mbox{]}  &No  &{\ttfamily \mbox{[}0,0,0\mbox{]}}  &3D point  &Origin point of the axis  \\
+{\ttfamily direction}  &Array\mbox{[}3\mbox{]}  &Yes  &-\/  &Non-\/zero 3D vector  &Direction vector (will be normalized)  \\
+\end{DoxyTable}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md48}{}\doxysubsubsection{\texorpdfstring{DV (Dorsal-\/\+Ventral) Axis}{DV (Dorsal-\/\+Ventral) Axis}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md48}
+
+\begin{DoxyTable}{6}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Field  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Type  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Required  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Default  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Validation  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Description  \\
+{\ttfamily direction}  &Array\mbox{[}3\mbox{]}  &Yes  &-\/  &Non-\/zero, orthogonal to AP  &Direction vector  \\
+\end{DoxyTable}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md49}{}\doxysubsubsection{\texorpdfstring{LR (Left-\/\+Right) Axis}{LR (Left-\/\+Right) Axis}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md49}
+
+\begin{DoxyTable}{6}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Field  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Type  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Required  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Default  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Validation  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Description  \\
+{\ttfamily direction}  &Array\mbox{[}3\mbox{]}  &Yes  &-\/  &Non-\/zero, orthogonal to AP \& DV  &Direction vector  \\
+\end{DoxyTable}
+
+
+{\bfseries{Validation Rules\+:}}
+\begin{DoxyItemize}
+\item All direction vectors must be non-\/zero
+\item DV and LR should be orthogonal to AP (warning if not)
+\item Vectors will be automatically normalized to unit length
+\end{DoxyItemize}
+
+{\bfseries{Convention\+:}}
+\begin{DoxyItemize}
+\item Y-\/up\+: {\ttfamily AP = \mbox{[}0,1,0\mbox{]}} (anterior = up)
+\item Z-\/forward\+: {\ttfamily DV = \mbox{[}0,0,1\mbox{]}} (dorsal = forward)
+\item X-\/right\+: {\ttfamily LR = \mbox{[}1,0,0\mbox{]}} (right side)
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md51}{}\doxysubsection{\texorpdfstring{3. {\ttfamily morphogens} -\/ Morphogen Definitions}{3. {\ttfamily morphogens} -\/ Morphogen Definitions}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md51}
+Dictionary mapping morphogen names to their diffusion/decay properties.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ "{}morphogens"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}A"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}diffusion"{}:\ 0.8,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}decay"{}:\ 0.01,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}production"{}:\ 0.0}
+\DoxyCodeLine{\ \ \ \ \}}
+\DoxyCodeLine{\ \ \}}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+
+
+
+\begin{DoxyTable}{6}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Field  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Type  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Required  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Default  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Validation  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Description  \\
+{\ttfamily diffusion}  &Float  &Yes  &-\/  &0.\+0 -\/ 1.\+0  &Diffusion rate (higher = spreads faster)  \\
+{\ttfamily decay}  &Float  &Yes  &-\/  &0.\+0 -\/ 1.\+0  &Decay rate (higher = shorter lifetime)  \\
+{\ttfamily production}  &Float  &No  &0.\+0  &≥ 0.\+0  &Base production rate per cell  \\
+\end{DoxyTable}
+
+
+{\bfseries{Key\+:}} Morphogen name (string, alphanumeric + underscore)
+
+{\bfseries{Validation Rules\+:}}
+\begin{DoxyItemize}
+\item At least one morphogen must be defined
+\item Names must be unique
+\item Morphogen names used in organizers and cell rules must exist
+\end{DoxyItemize}
+
+{\bfseries{Design Guidelines\+:}}
+\begin{DoxyItemize}
+\item {\bfseries{Fast diffusion + slow decay}} = long-\/range gradient
+\item {\bfseries{Slow diffusion + fast decay}} = localized signal
+\item Typical values\+: diffusion \mbox{[}0.\+1 -\/ 0.\+9\mbox{]}, decay \mbox{[}0.\+01 -\/ 0.\+1\mbox{]}
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md53}{}\doxysubsection{\texorpdfstring{4. {\ttfamily organizers} -\/ Morphogen Sources and Sinks}{4. {\ttfamily organizers} -\/ Morphogen Sources and Sinks}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md53}
+Array of localized morphogen producers or consumers.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ "{}organizers"{}:\ [}
+\DoxyCodeLine{\ \ \ \ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}type"{}:\ "{}source"{},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}morphogen"{}:\ "{}A"{},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}pos"{}:\ [0.0,\ 0.5,\ 0.0],}
+\DoxyCodeLine{\ \ \ \ \ \ "{}rate"{}:\ 1.0,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}radius"{}:\ 0.3}
+\DoxyCodeLine{\ \ \ \ \}}
+\DoxyCodeLine{\ \ ]}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+
+
+
+\begin{DoxyTable}{6}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Field  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Type  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Required  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Default  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Validation  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Description  \\
+{\ttfamily type}  &String  &Yes  &-\/  &"{}source"{} or "{}sink"{}  &Source produces, sink consumes  \\
+{\ttfamily morphogen}  &String  &Yes  &-\/  &Must exist in morphogens  &Which morphogen to affect  \\
+{\ttfamily pos}  &Array\mbox{[}3\mbox{]}  &Yes  &-\/  &3D point  &Position in embryo space  \\
+{\ttfamily rate}  &Float  &Yes  &-\/  &\texorpdfstring{$>$}{>} 0.\+0  &Production/consumption rate  \\
+{\ttfamily radius}  &Float  &Yes  &-\/  &\texorpdfstring{$>$}{>} 0.\+0  &Spatial extent of influence  \\
+\end{DoxyTable}
+
+
+{\bfseries{Validation Rules\+:}}
+\begin{DoxyItemize}
+\item At least one organizer recommended (warning if none)
+\item Morphogen reference must exist
+\item Positions should be within reasonable bounds (e.\+g., \mbox{[}-\/10, 10\mbox{]})
+\end{DoxyItemize}
+
+{\bfseries{Typical Values\+:}}
+\begin{DoxyItemize}
+\item {\ttfamily rate}\+: 0.\+5 -\/ 2.\+0 (1.\+0 = standard)
+\item {\ttfamily radius}\+: 0.\+1 -\/ 0.\+5 (affects spatial resolution)
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md55}{}\doxysubsection{\texorpdfstring{5. {\ttfamily cell\+Rules} -\/ Cell Behavior Rules}{5. {\ttfamily cell\+Rules} -\/ Cell Behavior Rules}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md55}
+Defines how cells behave during development.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ "{}cellRules"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}proliferation"{}:\ \{...\},}
+\DoxyCodeLine{\ \ \ \ "{}differentiation"{}:\ [...],}
+\DoxyCodeLine{\ \ \ \ "{}polarity"{}:\ \{...\}}
+\DoxyCodeLine{\ \ \}}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md56}{}\doxysubsubsection{\texorpdfstring{5.\+1 {\ttfamily proliferation} -\/ Cell Division Rules}{5.\+1 {\ttfamily proliferation} -\/ Cell Division Rules}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md56}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ "{}proliferation"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}morphogen"{}:\ "{}A"{},}
+\DoxyCodeLine{\ \ \ \ "{}threshold"{}:\ 0.3,}
+\DoxyCodeLine{\ \ \ \ "{}rate"{}:\ 0.05,}
+\DoxyCodeLine{\ \ \ \ "{}maxDivisions"{}:\ 8}
+\DoxyCodeLine{\ \ \}}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+
+
+
+\begin{DoxyTable}{6}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Field  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Type  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Required  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Default  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Validation  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Description  \\
+{\ttfamily morphogen}  &String  &Yes  &-\/  &Must exist  &Morphogen controlling division  \\
+{\ttfamily threshold}  &Float  &Yes  &-\/  &0.\+0 -\/ 1.\+0  &Minimum concentration to divide  \\
+{\ttfamily rate}  &Float  &Yes  &-\/  &0.\+0 -\/ 1.\+0  &Division probability per step  \\
+{\ttfamily max\+Divisions}  &Integer  &No  &∞  &\texorpdfstring{$>$}{>} 0  &Maximum divisions per cell  \\
+\end{DoxyTable}
+
+
+{\bfseries{Typical Values\+:}}
+\begin{DoxyItemize}
+\item {\ttfamily threshold}\+: 0.\+2 -\/ 0.\+5 (higher = less proliferation)
+\item {\ttfamily rate}\+: 0.\+01 -\/ 0.\+1 (higher = faster growth)
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md58}{}\doxysubsubsection{\texorpdfstring{5.\+2 {\ttfamily differentiation} -\/ Cell Type Change Rules}{5.\+2 {\ttfamily differentiation} -\/ Cell Type Change Rules}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md58}
+Array of differentiation rules evaluated in order.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ "{}differentiation"{}:\ [}
+\DoxyCodeLine{\ \ \ \ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}target"{}:\ "{}fin\_cell"{},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}morphogen"{}:\ "{}B"{},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}min"{}:\ 0.5,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}max"{}:\ 1.0,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}probability"{}:\ 0.8}
+\DoxyCodeLine{\ \ \ \ \},}
+\DoxyCodeLine{\ \ \ \ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}target"{}:\ "{}head\_cell"{},}
+\DoxyCodeLine{\ \ \ \ \ \ "{}conditions"{}:\ [}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{"{}morphogen"{}:\ "{}A"{},\ "{}min"{}:\ 0.6,\ "{}max"{}:\ 1.0\},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{"{}morphogen"{}:\ "{}B"{},\ "{}min"{}:\ 0.0,\ "{}max"{}:\ 0.2\}}
+\DoxyCodeLine{\ \ \ \ \ \ ],}
+\DoxyCodeLine{\ \ \ \ \ \ "{}probability"{}:\ 0.9}
+\DoxyCodeLine{\ \ \ \ \}}
+\DoxyCodeLine{\ \ ]}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+
+
+{\bfseries{Simple Rule (single morphogen)\+:}}
+
+
+\begin{DoxyTable}{6}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Field  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Type  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Required  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Default  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Validation  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Description  \\
+{\ttfamily target}  &String  &Yes  &-\/  &Valid cell type  &Target cell type name  \\
+{\ttfamily morphogen}  &String  &Yes  &-\/  &Must exist  &Morphogen signal  \\
+{\ttfamily min}  &Float  &Yes  &-\/  &0.\+0 -\/ 1.\+0  &Minimum concentration  \\
+{\ttfamily max}  &Float  &Yes  &-\/  &0.\+0 -\/ 1.\+0, \texorpdfstring{$>$}{>} min  &Maximum concentration  \\
+{\ttfamily probability}  &Float  &No  &1.\+0  &0.\+0 -\/ 1.\+0  &Chance of differentiation  \\
+\end{DoxyTable}
+
+
+{\bfseries{Complex Rule (multiple morphogens)\+:}}
+
+
+\begin{DoxyTable}{6}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Field  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Type  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Required  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Default  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Validation  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Description  \\
+{\ttfamily target}  &String  &Yes  &-\/  &Valid cell type  &Target cell type name  \\
+{\ttfamily conditions}  &Array  &Yes  &-\/  &At least one  &List of morphogen conditions (all must be true)  \\
+{\ttfamily probability}  &Float  &No  &1.\+0  &0.\+0 -\/ 1.\+0  &Chance of differentiation  \\
+\end{DoxyTable}
+
+
+{\bfseries{Validation Rules\+:}}
+\begin{DoxyItemize}
+\item Rules evaluated in order (first match wins)
+\item Morphogen references must exist
+\item min \texorpdfstring{$<$}{<} max for all conditions
+\end{DoxyItemize}
+
+{\bfseries{Common Cell Types\+:}}
+\begin{DoxyItemize}
+\item {\ttfamily stem}\+: Undifferentiated (default)
+\item {\ttfamily fin\+\_\+cell}\+: Appendage cells
+\item {\ttfamily dorsal\+\_\+cell}\+: Back/dorsal structures
+\item {\ttfamily head\+\_\+cell}\+: Anterior structures
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md60}{}\doxysubsubsection{\texorpdfstring{5.\+3 {\ttfamily polarity} -\/ Oriented Growth Rules}{5.\+3 {\ttfamily polarity} -\/ Oriented Growth Rules}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md60}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ "{}polarity"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}axis"{}:\ "{}AP"{},}
+\DoxyCodeLine{\ \ \ \ "{}sensitivity"{}:\ 0.8,}
+\DoxyCodeLine{\ \ \ \ "{}morphogenGradient"{}:\ "{}A"{}}
+\DoxyCodeLine{\ \ \}}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+
+
+
+\begin{DoxyTable}{6}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Field  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Type  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Required  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Default  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Validation  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Description  \\
+{\ttfamily axis}  &String  &Yes  &-\/  &"{}\+AP"{}, "{}\+DV"{}, or "{}\+LR"{}  &Primary growth axis  \\
+{\ttfamily sensitivity}  &Float  &Yes  &-\/  &0.\+0 -\/ 1.\+0  &Alignment strength (1.\+0 = fully aligned)  \\
+{\ttfamily morphogen\+Gradient}  &String  &No  &null  &Must exist if provided  &Follow morphogen gradient  \\
+\end{DoxyTable}
+
+
+{\bfseries{Behavior\+:}}
+\begin{DoxyItemize}
+\item Controls direction of cell divisions
+\item Higher sensitivity = more aligned growth
+\item Morphogen gradient overrides axis if provided
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md62}{}\doxysubsection{\texorpdfstring{6. {\ttfamily mechanics} -\/ Physical Simulation}{6. {\ttfamily mechanics} -\/ Physical Simulation}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md62}
+Parameters for spatial organization and tissue mechanics.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ "{}mechanics"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}restLength"{}:\ 0.02,}
+\DoxyCodeLine{\ \ \ \ "{}stiffness"{}:\ 50.0,}
+\DoxyCodeLine{\ \ \ \ "{}damping"{}:\ 0.9,}
+\DoxyCodeLine{\ \ \ \ "{}repulsionRadius"{}:\ 0.015,}
+\DoxyCodeLine{\ \ \ \ "{}repulsionStrength"{}:\ 100.0,}
+\DoxyCodeLine{\ \ \ \ "{}gravity"{}:\ [0.0,\ -\/0.01,\ 0.0],}
+\DoxyCodeLine{\ \ \ \ "{}maxVelocity"{}:\ 0.1,}
+\DoxyCodeLine{\ \ \ \ "{}timeStep"{}:\ 0.1}
+\DoxyCodeLine{\ \ \}}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+
+
+
+\begin{DoxyTable}{6}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Field  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Type  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Required  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Default  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Validation  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Description  \\
+{\ttfamily rest\+Length}  &Float  &Yes  &-\/  &\texorpdfstring{$>$}{>} 0.\+0  &Preferred distance between cells  \\
+{\ttfamily stiffness}  &Float  &Yes  &-\/  &\texorpdfstring{$>$}{>} 0.\+0  &Spring stiffness (higher = more rigid)  \\
+{\ttfamily damping}  &Float  &Yes  &-\/  &0.\+0 -\/ 1.\+0  &Velocity damping (higher = more damped)  \\
+{\ttfamily repulsion\+Radius}  &Float  &No  &rest\+Length \texorpdfstring{$\ast$}{*} 0.\+75  &\texorpdfstring{$>$}{>} 0.\+0  &Minimum distance before repulsion  \\
+{\ttfamily repulsion\+Strength}  &Float  &No  &100.\+0  &\texorpdfstring{$>$}{>} 0.\+0  &Strength of repulsion force  \\
+{\ttfamily gravity}  &Array\mbox{[}3\mbox{]}  &No  &{\ttfamily \mbox{[}0,0,0\mbox{]}}  &3D vector  &Gravity vector  \\
+{\ttfamily max\+Velocity}  &Float  &No  &1.\+0  &\texorpdfstring{$>$}{>} 0.\+0  &Clamp to prevent instability  \\
+{\ttfamily time\+Step}  &Float  &No  &0.\+1  &0.\+0 -\/ 1.\+0  &Integration time step  \\
+\end{DoxyTable}
+
+
+{\bfseries{Typical Values\+:}}
+\begin{DoxyItemize}
+\item {\ttfamily rest\+Length}\+: 0.\+01 -\/ 0.\+05 (cell size)
+\item {\ttfamily stiffness}\+: 10.\+0 -\/ 100.\+0 (tissue rigidity)
+\item {\ttfamily damping}\+: 0.\+8 -\/ 0.\+95 (stability)
+\item {\ttfamily time\+Step}\+: 0.\+05 -\/ 0.\+2 (smaller = more stable)
+\end{DoxyItemize}
+
+{\bfseries{Stability Notes\+:}}
+\begin{DoxyItemize}
+\item Higher stiffness requires smaller time\+Step
+\item Higher damping increases stability
+\item max\+Velocity prevents explosive behavior
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md64}{}\doxysubsection{\texorpdfstring{7. {\ttfamily render} -\/ Visualization Parameters}{7. {\ttfamily render} -\/ Visualization Parameters}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md64}
+Controls how the organism is rendered as a 3D mesh.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ "{}render"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}skinThickness"{}:\ 0.02,}
+\DoxyCodeLine{\ \ \ \ "{}subdivisions"{}:\ 12,}
+\DoxyCodeLine{\ \ \ \ "{}algorithm"{}:\ "{}metaballs"{},}
+\DoxyCodeLine{\ \ \ \ "{}colors"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}stem"{}:\ [0.8,\ 0.8,\ 0.8],}
+\DoxyCodeLine{\ \ \ \ \ \ "{}fin\_cell"{}:\ [0.3,\ 0.6,\ 0.9]}
+\DoxyCodeLine{\ \ \ \ \},}
+\DoxyCodeLine{\ \ \ \ "{}materials"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}stem"{}:\ \{"{}roughness"{}:\ 0.8,\ "{}metallic"{}:\ 0.0\}}
+\DoxyCodeLine{\ \ \ \ \}}
+\DoxyCodeLine{\ \ \}}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+
+
+
+\begin{DoxyTable}{6}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Field  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Type  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Required  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Default  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Validation  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Description  \\
+{\ttfamily skin\+Thickness}  &Float  &Yes  &-\/  &\texorpdfstring{$>$}{>} 0.\+0  &Surface mesh thickness  \\
+{\ttfamily subdivisions}  &Integer  &Yes  &-\/  &4 -\/ 32  &Mesh smoothness (higher = smoother)  \\
+{\ttfamily algorithm}  &String  &No  &"{}metaballs"{}  &"{}metaballs"{} or "{}convex\+\_\+hull"{}  &Mesh generation algorithm  \\
+{\ttfamily colors}  &Object  &Yes  &-\/  &RGB 0.\+0-\/1.\+0  &Cell type → color mapping  \\
+{\ttfamily materials}  &Object  &No  &\{\}  &-\/  &Cell type → material properties  \\
+\end{DoxyTable}
+
+
+{\bfseries{Colors\+:}}
+\begin{DoxyItemize}
+\item Key\+: Cell type name (must match differentiation targets)
+\item Value\+: {\ttfamily \mbox{[}R, G, B\mbox{]}} array, values 0.\+0 -\/ 1.\+0
+\item At least {\ttfamily stem} color must be defined
+\end{DoxyItemize}
+
+{\bfseries{Materials (optional)\+:}}
+\begin{DoxyItemize}
+\item {\ttfamily roughness}\+: 0.\+0 (smooth) -\/ 1.\+0 (rough)
+\item {\ttfamily metallic}\+: 0.\+0 (non-\/metallic) -\/ 1.\+0 (metallic)
+\end{DoxyItemize}
+
+{\bfseries{Algorithms\+:}}
+\begin{DoxyItemize}
+\item {\ttfamily metaballs}\+: Smooth organic surfaces (slower, prettier)
+\item {\ttfamily convex\+\_\+hull}\+: Fast convex envelope (faster, simpler)
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md66}{}\doxysubsection{\texorpdfstring{8. {\ttfamily development} -\/ Simulation Control (Optional)}{8. {\ttfamily development} -\/ Simulation Control (Optional)}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md66}
+Controls when and how the simulation runs.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ "{}development"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}maxSteps"{}:\ 100,}
+\DoxyCodeLine{\ \ \ \ "{}stopConditions"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ "{}minCells"{}:\ 10,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}maxCells"{}:\ 1000,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}stabilization"{}:\ true,}
+\DoxyCodeLine{\ \ \ \ \ \ "{}stabilizationThreshold"{}:\ 0.01}
+\DoxyCodeLine{\ \ \ \ \},}
+\DoxyCodeLine{\ \ \ \ "{}initialCells"{}:\ 1,}
+\DoxyCodeLine{\ \ \ \ "{}initialPosition"{}:\ [0.0,\ 0.0,\ 0.0],}
+\DoxyCodeLine{\ \ \ \ "{}initialType"{}:\ "{}stem"{}}
+\DoxyCodeLine{\ \ \}}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+
+
+
+\begin{DoxyTable}{6}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Field  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Type  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Required  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Default  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Validation  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Description  \\
+{\ttfamily max\+Steps}  &Integer  &No  &100  &\texorpdfstring{$>$}{>} 0  &Maximum simulation steps  \\
+{\ttfamily stop\+Conditions}  &Object  &No  &\{\}  &-\/  &Conditions for early termination  \\
+{\ttfamily initial\+Cells}  &Integer  &No  &1  &\texorpdfstring{$>$}{>} 0  &Number of starting cells  \\
+{\ttfamily initial\+Position}  &Array\mbox{[}3\mbox{]}  &No  &{\ttfamily \mbox{[}0,0,0\mbox{]}}  &3D point  &Starting position  \\
+{\ttfamily initial\+Type}  &String  &No  &"{}stem"{}  &Valid cell type  &Starting cell type  \\
+\end{DoxyTable}
+
+
+{\bfseries{Stop Conditions\+:}}
+\begin{DoxyItemize}
+\item {\ttfamily min\+Cells}\+: Don\textquotesingle{}t stop before reaching this count
+\item {\ttfamily max\+Cells}\+: Stop if exceeding this count
+\item {\ttfamily stabilization}\+: Stop when changes become minimal
+\item {\ttfamily stabilization\+Threshold}\+: Threshold for considering stable (0.\+0-\/1.\+0)
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md68}{}\doxysection{\texorpdfstring{Validation Rules Summary}{Validation Rules Summary}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md68}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md69}{}\doxysubsection{\texorpdfstring{Critical Errors (prevent loading)}{Critical Errors (prevent loading)}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md69}
+
+\begin{DoxyEnumerate}
+\item Missing required fields ({\ttfamily meta.\+id}, {\ttfamily axes}, {\ttfamily morphogens}, etc.)
+\item Invalid value ranges (negative diffusion, stiffness, etc.)
+\item Invalid morphogen/axis references
+\item Malformed arrays or objects
+\end{DoxyEnumerate}\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md70}{}\doxysubsection{\texorpdfstring{Warnings (allow loading with defaults)}{Warnings (allow loading with defaults)}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md70}
+
+\begin{DoxyEnumerate}
+\item No organizers defined
+\item No differentiation rules
+\item Axes not orthogonal
+\item Very high/low parameter values
+\item Missing optional fields
+\end{DoxyEnumerate}\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md71}{}\doxysubsection{\texorpdfstring{Information}{Information}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md71}
+
+\begin{DoxyEnumerate}
+\item Using default values for optional fields
+\item Normalizing direction vectors
+\item Clamping values to valid ranges
+\end{DoxyEnumerate}
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md73}{}\doxysection{\texorpdfstring{Complete Example}{Complete Example}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md73}
+See {\ttfamily examples/luca\+\_\+evo.\+json} for a complete, working example demonstrating all features.
+
+{\bfseries{Minimal Valid Genome\+:}}
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ "{}meta"{}:\ \{"{}id"{}:\ "{}minimal"{},\ "{}generation"{}:\ 0\},}
+\DoxyCodeLine{\ \ "{}axes"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}AP"{}:\ \{"{}direction"{}:\ [0,1,0]\},}
+\DoxyCodeLine{\ \ \ \ "{}DV"{}:\ \{"{}direction"{}:\ [0,0,1]\},}
+\DoxyCodeLine{\ \ \ \ "{}LR"{}:\ \{"{}direction"{}:\ [1,0,0]\}}
+\DoxyCodeLine{\ \ \},}
+\DoxyCodeLine{\ \ "{}morphogens"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}A"{}:\ \{"{}diffusion"{}:\ 0.5,\ "{}decay"{}:\ 0.02\}}
+\DoxyCodeLine{\ \ \},}
+\DoxyCodeLine{\ \ "{}organizers"{}:\ [}
+\DoxyCodeLine{\ \ \ \ \{"{}type"{}:\ "{}source"{},\ "{}morphogen"{}:\ "{}A"{},\ "{}pos"{}:\ [0,0,0],\ "{}rate"{}:\ 1.0,\ "{}radius"{}:\ 0.2\}}
+\DoxyCodeLine{\ \ ],}
+\DoxyCodeLine{\ \ "{}cellRules"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}proliferation"{}:\ \{"{}morphogen"{}:\ "{}A"{},\ "{}threshold"{}:\ 0.3,\ "{}rate"{}:\ 0.05\}}
+\DoxyCodeLine{\ \ \},}
+\DoxyCodeLine{\ \ "{}mechanics"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}restLength"{}:\ 0.02,}
+\DoxyCodeLine{\ \ \ \ "{}stiffness"{}:\ 50.0,}
+\DoxyCodeLine{\ \ \ \ "{}damping"{}:\ 0.9}
+\DoxyCodeLine{\ \ \},}
+\DoxyCodeLine{\ \ "{}render"{}:\ \{}
+\DoxyCodeLine{\ \ \ \ "{}skinThickness"{}:\ 0.02,}
+\DoxyCodeLine{\ \ \ \ "{}subdivisions"{}:\ 12,}
+\DoxyCodeLine{\ \ \ \ "{}colors"{}:\ \{"{}stem"{}:\ [0.8,\ 0.8,\ 0.8]\}}
+\DoxyCodeLine{\ \ \}}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md75}{}\doxysection{\texorpdfstring{Implementation Notes}{Implementation Notes}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md75}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md76}{}\doxysubsection{\texorpdfstring{Parsing Order}{Parsing Order}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md76}
+
+\begin{DoxyEnumerate}
+\item Parse {\ttfamily meta} and validate ID
+\item Parse {\ttfamily morphogens} (needed for validation)
+\item Parse {\ttfamily axes} (needed for polarity)
+\item Parse {\ttfamily organizers} (validate morphogen refs)
+\item Parse {\ttfamily cell\+Rules} (validate morphogen/axis refs)
+\item Parse {\ttfamily mechanics} and {\ttfamily render}
+\item Parse optional {\ttfamily development}
+\end{DoxyEnumerate}\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md77}{}\doxysubsection{\texorpdfstring{Error Handling}{Error Handling}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md77}
+
+\begin{DoxyItemize}
+\item Use descriptive error messages with JSON path
+\item Example\+: {\ttfamily "{}Error at cell\+Rules.\+differentiation\mbox{[}0\mbox{]}.morphogen\+: \textquotesingle{}X\textquotesingle{} not found in morphogens"{}}
+\item Provide suggestions for common mistakes
+\end{DoxyItemize}\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md78}{}\doxysubsection{\texorpdfstring{Performance Considerations}{Performance Considerations}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md78}
+
+\begin{DoxyItemize}
+\item Cache morphogen name → index mappings
+\item Pre-\/compute normalized direction vectors
+\item Validate once during parsing, not during simulation
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md80}{}\doxysection{\texorpdfstring{Version History}{Version History}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md80}
+
+\begin{DoxyItemize}
+\item {\bfseries{1.\+0}} (2025-\/11-\/16)\+: Initial specification
+\begin{DoxyItemize}
+\item Complete field definitions
+\item Validation rules
+\item Examples and guidelines
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md82}{}\doxysection{\texorpdfstring{References}{References}}\label{md__g_e_n_o_m_e___e_v_o___s_p_e_c_autotoc_md82}
+
+\begin{DoxyItemize}
+\item {\bfseries{Tutorial\+:}} {\ttfamily docs/\+USER\+\_\+\+GUIDE.\+md} (Phase 5.\+3)
+\item {\bfseries{Implementation\+:}} {\ttfamily src/core/evo/\+Genome\+Evo.\+h} (Phase 2.\+1)
+\item {\bfseries{Parser\+:}} {\ttfamily src/core/evo/\+Genome\+Evo\+Parser.\+h} (Phase 2.\+1)
+\item {\bfseries{Example\+:}} {\ttfamily examples/luca\+\_\+evo.\+json} 
+\end{DoxyItemize}

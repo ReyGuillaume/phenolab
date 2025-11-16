@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d0/ddf/class_viewport3_d_test" kind="class" language="C++" prot="public">
+    <compoundname>Viewport3DTest</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">testing::Test</basecompoundref>
+    <sectiondef kind="protected-attrib">
+      <memberdef kind="variable" id="d0/ddf/class_viewport3_d_test_1a70faf05aa30eed7025f34a8c9f3fd671" prot="protected" static="no" mutable="no">
+        <type>GLFWwindow *</type>
+        <definition>GLFWwindow* Viewport3DTest::window</definition>
+        <argsstring></argsstring>
+        <name>window</name>
+        <qualifiedname>Viewport3DTest::window</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="25" column="16" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="25" bodyend="-1"/>
+        <referencedby refid="d0/ddf/class_viewport3_d_test_1a2a4689e7e803cfd3e7292adca043e792" compoundref="d4/d28/test__viewport3d_8cpp" startline="27" endline="38">SetUp</referencedby>
+        <referencedby refid="d0/ddf/class_viewport3_d_test_1a8935c8c07b1b0cdd369e25c1fd10a544" compoundref="d4/d28/test__viewport3d_8cpp" startline="40" endline="45">TearDown</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="protected-func">
+      <memberdef kind="function" id="d0/ddf/class_viewport3_d_test_1a2a4689e7e803cfd3e7292adca043e792" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Viewport3DTest::SetUp</definition>
+        <argsstring>() override</argsstring>
+        <name>SetUp</name>
+        <qualifiedname>Viewport3DTest::SetUp</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="27" column="10" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="27" bodyend="38"/>
+        <references refid="d0/ddf/class_viewport3_d_test_1a70faf05aa30eed7025f34a8c9f3fd671" compoundref="d4/d28/test__viewport3d_8cpp" startline="25">window</references>
+      </memberdef>
+      <memberdef kind="function" id="d0/ddf/class_viewport3_d_test_1a8935c8c07b1b0cdd369e25c1fd10a544" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Viewport3DTest::TearDown</definition>
+        <argsstring>() override</argsstring>
+        <name>TearDown</name>
+        <qualifiedname>Viewport3DTest::TearDown</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_viewport3d.cpp" line="40" column="10" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="40" bodyend="45"/>
+        <references refid="d0/ddf/class_viewport3_d_test_1a70faf05aa30eed7025f34a8c9f3fd671" compoundref="d4/d28/test__viewport3d_8cpp" startline="25">window</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>Viewport3DTest</label>
+        <link refid="d0/ddf/class_viewport3_d_test"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>testing::Test</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>Viewport3DTest</label>
+        <link refid="d0/ddf/class_viewport3_d_test"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>testing::Test</label>
+      </node>
+    </collaborationgraph>
+    <location file="tests/ui/test_viewport3d.cpp" line="23" column="1" bodyfile="tests/ui/test_viewport3d.cpp" bodystart="23" bodyend="46"/>
+    <listofallmembers>
+      <member refid="d0/ddf/class_viewport3_d_test_1a2a4689e7e803cfd3e7292adca043e792" prot="protected" virt="non-virtual"><scope>Viewport3DTest</scope><name>SetUp</name></member>
+      <member refid="d0/ddf/class_viewport3_d_test_1a8935c8c07b1b0cdd369e25c1fd10a544" prot="protected" virt="non-virtual"><scope>Viewport3DTest</scope><name>TearDown</name></member>
+      <member refid="d0/ddf/class_viewport3_d_test_1a70faf05aa30eed7025f34a8c9f3fd671" prot="protected" virt="non-virtual"><scope>Viewport3DTest</scope><name>window</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,491 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d7/dd4/test__editor__panel_8cpp" kind="file" language="C++">
+    <compoundname>test_editor_panel.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="d2/d21/_editor_panel_8h" local="yes">../../src/ui/EditorPanel.h</includes>
+    <incdepgraph>
+      <node id="3">
+        <label>../../src/ui/EditorPanel.h</label>
+        <link refid="d2/d21/_editor_panel_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/ui/test_editor_panel.cpp</label>
+        <link refid="d7/dd4/test__editor__panel_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>functional</label>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+      <node id="7">
+        <label>memory</label>
+      </node>
+      <node id="4">
+        <label>string</label>
+      </node>
+      <node id="5">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(Phase2_2, EditorPanelConstruction)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>Phase2_2</type>
+        </param>
+        <param>
+          <type>EditorPanelConstruction</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_panel.cpp" line="8" column="1" bodyfile="tests/ui/test_editor_panel.cpp" bodystart="8" bodyend="11"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" compoundref="d9/d64/_editor_panel_8cpp" startline="465" endline="470">PhenoLab::EditorPanel::getContent</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/dd4/test__editor__panel_8cpp_1a97bfb49a97a4c18196d1c483113c31df" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(Phase2_2, EditorPanelSetContent)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>Phase2_2</type>
+        </param>
+        <param>
+          <type>EditorPanelSetContent</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_panel.cpp" line="14" column="1" bodyfile="tests/ui/test_editor_panel.cpp" bodystart="14" bodyend="21"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" compoundref="d9/d64/_editor_panel_8cpp" startline="465" endline="470">PhenoLab::EditorPanel::getContent</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" compoundref="d9/d64/_editor_panel_8cpp" startline="472" endline="476">PhenoLab::EditorPanel::setContent</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/dd4/test__editor__panel_8cpp_1ae559c68aae772eb442ce6ab9070230d6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(Phase2_2, EditorPanelClearError)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>Phase2_2</type>
+        </param>
+        <param>
+          <type>EditorPanelClearError</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_panel.cpp" line="24" column="1" bodyfile="tests/ui/test_editor_panel.cpp" bodystart="24" bodyend="29"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92e6fa80b96b72b4888104aaf40c97a4" compoundref="d9/d64/_editor_panel_8cpp" startline="512" endline="516">PhenoLab::EditorPanel::clearError</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a708f5d06a9aa5f48bb772a44f19dcd16" compoundref="d9/d64/_editor_panel_8cpp" startline="506" endline="510">PhenoLab::EditorPanel::setError</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/dd4/test__editor__panel_8cpp_1a8b017150ac4cf469d6dae7970205f060" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(Phase2_2, ValidJSONValidation)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>Phase2_2</type>
+        </param>
+        <param>
+          <type>ValidJSONValidation</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_panel.cpp" line="32" column="1" bodyfile="tests/ui/test_editor_panel.cpp" bodystart="32" bodyend="48"/>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" compoundref="d9/d64/_editor_panel_8cpp" startline="472" endline="476">PhenoLab::EditorPanel::setContent</references>
+        <references refid="da/dab/class_pheno_lab_1_1_editor_panel_1a76403d31a862555c75004c56be3d5157" compoundref="d9/d64/_editor_panel_8cpp" startline="445" endline="447">PhenoLab::EditorPanel::setValidateCallback</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/dd4/test__editor__panel_8cpp_1aa51b4b72b2ef2d6c7a5418047a0fa24f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(Phase2_2, InvalidJSONBraces)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>Phase2_2</type>
+        </param>
+        <param>
+          <type>InvalidJSONBraces</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_panel.cpp" line="51" column="1" bodyfile="tests/ui/test_editor_panel.cpp" bodystart="51" bodyend="70"/>
+      </memberdef>
+      <memberdef kind="function" id="d7/dd4/test__editor__panel_8cpp_1a93278a2f8bec5a833fd226d2cca95a19" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(Phase2_2, InvalidJSONBrackets)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>Phase2_2</type>
+        </param>
+        <param>
+          <type>InvalidJSONBrackets</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_panel.cpp" line="73" column="1" bodyfile="tests/ui/test_editor_panel.cpp" bodystart="73" bodyend="80"/>
+      </memberdef>
+      <memberdef kind="function" id="d7/dd4/test__editor__panel_8cpp_1aa266fb83c4f73fedae2730ef546897da" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(Phase2_2, EmptyJSON)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>Phase2_2</type>
+        </param>
+        <param>
+          <type>EmptyJSON</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_panel.cpp" line="83" column="1" bodyfile="tests/ui/test_editor_panel.cpp" bodystart="83" bodyend="88"/>
+      </memberdef>
+      <memberdef kind="function" id="d7/dd4/test__editor__panel_8cpp_1a5c48a2e4082849f2f000d4c9a218e2a9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(Phase2_2, LoadExampleFile)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>Phase2_2</type>
+        </param>
+        <param>
+          <type>LoadExampleFile</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_panel.cpp" line="91" column="1" bodyfile="tests/ui/test_editor_panel.cpp" bodystart="91" bodyend="103"/>
+      </memberdef>
+      <memberdef kind="function" id="d7/dd4/test__editor__panel_8cpp_1a826c1b4b934af8a3f91a3981c750a7aa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(Phase2_2, LoadNonExistentFile)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>Phase2_2</type>
+        </param>
+        <param>
+          <type>LoadNonExistentFile</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_panel.cpp" line="106" column="1" bodyfile="tests/ui/test_editor_panel.cpp" bodystart="106" bodyend="111"/>
+      </memberdef>
+      <memberdef kind="function" id="d7/dd4/test__editor__panel_8cpp_1a20c9fed1e3f8a9dc74a3865509964772" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(Phase2_2, GenerateCallback)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>Phase2_2</type>
+        </param>
+        <param>
+          <type>GenerateCallback</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_panel.cpp" line="114" column="1" bodyfile="tests/ui/test_editor_panel.cpp" bodystart="114" bodyend="133"/>
+      </memberdef>
+      <memberdef kind="function" id="d7/dd4/test__editor__panel_8cpp_1a035142a1b62d9976f98ac9df699cf88e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(Phase2_2, LargeJSONContent)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>Phase2_2</type>
+        </param>
+        <param>
+          <type>LargeJSONContent</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_panel.cpp" line="136" column="1" bodyfile="tests/ui/test_editor_panel.cpp" bodystart="136" bodyend="148"/>
+      </memberdef>
+      <memberdef kind="function" id="d7/dd4/test__editor__panel_8cpp_1a6440c6c09d22a3eb8212f05b1f1cb569" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(Phase2_2, JSONWithQuotes)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>Phase2_2</type>
+        </param>
+        <param>
+          <type>JSONWithQuotes</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_panel.cpp" line="151" column="1" bodyfile="tests/ui/test_editor_panel.cpp" bodystart="151" bodyend="158"/>
+      </memberdef>
+      <memberdef kind="function" id="d7/dd4/test__editor__panel_8cpp_1a62db2dd3730709125f22c245a556e4bd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(Phase2_2, MultilineJSON)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>Phase2_2</type>
+        </param>
+        <param>
+          <type>MultilineJSON</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_editor_panel.cpp" line="161" column="1" bodyfile="tests/ui/test_editor_panel.cpp" bodystart="161" bodyend="168"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">//<sp/>test_editor_panel.cpp<sp/>-<sp/>Tests<sp/>Phase<sp/>2.2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d2/d21/_editor_panel_8h" kindref="compound">../../src/ui/EditorPanel.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref>;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Construction<sp/>de<sp/>EditorPanel</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8" refid="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" refkind="member"><highlight class="normal"><ref refid="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" kindref="member">TEST</ref>(Phase2_2,<sp/>EditorPanelConstruction)<sp/>{</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>().empty());<sp/></highlight><highlight class="comment">//<sp/>Devrait<sp/>avoir<sp/>un<sp/>template<sp/>par<sp/>défaut</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Modification<sp/>du<sp/>contenu</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14" refid="d7/dd4/test__editor__panel_8cpp_1a97bfb49a97a4c18196d1c483113c31df" refkind="member"><highlight class="normal"><ref refid="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" kindref="member">TEST</ref>(Phase2_2,<sp/>EditorPanelSetContent)<sp/>{</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string<sp/>testJSON<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({&quot;test&quot;:<sp/>&quot;value&quot;})&quot;;</highlight></codeline>
+<codeline lineno="18"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(testJSON);</highlight></codeline>
+<codeline lineno="19"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="20"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>EXPECT_EQ(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>(),<sp/>testJSON);</highlight></codeline>
+<codeline lineno="21"><highlight class="stringliteral">}</highlight></codeline>
+<codeline lineno="22"><highlight class="stringliteral"></highlight></codeline>
+<codeline lineno="23"><highlight class="stringliteral"></highlight><highlight class="comment">//<sp/>Test:<sp/>Effacement<sp/>des<sp/>erreurs</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="d7/dd4/test__editor__panel_8cpp_1ae559c68aae772eb442ce6ab9070230d6" refkind="member"><highlight class="normal"><ref refid="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" kindref="member">TEST</ref>(Phase2_2,<sp/>EditorPanelClearError)<sp/>{</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a708f5d06a9aa5f48bb772a44f19dcd16" kindref="member">setError</ref>(</highlight><highlight class="stringliteral">&quot;Test<sp/>error&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NO_THROW(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a92e6fa80b96b72b4888104aaf40c97a4" kindref="member">clearError</ref>());</highlight></codeline>
+<codeline lineno="29"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Validation<sp/>JSON<sp/>valide</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="d7/dd4/test__editor__panel_8cpp_1a8b017150ac4cf469d6dae7970205f060" refkind="member"><highlight class="normal"><ref refid="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" kindref="member">TEST</ref>(Phase2_2,<sp/>ValidJSONValidation)<sp/>{</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string<sp/>validJSON<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({</highlight></codeline>
+<codeline lineno="36"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;meta&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="37"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;id&quot;:<sp/>&quot;test&quot;,</highlight></codeline>
+<codeline lineno="38"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;generation&quot;:<sp/>0</highlight></codeline>
+<codeline lineno="39"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="40"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;spines&quot;:<sp/>[]</highlight></codeline>
+<codeline lineno="41"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>})&quot;;</highlight></codeline>
+<codeline lineno="42"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="43"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(validJSON);</highlight></codeline>
+<codeline lineno="44"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="45"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>callbackCalled<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a76403d31a862555c75004c56be3d5157" kindref="member">setValidateCallback</ref>([&amp;callbackCalled](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref>,<sp/>std::string&amp;<sp/>error)<sp/>{</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>callbackCalled<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="51" refid="d7/dd4/test__editor__panel_8cpp_1aa51b4b72b2ef2d6c7a5418047a0fa24f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Le<sp/>callback<sp/>devrait<sp/>être<sp/>appelé<sp/>pour<sp/>un<sp/>JSON<sp/>valide</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Note:<sp/>Nous<sp/>testons<sp/>indirectement<sp/>via<sp/>setContent</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(validJSON.empty());</highlight></codeline>
+<codeline lineno="54"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Validation<sp/>JSON<sp/>invalide<sp/>(accolades<sp/>non<sp/>équilibrées)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><ref refid="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" kindref="member">TEST</ref>(Phase2_2,<sp/>InvalidJSONBraces)<sp/>{</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string<sp/>invalidJSON<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({&quot;test&quot;:<sp/>&quot;value&quot;)&quot;;<sp/></highlight><highlight class="comment">//<sp/>Manque<sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(invalidJSON);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>callbackCalled<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>callbackSuccess<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a76403d31a862555c75004c56be3d5157" kindref="member">setValidateCallback</ref>([&amp;callbackCalled,<sp/>&amp;callbackSuccess](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref>,<sp/>std::string&amp;<sp/>error)<sp/>{</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>callbackCalled<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>callbackSuccess<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="73" refid="d7/dd4/test__editor__panel_8cpp_1a93278a2f8bec5a833fd226d2cca95a19" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>La<sp/>validation<sp/>devrait<sp/>détecter<sp/>l&apos;erreur</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>(testé<sp/>indirectement<sp/>par<sp/>la<sp/>présence<sp/>du<sp/>JSON<sp/>invalide)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>(),<sp/>invalidJSON);</highlight></codeline>
+<codeline lineno="76"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Validation<sp/>JSON<sp/>invalide<sp/>(crochets<sp/>non<sp/>équilibrés)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><ref refid="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" kindref="member">TEST</ref>(Phase2_2,<sp/>InvalidJSONBrackets)<sp/>{</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string<sp/>invalidJSON<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({&quot;array&quot;:<sp/>[1,<sp/>2,<sp/>3})&quot;;<sp/></highlight><highlight class="comment">//<sp/>Manque<sp/>]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83" refid="d7/dd4/test__editor__panel_8cpp_1aa266fb83c4f73fedae2730ef546897da" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(invalidJSON);</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>(),<sp/>invalidJSON);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>JSON<sp/>vide</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><ref refid="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" kindref="member">TEST</ref>(Phase2_2,<sp/>EmptyJSON)<sp/>{</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="91" refid="d7/dd4/test__editor__panel_8cpp_1a5c48a2e4082849f2f000d4c9a218e2a9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(</highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>().empty());</highlight></codeline>
+<codeline lineno="94"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Chargement<sp/>de<sp/>fichier<sp/>existant</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><ref refid="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" kindref="member">TEST</ref>(Phase2_2,<sp/>LoadExampleFile)<sp/>{</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Essayer<sp/>de<sp/>charger<sp/>le<sp/>fichier<sp/>d&apos;exemple</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>loaded<sp/>=<sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" kindref="member">loadFromFile</ref>(</highlight><highlight class="stringliteral">&quot;examples/simple_creature_001.json&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(loaded)<sp/>{</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>EXPECT_FALSE(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>().empty());</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Fichier<sp/>d&apos;exemple<sp/>chargé<sp/>avec<sp/>succès&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
+<codeline lineno="106" refid="d7/dd4/test__editor__panel_8cpp_1a826c1b4b934af8a3f91a3981c750a7aa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Fichier<sp/>d&apos;exemple<sp/>non<sp/>trouvé<sp/>(normal<sp/>en<sp/>environnement<sp/>de<sp/>test)&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="109"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Chargement<sp/>de<sp/>fichier<sp/>inexistant</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><ref refid="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" kindref="member">TEST</ref>(Phase2_2,<sp/>LoadNonExistentFile)<sp/>{</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="114" refid="d7/dd4/test__editor__panel_8cpp_1a20c9fed1e3f8a9dc74a3865509964772" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>loaded<sp/>=<sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a4846f10aa8f33f176c3bfb7f72dbb4d3" kindref="member">loadFromFile</ref>(</highlight><highlight class="stringliteral">&quot;non_existent_file.json&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(loaded);</highlight></codeline>
+<codeline lineno="117"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Callback<sp/>de<sp/>génération</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><ref refid="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" kindref="member">TEST</ref>(Phase2_2,<sp/>GenerateCallback)<sp/>{</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>callbackCalled<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>receivedJSON;</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1ae23facddc5108af0ef7aa7152b934a5d" kindref="member">setGenerateEmbryoCallback</ref>([&amp;callbackCalled,<sp/>&amp;receivedJSON](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>callbackCalled<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>receivedJSON<sp/>=<sp/><ref refid="d0/d6f/test__genomeevo__serialization_8cpp_1ab701e3ac61a85b337ec5c1abaad6742d" kindref="member">json</ref>;</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string<sp/>testJSON<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({&quot;test&quot;:<sp/>&quot;callback&quot;})&quot;;</highlight></codeline>
+<codeline lineno="133"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(testJSON);</highlight></codeline>
+<codeline lineno="134"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="135"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Vérifier<sp/>que<sp/>le<sp/>callback<sp/>est<sp/>bien<sp/>défini<sp/>et<sp/>que<sp/>le<sp/>contenu<sp/>est<sp/>correct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136" refid="d7/dd4/test__editor__panel_8cpp_1a035142a1b62d9976f98ac9df699cf88e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>(),<sp/>testJSON);</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Note:<sp/>Le<sp/>callback<sp/>n&apos;est<sp/>appelé<sp/>que<sp/>lors<sp/>du<sp/>clic<sp/>sur<sp/>&quot;Générer&quot;<sp/>dans<sp/>l&apos;UI</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>donc<sp/>nous<sp/>ne<sp/>pouvons<sp/>pas<sp/>le<sp/>tester<sp/>directement<sp/>ici</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Grande<sp/>taille<sp/>de<sp/>JSON<sp/>(limite<sp/>du<sp/>buffer)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><ref refid="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" kindref="member">TEST</ref>(Phase2_2,<sp/>LargeJSONContent)<sp/>{</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Créer<sp/>un<sp/>JSON<sp/>de<sp/>taille<sp/>raisonnable</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/>largeJSON<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({&quot;data&quot;:<sp/>&quot;)&quot;;</highlight></codeline>
+<codeline lineno="147"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>largeJSON<sp/>+=<sp/>std::string(10000,<sp/></highlight><highlight class="charliteral">&apos;x&apos;</highlight><highlight class="normal">);<sp/></highlight><highlight class="comment">//<sp/>10KB<sp/>de<sp/>données</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/>largeJSON<sp/>+=<sp/></highlight><highlight class="stringliteral">&quot;\&quot;}&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(largeJSON);</highlight></codeline>
+<codeline lineno="151" refid="d7/dd4/test__editor__panel_8cpp_1a6440c6c09d22a3eb8212f05b1f1cb569" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Le<sp/>contenu<sp/>devrait<sp/>être<sp/>tronqué<sp/>si<sp/>trop<sp/>grand</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>().empty());</highlight></codeline>
+<codeline lineno="154"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test:<sp/>Validation<sp/>de<sp/>chaînes<sp/>avec<sp/>guillemets</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><ref refid="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" kindref="member">TEST</ref>(Phase2_2,<sp/>JSONWithQuotes)<sp/>{</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string<sp/>jsonWithQuotes<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({&quot;text&quot;:<sp/>&quot;Hello<sp/>\&quot;World\&quot;&quot;})&quot;;</highlight></codeline>
+<codeline lineno="161" refid="d7/dd4/test__editor__panel_8cpp_1a62db2dd3730709125f22c245a556e4bd" refkind="member"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(jsonWithQuotes);</highlight></codeline>
+<codeline lineno="162"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="163"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>EXPECT_FALSE(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>().empty());</highlight></codeline>
+<codeline lineno="164"><highlight class="stringliteral">}</highlight></codeline>
+<codeline lineno="165"><highlight class="stringliteral"></highlight></codeline>
+<codeline lineno="166"><highlight class="stringliteral"></highlight><highlight class="comment">//<sp/>Test:<sp/>JSON<sp/>multiligne</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><ref refid="d7/dd4/test__editor__panel_8cpp_1a3656d05dcc4083d69aa64b197e5c0e40" kindref="member">TEST</ref>(Phase2_2,<sp/>MultilineJSON)<sp/>{</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="da/dab/class_pheno_lab_1_1_editor_panel" kindref="compound">EditorPanel</ref><sp/>editor;</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string<sp/>multilineJSON<sp/>=<sp/>R</highlight><highlight class="stringliteral">&quot;({</highlight></codeline>
+<codeline lineno="171"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;meta&quot;:<sp/>{</highlight></codeline>
+<codeline lineno="172"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;id&quot;:<sp/>&quot;test&quot;</highlight></codeline>
+<codeline lineno="173"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="174"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>&quot;data&quot;:<sp/>[</highlight></codeline>
+<codeline lineno="175"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1,</highlight></codeline>
+<codeline lineno="176"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>2,</highlight></codeline>
+<codeline lineno="177"><highlight class="stringliteral"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>3</highlight></codeline>
+<codeline lineno="178"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>]</highlight></codeline>
+<codeline lineno="179"><highlight class="stringliteral">})&quot;;</highlight></codeline>
+<codeline lineno="180"><highlight class="stringliteral"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="181"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1a70c1a13389dffd78e0dea9142ca039c8" kindref="member">setContent</ref>(multilineJSON);</highlight></codeline>
+<codeline lineno="182"><highlight class="stringliteral"><sp/><sp/><sp/><sp/>EXPECT_FALSE(editor.<ref refid="da/dab/class_pheno_lab_1_1_editor_panel_1aeb0a6aab4adb7bcc7e6500aac148c161" kindref="member">getContent</ref>().empty());</highlight></codeline>
+<codeline lineno="183"><highlight class="stringliteral">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/ui/test_editor_panel.cpp"/>
+  </compounddef>
+</doxygen>

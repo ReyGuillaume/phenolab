@@ -1,0 +1,484 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d2/d24/test__meshgenerator__complex_8cpp" kind="file" language="C++">
+    <compoundname>test_meshgenerator_complex.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="d4/d0d/_mesh_generator_8h" local="yes">biology/MeshGenerator.h</includes>
+    <includes refid="d4/d0b/_embryo_8h" local="yes">core/evo/Embryo.h</includes>
+    <includes refid="d7/d35/_genome_evo_8h" local="yes">core/evo/GenomeEvo.h</includes>
+    <includes refid="d3/dce/_developer_evo_8h" local="yes">core/evo/DeveloperEvo.h</includes>
+    <incdepgraph>
+      <node id="14">
+        <label>../../biology/Cell.h</label>
+        <link refid="dd/dcf/_cell_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>biology/MeshGenerator.h</label>
+        <link refid="d4/d0d/_mesh_generator_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>../../biology/Morphogen.h</label>
+        <link refid="d6/d2b/_morphogen_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>core/BasicTypes.h</label>
+        <link refid="d5/ddc/_basic_types_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>../core/Phenotype.h</label>
+        <link refid="db/df6/_phenotype_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>core/evo/DeveloperEvo.h</label>
+        <link refid="d3/dce/_developer_evo_8h"/>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>../core/evo/Embryo.h</label>
+        <link refid="d4/d0b/_embryo_8h"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>../core/evo/GenomeEvo.h</label>
+        <link refid="d7/d35/_genome_evo_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/biology/test_meshgenerator_complex.cpp</label>
+        <link refid="d2/d24/test__meshgenerator__complex_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>array</label>
+      </node>
+      <node id="7">
+        <label>cmath</label>
+      </node>
+      <node id="9">
+        <label>cstdint</label>
+      </node>
+      <node id="20">
+        <label>functional</label>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+      <node id="11">
+        <label>map</label>
+      </node>
+      <node id="12">
+        <label>memory</label>
+      </node>
+      <node id="17">
+        <label>nlohmann/json.hpp</label>
+      </node>
+      <node id="16">
+        <label>optional</label>
+      </node>
+      <node id="13">
+        <label>string</label>
+      </node>
+      <node id="8">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="d2/d24/test__meshgenerator__complex_8cpp_1a5bdb6054c756b31b67c578129b9629c3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref></type>
+        <definition>GenomeEvo createTestGenomeForMeshGen</definition>
+        <argsstring>()</argsstring>
+        <name>createTestGenomeForMeshGen</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_meshgenerator_complex.cpp" line="15" column="11" bodyfile="tests/biology/test_meshgenerator_complex.cpp" bodystart="15" bodyend="23"/>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1a4c4e772f914940ed2712a33c3b1dd719" compoundref="d7/d35/_genome_evo_8h" startline="181">phenolab::RenderParams::algorithm</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" compoundref="d7/d35/_genome_evo_8h" startline="183">phenolab::RenderParams::colors</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1a7dd50209f08ddc876c3fb9cca9bdb074" compoundref="d7/d35/_genome_evo_8h" startline="179">phenolab::RenderParams::skinThickness</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" compoundref="d7/d35/_genome_evo_8h" startline="180">phenolab::RenderParams::subdivisions</references>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1ab7af6b26d5a4198a20af7e58c3edd3cf" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="122" endline="152">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1a9a4e633e4fb1fd288daaf128cfdf3203" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="98" endline="120">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1a861532cc7e8e4ee98f6da8013916fe96" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="78" endline="96">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MeshGeneratorComplexTest, DevelopedEmbryoProducesDetailedMesh)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MeshGeneratorComplexTest</type>
+        </param>
+        <param>
+          <type>DevelopedEmbryoProducesDetailedMesh</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_meshgenerator_complex.cpp" line="25" column="1" bodyfile="tests/biology/test_meshgenerator_complex.cpp" bodystart="25" bodyend="76"/>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1a4c4e772f914940ed2712a33c3b1dd719" compoundref="d7/d35/_genome_evo_8h" startline="181">phenolab::RenderParams::algorithm</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" compoundref="d7/d35/_genome_evo_8h" startline="236">phenolab::GenomeEvo::cellRules</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" compoundref="d7/d35/_genome_evo_8h" startline="183">phenolab::RenderParams::colors</references>
+        <references refid="d7/d88/structphenolab_1_1_morphogen_def_1af8eeb89ea26c3a643e6f24fd5982e0bb" compoundref="d7/d35/_genome_evo_8h" startline="59">phenolab::MorphogenDef::decay</references>
+        <references refid="db/dc7/classphenolab_1_1_developer_evo_1a4492d77d592bb1491309a75b6cd5ddff" compoundref="d3/dc2/_developer_evo_8cpp" startline="28" endline="88">phenolab::DeveloperEvo::develop</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" compoundref="d7/d35/_genome_evo_8h" startline="239">phenolab::GenomeEvo::development</references>
+        <references refid="d7/d88/structphenolab_1_1_morphogen_def_1a8b8ed9b6ffd416c24d854ab73ef53ed1" compoundref="d7/d35/_genome_evo_8h" startline="58">phenolab::MorphogenDef::diffusion</references>
+        <references refid="d2/d1f/structphenolab_1_1_development_result_1a89f0ede3af7a7b5e439b016450bd1215" compoundref="d3/dce/_developer_evo_8h" startline="54">phenolab::DevelopmentResult::finalCellCount</references>
+        <references refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" compoundref="d7/d35/_genome_evo_8h" startline="16">phenolab::MetaData::id</references>
+        <references refid="d3/d3d/structphenolab_1_1_development_1accc6b87948f55aeea4c8a8ded555a9be" compoundref="d7/d35/_genome_evo_8h" startline="215">phenolab::Development::initialCells</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1aee58fe1b73fc50185ff577a64a1daf59" compoundref="d7/d35/_genome_evo_8h" startline="89">phenolab::ProliferationRule::maxDivisions</references>
+        <references refid="d3/d3d/structphenolab_1_1_development_1a79b545d6cdc9b65a4277c563e862bf18" compoundref="d7/d35/_genome_evo_8h" startline="213">phenolab::Development::maxSteps</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" compoundref="d7/d35/_genome_evo_8h" startline="232">phenolab::GenomeEvo::meta</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1abea4d0d36aa1a0e13cb97ea6be9d66ee" compoundref="d7/d35/_genome_evo_8h" startline="73">phenolab::Organizer::morphogen</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" compoundref="d7/d35/_genome_evo_8h" startline="86">phenolab::ProliferationRule::morphogen</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" compoundref="d7/d35/_genome_evo_8h" startline="234">phenolab::GenomeEvo::morphogens</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" compoundref="d7/d35/_genome_evo_8h" startline="235">phenolab::GenomeEvo::organizers</references>
+        <references refid="d2/d1f/structphenolab_1_1_development_result_1aa2f42eea5d7ec25397150fc87de1e4b1" compoundref="d3/dce/_developer_evo_8h" startline="50">phenolab::DevelopmentResult::phenotype</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1a62fa844919479fd968113eaf2117af35" compoundref="d7/d35/_genome_evo_8h" startline="74">phenolab::Organizer::pos</references>
+        <references refid="d7/d88/structphenolab_1_1_morphogen_def_1afafb246ccaf4b82362670b09683e26c9" compoundref="d7/d35/_genome_evo_8h" startline="60">phenolab::MorphogenDef::production</references>
+        <references refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" compoundref="d7/d35/_genome_evo_8h" startline="130">phenolab::CellRules::proliferation</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1ade52d77584654708bc6ef8913e88f9b2" compoundref="d7/d35/_genome_evo_8h" startline="76">phenolab::Organizer::radius</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1af5022ae5677e3e25aacce5c031b93e64" compoundref="d7/d35/_genome_evo_8h" startline="75">phenolab::Organizer::rate</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" compoundref="d7/d35/_genome_evo_8h" startline="88">phenolab::ProliferationRule::rate</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1a7dd50209f08ddc876c3fb9cca9bdb074" compoundref="d7/d35/_genome_evo_8h" startline="179">phenolab::RenderParams::skinThickness</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1acdf48963d1e44c785ffe3d5cd1d93c56ae60b4854b44ccfb2d92aa6f035171bb4" compoundref="d7/d35/_genome_evo_8h" startline="70">phenolab::Organizer::SOURCE</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" compoundref="d7/d35/_genome_evo_8h" startline="180">phenolab::RenderParams::subdivisions</references>
+        <references refid="d2/d1f/structphenolab_1_1_development_result_1a2db9c710562fad90b2613ca9a96dfb5d" compoundref="d3/dce/_developer_evo_8h" startline="47">phenolab::DevelopmentResult::success</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" compoundref="d7/d35/_genome_evo_8h" startline="87">phenolab::ProliferationRule::threshold</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a451a543afcc90a16e90b3dd1d44c2d6e" compoundref="db/df6/_phenotype_8h" startline="50" endline="50">PhenoLab::Phenotype::triangleCount</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1a8b731e3a4f9992cf3a0aecffbc76cf0e" compoundref="d7/d35/_genome_evo_8h" startline="72">phenolab::Organizer::type</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a2b54f12bd3dce0b3ff8340d7079dce52" compoundref="db/df6/_phenotype_8h" startline="45" endline="45">PhenoLab::Phenotype::vertexCount</references>
+      </memberdef>
+      <memberdef kind="function" id="d2/d24/test__meshgenerator__complex_8cpp_1a861532cc7e8e4ee98f6da8013916fe96" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MeshGeneratorComplexTest, SubdivisionLevelAffectsDetail)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MeshGeneratorComplexTest</type>
+        </param>
+        <param>
+          <type>SubdivisionLevelAffectsDetail</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_meshgenerator_complex.cpp" line="78" column="1" bodyfile="tests/biology/test_meshgenerator_complex.cpp" bodystart="78" bodyend="96"/>
+        <references refid="d2/d24/test__meshgenerator__complex_8cpp_1a5bdb6054c756b31b67c578129b9629c3" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="15" endline="23">createTestGenomeForMeshGen</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1a6734ffe5a5726f1e891b2be97430d9c6" compoundref="d4/d71/_mesh_generator_8cpp" startline="18" endline="33">phenolab::MeshGenerator::generateFromEmbryo</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" compoundref="d2/dfd/_embryo_8cpp" startline="29" endline="80">phenolab::Embryo::initialize</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" compoundref="d7/d35/_genome_evo_8h" startline="180">phenolab::RenderParams::subdivisions</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a2b54f12bd3dce0b3ff8340d7079dce52" compoundref="db/df6/_phenotype_8h" startline="45" endline="45">PhenoLab::Phenotype::vertexCount</references>
+      </memberdef>
+      <memberdef kind="function" id="d2/d24/test__meshgenerator__complex_8cpp_1a9a4e633e4fb1fd288daaf128cfdf3203" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MeshGeneratorComplexTest, SkinThicknessAffectsMeshSize)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MeshGeneratorComplexTest</type>
+        </param>
+        <param>
+          <type>SkinThicknessAffectsMeshSize</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_meshgenerator_complex.cpp" line="98" column="1" bodyfile="tests/biology/test_meshgenerator_complex.cpp" bodystart="98" bodyend="120"/>
+        <references refid="d2/d24/test__meshgenerator__complex_8cpp_1a5bdb6054c756b31b67c578129b9629c3" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="15" endline="23">createTestGenomeForMeshGen</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1a6734ffe5a5726f1e891b2be97430d9c6" compoundref="d4/d71/_mesh_generator_8cpp" startline="18" endline="33">phenolab::MeshGenerator::generateFromEmbryo</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" compoundref="d2/dfd/_embryo_8cpp" startline="29" endline="80">phenolab::Embryo::initialize</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1a7dd50209f08ddc876c3fb9cca9bdb074" compoundref="d7/d35/_genome_evo_8h" startline="179">phenolab::RenderParams::skinThickness</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a2b54f12bd3dce0b3ff8340d7079dce52" compoundref="db/df6/_phenotype_8h" startline="45" endline="45">PhenoLab::Phenotype::vertexCount</references>
+      </memberdef>
+      <memberdef kind="function" id="d2/d24/test__meshgenerator__complex_8cpp_1ab7af6b26d5a4198a20af7e58c3edd3cf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MeshGeneratorComplexTest, ManyCellsProduceConnectedMesh)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MeshGeneratorComplexTest</type>
+        </param>
+        <param>
+          <type>ManyCellsProduceConnectedMesh</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_meshgenerator_complex.cpp" line="122" column="1" bodyfile="tests/biology/test_meshgenerator_complex.cpp" bodystart="122" bodyend="152"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" compoundref="d2/dfd/_embryo_8cpp" startline="368" endline="370">phenolab::Embryo::addCell</references>
+        <references refid="d2/d24/test__meshgenerator__complex_8cpp_1a5bdb6054c756b31b67c578129b9629c3" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="15" endline="23">createTestGenomeForMeshGen</references>
+        <references refid="dd/d51/classphenolab_1_1_mesh_generator_1a6734ffe5a5726f1e891b2be97430d9c6" compoundref="d4/d71/_mesh_generator_8cpp" startline="18" endline="33">phenolab::MeshGenerator::generateFromEmbryo</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1adec5b5dd64cd69549a5a32fbc731e63e" compoundref="d4/d0b/_embryo_8h" startline="31" endline="31">phenolab::Embryo::getCellCount</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a6166ada05f67bddfd2d0e3541e5bba53" compoundref="db/df6/_phenotype_8h" startline="59" endline="59">PhenoLab::Phenotype::normals</references>
+        <references refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" compoundref="d7/d35/_genome_evo_8h" startline="238">phenolab::GenomeEvo::render</references>
+        <references refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" compoundref="d7/d35/_genome_evo_8h" startline="180">phenolab::RenderParams::subdivisions</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a451a543afcc90a16e90b3dd1d44c2d6e" compoundref="db/df6/_phenotype_8h" startline="50" endline="50">PhenoLab::Phenotype::triangleCount</references>
+        <references refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a2b54f12bd3dce0b3ff8340d7079dce52" compoundref="db/df6/_phenotype_8h" startline="45" endline="45">PhenoLab::Phenotype::vertexCount</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Test de génération de mesh pour embryons complexes (Phase 2.4). </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d4/d0d/_mesh_generator_8h" kindref="compound">biology/MeshGenerator.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d4/d0b/_embryo_8h" kindref="compound">core/evo/Embryo.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d7/d35/_genome_evo_8h" kindref="compound">core/evo/GenomeEvo.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d3/dce/_developer_evo_8h" kindref="compound">core/evo/DeveloperEvo.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref>;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Helper<sp/>function<sp/>pour<sp/>créer<sp/>un<sp/>génome<sp/>de<sp/>test<sp/>standard</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="d2/d24/test__meshgenerator__complex_8cpp_1a5bdb6054c756b31b67c578129b9629c3" refkind="member"><highlight class="normal"><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/><ref refid="d2/d24/test__meshgenerator__complex_8cpp_1a5bdb6054c756b31b67c578129b9629c3" kindref="member">createTestGenomeForMeshGen</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;test&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1a7dd50209f08ddc876c3fb9cca9bdb074" kindref="member">skinThickness</ref><sp/>=<sp/>0.05f;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" kindref="member">subdivisions</ref><sp/>=<sp/>8;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1a4c4e772f914940ed2712a33c3b1dd719" kindref="member">algorithm</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;metaballs&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>[</highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">]<sp/>=<sp/><ref refid="d8/d55/structphenolab_1_1_color" kindref="compound">phenolab::Color</ref>(0.8f,<sp/>0.8f,<sp/>0.8f);</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>genome;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" refkind="member"><highlight class="normal"><ref refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" kindref="member">TEST</ref>(MeshGeneratorComplexTest,<sp/>DevelopedEmbryoProducesDetailedMesh)<sp/>{</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome;</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ab405006f0443d1142c5eb0023a3b0ddb" kindref="member">meta</ref>.<ref refid="d7/db7/structphenolab_1_1_meta_data_1ae5dc0b076bca10f9373103956378dfd9" kindref="member">id</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;complex_test&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Morphogène</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/d88/structphenolab_1_1_morphogen_def" kindref="compound">MorphogenDef</ref><sp/>morphA;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/>morphA.<ref refid="d7/d88/structphenolab_1_1_morphogen_def_1a8b8ed9b6ffd416c24d854ab73ef53ed1" kindref="member">diffusion</ref><sp/>=<sp/>0.1f;</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/>morphA.<ref refid="d7/d88/structphenolab_1_1_morphogen_def_1af8eeb89ea26c3a643e6f24fd5982e0bb" kindref="member">decay</ref><sp/>=<sp/>0.02f;</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/>morphA.<ref refid="d7/d88/structphenolab_1_1_morphogen_def_1afafb246ccaf4b82362670b09683e26c9" kindref="member">production</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a5756652995d4b7a3cc0357a722a38681" kindref="member">morphogens</ref>[</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">]<sp/>=<sp/>morphA;</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Organisateur</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dc9/structphenolab_1_1_organizer" kindref="compound">Organizer</ref><sp/>org;</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/>org.<ref refid="dd/dc9/structphenolab_1_1_organizer_1a8b731e3a4f9992cf3a0aecffbc76cf0e" kindref="member">type</ref><sp/>=<sp/><ref refid="dd/dc9/structphenolab_1_1_organizer_1acdf48963d1e44c785ffe3d5cd1d93c56ae60b4854b44ccfb2d92aa6f035171bb4" kindref="member">Organizer::Type::SOURCE</ref>;</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>org.<ref refid="dd/dc9/structphenolab_1_1_organizer_1abea4d0d36aa1a0e13cb97ea6be9d66ee" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/>org.<ref refid="dd/dc9/structphenolab_1_1_organizer_1a62fa844919479fd968113eaf2117af35" kindref="member">pos</ref><sp/>=<sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">phenolab::Vec3</ref>(0,<sp/>0,<sp/>0);</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/>org.<ref refid="dd/dc9/structphenolab_1_1_organizer_1af5022ae5677e3e25aacce5c031b93e64" kindref="member">rate</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/>org.<ref refid="dd/dc9/structphenolab_1_1_organizer_1ade52d77584654708bc6ef8913e88f9b2" kindref="member">radius</ref><sp/>=<sp/>0.1f;</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1ae6a758db64cb2ef6c14cb8c239f401ea" kindref="member">organizers</ref>.push_back(org);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Règle<sp/>de<sp/>prolifération</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" kindref="member">threshold</ref><sp/>=<sp/>0.3f;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" kindref="member">rate</ref><sp/>=<sp/>0.1f;</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1acde014e4ee39194ed35d13e25276f6c9" kindref="member">cellRules</ref>.<ref refid="d9/d32/structphenolab_1_1_cell_rules_1a3dc7e45ac2a68f8bc1e7c4b0f06f5d03" kindref="member">proliferation</ref>.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1aee58fe1b73fc50185ff577a64a1daf59" kindref="member">maxDivisions</ref><sp/>=<sp/>3;</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Paramètres<sp/>de<sp/>développement</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/d3d/structphenolab_1_1_development" kindref="compound">Development</ref><sp/>dev;</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/>dev.<ref refid="d3/d3d/structphenolab_1_1_development_1accc6b87948f55aeea4c8a8ded555a9be" kindref="member">initialCells</ref><sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/>dev.<ref refid="d3/d3d/structphenolab_1_1_development_1a79b545d6cdc9b65a4277c563e862bf18" kindref="member">maxSteps</ref><sp/>=<sp/>30;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a55bb61cae0879c9611cc61ac608c42c0" kindref="member">development</ref><sp/>=<sp/>dev;</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Paramètres<sp/>de<sp/>rendu</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1a7dd50209f08ddc876c3fb9cca9bdb074" kindref="member">skinThickness</ref><sp/>=<sp/>0.03f;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" kindref="member">subdivisions</ref><sp/>=<sp/>12;</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1a4c4e772f914940ed2712a33c3b1dd719" kindref="member">algorithm</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;metaballs&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1ae21177e8b325726bbfa85ae3afd7e473" kindref="member">colors</ref>[</highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">]<sp/>=<sp/><ref refid="d8/d55/structphenolab_1_1_color" kindref="compound">phenolab::Color</ref>(0.8f,<sp/>0.8f,<sp/>0.8f);</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Développer<sp/>l&apos;embryon</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/dc7/classphenolab_1_1_developer_evo" kindref="compound">DeveloperEvo</ref><sp/>developer(genome);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d2/d1f/structphenolab_1_1_development_result" kindref="compound">DevelopmentResult</ref><sp/>result<sp/>=<sp/>developer.<ref refid="db/dc7/classphenolab_1_1_developer_evo_1a4492d77d592bb1491309a75b6cd5ddff" kindref="member">develop</ref>(30);</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>ASSERT_TRUE(result.<ref refid="d2/d1f/structphenolab_1_1_development_result_1a2db9c710562fad90b2613ca9a96dfb5d" kindref="member">success</ref>);</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>ASSERT_GT(result.<ref refid="d2/d1f/structphenolab_1_1_development_result_1a89f0ede3af7a7b5e439b016450bd1215" kindref="member">finalCellCount</ref>,<sp/>1);</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Le<sp/>phenotype<sp/>devrait<sp/>déjà<sp/>contenir<sp/>le<sp/>mesh<sp/>généré</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(result.<ref refid="d2/d1f/structphenolab_1_1_development_result_1aa2f42eea5d7ec25397150fc87de1e4b1" kindref="member">phenotype</ref>.<ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a2b54f12bd3dce0b3ff8340d7079dce52" kindref="member">vertexCount</ref>(),<sp/>0);</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(result.<ref refid="d2/d1f/structphenolab_1_1_development_result_1aa2f42eea5d7ec25397150fc87de1e4b1" kindref="member">phenotype</ref>.<ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a451a543afcc90a16e90b3dd1d44c2d6e" kindref="member">triangleCount</ref>(),<sp/>0);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Géométrie<sp/>détaillée<sp/>pour<sp/>plusieurs<sp/>cellules</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(result.<ref refid="d2/d1f/structphenolab_1_1_development_result_1aa2f42eea5d7ec25397150fc87de1e4b1" kindref="member">phenotype</ref>.<ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a2b54f12bd3dce0b3ff8340d7079dce52" kindref="member">vertexCount</ref>(),<sp/>50);<sp/><sp/></highlight><highlight class="comment">//<sp/>Assez<sp/>de<sp/>détails</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="78" refid="d2/d24/test__meshgenerator__complex_8cpp_1a861532cc7e8e4ee98f6da8013916fe96" refkind="member"><highlight class="normal"><ref refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" kindref="member">TEST</ref>(MeshGeneratorComplexTest,<sp/>SubdivisionLevelAffectsDetail)<sp/>{</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genomeHighRes<sp/>=<sp/><ref refid="d2/d24/test__meshgenerator__complex_8cpp_1a5bdb6054c756b31b67c578129b9629c3" kindref="member">createTestGenomeForMeshGen</ref>();</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/>genomeHighRes.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" kindref="member">subdivisions</ref><sp/>=<sp/>16;<sp/><sp/></highlight><highlight class="comment">//<sp/>Haute<sp/>résolution</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genomeLowRes<sp/>=<sp/><ref refid="d2/d24/test__meshgenerator__complex_8cpp_1a5bdb6054c756b31b67c578129b9629c3" kindref="member">createTestGenomeForMeshGen</ref>();</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/>genomeLowRes.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" kindref="member">subdivisions</ref><sp/>=<sp/>4;<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Basse<sp/>résolution</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryoHigh(genomeHighRes);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/>embryoHigh.<ref refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" kindref="member">initialize</ref>(genomeHighRes);</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryoLow(genomeLowRes);</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/>embryoLow.<ref refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" kindref="member">initialize</ref>(genomeLowRes);</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref><sp/>phenotypeHigh<sp/>=<sp/><ref refid="dd/d51/classphenolab_1_1_mesh_generator_1a6734ffe5a5726f1e891b2be97430d9c6" kindref="member">MeshGenerator::generateFromEmbryo</ref>(embryoHigh,<sp/>genomeHighRes);</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref><sp/>phenotypeLow<sp/>=<sp/><ref refid="dd/d51/classphenolab_1_1_mesh_generator_1a6734ffe5a5726f1e891b2be97430d9c6" kindref="member">MeshGenerator::generateFromEmbryo</ref>(embryoLow,<sp/>genomeLowRes);</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Haute<sp/>résolution<sp/>devrait<sp/>avoir<sp/>plus<sp/>de<sp/>vertices</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(phenotypeHigh.<ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a2b54f12bd3dce0b3ff8340d7079dce52" kindref="member">vertexCount</ref>(),<sp/>phenotypeLow.<ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a2b54f12bd3dce0b3ff8340d7079dce52" kindref="member">vertexCount</ref>());</highlight></codeline>
+<codeline lineno="96"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98" refid="d2/d24/test__meshgenerator__complex_8cpp_1a9a4e633e4fb1fd288daaf128cfdf3203" refkind="member"><highlight class="normal"><ref refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" kindref="member">TEST</ref>(MeshGeneratorComplexTest,<sp/>SkinThicknessAffectsMeshSize)<sp/>{</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genomeThick<sp/>=<sp/><ref refid="d2/d24/test__meshgenerator__complex_8cpp_1a5bdb6054c756b31b67c578129b9629c3" kindref="member">createTestGenomeForMeshGen</ref>();</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/>genomeThick.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1a7dd50209f08ddc876c3fb9cca9bdb074" kindref="member">skinThickness</ref><sp/>=<sp/>0.1f;<sp/><sp/></highlight><highlight class="comment">//<sp/>Épais</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genomeThin<sp/>=<sp/><ref refid="d2/d24/test__meshgenerator__complex_8cpp_1a5bdb6054c756b31b67c578129b9629c3" kindref="member">createTestGenomeForMeshGen</ref>();</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/>genomeThin.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1a7dd50209f08ddc876c3fb9cca9bdb074" kindref="member">skinThickness</ref><sp/>=<sp/>0.02f;<sp/><sp/></highlight><highlight class="comment">//<sp/>Fin</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryoThick(genomeThick);</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/>embryoThick.<ref refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" kindref="member">initialize</ref>(genomeThick);</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryoThin(genomeThin);</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/>embryoThin.<ref refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" kindref="member">initialize</ref>(genomeThin);</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref><sp/>phenotypeThick<sp/>=<sp/><ref refid="dd/d51/classphenolab_1_1_mesh_generator_1a6734ffe5a5726f1e891b2be97430d9c6" kindref="member">MeshGenerator::generateFromEmbryo</ref>(embryoThick,<sp/>genomeThick);</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref><sp/>phenotypeThin<sp/>=<sp/><ref refid="dd/d51/classphenolab_1_1_mesh_generator_1a6734ffe5a5726f1e891b2be97430d9c6" kindref="member">MeshGenerator::generateFromEmbryo</ref>(embryoThin,<sp/>genomeThin);</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Les<sp/>deux<sp/>devraient<sp/>avoir<sp/>de<sp/>la<sp/>géométrie</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(phenotypeThick.<ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a2b54f12bd3dce0b3ff8340d7079dce52" kindref="member">vertexCount</ref>(),<sp/>0);</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(phenotypeThin.<ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a2b54f12bd3dce0b3ff8340d7079dce52" kindref="member">vertexCount</ref>(),<sp/>0);</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Le<sp/>mesh<sp/>épais<sp/>devrait<sp/>englober<sp/>plus<sp/>d&apos;espace</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>(difficile<sp/>à<sp/>tester<sp/>précisément<sp/>sans<sp/>calculer<sp/>la<sp/>bounding<sp/>box)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122" refid="d2/d24/test__meshgenerator__complex_8cpp_1ab7af6b26d5a4198a20af7e58c3edd3cf" refkind="member"><highlight class="normal"><ref refid="d2/d24/test__meshgenerator__complex_8cpp_1aa9cff1e56fc8a938724af1b93067f454" kindref="member">TEST</ref>(MeshGeneratorComplexTest,<sp/>ManyCellsProduceConnectedMesh)<sp/>{</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref><sp/>genome<sp/>=<sp/><ref refid="d2/d24/test__meshgenerator__complex_8cpp_1a5bdb6054c756b31b67c578129b9629c3" kindref="member">createTestGenomeForMeshGen</ref>();</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/>genome.<ref refid="db/d31/classphenolab_1_1_genome_evo_1a1f9153f51e82e43e682a323750a0b1d6" kindref="member">render</ref>.<ref refid="d3/dc0/structphenolab_1_1_render_params_1af0f674e1946a2a6cf00f5dc8308a4909" kindref="member">subdivisions</ref><sp/>=<sp/>10;</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/dda/classphenolab_1_1_embryo" kindref="compound">Embryo</ref><sp/>embryo(genome);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Créer<sp/>une<sp/>grille<sp/>de<sp/>cellules</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>x<sp/>=<sp/>0;<sp/>x<sp/>&lt;<sp/>3;<sp/>++x)<sp/>{</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>y<sp/>=<sp/>0;<sp/>y<sp/>&lt;<sp/>3;<sp/>++y)<sp/>{</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>z<sp/>=<sp/>0;<sp/>z<sp/>&lt;<sp/>3;<sp/>++z)<sp/>{</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>pos(x<sp/>*<sp/>0.04f,<sp/>y<sp/>*<sp/>0.04f,<sp/>z<sp/>*<sp/>0.04f);</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell<sp/>=<sp/>std::make_shared&lt;Cell&gt;(pos,<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" kindref="member">addCell</ref>(cell);</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(embryo.<ref refid="d5/dda/classphenolab_1_1_embryo_1adec5b5dd64cd69549a5a32fbc731e63e" kindref="member">getCellCount</ref>(),<sp/>27);</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref><sp/>phenotype<sp/>=<sp/><ref refid="dd/d51/classphenolab_1_1_mesh_generator_1a6734ffe5a5726f1e891b2be97430d9c6" kindref="member">MeshGenerator::generateFromEmbryo</ref>(embryo,<sp/>genome);</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Devrait<sp/>générer<sp/>un<sp/>mesh<sp/>substantiel</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(phenotype.<ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a2b54f12bd3dce0b3ff8340d7079dce52" kindref="member">vertexCount</ref>(),<sp/>100);</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(phenotype.<ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a451a543afcc90a16e90b3dd1d44c2d6e" kindref="member">triangleCount</ref>(),<sp/>50);</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Toutes<sp/>les<sp/>normales<sp/>doivent<sp/>être<sp/>valides</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>normal<sp/>:<sp/>phenotype.<ref refid="d1/d3b/class_pheno_lab_1_1_phenotype_1a6166ada05f67bddfd2d0e3541e5bba53" kindref="member">normals</ref>())<sp/>{</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>len<sp/>=<sp/>std::sqrt(normal.x<sp/>*<sp/>normal.x<sp/>+<sp/>normal.y<sp/>*<sp/>normal.y<sp/>+<sp/>normal.z<sp/>*<sp/>normal.z);</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>EXPECT_NEAR(len,<sp/>1.0f,<sp/>0.01f);</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="152"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/biology/test_meshgenerator_complex.cpp"/>
+  </compounddef>
+</doxygen>

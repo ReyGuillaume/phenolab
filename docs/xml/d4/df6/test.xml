@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d4/df6/test" kind="page">
+    <compoundname>test</compoundname>
+    <title>Test List</title>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><variablelist>
+<varlistentry><term>Member <ref refid="df/dca/test__layout_8cpp_1a98edc14fa25fca5dd6bf3ad1331179b2" kindref="member">TEST_F</ref>  (<ref refid="da/d99/class_layout_test" kindref="compound">LayoutTest</ref>, MenuBarCreation)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000001"/>Vérifie qu&apos;une fenêtre avec MenuBar peut être créée  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="df/dca/test__layout_8cpp_1a8d2179b253c661f130cbf5ee00fbb764" kindref="member">TEST_F</ref>  (<ref refid="da/d99/class_layout_test" kindref="compound">LayoutTest</ref>, ColumnLayout)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000002"/>Vérifie que le layout en colonnes fonctionne  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="df/dca/test__layout_8cpp_1ae7b64b53cdac4a5cabb3fd11c6e6c4e8" kindref="member">TEST_F</ref>  (<ref refid="da/d99/class_layout_test" kindref="compound">LayoutTest</ref>, SplitterInteraction)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000003"/>Vérifie que le splitter peut être simulé  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="df/dca/test__layout_8cpp_1a21b32e9e2a360df95156da58fc156bb0" kindref="member">TEST_F</ref>  (<ref refid="da/d99/class_layout_test" kindref="compound">LayoutTest</ref>, StatusBar)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000004"/>Vérifie que la barre de status peut afficher du texte  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="df/dca/test__layout_8cpp_1ae4c4a0967da15611d8fd2ce8a8fe86fd" kindref="member">TEST_F</ref>  (<ref refid="da/d99/class_layout_test" kindref="compound">LayoutTest</ref>, PopupWindows)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000005"/>Vérifie que les fenêtres About et Controls peuvent être créées  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="df/dca/test__layout_8cpp_1a64383cbe2fc42b88faaf287d7819ffa5" kindref="member">TEST_F</ref>  (<ref refid="da/d99/class_layout_test" kindref="compound">LayoutTest</ref>, MenuInteraction)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000006"/>Vérifie que le menu peut être ouvert/fermé  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="df/dca/test__layout_8cpp_1a5c70fe7c65cd252802064dcc7d31dd9a" kindref="member">TEST_F</ref>  (<ref refid="da/d99/class_layout_test" kindref="compound">LayoutTest</ref>, LayoutResize)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000007"/>Vérifie que le layout s&apos;adapte au redimensionnement  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="df/dca/test__layout_8cpp_1a4de777b0294cd309b09fa68827fd099e" kindref="member">TEST_F</ref>  (<ref refid="da/d99/class_layout_test" kindref="compound">LayoutTest</ref>, KeyboardShortcuts)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000008"/>Vérifie que les raccourcis clavier peuvent être affichés  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="d4/d28/test__viewport3d_8cpp_1a3bcdb188d38f49054f40be3b4e7145ce" kindref="member">TEST_F</ref>  (<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>, Construction)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000009"/>Vérifie que Viewport3D peut être construit sans erreur  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="d4/d28/test__viewport3d_8cpp_1a5354beae9d62c43f442e4b07c316268d" kindref="member">TEST_F</ref>  (<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>, FramebufferCreation)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000010"/>Vérifie que le framebuffer est créé avec les bonnes dimensions  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="d4/d28/test__viewport3d_8cpp_1afdefc1a4a84e9804092ccd73c13467b5" kindref="member">TEST_F</ref>  (<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>, Resize)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000011"/>Vérifie que le redimensionnement fonctionne  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="d4/d28/test__viewport3d_8cpp_1a0b111eaa5e2ca9f2d5d87b8a90ad9e02" kindref="member">TEST_F</ref>  (<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>, SetClearColor)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000012"/>Vérifie que setClearColor fonctionne sans erreur  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="d4/d28/test__viewport3d_8cpp_1a82bc8ecfd423dfdf7197583fd197c7af" kindref="member">TEST_F</ref>  (<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>, MultipleViewports)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000013"/>Vérifie que plusieurs viewports peuvent coexister  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="d4/d28/test__viewport3d_8cpp_1a51171d43868c874075cda43f78b11bcf" kindref="member">TEST_F</ref>  (<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>, RenderIsolation)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000014"/>Vérifie que le rendu est isolé (pas d&apos;effet de bord)  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="d4/d28/test__viewport3d_8cpp_1a5677d901b01cd775c13b16f5473e0b77" kindref="member">TEST_F</ref>  (<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>, Destruction)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000015"/>Vérifie la destruction propre du viewport  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="d4/d28/test__viewport3d_8cpp_1a972ca6a36341ecbdb19e5076e56db12c" kindref="member">TEST_F</ref>  (<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>, MultipleRenders)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000016"/>Vérifie que le viewport gère correctement les appels render successifs  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="d4/d28/test__viewport3d_8cpp_1a04385b1236676f71df86ecd92aa985dd" kindref="member">TEST_F</ref>  (<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>, NoGeneratedMeshByDefault)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000017"/>Vérifie que hasGeneratedMesh retourne false par défaut  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="d4/d28/test__viewport3d_8cpp_1a50a8cd802ac95aa9fe6a84fdae275d1c" kindref="member">TEST_F</ref>  (<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>, SetGeneratedMeshStoresMesh)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000018"/>Vérifie que setGeneratedMesh stocke le mesh  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="d4/d28/test__viewport3d_8cpp_1a9b07e9e906875ac93c02cd745fafa512" kindref="member">TEST_F</ref>  (<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>, ClearGeneratedMeshRemovesMesh)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000019"/>Vérifie que clearGeneratedMesh efface le mesh  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="d4/d28/test__viewport3d_8cpp_1a8f8ceb4a2348fac9d0644fa360e27bc8" kindref="member">TEST_F</ref>  (<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>, AutoFrameAdjustsCamera)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000020"/>Vérifie que l&apos;auto-frame ajuste la caméra  </para>
+</listitem>
+<varlistentry><term>Member <ref refid="d4/d28/test__viewport3d_8cpp_1ae6d44c39c13bac8eeaa0908bca488e43" kindref="member">TEST_F</ref>  (<ref refid="d0/ddf/class_viewport3_d_test" kindref="compound">Viewport3DTest</ref>, ReplaceGeneratedMesh)</term></varlistentry>
+<listitem><para><anchor id="d4/df6/test_1_test000021"/>Vérifie que le mesh généré peut être remplacé </para>
+</listitem>
+</variablelist>
+</para>
+    </detaileddescription>
+    <location file="d4/df6/test"/>
+  </compounddef>
+</doxygen>

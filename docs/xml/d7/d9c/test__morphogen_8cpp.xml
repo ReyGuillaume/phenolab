@@ -1,0 +1,754 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d7/d9c/test__morphogen_8cpp" kind="file" language="C++">
+    <compoundname>test_morphogen.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="d6/d2b/_morphogen_8h" local="yes">../../src/biology/Morphogen.h</includes>
+    <includes refid="dd/dcf/_cell_8h" local="yes">../../src/biology/Cell.h</includes>
+    <includes local="no">memory</includes>
+    <includes local="no">cmath</includes>
+    <incdepgraph>
+      <node id="8">
+        <label>Cell.h</label>
+        <link refid="dd/dcf/_cell_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>../../src/biology/Morphogen.h</label>
+        <link refid="d6/d2b/_morphogen_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>../core/evo/GenomeEvo.h</label>
+        <link refid="d7/d35/_genome_evo_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/biology/test_morphogen.cpp</label>
+        <link refid="d7/d9c/test__morphogen_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>cmath</label>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+      <node id="5">
+        <label>map</label>
+      </node>
+      <node id="6">
+        <label>memory</label>
+      </node>
+      <node id="11">
+        <label>nlohmann/json.hpp</label>
+      </node>
+      <node id="10">
+        <label>optional</label>
+      </node>
+      <node id="4">
+        <label>string</label>
+      </node>
+      <node id="7">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, Constructor)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>Constructor</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="13" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="13" bodyend="20"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6809cb6ff4a6f73e5de9a1c8f16da485" compoundref="d6/d2b/_morphogen_8h" startline="23" endline="23">phenolab::Morphogen::getDecay</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1abbfa814d483e3fe415b311a2fe83a35b" compoundref="d6/d2b/_morphogen_8h" startline="22" endline="22">phenolab::Morphogen::getDiffusion</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a2cafbbe09a73c2073bab130dcd0fb93b" compoundref="d6/d2b/_morphogen_8h" startline="21" endline="21">phenolab::Morphogen::getName</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a48d55fa41d153604d212e9686ff46e98" compoundref="d6/d2b/_morphogen_8h" startline="24" endline="24">phenolab::Morphogen::getProduction</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1afa5a95c15d923996ca9d7fcd747d9caa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, InitialConcentrationIsZero)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>InitialConcentrationIsZero</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="22" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="22" bodyend="28"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1ab3eb76f4ae999853a34209985388ec52" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, SetConcentration)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>SetConcentration</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="34" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="34" bodyend="42"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" compoundref="df/db0/_morphogen_8cpp" startline="30" endline="32">phenolab::Morphogen::setConcentration</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1ad0329ada736bc7461f2a3979f93615f1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, SetConcentrationNegativeClampsToZero)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>SetConcentrationNegativeClampsToZero</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="44" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="44" bodyend="50"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" compoundref="df/db0/_morphogen_8cpp" startline="30" endline="32">phenolab::Morphogen::setConcentration</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1a961971c7e3b495c7c838328248d21de0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, ProduceAt)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>ProduceAt</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="56" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="56" bodyend="62"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1addcbbaa35f88e260d07a6365e5761695" compoundref="df/db0/_morphogen_8cpp" startline="92" endline="96">phenolab::Morphogen::produceAt</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1a48fc31571a8d2b5b9201b555305007c2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, ProduceAtAccumulates)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>ProduceAtAccumulates</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="64" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="64" bodyend="72"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1addcbbaa35f88e260d07a6365e5761695" compoundref="df/db0/_morphogen_8cpp" startline="92" endline="96">phenolab::Morphogen::produceAt</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1a6c94ac0d9cf54ed23d7a6a10665ff112" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, ProduceAtMultipleSteps)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>ProduceAtMultipleSteps</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="74" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="74" bodyend="82"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1addcbbaa35f88e260d07a6365e5761695" compoundref="df/db0/_morphogen_8cpp" startline="92" endline="96">phenolab::Morphogen::produceAt</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1ad6d49cab4cbee2034788a708780cb93f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, Decay)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>Decay</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="88" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="88" bodyend="96"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1ad87afe9a2a3b920ad479fe796e1a7219" compoundref="df/db0/_morphogen_8cpp" startline="79" endline="90">phenolab::Morphogen::decay</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" compoundref="df/db0/_morphogen_8cpp" startline="30" endline="32">phenolab::Morphogen::setConcentration</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1ade8429707243d7ad5eb56cf97f782581" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, DecayMultipleSteps)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>DecayMultipleSteps</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="98" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="98" bodyend="109"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1ad87afe9a2a3b920ad479fe796e1a7219" compoundref="df/db0/_morphogen_8cpp" startline="79" endline="90">phenolab::Morphogen::decay</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" compoundref="df/db0/_morphogen_8cpp" startline="30" endline="32">phenolab::Morphogen::setConcentration</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1aa14bd3e33e68ca343470784ee94286bd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, DecayToZero)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>DecayToZero</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="111" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="111" bodyend="119"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1ad87afe9a2a3b920ad479fe796e1a7219" compoundref="df/db0/_morphogen_8cpp" startline="79" endline="90">phenolab::Morphogen::decay</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" compoundref="df/db0/_morphogen_8cpp" startline="30" endline="32">phenolab::Morphogen::setConcentration</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1a4a93e4e4ead86c928425064dccf1f8bd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, DecayMultipleCells)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>DecayMultipleCells</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="121" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="121" bodyend="133"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1ad87afe9a2a3b920ad479fe796e1a7219" compoundref="df/db0/_morphogen_8cpp" startline="79" endline="90">phenolab::Morphogen::decay</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" compoundref="df/db0/_morphogen_8cpp" startline="30" endline="32">phenolab::Morphogen::setConcentration</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1af465103cf7fd15b98e97822a615b04bc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, DiffusionSimple)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>DiffusionSimple</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="139" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="139" bodyend="162"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a349bcd9fa6eae222f33448b491517984" compoundref="df/db0/_morphogen_8cpp" startline="38" endline="77">phenolab::Morphogen::diffuse</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" compoundref="df/db0/_morphogen_8cpp" startline="30" endline="32">phenolab::Morphogen::setConcentration</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1a94079fc3ab42b1a195d1988d351fe6ae" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, DiffusionEquilibrium)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>DiffusionEquilibrium</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="164" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="164" bodyend="186"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a349bcd9fa6eae222f33448b491517984" compoundref="df/db0/_morphogen_8cpp" startline="38" endline="77">phenolab::Morphogen::diffuse</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" compoundref="df/db0/_morphogen_8cpp" startline="30" endline="32">phenolab::Morphogen::setConcentration</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1ad2be5a60af1083d00d7c6613c9a041c3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, DiffusionMultipleNeighbors)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>DiffusionMultipleNeighbors</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="188" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="188" bodyend="223"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a349bcd9fa6eae222f33448b491517984" compoundref="df/db0/_morphogen_8cpp" startline="38" endline="77">phenolab::Morphogen::diffuse</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" compoundref="df/db0/_morphogen_8cpp" startline="30" endline="32">phenolab::Morphogen::setConcentration</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1aa24f6b33c2f764b32b5f37bcc8171116" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, DiffusionChain)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>DiffusionChain</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="225" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="225" bodyend="250"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a349bcd9fa6eae222f33448b491517984" compoundref="df/db0/_morphogen_8cpp" startline="38" endline="77">phenolab::Morphogen::diffuse</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" compoundref="df/db0/_morphogen_8cpp" startline="30" endline="32">phenolab::Morphogen::setConcentration</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1a4b48d79ba0b9121e2ed755012142a527" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, ProductionDecayBalance)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>ProductionDecayBalance</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="256" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="256" bodyend="270"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1ad87afe9a2a3b920ad479fe796e1a7219" compoundref="df/db0/_morphogen_8cpp" startline="79" endline="90">phenolab::Morphogen::decay</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1addcbbaa35f88e260d07a6365e5761695" compoundref="df/db0/_morphogen_8cpp" startline="92" endline="96">phenolab::Morphogen::produceAt</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/d9c/test__morphogen_8cpp_1ac2809dc76d8ccd61040e738b633c44e1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(MorphogenTest, Clear)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>MorphogenTest</type>
+        </param>
+        <param>
+          <type>Clear</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_morphogen.cpp" line="272" column="1" bodyfile="tests/biology/test_morphogen.cpp" bodystart="272" bodyend="284"/>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a7c77f0c9d5c6e436b68811515169c566" compoundref="df/db0/_morphogen_8cpp" startline="98" endline="100">phenolab::Morphogen::clear</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" compoundref="df/db0/_morphogen_8cpp" startline="22" endline="28">phenolab::Morphogen::getConcentration</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" compoundref="df/db0/_morphogen_8cpp" startline="30" endline="32">phenolab::Morphogen::setConcentration</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d6/d2b/_morphogen_8h" kindref="compound">../../src/biology/Morphogen.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="dd/dcf/_cell_8h" kindref="compound">../../src/biology/Cell.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;memory&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;cmath&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref>;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Construction<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>Constructor)<sp/>{</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.5f,<sp/>0.1f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a2cafbbe09a73c2073bab130dcd0fb93b" kindref="member">getName</ref>(),<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1abbfa814d483e3fe415b311a2fe83a35b" kindref="member">getDiffusion</ref>(),<sp/>0.5f);</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6809cb6ff4a6f73e5de9a1c8f16da485" kindref="member">getDecay</ref>(),<sp/>0.1f);</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a48d55fa41d153604d212e9686ff46e98" kindref="member">getProduction</ref>(),<sp/>1.0f);</highlight></codeline>
+<codeline lineno="20"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="d7/d9c/test__morphogen_8cpp_1afa5a95c15d923996ca9d7fcd747d9caa" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>InitialConcentrationIsZero)<sp/>{</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.5f,<sp/>0.1f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(0),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(1),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(999),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="28"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Concentration<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="d7/d9c/test__morphogen_8cpp_1ab3eb76f4ae999853a34209985388ec52" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>SetConcentration)<sp/>{</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.5f,<sp/>0.1f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(0,<sp/>1.5f);</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(1,<sp/>0.8f);</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(0),<sp/>1.5f);</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(1),<sp/>0.8f);</highlight></codeline>
+<codeline lineno="42"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="d7/d9c/test__morphogen_8cpp_1ad0329ada736bc7461f2a3979f93615f1" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>SetConcentrationNegativeClampsToZero)<sp/>{</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.5f,<sp/>0.1f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(0,<sp/>-1.0f);</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(0),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="50"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Production<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="d7/d9c/test__morphogen_8cpp_1a961971c7e3b495c7c838328248d21de0" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>ProduceAt)<sp/>{</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.5f,<sp/>0.1f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1addcbbaa35f88e260d07a6365e5761695" kindref="member">produceAt</ref>(0,<sp/>2.0f,<sp/>1.0f);<sp/><sp/></highlight><highlight class="comment">//<sp/>rate=2.0,<sp/>deltaTime=1.0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(0),<sp/>2.0f);</highlight></codeline>
+<codeline lineno="62"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="d7/d9c/test__morphogen_8cpp_1a48fc31571a8d2b5b9201b555305007c2" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>ProduceAtAccumulates)<sp/>{</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.5f,<sp/>0.1f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1addcbbaa35f88e260d07a6365e5761695" kindref="member">produceAt</ref>(0,<sp/>1.0f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(0),<sp/>1.0f);</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1addcbbaa35f88e260d07a6365e5761695" kindref="member">produceAt</ref>(0,<sp/>1.0f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(0),<sp/>2.0f);</highlight></codeline>
+<codeline lineno="72"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74" refid="d7/d9c/test__morphogen_8cpp_1a6c94ac0d9cf54ed23d7a6a10665ff112" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>ProduceAtMultipleSteps)<sp/>{</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.5f,<sp/>0.1f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1addcbbaa35f88e260d07a6365e5761695" kindref="member">produceAt</ref>(0,<sp/>0.5f,<sp/>0.1f);<sp/><sp/></highlight><highlight class="comment">//<sp/>rate=0.5,<sp/>deltaTime=0.1<sp/>-&gt;<sp/>+0.05</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(0),<sp/>0.05f);</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1addcbbaa35f88e260d07a6365e5761695" kindref="member">produceAt</ref>(0,<sp/>0.5f,<sp/>0.1f);<sp/><sp/></highlight><highlight class="comment">//<sp/>+0.05</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(0),<sp/>0.10f);</highlight></codeline>
+<codeline lineno="82"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Decay<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88" refid="d7/d9c/test__morphogen_8cpp_1ad6d49cab4cbee2034788a708780cb93f" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>Decay)<sp/>{</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.5f,<sp/>0.1f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(0,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1ad87afe9a2a3b920ad479fe796e1a7219" kindref="member">decay</ref>(1.0f);<sp/><sp/></highlight><highlight class="comment">//<sp/>decay<sp/>rate<sp/>0.1,<sp/>deltaTime<sp/>1.0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>exp(-0.1<sp/>*<sp/>1.0)<sp/>≈<sp/>0.9048</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(0),<sp/>0.9048f,<sp/>0.001f);</highlight></codeline>
+<codeline lineno="96"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98" refid="d7/d9c/test__morphogen_8cpp_1ade8429707243d7ad5eb56cf97f782581" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>DecayMultipleSteps)<sp/>{</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.5f,<sp/>1.0f,<sp/>1.0f);<sp/><sp/></highlight><highlight class="comment">//<sp/>High<sp/>decay<sp/>rate</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(0,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>10;<sp/>++i)<sp/>{</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1ad87afe9a2a3b920ad479fe796e1a7219" kindref="member">decay</ref>(0.1f);</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>exp(-1.0<sp/>*<sp/>1.0)<sp/>≈<sp/>0.3679</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(0),<sp/>0.3679f,<sp/>0.01f);</highlight></codeline>
+<codeline lineno="109"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111" refid="d7/d9c/test__morphogen_8cpp_1aa14bd3e33e68ca343470784ee94286bd" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>DecayToZero)<sp/>{</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.5f,<sp/>10.0f,<sp/>1.0f);<sp/><sp/></highlight><highlight class="comment">//<sp/>Very<sp/>high<sp/>decay</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(0,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1ad87afe9a2a3b920ad479fe796e1a7219" kindref="member">decay</ref>(1.0f);</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Should<sp/>decay<sp/>to<sp/>near<sp/>zero</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_LT(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(0),<sp/>1e-4f);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight></codeline>
+<codeline lineno="121" refid="d7/d9c/test__morphogen_8cpp_1a4a93e4e4ead86c928425064dccf1f8bd" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>DecayMultipleCells)<sp/>{</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.5f,<sp/>0.1f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(0,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(1,<sp/>2.0f);</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(2,<sp/>0.5f);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1ad87afe9a2a3b920ad479fe796e1a7219" kindref="member">decay</ref>(1.0f);</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(0),<sp/>0.9048f,<sp/>0.001f);</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(1),<sp/>1.8097f,<sp/>0.001f);</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NEAR(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(2),<sp/>0.4524f,<sp/>0.001f);</highlight></codeline>
+<codeline lineno="133"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Diffusion<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="139" refid="d7/d9c/test__morphogen_8cpp_1af465103cf7fd15b98e97822a615b04bc" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>DiffusionSimple)<sp/>{</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>1.0f,<sp/>0.0f,<sp/>1.0f);<sp/><sp/></highlight><highlight class="comment">//<sp/>High<sp/>diffusion,<sp/>no<sp/>decay</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Create<sp/>two<sp/>neighboring<sp/>cells</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell1<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell2<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(1,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/>cell1-&gt;addNeighbor(cell2);</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/>cell2-&gt;addNeighbor(cell1);</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;std::shared_ptr&lt;Cell&gt;&gt;<sp/>cells<sp/>=<sp/>{cell1,<sp/>cell2};</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Set<sp/>high<sp/>concentration<sp/>in<sp/>cell1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(cell1-&gt;getId(),<sp/>1.0f);</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(cell2-&gt;getId(),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Diffuse</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a349bcd9fa6eae222f33448b491517984" kindref="member">diffuse</ref>(cells,<sp/>0.1f);</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Cell2<sp/>should<sp/>have<sp/>increased</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(cell2-&gt;getId()),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Cell1<sp/>should<sp/>have<sp/>decreased</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_LT(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(cell1-&gt;getId()),<sp/>1.0f);</highlight></codeline>
+<codeline lineno="162"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight></codeline>
+<codeline lineno="164" refid="d7/d9c/test__morphogen_8cpp_1a94079fc3ab42b1a195d1988d351fe6ae" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>DiffusionEquilibrium)<sp/>{</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>1.0f,<sp/>0.0f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell1<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell2<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(1,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/>cell1-&gt;addNeighbor(cell2);</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/>cell2-&gt;addNeighbor(cell1);</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;std::shared_ptr&lt;Cell&gt;&gt;<sp/>cells<sp/>=<sp/>{cell1,<sp/>cell2};</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(cell1-&gt;getId(),<sp/>1.0f);</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(cell2-&gt;getId(),<sp/>1.0f);</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>conc1_before<sp/>=<sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(cell1-&gt;getId());</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>conc2_before<sp/>=<sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(cell2-&gt;getId());</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a349bcd9fa6eae222f33448b491517984" kindref="member">diffuse</ref>(cells,<sp/>0.1f);</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Should<sp/>remain<sp/>equal<sp/>(no<sp/>flux<sp/>if<sp/>concentrations<sp/>are<sp/>equal)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(cell1-&gt;getId()),<sp/>conc1_before);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FLOAT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(cell2-&gt;getId()),<sp/>conc2_before);</highlight></codeline>
+<codeline lineno="186"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"></highlight></codeline>
+<codeline lineno="188" refid="d7/d9c/test__morphogen_8cpp_1ad2be5a60af1083d00d7c6613c9a041c3" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>DiffusionMultipleNeighbors)<sp/>{</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>1.0f,<sp/>0.0f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Create<sp/>center<sp/>cell<sp/>with<sp/>4<sp/>neighbors</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>center<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>north<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>1,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>south<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>-1,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>east<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(1,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>west<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(-1,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/>center-&gt;addNeighbor(north);</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/>center-&gt;addNeighbor(south);</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/>center-&gt;addNeighbor(east);</highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/>center-&gt;addNeighbor(west);</highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/>north-&gt;addNeighbor(center);</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/><sp/><sp/>south-&gt;addNeighbor(center);</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/>east-&gt;addNeighbor(center);</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/>west-&gt;addNeighbor(center);</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;std::shared_ptr&lt;Cell&gt;&gt;<sp/>cells<sp/>=<sp/>{center,<sp/>north,<sp/>south,<sp/>east,<sp/>west};</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>High<sp/>concentration<sp/>in<sp/>center</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(center-&gt;getId(),<sp/>1.0f);</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a349bcd9fa6eae222f33448b491517984" kindref="member">diffuse</ref>(cells,<sp/>0.1f);</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>All<sp/>neighbors<sp/>should<sp/>have<sp/>received<sp/>some<sp/>morphogen</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(north-&gt;getId()),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(south-&gt;getId()),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(east-&gt;getId()),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(west-&gt;getId()),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Center<sp/>should<sp/>have<sp/>decreased</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_LT(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(center-&gt;getId()),<sp/>1.0f);</highlight></codeline>
+<codeline lineno="223"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"></highlight></codeline>
+<codeline lineno="225" refid="d7/d9c/test__morphogen_8cpp_1aa24f6b33c2f764b32b5f37bcc8171116" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>DiffusionChain)<sp/>{</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.5f,<sp/>0.0f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Create<sp/>chain:<sp/>cell1<sp/>-&gt;<sp/>cell2<sp/>-&gt;<sp/>cell3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell1<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell2<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(1,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell3<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(2,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/><sp/><sp/>cell1-&gt;addNeighbor(cell2);</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/><sp/><sp/>cell2-&gt;addNeighbor(cell1);</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/>cell2-&gt;addNeighbor(cell3);</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/><sp/><sp/>cell3-&gt;addNeighbor(cell2);</highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;std::shared_ptr&lt;Cell&gt;&gt;<sp/>cells<sp/>=<sp/>{cell1,<sp/>cell2,<sp/>cell3};</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Concentration<sp/>only<sp/>in<sp/>cell1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(cell1-&gt;getId(),<sp/>1.0f);</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="243"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>First<sp/>diffusion:<sp/>should<sp/>reach<sp/>cell2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="244"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a349bcd9fa6eae222f33448b491517984" kindref="member">diffuse</ref>(cells,<sp/>0.5f);</highlight></codeline>
+<codeline lineno="245"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(cell2-&gt;getId()),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="246"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="247"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Second<sp/>diffusion:<sp/>should<sp/>reach<sp/>cell3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a349bcd9fa6eae222f33448b491517984" kindref="member">diffuse</ref>(cells,<sp/>0.5f);</highlight></codeline>
+<codeline lineno="249"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(cell3-&gt;getId()),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="250"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="251"><highlight class="normal"></highlight></codeline>
+<codeline lineno="252"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="253"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Combined<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="254"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="255"><highlight class="normal"></highlight></codeline>
+<codeline lineno="256" refid="d7/d9c/test__morphogen_8cpp_1a4b48d79ba0b9121e2ed755012142a527" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>ProductionDecayBalance)<sp/>{</highlight></codeline>
+<codeline lineno="257"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.0f,<sp/>0.1f,<sp/>1.0f);<sp/><sp/></highlight><highlight class="comment">//<sp/>No<sp/>diffusion</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="258"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="259"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Produce<sp/>and<sp/>decay<sp/>should<sp/>eventually<sp/>balance</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="260"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>100;<sp/>++i)<sp/>{</highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1addcbbaa35f88e260d07a6365e5761695" kindref="member">produceAt</ref>(0,<sp/>1.0f,<sp/>0.1f);<sp/><sp/></highlight><highlight class="comment">//<sp/>+0.1<sp/>per<sp/>step</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="262"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1ad87afe9a2a3b920ad479fe796e1a7219" kindref="member">decay</ref>(0.1f);</highlight></codeline>
+<codeline lineno="263"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="264"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="265"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>finalConc<sp/>=<sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(0);</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Should<sp/>stabilize<sp/>around<sp/>production/decay<sp/>ratio</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="268"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(finalConc,<sp/>0.5f);</highlight></codeline>
+<codeline lineno="269"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_LT(finalConc,<sp/>2.0f);</highlight></codeline>
+<codeline lineno="270"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="271"><highlight class="normal"></highlight></codeline>
+<codeline lineno="272" refid="d7/d9c/test__morphogen_8cpp_1ac2809dc76d8ccd61040e738b633c44e1" refkind="member"><highlight class="normal"><ref refid="d7/d9c/test__morphogen_8cpp_1a914793ffce5075089fe0b49724c5520a" kindref="member">TEST</ref>(MorphogenTest,<sp/>Clear)<sp/>{</highlight></codeline>
+<codeline lineno="273"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref><sp/>morphogen(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.5f,<sp/>0.1f,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="274"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="275"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(0,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(1,<sp/>2.0f);</highlight></codeline>
+<codeline lineno="277"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a4ec0f21ede1249592217c5a0e910c124" kindref="member">setConcentration</ref>(2,<sp/>3.0f);</highlight></codeline>
+<codeline lineno="278"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="279"><highlight class="normal"><sp/><sp/><sp/><sp/>morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a7c77f0c9d5c6e436b68811515169c566" kindref="member">clear</ref>();</highlight></codeline>
+<codeline lineno="280"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="281"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(0),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="282"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(1),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(morphogen.<ref refid="dd/dbc/classphenolab_1_1_morphogen_1a6c444eb87994929517ddb2a1562e0b61" kindref="member">getConcentration</ref>(2),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="284"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/biology/test_morphogen.cpp"/>
+  </compounddef>
+</doxygen>

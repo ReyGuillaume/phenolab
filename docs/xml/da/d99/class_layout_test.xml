@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="da/d99/class_layout_test" kind="class" language="C++" prot="public">
+    <compoundname>LayoutTest</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">testing::Test</basecompoundref>
+    <sectiondef kind="protected-attrib">
+      <memberdef kind="variable" id="da/d99/class_layout_test_1a045c42e9d4785fc9eff0e45027ac08a0" prot="protected" static="no" mutable="no">
+        <type>GLFWwindow *</type>
+        <definition>GLFWwindow* LayoutTest::window</definition>
+        <argsstring></argsstring>
+        <name>window</name>
+        <qualifiedname>LayoutTest::window</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_layout.cpp" line="22" column="16" bodyfile="tests/ui/test_layout.cpp" bodystart="22" bodyend="-1"/>
+        <referencedby refid="da/d99/class_layout_test_1a2fadaaeb3dc472165a390f8a706ae2cc" compoundref="df/dca/test__layout_8cpp" startline="25" endline="44">SetUp</referencedby>
+        <referencedby refid="da/d99/class_layout_test_1a60d9186bdb06841289212b7075f76611" compoundref="df/dca/test__layout_8cpp" startline="46" endline="56">TearDown</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="da/d99/class_layout_test_1ad757aa29ab39c9cc29a53ae8c955c2ae" prot="protected" static="no" mutable="no">
+        <type>ImGuiContext *</type>
+        <definition>ImGuiContext* LayoutTest::imguiContext</definition>
+        <argsstring></argsstring>
+        <name>imguiContext</name>
+        <qualifiedname>LayoutTest::imguiContext</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_layout.cpp" line="23" column="18" bodyfile="tests/ui/test_layout.cpp" bodystart="23" bodyend="-1"/>
+        <referencedby refid="da/d99/class_layout_test_1a2fadaaeb3dc472165a390f8a706ae2cc" compoundref="df/dca/test__layout_8cpp" startline="25" endline="44">SetUp</referencedby>
+        <referencedby refid="da/d99/class_layout_test_1a60d9186bdb06841289212b7075f76611" compoundref="df/dca/test__layout_8cpp" startline="46" endline="56">TearDown</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="protected-func">
+      <memberdef kind="function" id="da/d99/class_layout_test_1a2fadaaeb3dc472165a390f8a706ae2cc" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void LayoutTest::SetUp</definition>
+        <argsstring>() override</argsstring>
+        <name>SetUp</name>
+        <qualifiedname>LayoutTest::SetUp</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_layout.cpp" line="25" column="10" bodyfile="tests/ui/test_layout.cpp" bodystart="25" bodyend="44"/>
+        <references refid="da/d99/class_layout_test_1ad757aa29ab39c9cc29a53ae8c955c2ae" compoundref="df/dca/test__layout_8cpp" startline="23">imguiContext</references>
+        <references refid="da/d99/class_layout_test_1a045c42e9d4785fc9eff0e45027ac08a0" compoundref="df/dca/test__layout_8cpp" startline="22">window</references>
+      </memberdef>
+      <memberdef kind="function" id="da/d99/class_layout_test_1a60d9186bdb06841289212b7075f76611" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void LayoutTest::TearDown</definition>
+        <argsstring>() override</argsstring>
+        <name>TearDown</name>
+        <qualifiedname>LayoutTest::TearDown</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_layout.cpp" line="46" column="10" bodyfile="tests/ui/test_layout.cpp" bodystart="46" bodyend="56"/>
+        <references refid="da/d99/class_layout_test_1ad757aa29ab39c9cc29a53ae8c955c2ae" compoundref="df/dca/test__layout_8cpp" startline="23">imguiContext</references>
+        <references refid="da/d99/class_layout_test_1a045c42e9d4785fc9eff0e45027ac08a0" compoundref="df/dca/test__layout_8cpp" startline="22">window</references>
+      </memberdef>
+      <memberdef kind="function" id="da/d99/class_layout_test_1a1957becbca9cbd2239129bdeb5d58b90" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void LayoutTest::newFrame</definition>
+        <argsstring>()</argsstring>
+        <name>newFrame</name>
+        <qualifiedname>LayoutTest::newFrame</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_layout.cpp" line="59" column="10" bodyfile="tests/ui/test_layout.cpp" bodystart="59" bodyend="63"/>
+      </memberdef>
+      <memberdef kind="function" id="da/d99/class_layout_test_1ad6585658e18e5490306c87cf16d6e352" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void LayoutTest::endFrame</definition>
+        <argsstring>()</argsstring>
+        <name>endFrame</name>
+        <qualifiedname>LayoutTest::endFrame</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/ui/test_layout.cpp" line="65" column="10" bodyfile="tests/ui/test_layout.cpp" bodystart="65" bodyend="67"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>LayoutTest</label>
+        <link refid="da/d99/class_layout_test"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>testing::Test</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>LayoutTest</label>
+        <link refid="da/d99/class_layout_test"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>testing::Test</label>
+      </node>
+    </collaborationgraph>
+    <location file="tests/ui/test_layout.cpp" line="20" column="1" bodyfile="tests/ui/test_layout.cpp" bodystart="20" bodyend="68"/>
+    <listofallmembers>
+      <member refid="da/d99/class_layout_test_1ad6585658e18e5490306c87cf16d6e352" prot="protected" virt="non-virtual"><scope>LayoutTest</scope><name>endFrame</name></member>
+      <member refid="da/d99/class_layout_test_1ad757aa29ab39c9cc29a53ae8c955c2ae" prot="protected" virt="non-virtual"><scope>LayoutTest</scope><name>imguiContext</name></member>
+      <member refid="da/d99/class_layout_test_1a1957becbca9cbd2239129bdeb5d58b90" prot="protected" virt="non-virtual"><scope>LayoutTest</scope><name>newFrame</name></member>
+      <member refid="da/d99/class_layout_test_1a2fadaaeb3dc472165a390f8a706ae2cc" prot="protected" virt="non-virtual"><scope>LayoutTest</scope><name>SetUp</name></member>
+      <member refid="da/d99/class_layout_test_1a60d9186bdb06841289212b7075f76611" prot="protected" virt="non-virtual"><scope>LayoutTest</scope><name>TearDown</name></member>
+      <member refid="da/d99/class_layout_test_1a045c42e9d4785fc9eff0e45027ac08a0" prot="protected" virt="non-virtual"><scope>LayoutTest</scope><name>window</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

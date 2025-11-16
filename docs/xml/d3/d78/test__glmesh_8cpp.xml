@@ -1,0 +1,461 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d3/d78/test__glmesh_8cpp" kind="file" language="C++">
+    <compoundname>test_glmesh.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="dc/d5e/_g_l_mesh_8h" local="yes">renderer/GLMesh.h</includes>
+    <includes local="no">GLFW/glfw3.h</includes>
+    <includes local="no">GL/gl.h</includes>
+    <incdepgraph>
+      <node id="3">
+        <label>renderer/GLMesh.h</label>
+        <link refid="dc/d5e/_g_l_mesh_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/renderer/test_glmesh.cpp</label>
+        <link refid="d3/d78/test__glmesh_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>GL/gl.h</label>
+      </node>
+      <node id="6">
+        <label>GLFW/glfw3.h</label>
+      </node>
+      <node id="5">
+        <label>cstdint</label>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+      <node id="4">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="d4/d56/class_g_l_mesh_test" prot="public">GLMeshTest</innerclass>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="d3/d78/test__glmesh_8cpp_1aec677495772a1fc09b8c56a141bdd8d5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(GLMeshTest, UploadBuffers)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d56/class_g_l_mesh_test" kindref="compound">GLMeshTest</ref></type>
+        </param>
+        <param>
+          <type>UploadBuffers</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_glmesh.cpp" line="63" column="1" bodyfile="tests/renderer/test_glmesh.cpp" bodystart="63" bodyend="89"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ac558a698d7a406b015cb7081b4a4cabb" compoundref="dc/d5e/_g_l_mesh_8h" startline="105" endline="105">phenolab::GLMesh::getIndexCount</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4511be66094ab666443404140826bcfb" compoundref="dc/d5e/_g_l_mesh_8h" startline="100" endline="100">phenolab::GLMesh::getVertexCount</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b0c093e95fe2bd55978252fbc5a0605" compoundref="dc/d5e/_g_l_mesh_8h" startline="95" endline="95">phenolab::GLMesh::isUploaded</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a6e97e7f78725be9b9ee3fd54d7dacf90" compoundref="d4/db4/_g_l_mesh_8cpp" startline="72" endline="124">phenolab::GLMesh::upload</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/d78/test__glmesh_8cpp_1a14ed1af2a679df0fce7af425ee51b541" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(GLMeshTest, DrawCall)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d56/class_g_l_mesh_test" kindref="compound">GLMeshTest</ref></type>
+        </param>
+        <param>
+          <type>DrawCall</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_glmesh.cpp" line="92" column="1" bodyfile="tests/renderer/test_glmesh.cpp" bodystart="92" bodyend="113"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a65c4608b6474f0ca2e54a3c64901ffef" compoundref="d4/db4/_g_l_mesh_8cpp" startline="151" endline="157">phenolab::GLMesh::bind</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a1597a02a3d14f0d495dea77aa17792d8" compoundref="d4/db4/_g_l_mesh_8cpp" startline="163" endline="178">phenolab::GLMesh::draw</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a0d66519089ef39a1ee49242a76f2cdb9" compoundref="d4/db4/_g_l_mesh_8cpp" startline="159" endline="161">phenolab::GLMesh::unbind</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/d78/test__glmesh_8cpp_1ae0bf95597e463f377e15d8ff0384918b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(GLMeshTest, Cleanup)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d56/class_g_l_mesh_test" kindref="compound">GLMeshTest</ref></type>
+        </param>
+        <param>
+          <type>Cleanup</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_glmesh.cpp" line="116" column="1" bodyfile="tests/renderer/test_glmesh.cpp" bodystart="116" bodyend="148"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a65c4608b6474f0ca2e54a3c64901ffef" compoundref="d4/db4/_g_l_mesh_8cpp" startline="151" endline="157">phenolab::GLMesh::bind</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a0d66519089ef39a1ee49242a76f2cdb9" compoundref="d4/db4/_g_l_mesh_8cpp" startline="159" endline="161">phenolab::GLMesh::unbind</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/d78/test__glmesh_8cpp_1ae8bf71dcd453adf4fd3fe2a2b5da792b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(GLMeshTest, MoveSemantics)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d56/class_g_l_mesh_test" kindref="compound">GLMeshTest</ref></type>
+        </param>
+        <param>
+          <type>MoveSemantics</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_glmesh.cpp" line="151" column="1" bodyfile="tests/renderer/test_glmesh.cpp" bodystart="151" bodyend="176"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4511be66094ab666443404140826bcfb" compoundref="dc/d5e/_g_l_mesh_8h" startline="100" endline="100">phenolab::GLMesh::getVertexCount</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b0c093e95fe2bd55978252fbc5a0605" compoundref="dc/d5e/_g_l_mesh_8h" startline="95" endline="95">phenolab::GLMesh::isUploaded</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/d78/test__glmesh_8cpp_1aada4fb16d0b342d697c8f74b87ff6ef4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(GLMeshTest, EmptyData)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d56/class_g_l_mesh_test" kindref="compound">GLMeshTest</ref></type>
+        </param>
+        <param>
+          <type>EmptyData</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_glmesh.cpp" line="179" column="1" bodyfile="tests/renderer/test_glmesh.cpp" bodystart="179" bodyend="190"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ac558a698d7a406b015cb7081b4a4cabb" compoundref="dc/d5e/_g_l_mesh_8h" startline="105" endline="105">phenolab::GLMesh::getIndexCount</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4511be66094ab666443404140826bcfb" compoundref="dc/d5e/_g_l_mesh_8h" startline="100" endline="100">phenolab::GLMesh::getVertexCount</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b0c093e95fe2bd55978252fbc5a0605" compoundref="dc/d5e/_g_l_mesh_8h" startline="95" endline="95">phenolab::GLMesh::isUploaded</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a6e97e7f78725be9b9ee3fd54d7dacf90" compoundref="d4/db4/_g_l_mesh_8cpp" startline="72" endline="124">phenolab::GLMesh::upload</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/d78/test__glmesh_8cpp_1a9fea1216a9079525ee4e98a58222feb4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(GLMeshTest, ReUpload)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d56/class_g_l_mesh_test" kindref="compound">GLMeshTest</ref></type>
+        </param>
+        <param>
+          <type>ReUpload</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_glmesh.cpp" line="193" column="1" bodyfile="tests/renderer/test_glmesh.cpp" bodystart="193" bodyend="216"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ac558a698d7a406b015cb7081b4a4cabb" compoundref="dc/d5e/_g_l_mesh_8h" startline="105" endline="105">phenolab::GLMesh::getIndexCount</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4511be66094ab666443404140826bcfb" compoundref="dc/d5e/_g_l_mesh_8h" startline="100" endline="100">phenolab::GLMesh::getVertexCount</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a6e97e7f78725be9b9ee3fd54d7dacf90" compoundref="d4/db4/_g_l_mesh_8cpp" startline="72" endline="124">phenolab::GLMesh::upload</references>
+      </memberdef>
+      <memberdef kind="function" id="d3/d78/test__glmesh_8cpp_1a7b6a2d47a5335289fb9995a73f90737d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST_F</definition>
+        <argsstring>(GLMeshTest, VertexAttributeLayout)</argsstring>
+        <name>TEST_F</name>
+        <param>
+          <type><ref refid="d4/d56/class_g_l_mesh_test" kindref="compound">GLMeshTest</ref></type>
+        </param>
+        <param>
+          <type>VertexAttributeLayout</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_glmesh.cpp" line="219" column="1" bodyfile="tests/renderer/test_glmesh.cpp" bodystart="219" bodyend="251"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a65c4608b6474f0ca2e54a3c64901ffef" compoundref="d4/db4/_g_l_mesh_8cpp" startline="151" endline="157">phenolab::GLMesh::bind</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a0d66519089ef39a1ee49242a76f2cdb9" compoundref="d4/db4/_g_l_mesh_8cpp" startline="159" endline="161">phenolab::GLMesh::unbind</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="dc/d5e/_g_l_mesh_8h" kindref="compound">renderer/GLMesh.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;GLFW/glfw3.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="comment">//<sp/>OpenGL<sp/>headers<sp/>(pas<sp/>besoin<sp/>de<sp/>GLAD<sp/>pour<sp/>tests)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__APPLE__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>GL_SILENCE_DEPRECATION</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;OpenGL/gl3.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;GL/gl.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref>;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Fixture<sp/>pour<sp/>initialiser<sp/>contexte<sp/>OpenGL<sp/>pour<sp/>les<sp/>tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="d4/d56/class_g_l_mesh_test" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="d4/d56/class_g_l_mesh_test" kindref="compound">GLMeshTest</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>::testing::Test<sp/>{</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">protected</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="18" refid="d4/d56/class_g_l_mesh_test_1a7a65487ea368b9a4cfdc4b41dc1092fb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d4/d56/class_g_l_mesh_test_1a7a65487ea368b9a4cfdc4b41dc1092fb" kindref="member">SetUpTestSuite</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Initialiser<sp/>GLFW</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!glfwInit())<sp/>{</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/>std::runtime_error(</highlight><highlight class="stringliteral">&quot;Failed<sp/>to<sp/>initialize<sp/>GLFW&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Contexte<sp/>OpenGL<sp/>3.3<sp/>Core</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR,<sp/>3);</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR,<sp/>3);</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_OPENGL_PROFILE,<sp/>GLFW_OPENGL_CORE_PROFILE);</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_OPENGL_FORWARD_COMPAT,<sp/>GL_TRUE);</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwWindowHint(GLFW_VISIBLE,<sp/>GLFW_FALSE);<sp/></highlight><highlight class="comment">//<sp/>Fenêtre<sp/>invisible<sp/>pour<sp/>tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Créer<sp/>fenêtre</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d4/d56/class_g_l_mesh_test_1a5ac37de51ff78783df90abfa33e6d878" kindref="member">window</ref><sp/>=<sp/>glfwCreateWindow(800,<sp/>600,<sp/></highlight><highlight class="stringliteral">&quot;GLMesh<sp/>Test&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!<ref refid="d4/d56/class_g_l_mesh_test_1a5ac37de51ff78783df90abfa33e6d878" kindref="member">window</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwTerminate();</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/>std::runtime_error(</highlight><highlight class="stringliteral">&quot;Failed<sp/>to<sp/>create<sp/>GLFW<sp/>window&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwMakeContextCurrent(<ref refid="d4/d56/class_g_l_mesh_test_1a5ac37de51ff78783df90abfa33e6d878" kindref="member">window</ref>);</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Sur<sp/>macOS,<sp/>OpenGL<sp/>est<sp/>automatiquement<sp/>disponible<sp/>via<sp/>le<sp/>contexte<sp/>GLFW</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;OpenGL<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>glGetString(GL_VERSION)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;<sp/>initialized<sp/>for<sp/>tests&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="d4/d56/class_g_l_mesh_test_1a1f345a1d30d6edf9862b2ecf753d6728" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d4/d56/class_g_l_mesh_test_1a1f345a1d30d6edf9862b2ecf753d6728" kindref="member">TearDownTestSuite</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="d4/d56/class_g_l_mesh_test_1a5ac37de51ff78783df90abfa33e6d878" kindref="member">window</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwDestroyWindow(<ref refid="d4/d56/class_g_l_mesh_test_1a5ac37de51ff78783df90abfa33e6d878" kindref="member">window</ref>);</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d4/d56/class_g_l_mesh_test_1a5ac37de51ff78783df90abfa33e6d878" kindref="member">window</ref><sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwTerminate();</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="d4/d56/class_g_l_mesh_test_1afafafcfbc7ec03058f028cee6326cc55" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d4/d56/class_g_l_mesh_test_1afafafcfbc7ec03058f028cee6326cc55" kindref="member">SetUp</ref>()</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>S&apos;assurer<sp/>que<sp/>le<sp/>contexte<sp/>est<sp/>actif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glfwMakeContextCurrent(<ref refid="d4/d56/class_g_l_mesh_test_1a5ac37de51ff78783df90abfa33e6d878" kindref="member">window</ref>);</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="d4/d56/class_g_l_mesh_test_1a5ac37de51ff78783df90abfa33e6d878" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GLFWwindow*<sp/><ref refid="d4/d56/class_g_l_mesh_test_1a5ac37de51ff78783df90abfa33e6d878" kindref="member">window</ref>;</highlight></codeline>
+<codeline lineno="58"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal">GLFWwindow*<sp/><ref refid="d4/d56/class_g_l_mesh_test_1a5ac37de51ff78783df90abfa33e6d878" kindref="member">GLMeshTest::window</ref><sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>1:<sp/>Upload<sp/>de<sp/>buffers</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="d3/d78/test__glmesh_8cpp_1aec677495772a1fc09b8c56a141bdd8d5" refkind="member"><highlight class="normal"><ref refid="d3/d78/test__glmesh_8cpp_1aec677495772a1fc09b8c56a141bdd8d5" kindref="member">TEST_F</ref>(<ref refid="d4/d56/class_g_l_mesh_test" kindref="compound">GLMeshTest</ref>,<sp/>UploadBuffers)<sp/>{</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Créer<sp/>triangle<sp/>simple</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;Vertex&gt;<sp/>vertices<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.0f,<sp/>0.5f,<sp/>0.0f},<sp/>{0.0f,<sp/>0.0f,<sp/>1.0f},<sp/>{1.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.5f,<sp/>0.0f}},<sp/></highlight><highlight class="comment">//<sp/>Rouge,<sp/>roughness=0.5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{-0.5f,<sp/>-0.5f,<sp/>0.0f},<sp/>{0.0f,<sp/>0.0f,<sp/>1.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.5f,<sp/>0.0f}},<sp/></highlight><highlight class="comment">//<sp/>Vert</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.5f,<sp/>-0.5f,<sp/>0.0f},<sp/>{0.0f,<sp/>0.0f,<sp/>1.0f},<sp/>{0.0f,<sp/>0.0f,<sp/>1.0f},<sp/>{0.5f,<sp/>0.0f}}<sp/><sp/></highlight><highlight class="comment">//<sp/>Bleu</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;uint32_t&gt;<sp/>indices<sp/>=<sp/>{0,<sp/>1,<sp/>2};</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref><sp/>mesh;</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b0c093e95fe2bd55978252fbc5a0605" kindref="member">isUploaded</ref>());</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4511be66094ab666443404140826bcfb" kindref="member">getVertexCount</ref>(),<sp/>0);</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ac558a698d7a406b015cb7081b4a4cabb" kindref="member">getIndexCount</ref>(),<sp/>0);</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Upload</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/>mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a6e97e7f78725be9b9ee3fd54d7dacf90" kindref="member">upload</ref>(vertices,<sp/>indices);</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Vérifier<sp/>upload<sp/>réussi</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b0c093e95fe2bd55978252fbc5a0605" kindref="member">isUploaded</ref>());</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4511be66094ab666443404140826bcfb" kindref="member">getVertexCount</ref>(),<sp/>3);</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ac558a698d7a406b015cb7081b4a4cabb" kindref="member">getIndexCount</ref>(),<sp/>3);</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Vérifier<sp/>pas<sp/>d&apos;erreur<sp/>OpenGL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/>GLenum<sp/>error<sp/>=<sp/>glGetError();</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(error,<sp/>GL_NO_ERROR)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;OpenGL<sp/>error<sp/>after<sp/>upload:<sp/>0x&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>std::hex<sp/>&lt;&lt;<sp/>error;</highlight></codeline>
+<codeline lineno="89"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>2:<sp/>Draw<sp/>call</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="d3/d78/test__glmesh_8cpp_1a14ed1af2a679df0fce7af425ee51b541" refkind="member"><highlight class="normal"><ref refid="d3/d78/test__glmesh_8cpp_1aec677495772a1fc09b8c56a141bdd8d5" kindref="member">TEST_F</ref>(<ref refid="d4/d56/class_g_l_mesh_test" kindref="compound">GLMeshTest</ref>,<sp/>DrawCall)<sp/>{</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Créer<sp/>quad<sp/>(2<sp/>triangles)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;Vertex&gt;<sp/>vertices<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{-0.5f,<sp/>0.5f,<sp/>0.0f},<sp/>{0.0f,<sp/>0.0f,<sp/>1.0f},<sp/>{1.0f,<sp/>1.0f,<sp/>1.0f},<sp/>{0.3f,<sp/>0.1f}},</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.5f,<sp/>0.5f,<sp/>0.0f},<sp/>{0.0f,<sp/>0.0f,<sp/>1.0f},<sp/>{1.0f,<sp/>1.0f,<sp/>1.0f},<sp/>{0.3f,<sp/>0.1f}},</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.5f,<sp/>-0.5f,<sp/>0.0f},<sp/>{0.0f,<sp/>0.0f,<sp/>1.0f},<sp/>{1.0f,<sp/>1.0f,<sp/>1.0f},<sp/>{0.3f,<sp/>0.1f}},</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{-0.5f,<sp/>-0.5f,<sp/>0.0f},<sp/>{0.0f,<sp/>0.0f,<sp/>1.0f},<sp/>{1.0f,<sp/>1.0f,<sp/>1.0f},<sp/>{0.3f,<sp/>0.1f}}</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;uint32_t&gt;<sp/>indices<sp/>=<sp/>{0,<sp/>1,<sp/>2,<sp/>0,<sp/>2,<sp/>3};</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref><sp/>mesh(vertices,<sp/>indices);</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Bind<sp/>et<sp/>draw</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/>mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a65c4608b6474f0ca2e54a3c64901ffef" kindref="member">bind</ref>();</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/>mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a1597a02a3d14f0d495dea77aa17792d8" kindref="member">draw</ref>();</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/>mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a0d66519089ef39a1ee49242a76f2cdb9" kindref="member">unbind</ref>();</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Vérifier<sp/>pas<sp/>d&apos;erreur<sp/>OpenGL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/>GLenum<sp/>error<sp/>=<sp/>glGetError();</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(error,<sp/>GL_NO_ERROR)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;OpenGL<sp/>error<sp/>after<sp/>draw:<sp/>0x&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>std::hex<sp/>&lt;&lt;<sp/>error;</highlight></codeline>
+<codeline lineno="113"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>3:<sp/>Cleanup<sp/>(destructeur)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116" refid="d3/d78/test__glmesh_8cpp_1ae0bf95597e463f377e15d8ff0384918b" refkind="member"><highlight class="normal"><ref refid="d3/d78/test__glmesh_8cpp_1aec677495772a1fc09b8c56a141bdd8d5" kindref="member">TEST_F</ref>(<ref refid="d4/d56/class_g_l_mesh_test" kindref="compound">GLMeshTest</ref>,<sp/>Cleanup)<sp/>{</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/>GLuint<sp/>vao_id<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Créer<sp/>mesh<sp/>dans<sp/>scope<sp/>limité</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::vector&lt;Vertex&gt;<sp/>vertices<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.5f,<sp/>0.5f,<sp/>0.5f},<sp/>{0.5f,<sp/>0.5f}}</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::vector&lt;uint32_t&gt;<sp/>indices<sp/>=<sp/>{0};</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref><sp/>mesh(vertices,<sp/>indices);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a65c4608b6474f0ca2e54a3c64901ffef" kindref="member">bind</ref>();</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Récupérer<sp/>VAO<sp/>id<sp/>pour<sp/>test<sp/>ultérieur</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>GLint<sp/>currentVAO;</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glGetIntegerv(GL_VERTEX_ARRAY_BINDING,<sp/>&amp;currentVAO);</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>vao_id<sp/>=<sp/></highlight><highlight class="keyword">static_cast&lt;</highlight><highlight class="normal">GLuint</highlight><highlight class="keyword">&gt;</highlight><highlight class="normal">(currentVAO);</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>EXPECT_NE(vao_id,<sp/>0)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;VAO<sp/>should<sp/>be<sp/>created&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a0d66519089ef39a1ee49242a76f2cdb9" kindref="member">unbind</ref>();</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>mesh<sp/>va<sp/>être<sp/>détruit<sp/>ici</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Après<sp/>destruction,<sp/>VAO<sp/>ne<sp/>doit<sp/>plus<sp/>être<sp/>valide</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Note:<sp/>glIsVertexArray<sp/>retourne<sp/>GL_FALSE<sp/>pour<sp/>VAOs<sp/>supprimés</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/>GLboolean<sp/>isValid<sp/>=<sp/>glIsVertexArray(vao_id);</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(isValid)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;VAO<sp/>should<sp/>be<sp/>deleted<sp/>after<sp/>mesh<sp/>destruction&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Pas<sp/>d&apos;erreur<sp/>OpenGL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/>GLenum<sp/>error<sp/>=<sp/>glGetError();</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(error,<sp/>GL_NO_ERROR)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;OpenGL<sp/>error<sp/>after<sp/>cleanup:<sp/>0x&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>std::hex<sp/>&lt;&lt;<sp/>error;</highlight></codeline>
+<codeline lineno="148"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>4:<sp/>Move<sp/>semantics</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="151" refid="d3/d78/test__glmesh_8cpp_1ae8bf71dcd453adf4fd3fe2a2b5da792b" refkind="member"><highlight class="normal"><ref refid="d3/d78/test__glmesh_8cpp_1aec677495772a1fc09b8c56a141bdd8d5" kindref="member">TEST_F</ref>(<ref refid="d4/d56/class_g_l_mesh_test" kindref="compound">GLMeshTest</ref>,<sp/>MoveSemantics)<sp/>{</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;Vertex&gt;<sp/>vertices<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>0.0f,<sp/>1.0f},<sp/>{1.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.8f,<sp/>0.2f}}</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;uint32_t&gt;<sp/>indices<sp/>=<sp/>{0};</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref><sp/>mesh1(vertices,<sp/>indices);</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(mesh1.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b0c093e95fe2bd55978252fbc5a0605" kindref="member">isUploaded</ref>());</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(mesh1.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4511be66094ab666443404140826bcfb" kindref="member">getVertexCount</ref>(),<sp/>1);</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Move<sp/>constructor</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref><sp/>mesh2(std::move(mesh1));</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(mesh1.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b0c093e95fe2bd55978252fbc5a0605" kindref="member">isUploaded</ref>());<sp/></highlight><highlight class="comment">//<sp/>mesh1<sp/>invalidé</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(mesh2.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b0c093e95fe2bd55978252fbc5a0605" kindref="member">isUploaded</ref>());</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(mesh2.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4511be66094ab666443404140826bcfb" kindref="member">getVertexCount</ref>(),<sp/>1);</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Move<sp/>assignment</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref><sp/>mesh3;</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/>mesh3<sp/>=<sp/>std::move(mesh2);</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(mesh2.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b0c093e95fe2bd55978252fbc5a0605" kindref="member">isUploaded</ref>());<sp/></highlight><highlight class="comment">//<sp/>mesh2<sp/>invalidé</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(mesh3.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b0c093e95fe2bd55978252fbc5a0605" kindref="member">isUploaded</ref>());</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(mesh3.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4511be66094ab666443404140826bcfb" kindref="member">getVertexCount</ref>(),<sp/>1);</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/>GLenum<sp/>error<sp/>=<sp/>glGetError();</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(error,<sp/>GL_NO_ERROR);</highlight></codeline>
+<codeline lineno="176"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>5:<sp/>Empty<sp/>data<sp/>handling</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="179" refid="d3/d78/test__glmesh_8cpp_1aada4fb16d0b342d697c8f74b87ff6ef4" refkind="member"><highlight class="normal"><ref refid="d3/d78/test__glmesh_8cpp_1aec677495772a1fc09b8c56a141bdd8d5" kindref="member">TEST_F</ref>(<ref refid="d4/d56/class_g_l_mesh_test" kindref="compound">GLMeshTest</ref>,<sp/>EmptyData)<sp/>{</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;Vertex&gt;<sp/>emptyVertices;</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;uint32_t&gt;<sp/>emptyIndices;</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"></highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref><sp/>mesh;</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/>mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a6e97e7f78725be9b9ee3fd54d7dacf90" kindref="member">upload</ref>(emptyVertices,<sp/>emptyIndices);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Upload<sp/>de<sp/>données<sp/>vides<sp/>ne<sp/>doit<sp/>pas<sp/>créer<sp/>de<sp/>buffers</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b0c093e95fe2bd55978252fbc5a0605" kindref="member">isUploaded</ref>());</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4511be66094ab666443404140826bcfb" kindref="member">getVertexCount</ref>(),<sp/>0);</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ac558a698d7a406b015cb7081b4a4cabb" kindref="member">getIndexCount</ref>(),<sp/>0);</highlight></codeline>
+<codeline lineno="190"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"></highlight></codeline>
+<codeline lineno="192"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>6:<sp/>Re-upload<sp/>(update<sp/>mesh)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="193" refid="d3/d78/test__glmesh_8cpp_1a9fea1216a9079525ee4e98a58222feb4" refkind="member"><highlight class="normal"><ref refid="d3/d78/test__glmesh_8cpp_1aec677495772a1fc09b8c56a141bdd8d5" kindref="member">TEST_F</ref>(<ref refid="d4/d56/class_g_l_mesh_test" kindref="compound">GLMeshTest</ref>,<sp/>ReUpload)<sp/>{</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;Vertex&gt;<sp/>vertices1<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{1.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.5f,<sp/>0.0f}}</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;uint32_t&gt;<sp/>indices1<sp/>=<sp/>{0};</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"></highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref><sp/>mesh(vertices1,<sp/>indices1);</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4511be66094ab666443404140826bcfb" kindref="member">getVertexCount</ref>(),<sp/>1);</highlight></codeline>
+<codeline lineno="201"><highlight class="normal"></highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Re-upload<sp/>avec<sp/>plus<sp/>de<sp/>vertices</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;Vertex&gt;<sp/>vertices2<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{1.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.5f,<sp/>0.0f}},</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{1.0f,<sp/>0.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.5f,<sp/>0.0f}},</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{0.5f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.0f,<sp/>0.0f,<sp/>1.0f},<sp/>{0.5f,<sp/>0.0f}}</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;uint32_t&gt;<sp/>indices2<sp/>=<sp/>{0,<sp/>1,<sp/>2};</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"></highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/>mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a6e97e7f78725be9b9ee3fd54d7dacf90" kindref="member">upload</ref>(vertices2,<sp/>indices2);</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4511be66094ab666443404140826bcfb" kindref="member">getVertexCount</ref>(),<sp/>3);</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ac558a698d7a406b015cb7081b4a4cabb" kindref="member">getIndexCount</ref>(),<sp/>3);</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"></highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/>GLenum<sp/>error<sp/>=<sp/>glGetError();</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(error,<sp/>GL_NO_ERROR);</highlight></codeline>
+<codeline lineno="216"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"></highlight></codeline>
+<codeline lineno="218"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>7:<sp/>Vertex<sp/>attribute<sp/>layout</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="219" refid="d3/d78/test__glmesh_8cpp_1a7b6a2d47a5335289fb9995a73f90737d" refkind="member"><highlight class="normal"><ref refid="d3/d78/test__glmesh_8cpp_1aec677495772a1fc09b8c56a141bdd8d5" kindref="member">TEST_F</ref>(<ref refid="d4/d56/class_g_l_mesh_test" kindref="compound">GLMeshTest</ref>,<sp/>VertexAttributeLayout)<sp/>{</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;Vertex&gt;<sp/>vertices<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{{1.0f,<sp/>2.0f,<sp/>3.0f},<sp/>{0.0f,<sp/>1.0f,<sp/>0.0f},<sp/>{0.5f,<sp/>0.5f,<sp/>0.5f},<sp/>{0.8f,<sp/>0.2f}}</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;uint32_t&gt;<sp/>indices<sp/>=<sp/>{0};</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"></highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref><sp/>mesh(vertices,<sp/>indices);</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/>mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a65c4608b6474f0ca2e54a3c64901ffef" kindref="member">bind</ref>();</highlight></codeline>
+<codeline lineno="227"><highlight class="normal"></highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Vérifier<sp/>que<sp/>les<sp/>4<sp/>vertex<sp/>attributes<sp/>sont<sp/>activés</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/>GLint<sp/>enabled[4];</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>4;<sp/>i++)<sp/>{</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>glGetVertexAttribiv(i,<sp/>GL_VERTEX_ATTRIB_ARRAY_ENABLED,<sp/>&amp;enabled[i]);</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>EXPECT_EQ(enabled[i],<sp/>GL_TRUE)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Attribute<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>i<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;<sp/>should<sp/>be<sp/>enabled&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"></highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Vérifier<sp/>sizes<sp/>(3,<sp/>3,<sp/>3,<sp/>2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/><sp/><sp/>GLint<sp/>sizes[4];</highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><sp/><sp/><sp/><sp/>glGetVertexAttribiv(0,<sp/>GL_VERTEX_ATTRIB_ARRAY_SIZE,<sp/>&amp;sizes[0]);<sp/></highlight><highlight class="comment">//<sp/>position</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/><sp/><sp/>glGetVertexAttribiv(1,<sp/>GL_VERTEX_ATTRIB_ARRAY_SIZE,<sp/>&amp;sizes[1]);<sp/></highlight><highlight class="comment">//<sp/>normal</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><sp/><sp/>glGetVertexAttribiv(2,<sp/>GL_VERTEX_ATTRIB_ARRAY_SIZE,<sp/>&amp;sizes[2]);<sp/></highlight><highlight class="comment">//<sp/>color</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/>glGetVertexAttribiv(3,<sp/>GL_VERTEX_ATTRIB_ARRAY_SIZE,<sp/>&amp;sizes[3]);<sp/></highlight><highlight class="comment">//<sp/>material</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="241"><highlight class="normal"></highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(sizes[0],<sp/>3)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Position<sp/>should<sp/>be<sp/>vec3&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="243"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(sizes[1],<sp/>3)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Normal<sp/>should<sp/>be<sp/>vec3&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(sizes[2],<sp/>3)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Color<sp/>should<sp/>be<sp/>vec3&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="245"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(sizes[3],<sp/>2)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Material<sp/>should<sp/>be<sp/>vec2&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="246"><highlight class="normal"></highlight></codeline>
+<codeline lineno="247"><highlight class="normal"><sp/><sp/><sp/><sp/>mesh.<ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a0d66519089ef39a1ee49242a76f2cdb9" kindref="member">unbind</ref>();</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"></highlight></codeline>
+<codeline lineno="249"><highlight class="normal"><sp/><sp/><sp/><sp/>GLenum<sp/>error<sp/>=<sp/>glGetError();</highlight></codeline>
+<codeline lineno="250"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(error,<sp/>GL_NO_ERROR);</highlight></codeline>
+<codeline lineno="251"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/renderer/test_glmesh.cpp"/>
+  </compounddef>
+</doxygen>

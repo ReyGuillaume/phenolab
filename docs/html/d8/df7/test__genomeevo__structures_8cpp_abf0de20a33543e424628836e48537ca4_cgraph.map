@@ -1,0 +1,10 @@
+<map id="TEST" name="TEST">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,61,55"/>
+<area shape="rect" id="Node000002" href="$d1/d74/structphenolab_1_1_vec3.html#ab67337fc520fbe2b3012ece2bbbcd13c" title=" " alt="" coords="339,5,493,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="61,38,324,21,324,27,61,43"/>
+<area shape="rect" id="Node000003" href="$d1/d74/structphenolab_1_1_vec3.html#a441381bb8a123af3e04d0bdbeec5adf1" title=" " alt="" coords="109,55,291,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="61,44,99,51,94,53,61,49"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="259,51,339,35,344,35,260,57"/>
+<area shape="rect" id="Node000004" href="$d1/d74/structphenolab_1_1_vec3.html#aca805e29af593884ade20298b51589c2" title=" " alt="" coords="342,55,491,80"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="291,65,329,67,323,68,291,70"/>
+</map>

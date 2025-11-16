@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d3/da0/structphenolab_1_1_ray" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::Ray</compoundname>
+    <includes refid="dc/de5/_ray_caster_8h" local="no">RayCaster.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d3/da0/structphenolab_1_1_ray_1aaeb556b019f834dc443434043101d873" prot="public" static="no" mutable="no">
+        <type>glm::vec3</type>
+        <definition>glm::vec3 phenolab::Ray::origin</definition>
+        <argsstring></argsstring>
+        <name>origin</name>
+        <qualifiedname>phenolab::Ray::origin</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="13" column="15" bodyfile="src/renderer/RayCaster.h" bodystart="13" bodyend="-1"/>
+        <referencedby refid="d3/da0/structphenolab_1_1_ray_1ac66ac66f1400183d4566583388ae85c2" compoundref="dc/de5/_ray_caster_8h" startline="19" endline="21">at</referencedby>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1a0667084dd6f36511a0b43e118b66c9e1" compoundref="d0/d9a/_ray_caster_8cpp" startline="6" endline="42">phenolab::RayCaster::createRayFromScreen</referencedby>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1af430f4eba3976a6b00ad6fbf947d01f9" compoundref="d0/d9a/_ray_caster_8cpp" startline="44" endline="91">phenolab::RayCaster::intersectTriangle</referencedby>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a47ea2e0fbffe863d70333d3d317b9ca7" compoundref="d0/db8/_viewport3_d_8cpp" startline="815" endline="892">PhenoLab::Viewport3D::pickCell</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1ab7cac43a7618bfece6099199721dae84" compoundref="df/d04/test__picking_8cpp" startline="265" endline="296">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a2c4b4402ded8bac8b9231e02a72f6c3d" compoundref="df/d04/test__picking_8cpp" startline="177" endline="213">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a264080cbafe0c37176d3ddacf32104ae" compoundref="df/d04/test__picking_8cpp" startline="216" endline="235">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1aeda6072f1de6c46651fd49f1e359a624" compoundref="df/d04/test__picking_8cpp" startline="118" endline="139">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a5970075805f944b742bfcc566486df1d" compoundref="df/d04/test__picking_8cpp" startline="142" endline="156">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a99b0752bc7aee330008cf09d161dbf4a" compoundref="df/d04/test__picking_8cpp" startline="159" endline="174">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d3/da0/structphenolab_1_1_ray_1af6f5006850173038044a89a0bdd60688" prot="public" static="no" mutable="no">
+        <type>glm::vec3</type>
+        <definition>glm::vec3 phenolab::Ray::direction</definition>
+        <argsstring></argsstring>
+        <name>direction</name>
+        <qualifiedname>phenolab::Ray::direction</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="14" column="15" bodyfile="src/renderer/RayCaster.h" bodystart="14" bodyend="-1"/>
+        <referencedby refid="d3/da0/structphenolab_1_1_ray_1ac66ac66f1400183d4566583388ae85c2" compoundref="dc/de5/_ray_caster_8h" startline="19" endline="21">at</referencedby>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1a0667084dd6f36511a0b43e118b66c9e1" compoundref="d0/d9a/_ray_caster_8cpp" startline="6" endline="42">phenolab::RayCaster::createRayFromScreen</referencedby>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1af430f4eba3976a6b00ad6fbf947d01f9" compoundref="d0/d9a/_ray_caster_8cpp" startline="44" endline="91">phenolab::RayCaster::intersectTriangle</referencedby>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a47ea2e0fbffe863d70333d3d317b9ca7" compoundref="d0/db8/_viewport3_d_8cpp" startline="815" endline="892">PhenoLab::Viewport3D::pickCell</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1ab7cac43a7618bfece6099199721dae84" compoundref="df/d04/test__picking_8cpp" startline="265" endline="296">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1ad502d6ef9b56aaebc35266f15445d70a" compoundref="df/d04/test__picking_8cpp" startline="45" endline="82">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1ac15adb9475403af7b4199594c486b670" compoundref="df/d04/test__picking_8cpp" startline="85" endline="115">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a2c4b4402ded8bac8b9231e02a72f6c3d" compoundref="df/d04/test__picking_8cpp" startline="177" endline="213">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a264080cbafe0c37176d3ddacf32104ae" compoundref="df/d04/test__picking_8cpp" startline="216" endline="235">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1aeda6072f1de6c46651fd49f1e359a624" compoundref="df/d04/test__picking_8cpp" startline="118" endline="139">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a5970075805f944b742bfcc566486df1d" compoundref="df/d04/test__picking_8cpp" startline="142" endline="156">TEST_F</referencedby>
+        <referencedby refid="df/d04/test__picking_8cpp_1a99b0752bc7aee330008cf09d161dbf4a" compoundref="df/d04/test__picking_8cpp" startline="159" endline="174">TEST_F</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d3/da0/structphenolab_1_1_ray_1ac66ac66f1400183d4566583388ae85c2" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>glm::vec3</type>
+        <definition>glm::vec3 phenolab::Ray::at</definition>
+        <argsstring>(float t) const</argsstring>
+        <name>at</name>
+        <qualifiedname>phenolab::Ray::at</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>t</declname>
+        </param>
+        <briefdescription>
+<para>Get point along ray at distance t. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/RayCaster.h" line="19" column="15" bodyfile="src/renderer/RayCaster.h" bodystart="19" bodyend="21"/>
+        <references refid="d3/da0/structphenolab_1_1_ray_1af6f5006850173038044a89a0bdd60688" compoundref="dc/de5/_ray_caster_8h" startline="14">direction</references>
+        <references refid="d3/da0/structphenolab_1_1_ray_1aaeb556b019f834dc443434043101d873" compoundref="dc/de5/_ray_caster_8h" startline="13">origin</references>
+        <referencedby refid="d4/dd7/classphenolab_1_1_ray_caster_1aa03531721576bb10a3b9875bfa3fa2e4" compoundref="d0/d9a/_ray_caster_8cpp" startline="93" endline="149">phenolab::RayCaster::intersectMesh</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Structure representing a ray in 3D space. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/renderer/RayCaster.h" line="12" column="1" bodyfile="src/renderer/RayCaster.h" bodystart="12" bodyend="22"/>
+    <listofallmembers>
+      <member refid="d3/da0/structphenolab_1_1_ray_1ac66ac66f1400183d4566583388ae85c2" prot="public" virt="non-virtual"><scope>phenolab::Ray</scope><name>at</name></member>
+      <member refid="d3/da0/structphenolab_1_1_ray_1af6f5006850173038044a89a0bdd60688" prot="public" virt="non-virtual"><scope>phenolab::Ray</scope><name>direction</name></member>
+      <member refid="d3/da0/structphenolab_1_1_ray_1aaeb556b019f834dc443434043101d873" prot="public" virt="non-virtual"><scope>phenolab::Ray</scope><name>origin</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

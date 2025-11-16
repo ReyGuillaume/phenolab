@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d1/d4a/class_mesh_builder_test" kind="class" language="C++" prot="public">
+    <compoundname>MeshBuilderTest</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">testing::Test</basecompoundref>
+    <sectiondef kind="protected-static-attrib">
+      <memberdef kind="variable" id="d1/d4a/class_mesh_builder_test_1a0a65026200e7773c071f78f99903e578" prot="protected" static="yes" mutable="no">
+        <type>GLFWwindow *</type>
+        <definition>GLFWwindow * MeshBuilderTest::window</definition>
+        <argsstring></argsstring>
+        <name>window</name>
+        <qualifiedname>MeshBuilderTest::window</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_meshbuilder.cpp" line="55" column="23" bodyfile="tests/renderer/test_meshbuilder.cpp" bodystart="55" bodyend="-1"/>
+        <referencedby refid="d1/d4a/class_mesh_builder_test_1a310165b0d2306a1d54cdb407253fd5ed" compoundref="d2/df3/test__meshbuilder_8cpp" startline="51" endline="53">SetUp</referencedby>
+        <referencedby refid="d1/d4a/class_mesh_builder_test_1a72309b4c8ac7776779c047e63bb674b3" compoundref="d2/df3/test__meshbuilder_8cpp" startline="22" endline="41">SetUpTestSuite</referencedby>
+        <referencedby refid="d1/d4a/class_mesh_builder_test_1a5c7200fc2563bcf24e1cee07818ae794" compoundref="d2/df3/test__meshbuilder_8cpp" startline="43" endline="49">TearDownTestSuite</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="protected-static-func">
+      <memberdef kind="function" id="d1/d4a/class_mesh_builder_test_1a72309b4c8ac7776779c047e63bb674b3" prot="protected" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void MeshBuilderTest::SetUpTestSuite</definition>
+        <argsstring>()</argsstring>
+        <name>SetUpTestSuite</name>
+        <qualifiedname>MeshBuilderTest::SetUpTestSuite</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_meshbuilder.cpp" line="22" column="17" bodyfile="tests/renderer/test_meshbuilder.cpp" bodystart="22" bodyend="41"/>
+        <references refid="d1/d4a/class_mesh_builder_test_1a0a65026200e7773c071f78f99903e578" compoundref="d2/df3/test__meshbuilder_8cpp" startline="55">window</references>
+      </memberdef>
+      <memberdef kind="function" id="d1/d4a/class_mesh_builder_test_1a5c7200fc2563bcf24e1cee07818ae794" prot="protected" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void MeshBuilderTest::TearDownTestSuite</definition>
+        <argsstring>()</argsstring>
+        <name>TearDownTestSuite</name>
+        <qualifiedname>MeshBuilderTest::TearDownTestSuite</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_meshbuilder.cpp" line="43" column="17" bodyfile="tests/renderer/test_meshbuilder.cpp" bodystart="43" bodyend="49"/>
+        <references refid="d1/d4a/class_mesh_builder_test_1a0a65026200e7773c071f78f99903e578" compoundref="d2/df3/test__meshbuilder_8cpp" startline="55">window</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="protected-func">
+      <memberdef kind="function" id="d1/d4a/class_mesh_builder_test_1a310165b0d2306a1d54cdb407253fd5ed" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void MeshBuilderTest::SetUp</definition>
+        <argsstring>() override</argsstring>
+        <name>SetUp</name>
+        <qualifiedname>MeshBuilderTest::SetUp</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/renderer/test_meshbuilder.cpp" line="51" column="10" bodyfile="tests/renderer/test_meshbuilder.cpp" bodystart="51" bodyend="53"/>
+        <references refid="d1/d4a/class_mesh_builder_test_1a0a65026200e7773c071f78f99903e578" compoundref="d2/df3/test__meshbuilder_8cpp" startline="55">window</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>MeshBuilderTest</label>
+        <link refid="d1/d4a/class_mesh_builder_test"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>testing::Test</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>MeshBuilderTest</label>
+        <link refid="d1/d4a/class_mesh_builder_test"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>testing::Test</label>
+      </node>
+    </collaborationgraph>
+    <location file="tests/renderer/test_meshbuilder.cpp" line="20" column="1" bodyfile="tests/renderer/test_meshbuilder.cpp" bodystart="20" bodyend="56"/>
+    <listofallmembers>
+      <member refid="d1/d4a/class_mesh_builder_test_1a310165b0d2306a1d54cdb407253fd5ed" prot="protected" virt="non-virtual"><scope>MeshBuilderTest</scope><name>SetUp</name></member>
+      <member refid="d1/d4a/class_mesh_builder_test_1a72309b4c8ac7776779c047e63bb674b3" prot="protected" virt="non-virtual"><scope>MeshBuilderTest</scope><name>SetUpTestSuite</name></member>
+      <member refid="d1/d4a/class_mesh_builder_test_1a5c7200fc2563bcf24e1cee07818ae794" prot="protected" virt="non-virtual"><scope>MeshBuilderTest</scope><name>TearDownTestSuite</name></member>
+      <member refid="d1/d4a/class_mesh_builder_test_1a0a65026200e7773c071f78f99903e578" prot="protected" virt="non-virtual"><scope>MeshBuilderTest</scope><name>window</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="df/d43/src_2biology_2_r_e_a_d_m_e_8md" kind="file" language="Markdown">
+    <compoundname>README.md</compoundname>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline><highlight class="normal">#<sp/>src/biology/</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Ce<sp/>répertoire<sp/>contient<sp/>les<sp/>concepts<sp/>biologiques<sp/>fondamentaux<sp/>du<sp/>système<sp/>Evo-Devo.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Contenu</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Cell</highlight></codeline>
+<codeline><highlight class="normal">**Fichiers**:<sp/>`Cell.h`,<sp/>`Cell.cpp`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Représente<sp/>une<sp/>cellule<sp/>dans<sp/>l&apos;embryon<sp/>:</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Type<sp/>cellulaire**<sp/>:<sp/>stem,<sp/>differentiated,<sp/>fin_cell,<sp/>etc.</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Position<sp/>3D**<sp/>:<sp/>coordonnées<sp/>dans<sp/>l&apos;espace<sp/>embryonnaire</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**État<sp/>génétique**<sp/>:<sp/>gènes<sp/>actifs/inactifs</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Récepteurs<sp/>morphogènes**<sp/>:<sp/>concentrations<sp/>locales</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Méthodes**<sp/>:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>`canDivide()`<sp/>:<sp/>vérifier<sp/>si<sp/>la<sp/>cellule<sp/>peut<sp/>se<sp/>diviser</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>`shouldDifferentiate()`<sp/>:<sp/>évaluer<sp/>si<sp/>différenciation<sp/>nécessaire</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>`divide()`<sp/>:<sp/>créer<sp/>cellule<sp/>fille</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>`differentiate()`<sp/>:<sp/>changer<sp/>de<sp/>type</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Mécanique**<sp/>:<sp/>connections,<sp/>forces,<sp/>vélocité</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Morphogen</highlight></codeline>
+<codeline><highlight class="normal">**Fichiers**:<sp/>`Morphogen.h`,<sp/>`Morphogen.cpp`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Substance<sp/>chimique<sp/>diffusant<sp/>dans<sp/>l&apos;embryon<sp/>:</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Nom**<sp/>:<sp/>identifiant<sp/>du<sp/>morphogène</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Concentration**<sp/>:<sp/>map&lt;Cell*,<sp/>float&gt;<sp/>pour<sp/>stockage<sp/>spatial</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Paramètres**<sp/>:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>`diffusion`<sp/>:<sp/>vitesse<sp/>de<sp/>diffusion</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>`decay`<sp/>:<sp/>taux<sp/>de<sp/>dégradation</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>`production`<sp/>:<sp/>taux<sp/>de<sp/>production</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Méthodes**<sp/>:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>`diffuse()`<sp/>:<sp/>propager<sp/>la<sp/>concentration</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>`decay()`<sp/>:<sp/>appliquer<sp/>la<sp/>dégradation</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>`produceAt(Cell*,<sp/>float)`<sp/>:<sp/>produire<sp/>à<sp/>une<sp/>position</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>MeshGenerator</highlight></codeline>
+<codeline><highlight class="normal">**Fichiers**:<sp/>`MeshGenerator.h`,<sp/>`MeshGenerator.cpp`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Convertit<sp/>un<sp/>embryon<sp/>en<sp/>géométrie<sp/>3D<sp/>:</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Entrée**<sp/>:<sp/>Embryo<sp/>+<sp/>GenomeEvo</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Sortie**<sp/>:<sp/>Phenotype</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Algorithmes**<sp/>:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>Metaball<sp/>/<sp/>Marching<sp/>cubes</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>Génération<sp/>de<sp/>surface<sp/>depuis<sp/>points<sp/>cellulaires</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>Subdivision<sp/>adaptative</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>**Rendu**<sp/>:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>Couleurs<sp/>selon<sp/>types<sp/>cellulaires</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>Épaisseur/texture<sp/>selon<sp/>différenciation</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>Calcul<sp/>de<sp/>normales<sp/>et<sp/>tangentes</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Concepts<sp/>biologiques</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Morphogenèse</highlight></codeline>
+<codeline><highlight class="normal">Les<sp/>morphogènes<sp/>créent<sp/>des<sp/>gradients<sp/>de<sp/>concentration<sp/>qui<sp/>influencent<sp/>le<sp/>développement<sp/>cellulaire,<sp/>similaire<sp/>aux<sp/>processus<sp/>biologiques<sp/>réels<sp/>(ex:<sp/>gradient<sp/>BMP,<sp/>Sonic<sp/>Hedgehog).</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Différenciation</highlight></codeline>
+<codeline><highlight class="normal">Les<sp/>cellules<sp/>changent<sp/>de<sp/>type<sp/>en<sp/>fonction<sp/>des<sp/>signaux<sp/>morphogénétiques,<sp/>permettant<sp/>l&apos;émergence<sp/>de<sp/>structures<sp/>spécialisées.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Polarité</highlight></codeline>
+<codeline><highlight class="normal">Les<sp/>axes<sp/>embryonnaires<sp/>(AP,<sp/>DV,<sp/>LR)<sp/>guident<sp/>l&apos;orientation<sp/>de<sp/>la<sp/>croissance<sp/>et<sp/>des<sp/>divisions.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Dépendances</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">-<sp/>`src/core/BasicTypes.h`<sp/>:<sp/>Vec3,<sp/>Color</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`src/core/Phenotype.h`<sp/>:<sp/>sortie<sp/>géométrique</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`src/core/evo/`<sp/>:<sp/>GenomeEvo,<sp/>Embryo</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Phase<sp/>de<sp/>développement</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Ces<sp/>classes<sp/>seront<sp/>implémentées<sp/>dans<sp/>la<sp/>**Phase<sp/>2**<sp/>de<sp/>la<sp/>roadmap<sp/>Evo-Devo.</highlight></codeline>
+    </programlisting>
+    <location file="src/biology/README.md"/>
+  </compounddef>
+</doxygen>

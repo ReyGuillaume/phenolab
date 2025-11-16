@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d5/def/_orbit_camera_8h" kind="file" language="C++">
+    <compoundname>OrbitCamera.h</compoundname>
+    <includes local="no">glm/glm.hpp</includes>
+    <includedby refid="dd/dde/_orbit_camera_8cpp" local="yes">src/renderer/OrbitCamera.cpp</includedby>
+    <includedby refid="d0/db8/_viewport3_d_8cpp" local="yes">src/ui/Viewport3D.cpp</includedby>
+    <includedby refid="d0/d10/test__camera__imgui__integration_8cpp" local="yes">tests/renderer/test_camera_imgui_integration.cpp</includedby>
+    <includedby refid="da/d79/test__mvp__matrices_8cpp" local="yes">tests/renderer/test_mvp_matrices.cpp</includedby>
+    <includedby refid="dc/db1/test__orbitcamera_8cpp" local="yes">tests/renderer/test_orbitcamera.cpp</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>src/renderer/OrbitCamera.h</label>
+        <link refid="d5/def/_orbit_camera_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>glm/glm.hpp</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>src/renderer/OrbitCamera.cpp</label>
+        <link refid="dd/dde/_orbit_camera_8cpp"/>
+      </node>
+      <node id="1">
+        <label>src/renderer/OrbitCamera.h</label>
+        <link refid="d5/def/_orbit_camera_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>src/ui/Viewport3D.cpp</label>
+        <link refid="d0/db8/_viewport3_d_8cpp"/>
+      </node>
+      <node id="4">
+        <label>tests/renderer/test_camera_imgui_integration.cpp</label>
+        <link refid="d0/d10/test__camera__imgui__integration_8cpp"/>
+      </node>
+      <node id="5">
+        <label>tests/renderer/test_mvp_matrices.cpp</label>
+        <link refid="da/d79/test__mvp__matrices_8cpp"/>
+      </node>
+      <node id="6">
+        <label>tests/renderer/test_orbitcamera.cpp</label>
+        <link refid="dc/db1/test__orbitcamera_8cpp"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="d8/db0/classphenolab_1_1_orbit_camera" prot="public">phenolab::OrbitCamera</innerclass>
+    <innernamespace refid="df/d73/namespacephenolab">phenolab</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>PHENOLAB_ORBITCAMERA_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PHENOLAB_ORBITCAMERA_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;glm/glm.hpp&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref><sp/>{</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14" refid="d8/db0/classphenolab_1_1_orbit_camera" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" kindref="member">OrbitCamera</ref><sp/>{</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" kindref="member">OrbitCamera</ref>();</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1aa7951d497eb1e09448c2385418c2c8a1" kindref="member">OrbitCamera</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>glm::vec3&amp;<sp/>target,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>distance,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>azimuth,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>elevation);</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>---<sp/>Getters<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a4723cee89f9ecdd573e067b06449bf37" kindref="member">getPosition</ref>()<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a79a340e2d058eec3def9d514cb9817d1" kindref="member">getTarget</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1aa72be99508bd5d1b8ae281e91bab713a" kindref="member">target_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a5b653c54994a664676f88e1223335b6d" kindref="member">getDistance</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a3fa1e296560a6ae1188220fde9babf57" kindref="member">distance_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a77ab3980d76bc81e2e7f8ece62523c3b" kindref="member">getAzimuth</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1aac4df05ab0b71e96193b9252d5663398" kindref="member">azimuth_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55" refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ab8d4e0d4e922e0144088f1d1802082c1" kindref="member">getElevation</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a3bc532cfa9e73a79d57bd670fec70ed4" kindref="member">elevation_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="d8/db0/classphenolab_1_1_orbit_camera_1aea60dd0c6400cfdae80772a3c632d907" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1aea60dd0c6400cfdae80772a3c632d907" kindref="member">getFOV</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ae30c75f78c0326c73d328eaedfd3822f" kindref="member">fov_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="65" refid="d8/db0/classphenolab_1_1_orbit_camera_1a10df139c40d268ba93e61d934c541d61" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a10df139c40d268ba93e61d934c541d61" kindref="member">getNearPlane</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ab87cc75231fb37425faac17c9152f65f" kindref="member">nearPlane_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70" refid="d8/db0/classphenolab_1_1_orbit_camera_1abfccd0094a127be88d901bb60a913728" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1abfccd0094a127be88d901bb60a913728" kindref="member">getFarPlane</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ad465553284bdb3f0164b026974c45451" kindref="member">farPlane_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>---<sp/>Setters<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77" refid="d8/db0/classphenolab_1_1_orbit_camera_1aa92ae37a0fb7389ae7370920950176e7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1aa92ae37a0fb7389ae7370920950176e7" kindref="member">setTarget</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>glm::vec3&amp;<sp/>target)<sp/>{<sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1aa72be99508bd5d1b8ae281e91bab713a" kindref="member">target_</ref><sp/>=<sp/>target;<sp/>}</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a4e5a9f9bc22e501a7bfd70e60ef7dfd3" kindref="member">setDistance</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>distance);</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1af60cf5006ab4ce6dd5ffb1a438365bc4" kindref="member">setAzimuth</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>azimuth);</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1afe554abb6ada62e1bf1f20a55eebd332" kindref="member">setElevation</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>elevation);</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="97" refid="d8/db0/classphenolab_1_1_orbit_camera_1aa0eef601d04bd0d2f3341b22414cf5a0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1aa0eef601d04bd0d2f3341b22414cf5a0" kindref="member">setFOV</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>fov)<sp/>{<sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ae30c75f78c0326c73d328eaedfd3822f" kindref="member">fov_</ref><sp/>=<sp/>fov;<sp/>}</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102" refid="d8/db0/classphenolab_1_1_orbit_camera_1a1eb1e098ee1a9c38f201993fb95447e0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a1eb1e098ee1a9c38f201993fb95447e0" kindref="member">setClippingPlanes</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>nearPlane,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>farPlane)<sp/>{</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ab87cc75231fb37425faac17c9152f65f" kindref="member">nearPlane_</ref><sp/>=<sp/>nearPlane;</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ad465553284bdb3f0164b026974c45451" kindref="member">farPlane_</ref><sp/>=<sp/>farPlane;</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>---<sp/>Matrix<sp/>calculations<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a9ae4f6ebaeddacdabe350f2aae569342" kindref="member">getViewMatrix</ref>()<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::mat4<sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a701537f8292bfac00d0aa4c133d05c19" kindref="member">getProjectionMatrix</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>aspectRatio)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>---<sp/>Camera<sp/>controls<sp/>---</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ad1034659f40092073825c89e7d17c9be" kindref="member">rotate</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>deltaAzimuth,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>deltaElevation);</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ae413b65ef953854c4738be36820bba88" kindref="member">zoom</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>deltaDistance);</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a23f6cbae5b25114113b61f4abc5b9fce" kindref="member">pan</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>deltaX,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>deltaY);</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a94bc71d7b11faec924c732fd14a9611a" kindref="member">reset</ref>();</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a040bcd4e5f483fc8195c7393b8ef7de1" kindref="member">frameObject</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>glm::vec3&amp;<sp/>center,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>radius);</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="155" refid="d8/db0/classphenolab_1_1_orbit_camera_1aa72be99508bd5d1b8ae281e91bab713a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1aa72be99508bd5d1b8ae281e91bab713a" kindref="member">target_</ref>;<sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="156" refid="d8/db0/classphenolab_1_1_orbit_camera_1a3fa1e296560a6ae1188220fde9babf57" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a3fa1e296560a6ae1188220fde9babf57" kindref="member">distance_</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="157" refid="d8/db0/classphenolab_1_1_orbit_camera_1aac4df05ab0b71e96193b9252d5663398" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1aac4df05ab0b71e96193b9252d5663398" kindref="member">azimuth_</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="158" refid="d8/db0/classphenolab_1_1_orbit_camera_1a3bc532cfa9e73a79d57bd670fec70ed4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a3bc532cfa9e73a79d57bd670fec70ed4" kindref="member">elevation_</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="160" refid="d8/db0/classphenolab_1_1_orbit_camera_1ae30c75f78c0326c73d328eaedfd3822f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ae30c75f78c0326c73d328eaedfd3822f" kindref="member">fov_</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="161" refid="d8/db0/classphenolab_1_1_orbit_camera_1ab87cc75231fb37425faac17c9152f65f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ab87cc75231fb37425faac17c9152f65f" kindref="member">nearPlane_</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="162" refid="d8/db0/classphenolab_1_1_orbit_camera_1ad465553284bdb3f0164b026974c45451" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ad465553284bdb3f0164b026974c45451" kindref="member">farPlane_</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Constraints</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="165" refid="d8/db0/classphenolab_1_1_orbit_camera_1a66bf710164e36db28bffef26fa47bfae" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a66bf710164e36db28bffef26fa47bfae" kindref="member">MIN_DISTANCE</ref><sp/>=<sp/>0.1f;</highlight></codeline>
+<codeline lineno="166" refid="d8/db0/classphenolab_1_1_orbit_camera_1a1b8bb418a0e02f8a50274ce1d7f4dad3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a1b8bb418a0e02f8a50274ce1d7f4dad3" kindref="member">MAX_DISTANCE</ref><sp/>=<sp/>1000.0f;</highlight></codeline>
+<codeline lineno="167" refid="d8/db0/classphenolab_1_1_orbit_camera_1a2142b89b9f1083bd3b82f7660f1de206" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a2142b89b9f1083bd3b82f7660f1de206" kindref="member">MIN_ELEVATION</ref><sp/>=<sp/>-89.0f;</highlight></codeline>
+<codeline lineno="168" refid="d8/db0/classphenolab_1_1_orbit_camera_1a32f3b955fdae77189f8a501ca8cb64e8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a32f3b955fdae77189f8a501ca8cb64e8" kindref="member">MAX_ELEVATION</ref><sp/>=<sp/>89.0f;</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Default<sp/>values</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="171" refid="d8/db0/classphenolab_1_1_orbit_camera_1a49e3b2722b36a8d6d0dbb99e038f1260" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a49e3b2722b36a8d6d0dbb99e038f1260" kindref="member">DEFAULT_DISTANCE</ref><sp/>=<sp/>5.0f;</highlight></codeline>
+<codeline lineno="172" refid="d8/db0/classphenolab_1_1_orbit_camera_1a5d6661e243f1ced84c380582dbd3a8ed" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a5d6661e243f1ced84c380582dbd3a8ed" kindref="member">DEFAULT_AZIMUTH</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="173" refid="d8/db0/classphenolab_1_1_orbit_camera_1a74118d24e1e4da698a9624c969e72c36" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a74118d24e1e4da698a9624c969e72c36" kindref="member">DEFAULT_ELEVATION</ref><sp/>=<sp/>30.0f;</highlight></codeline>
+<codeline lineno="174" refid="d8/db0/classphenolab_1_1_orbit_camera_1ae76787d72dc2c386882a54ccdc4b6de6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1ae76787d72dc2c386882a54ccdc4b6de6" kindref="member">DEFAULT_FOV</ref><sp/>=<sp/>45.0f;</highlight></codeline>
+<codeline lineno="175" refid="d8/db0/classphenolab_1_1_orbit_camera_1afaeeea058e1f7094ba7171fa6d908bd8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1afaeeea058e1f7094ba7171fa6d908bd8" kindref="member">DEFAULT_NEAR</ref><sp/>=<sp/>0.1f;</highlight></codeline>
+<codeline lineno="176" refid="d8/db0/classphenolab_1_1_orbit_camera_1a086ca972583d6b9c91fe62bc6bcbb087" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a086ca972583d6b9c91fe62bc6bcbb087" kindref="member">DEFAULT_FAR</ref><sp/>=<sp/>1000.0f;</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/>glm::vec3<sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a8bc2b9dd22a2fa00ced50b14552fb05e" kindref="member">calculateUpVector</ref>()<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="d8/db0/classphenolab_1_1_orbit_camera_1a6dbc02ca560401d928c79efdc560ed7d" kindref="member">clamp</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>value,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>min,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>max);</highlight></codeline>
+<codeline lineno="187"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"></highlight></codeline>
+<codeline lineno="189"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>phenolab</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="190"><highlight class="normal"></highlight></codeline>
+<codeline lineno="191"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>PHENOLAB_ORBITCAMERA_H</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/renderer/OrbitCamera.h"/>
+  </compounddef>
+</doxygen>

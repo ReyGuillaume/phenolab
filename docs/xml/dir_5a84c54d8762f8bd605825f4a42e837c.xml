@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dir_5a84c54d8762f8bd605825f4a42e837c" kind="dir">
+    <compoundname>docs/architecture</compoundname>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<sect1 id="dir_5a84c54d8762f8bd605825f4a42e837c_1autotoc_md19">
+<title>Architecture Diagrams</title><para>This directory contains architectural documentation for the <ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref> Evo-Devo system.</para>
+</sect1>
+<sect1 id="dir_5a84c54d8762f8bd605825f4a42e837c_1autotoc_md20">
+<title>Planned Diagrams</title><sect2 id="dir_5a84c54d8762f8bd605825f4a42e837c_1autotoc_md21">
+<title>Core System (Phase 2)</title><para><itemizedlist>
+<listitem><para><bold>GenomeEvo Structure</bold>: Class diagram showing genome data structures</para>
+</listitem><listitem><para><bold>Development Pipeline</bold>: Sequence diagram of GenomeEvo → Embryo → Phenotype flow</para>
+</listitem><listitem><para><bold>Cell Relationships</bold>: Class diagram of Cell, Morphogen, and their interactions</para>
+</listitem><listitem><para><bold>Embryo Architecture</bold>: Component diagram of Embryo and spatial organization</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="dir_5a84c54d8762f8bd605825f4a42e837c_1autotoc_md22">
+<title>Algorithms (Phase 2)</title><para><itemizedlist>
+<listitem><para><bold>Morphogen Diffusion</bold>: Flowchart of diffusion algorithm</para>
+</listitem><listitem><para><bold>Cell Division</bold>: Flowchart of proliferation logic</para>
+</listitem><listitem><para><bold>Differentiation</bold>: Decision tree for cell type changes</para>
+</listitem><listitem><para><bold>Mechanics Simulation</bold>: Flowchart of force calculation and integration</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="dir_5a84c54d8762f8bd605825f4a42e837c_1autotoc_md23">
+<title>UI System (Phase 3)</title><para><itemizedlist>
+<listitem><para><bold>Application Architecture</bold>: Component diagram of UI structure</para>
+</listitem><listitem><para><bold>User Workflow</bold>: Sequence diagram of typical user interaction</para>
+</listitem><listitem><para><bold>Rendering Pipeline</bold>: Flowchart from Embryo to OpenGL rendering</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="dir_5a84c54d8762f8bd605825f4a42e837c_1autotoc_md24">
+<title>Evolution System (Phase 4)</title><para><itemizedlist>
+<listitem><para><bold>Population Management</bold>: Class diagram of evolution components</para>
+</listitem><listitem><para><bold>Mutation Operations</bold>: Flowchart of genome mutation strategies</para>
+</listitem><listitem><para><bold>Fitness Evaluation</bold>: Flowchart of fitness calculation</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+</sect1>
+<sect1 id="dir_5a84c54d8762f8bd605825f4a42e837c_1autotoc_md25">
+<title>Diagram Tools</title><para>Diagrams can be created using:<itemizedlist>
+<listitem><para><bold>Mermaid</bold>: Text-based diagrams (recommended for version control)</para>
+</listitem><listitem><para><bold>PlantUML</bold>: UML diagrams from text</para>
+</listitem><listitem><para><bold>Draw.io</bold>: Visual editor (export as SVG)</para>
+</listitem><listitem><para><bold>ASCII art</bold>: Simple text diagrams for inline documentation</para>
+</listitem></itemizedlist>
+</para>
+</sect1>
+<sect1 id="dir_5a84c54d8762f8bd605825f4a42e837c_1autotoc_md26">
+<title>Example: Mermaid Class Diagram</title><para><programlisting filename=".mermaid"><codeline><highlight class="normal">classDiagram</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>class<sp/>GenomeEvo<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+MetaData<sp/>meta</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+Axes<sp/>axes</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+map~string,Morphogen~<sp/>morphogens</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+vector~Organizer~<sp/>organizers</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+CellRules<sp/>cellRules</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+Mechanics<sp/>mechanics</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+RenderParams<sp/>render</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+validate()<sp/>bool</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+toJson()<sp/>json</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>class<sp/>DeveloperEvo<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-GenomeEvo<sp/>genome</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-Embryo<sp/>embryo</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+develop(maxSteps)<sp/>Phenotype</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-initializeEmbryo()</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-simulateStep()</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>class<sp/>Embryo<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-vector~Cell~<sp/>cells</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-map~string,Morphogen~<sp/>morphogens</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+step()</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+applyCellRules()</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+applyMechanics()</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>class<sp/>Phenotype<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+vector~Vec3~<sp/>vertices</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+vector~int~<sp/>triangles</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+vector~Color~<sp/>colors</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>GenomeEvo<sp/>--&gt;<sp/>DeveloperEvo<sp/>:<sp/>defines</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>DeveloperEvo<sp/>--&gt;<sp/>Embryo<sp/>:<sp/>creates</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>DeveloperEvo<sp/>--&gt;<sp/>Phenotype<sp/>:<sp/>produces</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Embryo<sp/>--&gt;<sp/>Phenotype<sp/>:<sp/>converted<sp/>to</highlight></codeline>
+</programlisting></para>
+</sect1>
+<sect1 id="dir_5a84c54d8762f8bd605825f4a42e837c_1autotoc_md27">
+<title>Contributing Diagrams</title><para>When adding diagrams:<orderedlist>
+<listitem><para>Use descriptive filenames: <computeroutput>genomeevo_class_diagram.md</computeroutput></para>
+</listitem><listitem><para>Include both source (<computeroutput>.mmd</computeroutput>, <computeroutput>.puml</computeroutput>) and rendered (<computeroutput>.svg</computeroutput>, <computeroutput>.png</computeroutput>) versions</para>
+</listitem><listitem><para>Add a brief description in this README</para>
+</listitem><listitem><para>Keep diagrams up-to-date with code changes</para>
+</listitem></orderedlist>
+</para>
+</sect1>
+<sect1 id="dir_5a84c54d8762f8bd605825f4a42e837c_1autotoc_md28">
+<title>Status</title><para><bold>Phase 1.3</bold>: Directory created, awaiting diagram generation in later phases. </para>
+</sect1>
+    </detaileddescription>
+    <location file="docs/architecture/"/>
+  </compounddef>
+</doxygen>

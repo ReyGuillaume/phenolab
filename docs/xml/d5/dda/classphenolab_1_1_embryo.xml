@@ -1,0 +1,1045 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d5/dda/classphenolab_1_1_embryo" kind="class" language="C++" prot="public">
+    <compoundname>phenolab::Embryo</compoundname>
+    <includes refid="d4/d0b/_embryo_8h" local="no">Embryo.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="d5/dda/classphenolab_1_1_embryo_1a6812396a558a8209f61b58e4ba1ea8c3" prot="private" static="no" mutable="no">
+        <type>std::vector&lt; std::shared_ptr&lt; <ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref> &gt; &gt;</type>
+        <definition>std::vector&lt;std::shared_ptr&lt;Cell&gt; &gt; phenolab::Embryo::cells_</definition>
+        <argsstring></argsstring>
+        <name>cells_</name>
+        <qualifiedname>phenolab::Embryo::cells_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="57" column="17" bodyfile="src/core/evo/Embryo.h" bodystart="57" bodyend="-1"/>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" compoundref="d2/dfd/_embryo_8cpp" startline="368" endline="370">addCell</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1aa36d56781fbecda274c0b512716e5654" compoundref="d2/dfd/_embryo_8cpp" startline="167" endline="206">applyCellRules</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a607132e34efb1960a88ed946c03a78ca" compoundref="d2/dfd/_embryo_8cpp" startline="208" endline="276">applyMechanics</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1afae72a501de10bcf48bf95a686b078fd" compoundref="d2/dfd/_embryo_8cpp" startline="299" endline="329">checkStopConditions</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1ac9788577541c028222db48a768b95228" compoundref="d2/dfd/_embryo_8cpp" startline="397" endline="407">connectNeighbors</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a26180fda30bfcb1680bdce3807caf907" compoundref="d2/dfd/_embryo_8cpp" startline="145" endline="149">diffuseMorphogens</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1adec5b5dd64cd69549a5a32fbc731e63e" compoundref="d4/d0b/_embryo_8h" startline="31" endline="31">getCellCount</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a1b28745c0bcffb1825857ff8645d03d0" compoundref="d4/d0b/_embryo_8h" startline="30" endline="30">getCells</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" compoundref="d2/dfd/_embryo_8cpp" startline="351" endline="362">getCellsInRadius</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" compoundref="d2/dfd/_embryo_8cpp" startline="29" endline="80">initialize</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a73f741b6d27fbf4761c7b6ce4cbc1ab3" compoundref="d2/dfd/_embryo_8cpp" startline="372" endline="380">removeCell</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a4ce561a1caefbcabde5ebcb319aef16d" compoundref="d2/dfd/_embryo_8cpp" startline="157" endline="165">updateCellReceptors</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a52facc5b78c2783b27284f1cea4906db" compoundref="d2/dfd/_embryo_8cpp" startline="278" endline="297">updateNeighborhoods</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/dda/classphenolab_1_1_embryo_1a5335b023fc82a2f83707e4ac1affc768" prot="private" static="no" mutable="no">
+        <type>std::map&lt; std::string, std::unique_ptr&lt; <ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref> &gt; &gt;</type>
+        <definition>std::map&lt;std::string, std::unique_ptr&lt;Morphogen&gt; &gt; phenolab::Embryo::morphogens_</definition>
+        <argsstring></argsstring>
+        <name>morphogens_</name>
+        <qualifiedname>phenolab::Embryo::morphogens_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="60" column="14" bodyfile="src/core/evo/Embryo.h" bodystart="60" bodyend="-1"/>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a1af61cd5b5ad651e141559d96775596b" compoundref="d2/dfd/_embryo_8cpp" startline="151" endline="155">decayMorphogens</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a26180fda30bfcb1680bdce3807caf907" compoundref="d2/dfd/_embryo_8cpp" startline="145" endline="149">diffuseMorphogens</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a5dfebbb8ef8e2183b36e822306e87125" compoundref="d2/dfd/_embryo_8cpp" startline="335" endline="341">getMorphogen</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1aba9a1dd8264c37c6109c7a06b0a9a2da" compoundref="d4/d0b/_embryo_8h" startline="39" endline="39">getMorphogens</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" compoundref="d2/dfd/_embryo_8cpp" startline="29" endline="80">initialize</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a4ce561a1caefbcabde5ebcb319aef16d" compoundref="d2/dfd/_embryo_8cpp" startline="157" endline="165">updateCellReceptors</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/dda/classphenolab_1_1_embryo_1a89bde9ad3678059b5a44e36e1dd44236" prot="private" static="no" mutable="no">
+        <type><ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref></type>
+        <definition>GenomeEvo phenolab::Embryo::genome_</definition>
+        <argsstring></argsstring>
+        <name>genome_</name>
+        <qualifiedname>phenolab::Embryo::genome_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="63" column="15" bodyfile="src/core/evo/Embryo.h" bodystart="63" bodyend="-1"/>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1aa36d56781fbecda274c0b512716e5654" compoundref="d2/dfd/_embryo_8cpp" startline="167" endline="206">applyCellRules</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a607132e34efb1960a88ed946c03a78ca" compoundref="d2/dfd/_embryo_8cpp" startline="208" endline="276">applyMechanics</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a5cfc1bdd1e03f7f5cb14b914acb434cc" compoundref="d2/dfd/_embryo_8cpp" startline="124" endline="143">applyOrganizers</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1afae72a501de10bcf48bf95a686b078fd" compoundref="d2/dfd/_embryo_8cpp" startline="299" endline="329">checkStopConditions</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" compoundref="d2/dfd/_embryo_8cpp" startline="29" endline="80">initialize</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a1f549ab08ca68e372fb772afad0b9435" compoundref="d2/dfd/_embryo_8cpp" startline="382" endline="384">reset</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a52facc5b78c2783b27284f1cea4906db" compoundref="d2/dfd/_embryo_8cpp" startline="278" endline="297">updateNeighborhoods</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/dda/classphenolab_1_1_embryo_1a2e75529a0112262348997c47f419de8b" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int phenolab::Embryo::currentStep_</definition>
+        <argsstring></argsstring>
+        <name>currentStep_</name>
+        <qualifiedname>phenolab::Embryo::currentStep_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="66" column="9" bodyfile="src/core/evo/Embryo.h" bodystart="66" bodyend="-1"/>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1afae72a501de10bcf48bf95a686b078fd" compoundref="d2/dfd/_embryo_8cpp" startline="299" endline="329">checkStopConditions</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1aef951f27c11953cb095562e5fed47e09" compoundref="d2/dfd/_embryo_8cpp" startline="12" endline="18">Embryo</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a54240821ef4fb5ea53c36a84beef7108" compoundref="d2/dfd/_embryo_8cpp" startline="20" endline="27">Embryo</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1ace63ddc45a604b22cd03d10cab53270a" compoundref="d4/d0b/_embryo_8h" startline="32" endline="32">getCurrentStep</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" compoundref="d2/dfd/_embryo_8cpp" startline="29" endline="80">initialize</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" compoundref="d2/dfd/_embryo_8cpp" startline="86" endline="118">step</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/dda/classphenolab_1_1_embryo_1a437a23fec7dd9044b3ceabd61d322b70" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Embryo::currentTime_</definition>
+        <argsstring></argsstring>
+        <name>currentTime_</name>
+        <qualifiedname>phenolab::Embryo::currentTime_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="67" column="11" bodyfile="src/core/evo/Embryo.h" bodystart="67" bodyend="-1"/>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1aef951f27c11953cb095562e5fed47e09" compoundref="d2/dfd/_embryo_8cpp" startline="12" endline="18">Embryo</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a54240821ef4fb5ea53c36a84beef7108" compoundref="d2/dfd/_embryo_8cpp" startline="20" endline="27">Embryo</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a0b257ab451f849a0722d3637952d7202" compoundref="d4/d0b/_embryo_8h" startline="33" endline="33">getCurrentTime</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" compoundref="d2/dfd/_embryo_8cpp" startline="29" endline="80">initialize</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" compoundref="d2/dfd/_embryo_8cpp" startline="86" endline="118">step</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/dda/classphenolab_1_1_embryo_1ae05d311dcf1b513fc00b8a099d113740" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool phenolab::Embryo::developmentComplete_</definition>
+        <argsstring></argsstring>
+        <name>developmentComplete_</name>
+        <qualifiedname>phenolab::Embryo::developmentComplete_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="68" column="10" bodyfile="src/core/evo/Embryo.h" bodystart="68" bodyend="-1"/>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1afae72a501de10bcf48bf95a686b078fd" compoundref="d2/dfd/_embryo_8cpp" startline="299" endline="329">checkStopConditions</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1aef951f27c11953cb095562e5fed47e09" compoundref="d2/dfd/_embryo_8cpp" startline="12" endline="18">Embryo</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a54240821ef4fb5ea53c36a84beef7108" compoundref="d2/dfd/_embryo_8cpp" startline="20" endline="27">Embryo</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" compoundref="d2/dfd/_embryo_8cpp" startline="29" endline="80">initialize</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1ab030e59b98d3da7b75b984a0e2f843f8" compoundref="d4/d0b/_embryo_8h" startline="34" endline="34">isComplete</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" compoundref="d2/dfd/_embryo_8cpp" startline="86" endline="118">step</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/dda/classphenolab_1_1_embryo_1ab5dea8858081a4c2b7779ed6e144e5af" prot="private" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string phenolab::Embryo::currentStage_</definition>
+        <argsstring></argsstring>
+        <name>currentStage_</name>
+        <qualifiedname>phenolab::Embryo::currentStage_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="69" column="17" bodyfile="src/core/evo/Embryo.h" bodystart="69" bodyend="-1"/>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1afae72a501de10bcf48bf95a686b078fd" compoundref="d2/dfd/_embryo_8cpp" startline="299" endline="329">checkStopConditions</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1aef951f27c11953cb095562e5fed47e09" compoundref="d2/dfd/_embryo_8cpp" startline="12" endline="18">Embryo</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a54240821ef4fb5ea53c36a84beef7108" compoundref="d2/dfd/_embryo_8cpp" startline="20" endline="27">Embryo</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a7b684050242102c1ef27718ab112f417" compoundref="d4/d0b/_embryo_8h" startline="35" endline="35">getCurrentStage</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" compoundref="d2/dfd/_embryo_8cpp" startline="29" endline="80">initialize</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d5/dda/classphenolab_1_1_embryo_1a2db04cf3270114deb3d0f1208fa93489" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool phenolab::Embryo::paused_</definition>
+        <argsstring></argsstring>
+        <name>paused_</name>
+        <qualifiedname>phenolab::Embryo::paused_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="70" column="10" bodyfile="src/core/evo/Embryo.h" bodystart="70" bodyend="-1"/>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1aef951f27c11953cb095562e5fed47e09" compoundref="d2/dfd/_embryo_8cpp" startline="12" endline="18">Embryo</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a54240821ef4fb5ea53c36a84beef7108" compoundref="d2/dfd/_embryo_8cpp" startline="20" endline="27">Embryo</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" compoundref="d2/dfd/_embryo_8cpp" startline="29" endline="80">initialize</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1aebbd89b2a5adad8136a6b97fa415e3bf" compoundref="d4/d0b/_embryo_8h" startline="53" endline="53">isPaused</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1ad0e7d58742c341d4bbafe878b9986d61" compoundref="d4/d0b/_embryo_8h" startline="51" endline="51">pause</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1aaec8738bb416ab5bb59f3123f6bc16a6" compoundref="d4/d0b/_embryo_8h" startline="52" endline="52">resume</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" compoundref="d2/dfd/_embryo_8cpp" startline="86" endline="118">step</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1aef951f27c11953cb095562e5fed47e09" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::Embryo::Embryo</definition>
+        <argsstring>()</argsstring>
+        <name>Embryo</name>
+        <qualifiedname>phenolab::Embryo::Embryo</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="20" column="5" bodyfile="src/core/evo/Embryo.cpp" bodystart="12" bodyend="18"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1ab5dea8858081a4c2b7779ed6e144e5af" compoundref="d4/d0b/_embryo_8h" startline="69">currentStage_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2e75529a0112262348997c47f419de8b" compoundref="d4/d0b/_embryo_8h" startline="66">currentStep_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a437a23fec7dd9044b3ceabd61d322b70" compoundref="d4/d0b/_embryo_8h" startline="67">currentTime_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1ae05d311dcf1b513fc00b8a099d113740" compoundref="d4/d0b/_embryo_8h" startline="68">developmentComplete_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2db04cf3270114deb3d0f1208fa93489" compoundref="d4/d0b/_embryo_8h" startline="70">paused_</references>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1a54240821ef4fb5ea53c36a84beef7108" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::Embryo::Embryo</definition>
+        <argsstring>(const GenomeEvo &amp;genome)</argsstring>
+        <name>Embryo</name>
+        <qualifiedname>phenolab::Embryo::Embryo</qualifiedname>
+        <param>
+          <type>const <ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref> &amp;</type>
+          <declname>genome</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="21" column="14" bodyfile="src/core/evo/Embryo.cpp" bodystart="20" bodyend="27"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1ab5dea8858081a4c2b7779ed6e144e5af" compoundref="d4/d0b/_embryo_8h" startline="69">currentStage_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2e75529a0112262348997c47f419de8b" compoundref="d4/d0b/_embryo_8h" startline="66">currentStep_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a437a23fec7dd9044b3ceabd61d322b70" compoundref="d4/d0b/_embryo_8h" startline="67">currentTime_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1ae05d311dcf1b513fc00b8a099d113740" compoundref="d4/d0b/_embryo_8h" startline="68">developmentComplete_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" compoundref="d2/dfd/_embryo_8cpp" startline="29" endline="80">initialize</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2db04cf3270114deb3d0f1208fa93489" compoundref="d4/d0b/_embryo_8h" startline="70">paused_</references>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::initialize</definition>
+        <argsstring>(const GenomeEvo &amp;genome)</argsstring>
+        <name>initialize</name>
+        <qualifiedname>phenolab::Embryo::initialize</qualifiedname>
+        <param>
+          <type>const <ref refid="db/d31/classphenolab_1_1_genome_evo" kindref="compound">GenomeEvo</ref> &amp;</type>
+          <declname>genome</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="24" column="10" bodyfile="src/core/evo/Embryo.cpp" bodystart="29" bodyend="80"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a6812396a558a8209f61b58e4ba1ea8c3" compoundref="d4/d0b/_embryo_8h" startline="57">cells_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1ab5dea8858081a4c2b7779ed6e144e5af" compoundref="d4/d0b/_embryo_8h" startline="69">currentStage_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2e75529a0112262348997c47f419de8b" compoundref="d4/d0b/_embryo_8h" startline="66">currentStep_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a437a23fec7dd9044b3ceabd61d322b70" compoundref="d4/d0b/_embryo_8h" startline="67">currentTime_</references>
+        <references refid="d7/d88/structphenolab_1_1_morphogen_def_1af8eeb89ea26c3a643e6f24fd5982e0bb" compoundref="d7/d35/_genome_evo_8h" startline="59">phenolab::MorphogenDef::decay</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1ae05d311dcf1b513fc00b8a099d113740" compoundref="d4/d0b/_embryo_8h" startline="68">developmentComplete_</references>
+        <references refid="d7/d88/structphenolab_1_1_morphogen_def_1a8b8ed9b6ffd416c24d854ab73ef53ed1" compoundref="d7/d35/_genome_evo_8h" startline="58">phenolab::MorphogenDef::diffusion</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a89bde9ad3678059b5a44e36e1dd44236" compoundref="d4/d0b/_embryo_8h" startline="63">genome_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a5335b023fc82a2f83707e4ac1affc768" compoundref="d4/d0b/_embryo_8h" startline="60">morphogens_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2db04cf3270114deb3d0f1208fa93489" compoundref="d4/d0b/_embryo_8h" startline="70">paused_</references>
+        <references refid="d7/d88/structphenolab_1_1_morphogen_def_1afafb246ccaf4b82362670b09683e26c9" compoundref="d7/d35/_genome_evo_8h" startline="60">phenolab::MorphogenDef::production</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a52facc5b78c2783b27284f1cea4906db" compoundref="d2/dfd/_embryo_8cpp" startline="278" endline="297">updateNeighborhoods</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a54240821ef4fb5ea53c36a84beef7108" compoundref="d2/dfd/_embryo_8cpp" startline="20" endline="27">Embryo</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a1f549ab08ca68e372fb772afad0b9435" compoundref="d2/dfd/_embryo_8cpp" startline="382" endline="384">reset</referencedby>
+        <referencedby refid="d3/d80/test__meshgenerator__colors_8cpp_1ac86b34f7fc1e87d62fb4269a05ee2a40" compoundref="d3/d80/test__meshgenerator__colors_8cpp" startline="13" endline="36">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1a9a4e633e4fb1fd288daaf128cfdf3203" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="98" endline="120">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1a861532cc7e8e4ee98f6da8013916fe96" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="78" endline="96">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1a24729f195fb56e84491754a09886cdf8" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="85" endline="100">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1a4c019f0ddd12a982a46de4d78ac38350" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="161" endline="179">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1ac1757f8739362e608fd82b8000a91540" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="89" endline="120">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1ab328dc23945c4610382d05432a54efa8" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="122" endline="142">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1a9715a34d9daf3c854861d297733794fe" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="27" endline="55">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a07bd83c0f671501fb69949a42c31119d" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="72" endline="102">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a70b89c90343c13aa21faa5cf7c893804" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="104" endline="131">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a1e2d94c0a0256b551af43a8b649f0fc0" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="15" endline="39">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::step</definition>
+        <argsstring>(float deltaTime=1.0f)</argsstring>
+        <name>step</name>
+        <qualifiedname>phenolab::Embryo::step</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>deltaTime</declname>
+          <defval>1.0f</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="27" column="10" bodyfile="src/core/evo/Embryo.cpp" bodystart="86" bodyend="118"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1aa36d56781fbecda274c0b512716e5654" compoundref="d2/dfd/_embryo_8cpp" startline="167" endline="206">applyCellRules</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a607132e34efb1960a88ed946c03a78ca" compoundref="d2/dfd/_embryo_8cpp" startline="208" endline="276">applyMechanics</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a5cfc1bdd1e03f7f5cb14b914acb434cc" compoundref="d2/dfd/_embryo_8cpp" startline="124" endline="143">applyOrganizers</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1afae72a501de10bcf48bf95a686b078fd" compoundref="d2/dfd/_embryo_8cpp" startline="299" endline="329">checkStopConditions</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2e75529a0112262348997c47f419de8b" compoundref="d4/d0b/_embryo_8h" startline="66">currentStep_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a437a23fec7dd9044b3ceabd61d322b70" compoundref="d4/d0b/_embryo_8h" startline="67">currentTime_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a1af61cd5b5ad651e141559d96775596b" compoundref="d2/dfd/_embryo_8cpp" startline="151" endline="155">decayMorphogens</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1ae05d311dcf1b513fc00b8a099d113740" compoundref="d4/d0b/_embryo_8h" startline="68">developmentComplete_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a26180fda30bfcb1680bdce3807caf907" compoundref="d2/dfd/_embryo_8cpp" startline="145" endline="149">diffuseMorphogens</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2db04cf3270114deb3d0f1208fa93489" compoundref="d4/d0b/_embryo_8h" startline="70">paused_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a4ce561a1caefbcabde5ebcb319aef16d" compoundref="d2/dfd/_embryo_8cpp" startline="157" endline="165">updateCellReceptors</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a52facc5b78c2783b27284f1cea4906db" compoundref="d2/dfd/_embryo_8cpp" startline="278" endline="297">updateNeighborhoods</references>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1ac438e4d22b1fe9830b929203248ee8e3" compoundref="d0/d27/test__embryo__init_8cpp" startline="195" endline="217">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aebccd12b370069c5befe235f2778b264" compoundref="d0/d27/test__embryo__init_8cpp" startline="170" endline="189">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae6427a6d7bb66c05d219070d50854829" compoundref="d3/d44/test__embryo__step_8cpp" startline="395" endline="419">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a5cf298b9ca097b4fb48e45873852933c" compoundref="d3/d44/test__embryo__step_8cpp" startline="325" endline="372">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ad252af3a0e68834210934802c4cd6e38" compoundref="d3/d44/test__embryo__step_8cpp" startline="272" endline="319">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1aa41b29c3e71c4e75df620be2e302f2e2" compoundref="d3/d44/test__embryo__step_8cpp" startline="228" endline="266">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1af80b07ac8c0b6f2e4a81a8fcea0fd56b" compoundref="d3/d44/test__embryo__step_8cpp" startline="425" endline="444">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1aa2688b956f5ebf1fb4788defa0757e00" compoundref="d3/d44/test__embryo__step_8cpp" startline="378" endline="393">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae66a4d26184d4d67e529a29779e3ebba" compoundref="d3/d44/test__embryo__step_8cpp" startline="190" endline="222">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a3d0942ee08b017e3f3ba0978ad0b0867" compoundref="d3/d44/test__embryo__step_8cpp" startline="156" endline="188">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a6d09697e10502334cd3d5affc5618627" compoundref="d3/d44/test__embryo__step_8cpp" startline="64" endline="107">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae0881f01dd1b282639ccb5a42eca90e5" compoundref="d3/d44/test__embryo__step_8cpp" startline="109" endline="150">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ab17fe150624e5b8b9e3f8c7b171388d5" compoundref="d3/d44/test__embryo__step_8cpp" startline="11" endline="29">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a6f30f11a591778293675cc235a7e4a4b" compoundref="d3/d44/test__embryo__step_8cpp" startline="44" endline="58">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae278460f82b248fb4144c06ba1293ce1" compoundref="d3/d44/test__embryo__step_8cpp" startline="31" endline="42">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1ac1757f8739362e608fd82b8000a91540" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="89" endline="120">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a07bd83c0f671501fb69949a42c31119d" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="72" endline="102">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a70b89c90343c13aa21faa5cf7c893804" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="104" endline="131">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1a0a91def07eb95b629ba799138a1b697b" compoundref="db/dde/test__spatial__queries_8cpp" startline="205" endline="227">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1ad2444f708f801b1a7ebc1568e7ab366e" compoundref="db/dde/test__spatial__queries_8cpp" startline="184" endline="203">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1a1b28745c0bcffb1825857ff8645d03d0" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::vector&lt; std::shared_ptr&lt; <ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref> &gt; &gt; &amp;</type>
+        <definition>const std::vector&lt; std::shared_ptr&lt; Cell &gt; &gt; &amp; phenolab::Embryo::getCells</definition>
+        <argsstring>() const</argsstring>
+        <name>getCells</name>
+        <qualifiedname>phenolab::Embryo::getCells</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="30" column="23" bodyfile="src/core/evo/Embryo.h" bodystart="30" bodyend="30"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a6812396a558a8209f61b58e4ba1ea8c3" compoundref="d4/d0b/_embryo_8h" startline="57">cells_</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aa0d82ab15cb06a1248251d1eda85aa78" compoundref="d0/d27/test__embryo__init_8cpp" startline="52" endline="67">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aee80bdf0b7c65ebe2760ba9633b9124f" compoundref="d0/d27/test__embryo__init_8cpp" startline="69" endline="88">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1afc3e77758611a9277a47ad4c59bfaa99" compoundref="d0/d27/test__embryo__init_8cpp" startline="236" endline="250">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a5cf298b9ca097b4fb48e45873852933c" compoundref="d3/d44/test__embryo__step_8cpp" startline="325" endline="372">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1aa41b29c3e71c4e75df620be2e302f2e2" compoundref="d3/d44/test__embryo__step_8cpp" startline="228" endline="266">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae66a4d26184d4d67e529a29779e3ebba" compoundref="d3/d44/test__embryo__step_8cpp" startline="190" endline="222">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a3d0942ee08b017e3f3ba0978ad0b0867" compoundref="d3/d44/test__embryo__step_8cpp" startline="156" endline="188">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a6d09697e10502334cd3d5affc5618627" compoundref="d3/d44/test__embryo__step_8cpp" startline="64" endline="107">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae0881f01dd1b282639ccb5a42eca90e5" compoundref="d3/d44/test__embryo__step_8cpp" startline="109" endline="150">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" compoundref="db/dde/test__spatial__queries_8cpp" startline="12" endline="27">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1a0a91def07eb95b629ba799138a1b697b" compoundref="db/dde/test__spatial__queries_8cpp" startline="205" endline="227">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1ad2444f708f801b1a7ebc1568e7ab366e" compoundref="db/dde/test__spatial__queries_8cpp" startline="184" endline="203">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1adec5b5dd64cd69549a5a32fbc731e63e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int phenolab::Embryo::getCellCount</definition>
+        <argsstring>() const</argsstring>
+        <name>getCellCount</name>
+        <qualifiedname>phenolab::Embryo::getCellCount</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="31" column="9" bodyfile="src/core/evo/Embryo.h" bodystart="31" bodyend="31"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a6812396a558a8209f61b58e4ba1ea8c3" compoundref="d4/d0b/_embryo_8h" startline="57">cells_</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+        <referencedby refid="df/d0a/main_8cpp_1a0ddf1224851353fc92bfbff6f499fa97" compoundref="df/d0a/main_8cpp" startline="26" endline="375">main</referencedby>
+        <referencedby refid="d3/d8e/test__developerevo__errors_8cpp_1a0e5756ebdcfe9f8edf7a9e3e69d73819" compoundref="d3/d8e/test__developerevo__errors_8cpp" startline="121" endline="139">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1a908b54cd4a107ed0b5c0fc6b874d415b" compoundref="d0/d60/test__developerevo__init_8cpp" startline="21" endline="33">TEST</referencedby>
+        <referencedby refid="d0/d60/test__developerevo__init_8cpp_1ac5952d959eb1afd74f297f32b049f7ee" compoundref="d0/d60/test__developerevo__init_8cpp" startline="77" endline="92">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1a83643155b1654cf38d06711946011f8b" compoundref="d0/d27/test__embryo__init_8cpp" startline="223" endline="234">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aad5ab7dcac39d8a0a1d506f953f96fae" compoundref="d0/d27/test__embryo__init_8cpp" startline="20" endline="40">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1a46c9c57b3b718843d2616bcfa7c7f090" compoundref="d0/d27/test__embryo__init_8cpp" startline="124" endline="138">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aa0d82ab15cb06a1248251d1eda85aa78" compoundref="d0/d27/test__embryo__init_8cpp" startline="52" endline="67">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1ab78f8bd48f8ed9652ce4c8641a29006a" compoundref="d0/d27/test__embryo__init_8cpp" startline="42" endline="50">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aee80bdf0b7c65ebe2760ba9633b9124f" compoundref="d0/d27/test__embryo__init_8cpp" startline="69" endline="88">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1ad8bca50625ec80ecd314d0a053de6dc2" compoundref="d0/d27/test__embryo__init_8cpp" startline="153" endline="164">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1afc3e77758611a9277a47ad4c59bfaa99" compoundref="d0/d27/test__embryo__init_8cpp" startline="236" endline="250">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aebccd12b370069c5befe235f2778b264" compoundref="d0/d27/test__embryo__init_8cpp" startline="170" endline="189">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ad252af3a0e68834210934802c4cd6e38" compoundref="d3/d44/test__embryo__step_8cpp" startline="272" endline="319">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1af80b07ac8c0b6f2e4a81a8fcea0fd56b" compoundref="d3/d44/test__embryo__step_8cpp" startline="425" endline="444">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1ab7af6b26d5a4198a20af7e58c3edd3cf" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="122" endline="152">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1ac1757f8739362e608fd82b8000a91540" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="89" endline="120">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1ace63ddc45a604b22cd03d10cab53270a" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int phenolab::Embryo::getCurrentStep</definition>
+        <argsstring>() const</argsstring>
+        <name>getCurrentStep</name>
+        <qualifiedname>phenolab::Embryo::getCurrentStep</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="32" column="9" bodyfile="src/core/evo/Embryo.h" bodystart="32" bodyend="32"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2e75529a0112262348997c47f419de8b" compoundref="d4/d0b/_embryo_8h" startline="66">currentStep_</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1a9d4f1ef454e964767548273e06b3404c" compoundref="d0/d27/test__embryo__init_8cpp" startline="11" endline="18">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aad5ab7dcac39d8a0a1d506f953f96fae" compoundref="d0/d27/test__embryo__init_8cpp" startline="20" endline="40">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1a46c9c57b3b718843d2616bcfa7c7f090" compoundref="d0/d27/test__embryo__init_8cpp" startline="124" endline="138">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1ac438e4d22b1fe9830b929203248ee8e3" compoundref="d0/d27/test__embryo__init_8cpp" startline="195" endline="217">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aebccd12b370069c5befe235f2778b264" compoundref="d0/d27/test__embryo__init_8cpp" startline="170" endline="189">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1af80b07ac8c0b6f2e4a81a8fcea0fd56b" compoundref="d3/d44/test__embryo__step_8cpp" startline="425" endline="444">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1aa2688b956f5ebf1fb4788defa0757e00" compoundref="d3/d44/test__embryo__step_8cpp" startline="378" endline="393">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ab17fe150624e5b8b9e3f8c7b171388d5" compoundref="d3/d44/test__embryo__step_8cpp" startline="11" endline="29">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a6f30f11a591778293675cc235a7e4a4b" compoundref="d3/d44/test__embryo__step_8cpp" startline="44" endline="58">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae278460f82b248fb4144c06ba1293ce1" compoundref="d3/d44/test__embryo__step_8cpp" startline="31" endline="42">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1ac1757f8739362e608fd82b8000a91540" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="89" endline="120">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1a0b257ab451f849a0722d3637952d7202" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>float</type>
+        <definition>float phenolab::Embryo::getCurrentTime</definition>
+        <argsstring>() const</argsstring>
+        <name>getCurrentTime</name>
+        <qualifiedname>phenolab::Embryo::getCurrentTime</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="33" column="11" bodyfile="src/core/evo/Embryo.h" bodystart="33" bodyend="33"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a437a23fec7dd9044b3ceabd61d322b70" compoundref="d4/d0b/_embryo_8h" startline="67">currentTime_</references>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a8d74983b5bf0ad40e3e1e4f3fe38ae70" compoundref="d4/d71/_mesh_generator_8cpp" startline="39" endline="156">phenolab::MeshGenerator::generateWithMetaballs</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1a9d4f1ef454e964767548273e06b3404c" compoundref="d0/d27/test__embryo__init_8cpp" startline="11" endline="18">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aebccd12b370069c5befe235f2778b264" compoundref="d0/d27/test__embryo__init_8cpp" startline="170" endline="189">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1af80b07ac8c0b6f2e4a81a8fcea0fd56b" compoundref="d3/d44/test__embryo__step_8cpp" startline="425" endline="444">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ab17fe150624e5b8b9e3f8c7b171388d5" compoundref="d3/d44/test__embryo__step_8cpp" startline="11" endline="29">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae278460f82b248fb4144c06ba1293ce1" compoundref="d3/d44/test__embryo__step_8cpp" startline="31" endline="42">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1ab030e59b98d3da7b75b984a0e2f843f8" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::Embryo::isComplete</definition>
+        <argsstring>() const</argsstring>
+        <name>isComplete</name>
+        <qualifiedname>phenolab::Embryo::isComplete</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="34" column="10" bodyfile="src/core/evo/Embryo.h" bodystart="34" bodyend="34"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1ae05d311dcf1b513fc00b8a099d113740" compoundref="d4/d0b/_embryo_8h" startline="68">developmentComplete_</references>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1a9d4f1ef454e964767548273e06b3404c" compoundref="d0/d27/test__embryo__init_8cpp" startline="11" endline="18">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1a3c178f623e07e061f778076403712edf" compoundref="d0/d27/test__embryo__init_8cpp" startline="140" endline="151">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aebccd12b370069c5befe235f2778b264" compoundref="d0/d27/test__embryo__init_8cpp" startline="170" endline="189">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae6427a6d7bb66c05d219070d50854829" compoundref="d3/d44/test__embryo__step_8cpp" startline="395" endline="419">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1af80b07ac8c0b6f2e4a81a8fcea0fd56b" compoundref="d3/d44/test__embryo__step_8cpp" startline="425" endline="444">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1aa2688b956f5ebf1fb4788defa0757e00" compoundref="d3/d44/test__embryo__step_8cpp" startline="378" endline="393">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a6f30f11a591778293675cc235a7e4a4b" compoundref="d3/d44/test__embryo__step_8cpp" startline="44" endline="58">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1a7b684050242102c1ef27718ab112f417" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::string &amp;</type>
+        <definition>const std::string &amp; phenolab::Embryo::getCurrentStage</definition>
+        <argsstring>() const</argsstring>
+        <name>getCurrentStage</name>
+        <qualifiedname>phenolab::Embryo::getCurrentStage</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="35" column="23" bodyfile="src/core/evo/Embryo.h" bodystart="35" bodyend="35"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1ab5dea8858081a4c2b7779ed6e144e5af" compoundref="d4/d0b/_embryo_8h" startline="69">currentStage_</references>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aad5ab7dcac39d8a0a1d506f953f96fae" compoundref="d0/d27/test__embryo__init_8cpp" startline="20" endline="40">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1a46c9c57b3b718843d2616bcfa7c7f090" compoundref="d0/d27/test__embryo__init_8cpp" startline="124" endline="138">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae6427a6d7bb66c05d219070d50854829" compoundref="d3/d44/test__embryo__step_8cpp" startline="395" endline="419">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1aa2688b956f5ebf1fb4788defa0757e00" compoundref="d3/d44/test__embryo__step_8cpp" startline="378" endline="393">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1a5dfebbb8ef8e2183b36e822306e87125" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref> *</type>
+        <definition>Morphogen * phenolab::Embryo::getMorphogen</definition>
+        <argsstring>(const std::string &amp;name)</argsstring>
+        <name>getMorphogen</name>
+        <qualifiedname>phenolab::Embryo::getMorphogen</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>name</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="38" column="15" bodyfile="src/core/evo/Embryo.cpp" bodystart="335" bodyend="341"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a5335b023fc82a2f83707e4ac1affc768" compoundref="d4/d0b/_embryo_8h" startline="60">morphogens_</references>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a5cfc1bdd1e03f7f5cb14b914acb434cc" compoundref="d2/dfd/_embryo_8cpp" startline="124" endline="143">applyOrganizers</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aad5ab7dcac39d8a0a1d506f953f96fae" compoundref="d0/d27/test__embryo__init_8cpp" startline="20" endline="40">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1a46c9c57b3b718843d2616bcfa7c7f090" compoundref="d0/d27/test__embryo__init_8cpp" startline="124" endline="138">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1a499025f8beac92c05836d94e73a83f59" compoundref="d0/d27/test__embryo__init_8cpp" startline="94" endline="118">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae66a4d26184d4d67e529a29779e3ebba" compoundref="d3/d44/test__embryo__step_8cpp" startline="190" endline="222">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a3d0942ee08b017e3f3ba0978ad0b0867" compoundref="d3/d44/test__embryo__step_8cpp" startline="156" endline="188">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1a6d09697e10502334cd3d5affc5618627" compoundref="d3/d44/test__embryo__step_8cpp" startline="64" endline="107">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae0881f01dd1b282639ccb5a42eca90e5" compoundref="d3/d44/test__embryo__step_8cpp" startline="109" endline="150">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1aba9a1dd8264c37c6109c7a06b0a9a2da" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const std::map&lt; std::string, std::unique_ptr&lt; <ref refid="dd/dbc/classphenolab_1_1_morphogen" kindref="compound">Morphogen</ref> &gt; &gt; &amp;</type>
+        <definition>const std::map&lt; std::string, std::unique_ptr&lt; Morphogen &gt; &gt; &amp; phenolab::Embryo::getMorphogens</definition>
+        <argsstring>() const</argsstring>
+        <name>getMorphogens</name>
+        <qualifiedname>phenolab::Embryo::getMorphogens</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="39" column="20" bodyfile="src/core/evo/Embryo.h" bodystart="39" bodyend="39"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a5335b023fc82a2f83707e4ac1affc768" compoundref="d4/d0b/_embryo_8h" startline="60">morphogens_</references>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1abf179fb6d939663c5e56bd6263fa3228" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>std::vector&lt; std::shared_ptr&lt; <ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref> &gt; &gt;</type>
+        <definition>std::vector&lt; std::shared_ptr&lt; Cell &gt; &gt; phenolab::Embryo::getNeighbors</definition>
+        <argsstring>(const Cell &amp;cell, float radius) const</argsstring>
+        <name>getNeighbors</name>
+        <qualifiedname>phenolab::Embryo::getNeighbors</qualifiedname>
+        <param>
+          <type>const <ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref> &amp;</type>
+          <declname>cell</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>radius</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="42" column="17" bodyfile="src/core/evo/Embryo.cpp" bodystart="347" bodyend="349"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" compoundref="d2/dfd/_embryo_8cpp" startline="351" endline="362">getCellsInRadius</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a9b2bdabadefcc8a2e85d544199693af6" compoundref="dd/dcf/_cell_8h" startline="31" endline="31">phenolab::Cell::getPosition</references>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1ae88868921123d4d74765b2ec7f4fa281" compoundref="db/dde/test__spatial__queries_8cpp" startline="233" endline="254">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1af5ca58bae13cfdebe5200db64ec57fc7" compoundref="db/dde/test__spatial__queries_8cpp" startline="73" endline="91">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1a2ba63e353852dc18a35f9700c3d7414e" compoundref="db/dde/test__spatial__queries_8cpp" startline="48" endline="71">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1a30e550d6896a67fcbd140d1937c8c31e" compoundref="db/dde/test__spatial__queries_8cpp" startline="12" endline="27">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1aba5ef245f6690b7da3e2cbbdb0254407" compoundref="db/dde/test__spatial__queries_8cpp" startline="29" endline="46">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>std::vector&lt; std::shared_ptr&lt; <ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref> &gt; &gt;</type>
+        <definition>std::vector&lt; std::shared_ptr&lt; Cell &gt; &gt; phenolab::Embryo::getCellsInRadius</definition>
+        <argsstring>(const Vec3 &amp;position, float radius) const</argsstring>
+        <name>getCellsInRadius</name>
+        <qualifiedname>phenolab::Embryo::getCellsInRadius</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>position</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>radius</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="43" column="17" bodyfile="src/core/evo/Embryo.cpp" bodystart="351" bodyend="362"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a6812396a558a8209f61b58e4ba1ea8c3" compoundref="d4/d0b/_embryo_8h" startline="57">cells_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1ad99ef353ad50d4e63f126caf5046adcf" compoundref="d2/dfd/_embryo_8cpp" startline="390" endline="395">distance</references>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a5cfc1bdd1e03f7f5cb14b914acb434cc" compoundref="d2/dfd/_embryo_8cpp" startline="124" endline="143">applyOrganizers</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1abf179fb6d939663c5e56bd6263fa3228" compoundref="d2/dfd/_embryo_8cpp" startline="347" endline="349">getNeighbors</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1ac05a6b74b697c8f52e6e92f757ba0bb8" compoundref="db/dde/test__spatial__queries_8cpp" startline="153" endline="178">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1a7cf373967080887d920084925f76b52a" compoundref="db/dde/test__spatial__queries_8cpp" startline="134" endline="151">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1ad3179432b3b63922b2c6c610231f11b2" compoundref="db/dde/test__spatial__queries_8cpp" startline="118" endline="132">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1aa163fd2a26c556489c29c42e4b5aa5dd" compoundref="db/dde/test__spatial__queries_8cpp" startline="97" endline="116">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1a92b15841ca5e522d108603839855d645" compoundref="db/dde/test__spatial__queries_8cpp" startline="288" endline="309">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1a19d104e3b59402730875eea467344fc1" compoundref="db/dde/test__spatial__queries_8cpp" startline="256" endline="282">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::addCell</definition>
+        <argsstring>(std::shared_ptr&lt; Cell &gt; cell)</argsstring>
+        <name>addCell</name>
+        <qualifiedname>phenolab::Embryo::addCell</qualifiedname>
+        <param>
+          <type>std::shared_ptr&lt; <ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref> &gt;</type>
+          <declname>cell</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="46" column="10" bodyfile="src/core/evo/Embryo.cpp" bodystart="368" bodyend="370"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a6812396a558a8209f61b58e4ba1ea8c3" compoundref="d4/d0b/_embryo_8h" startline="57">cells_</references>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1a83643155b1654cf38d06711946011f8b" compoundref="d0/d27/test__embryo__init_8cpp" startline="223" endline="234">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae6427a6d7bb66c05d219070d50854829" compoundref="d3/d44/test__embryo__step_8cpp" startline="395" endline="419">TEST</referencedby>
+        <referencedby refid="d3/d80/test__meshgenerator__colors_8cpp_1a2bb263a5e34f77810759843b00f3853e" compoundref="d3/d80/test__meshgenerator__colors_8cpp" startline="84" endline="120">TEST</referencedby>
+        <referencedby refid="d3/d80/test__meshgenerator__colors_8cpp_1a168be2327b01be1de51a4f4b9fe75113" compoundref="d3/d80/test__meshgenerator__colors_8cpp" startline="122" endline="150">TEST</referencedby>
+        <referencedby refid="d3/d80/test__meshgenerator__colors_8cpp_1add448c1bf2fd550382d4bee930d03648" compoundref="d3/d80/test__meshgenerator__colors_8cpp" startline="38" endline="82">TEST</referencedby>
+        <referencedby refid="d3/d80/test__meshgenerator__colors_8cpp_1a2b3532d5acf2fb2f9ee174420bf78529" compoundref="d3/d80/test__meshgenerator__colors_8cpp" startline="152" endline="179">TEST</referencedby>
+        <referencedby refid="d2/d24/test__meshgenerator__complex_8cpp_1ab7af6b26d5a4198a20af7e58c3edd3cf" compoundref="d2/d24/test__meshgenerator__complex_8cpp" startline="122" endline="152">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1aafbdf5ddb1693ee53c3d31f1b7ec3b99" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="14" endline="42">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1a3a683c03b5ddedbe7a9863a009cd044e" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="102" endline="159">TEST</referencedby>
+        <referencedby refid="dd/dc9/test__meshgenerator__normals_8cpp_1abfeed0901df0047ca6a51cad9653a69f" compoundref="dd/dc9/test__meshgenerator__normals_8cpp" startline="44" endline="83">TEST</referencedby>
+        <referencedby refid="dc/da8/test__meshgenerator__simple_8cpp_1a8a445e146a799004df334e8ea27f387c" compoundref="dc/da8/test__meshgenerator__simple_8cpp" startline="57" endline="87">TEST</referencedby>
+        <referencedby refid="d3/d6e/test__phenotype__integration_8cpp_1a7c15bee944915fc67c8c6f2deecd4fb1" compoundref="d3/d6e/test__phenotype__integration_8cpp" startline="41" endline="70">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1ae88868921123d4d74765b2ec7f4fa281" compoundref="db/dde/test__spatial__queries_8cpp" startline="233" endline="254">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1ac05a6b74b697c8f52e6e92f757ba0bb8" compoundref="db/dde/test__spatial__queries_8cpp" startline="153" endline="178">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1a7cf373967080887d920084925f76b52a" compoundref="db/dde/test__spatial__queries_8cpp" startline="134" endline="151">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1ad3179432b3b63922b2c6c610231f11b2" compoundref="db/dde/test__spatial__queries_8cpp" startline="118" endline="132">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1aa163fd2a26c556489c29c42e4b5aa5dd" compoundref="db/dde/test__spatial__queries_8cpp" startline="97" endline="116">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1af5ca58bae13cfdebe5200db64ec57fc7" compoundref="db/dde/test__spatial__queries_8cpp" startline="73" endline="91">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1a2ba63e353852dc18a35f9700c3d7414e" compoundref="db/dde/test__spatial__queries_8cpp" startline="48" endline="71">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1aba5ef245f6690b7da3e2cbbdb0254407" compoundref="db/dde/test__spatial__queries_8cpp" startline="29" endline="46">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1a92b15841ca5e522d108603839855d645" compoundref="db/dde/test__spatial__queries_8cpp" startline="288" endline="309">TEST</referencedby>
+        <referencedby refid="db/dde/test__spatial__queries_8cpp_1a19d104e3b59402730875eea467344fc1" compoundref="db/dde/test__spatial__queries_8cpp" startline="256" endline="282">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1a73f741b6d27fbf4761c7b6ce4cbc1ab3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::removeCell</definition>
+        <argsstring>(int cellId)</argsstring>
+        <name>removeCell</name>
+        <qualifiedname>phenolab::Embryo::removeCell</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>cellId</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="47" column="10" bodyfile="src/core/evo/Embryo.cpp" bodystart="372" bodyend="380"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a6812396a558a8209f61b58e4ba1ea8c3" compoundref="d4/d0b/_embryo_8h" startline="57">cells_</references>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1afc3e77758611a9277a47ad4c59bfaa99" compoundref="d0/d27/test__embryo__init_8cpp" startline="236" endline="250">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1a1f549ab08ca68e372fb772afad0b9435" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::reset</definition>
+        <argsstring>()</argsstring>
+        <name>reset</name>
+        <qualifiedname>phenolab::Embryo::reset</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="50" column="10" bodyfile="src/core/evo/Embryo.cpp" bodystart="382" bodyend="384"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a89bde9ad3678059b5a44e36e1dd44236" compoundref="d4/d0b/_embryo_8h" startline="63">genome_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" compoundref="d2/dfd/_embryo_8cpp" startline="29" endline="80">initialize</references>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1aebccd12b370069c5befe235f2778b264" compoundref="d0/d27/test__embryo__init_8cpp" startline="170" endline="189">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1ad0e7d58742c341d4bbafe878b9986d61" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::pause</definition>
+        <argsstring>()</argsstring>
+        <name>pause</name>
+        <qualifiedname>phenolab::Embryo::pause</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="51" column="10" bodyfile="src/core/evo/Embryo.h" bodystart="51" bodyend="51"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2db04cf3270114deb3d0f1208fa93489" compoundref="d4/d0b/_embryo_8h" startline="70">paused_</references>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1ac438e4d22b1fe9830b929203248ee8e3" compoundref="d0/d27/test__embryo__init_8cpp" startline="195" endline="217">TEST</referencedby>
+        <referencedby refid="d3/d44/test__embryo__step_8cpp_1ae278460f82b248fb4144c06ba1293ce1" compoundref="d3/d44/test__embryo__step_8cpp" startline="31" endline="42">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1aaec8738bb416ab5bb59f3123f6bc16a6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::resume</definition>
+        <argsstring>()</argsstring>
+        <name>resume</name>
+        <qualifiedname>phenolab::Embryo::resume</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="52" column="10" bodyfile="src/core/evo/Embryo.h" bodystart="52" bodyend="52"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2db04cf3270114deb3d0f1208fa93489" compoundref="d4/d0b/_embryo_8h" startline="70">paused_</references>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1ac438e4d22b1fe9830b929203248ee8e3" compoundref="d0/d27/test__embryo__init_8cpp" startline="195" endline="217">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1aebbd89b2a5adad8136a6b97fa415e3bf" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::Embryo::isPaused</definition>
+        <argsstring>() const</argsstring>
+        <name>isPaused</name>
+        <qualifiedname>phenolab::Embryo::isPaused</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="53" column="10" bodyfile="src/core/evo/Embryo.h" bodystart="53" bodyend="53"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2db04cf3270114deb3d0f1208fa93489" compoundref="d4/d0b/_embryo_8h" startline="70">paused_</references>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1a9d4f1ef454e964767548273e06b3404c" compoundref="d0/d27/test__embryo__init_8cpp" startline="11" endline="18">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1a3c178f623e07e061f778076403712edf" compoundref="d0/d27/test__embryo__init_8cpp" startline="140" endline="151">TEST</referencedby>
+        <referencedby refid="d0/d27/test__embryo__init_8cpp_1ac438e4d22b1fe9830b929203248ee8e3" compoundref="d0/d27/test__embryo__init_8cpp" startline="195" endline="217">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1a5cfc1bdd1e03f7f5cb14b914acb434cc" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::applyOrganizers</definition>
+        <argsstring>(float deltaTime)</argsstring>
+        <name>applyOrganizers</name>
+        <qualifiedname>phenolab::Embryo::applyOrganizers</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>deltaTime</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="73" column="10" bodyfile="src/core/evo/Embryo.cpp" bodystart="124" bodyend="143"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a89bde9ad3678059b5a44e36e1dd44236" compoundref="d4/d0b/_embryo_8h" startline="63">genome_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" compoundref="d2/dfd/_embryo_8cpp" startline="351" endline="362">getCellsInRadius</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a5dfebbb8ef8e2183b36e822306e87125" compoundref="d2/dfd/_embryo_8cpp" startline="335" endline="341">getMorphogen</references>
+        <references refid="dd/dbc/classphenolab_1_1_morphogen_1addcbbaa35f88e260d07a6365e5761695" compoundref="df/db0/_morphogen_8cpp" startline="92" endline="96">phenolab::Morphogen::produceAt</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1acdf48963d1e44c785ffe3d5cd1d93c56a6091f77137cf4570917f3f4d30585bb1" compoundref="d7/d35/_genome_evo_8h" startline="70">phenolab::Organizer::SINK</references>
+        <references refid="dd/dc9/structphenolab_1_1_organizer_1acdf48963d1e44c785ffe3d5cd1d93c56ae60b4854b44ccfb2d92aa6f035171bb4" compoundref="d7/d35/_genome_evo_8h" startline="70">phenolab::Organizer::SOURCE</references>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" compoundref="d2/dfd/_embryo_8cpp" startline="86" endline="118">step</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1a26180fda30bfcb1680bdce3807caf907" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::diffuseMorphogens</definition>
+        <argsstring>(float deltaTime)</argsstring>
+        <name>diffuseMorphogens</name>
+        <qualifiedname>phenolab::Embryo::diffuseMorphogens</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>deltaTime</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="74" column="10" bodyfile="src/core/evo/Embryo.cpp" bodystart="145" bodyend="149"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a6812396a558a8209f61b58e4ba1ea8c3" compoundref="d4/d0b/_embryo_8h" startline="57">cells_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a5335b023fc82a2f83707e4ac1affc768" compoundref="d4/d0b/_embryo_8h" startline="60">morphogens_</references>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" compoundref="d2/dfd/_embryo_8cpp" startline="86" endline="118">step</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1a1af61cd5b5ad651e141559d96775596b" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::decayMorphogens</definition>
+        <argsstring>(float deltaTime)</argsstring>
+        <name>decayMorphogens</name>
+        <qualifiedname>phenolab::Embryo::decayMorphogens</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>deltaTime</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="75" column="10" bodyfile="src/core/evo/Embryo.cpp" bodystart="151" bodyend="155"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a5335b023fc82a2f83707e4ac1affc768" compoundref="d4/d0b/_embryo_8h" startline="60">morphogens_</references>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" compoundref="d2/dfd/_embryo_8cpp" startline="86" endline="118">step</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1a4ce561a1caefbcabde5ebcb319aef16d" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::updateCellReceptors</definition>
+        <argsstring>()</argsstring>
+        <name>updateCellReceptors</name>
+        <qualifiedname>phenolab::Embryo::updateCellReceptors</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="76" column="10" bodyfile="src/core/evo/Embryo.cpp" bodystart="157" bodyend="165"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a6812396a558a8209f61b58e4ba1ea8c3" compoundref="d4/d0b/_embryo_8h" startline="57">cells_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a5335b023fc82a2f83707e4ac1affc768" compoundref="d4/d0b/_embryo_8h" startline="60">morphogens_</references>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" compoundref="d2/dfd/_embryo_8cpp" startline="86" endline="118">step</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1aa36d56781fbecda274c0b512716e5654" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::applyCellRules</definition>
+        <argsstring>()</argsstring>
+        <name>applyCellRules</name>
+        <qualifiedname>phenolab::Embryo::applyCellRules</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="77" column="10" bodyfile="src/core/evo/Embryo.cpp" bodystart="167" bodyend="206"/>
+        <references refid="d7/d05/structphenolab_1_1_polarity_rule_1a880ea4e7ffb887ec587502a895dbd42a" compoundref="d7/d35/_genome_evo_8h" startline="122">phenolab::PolarityRule::axis</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a6812396a558a8209f61b58e4ba1ea8c3" compoundref="d4/d0b/_embryo_8h" startline="57">cells_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a89bde9ad3678059b5a44e36e1dd44236" compoundref="d4/d0b/_embryo_8h" startline="63">genome_</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" compoundref="d7/d35/_genome_evo_8h" startline="86">phenolab::ProliferationRule::morphogen</references>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" compoundref="d2/dfd/_embryo_8cpp" startline="86" endline="118">step</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1a607132e34efb1960a88ed946c03a78ca" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::applyMechanics</definition>
+        <argsstring>(float deltaTime)</argsstring>
+        <name>applyMechanics</name>
+        <qualifiedname>phenolab::Embryo::applyMechanics</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>deltaTime</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="78" column="10" bodyfile="src/core/evo/Embryo.cpp" bodystart="208" bodyend="276"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a6812396a558a8209f61b58e4ba1ea8c3" compoundref="d4/d0b/_embryo_8h" startline="57">cells_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a89bde9ad3678059b5a44e36e1dd44236" compoundref="d4/d0b/_embryo_8h" startline="63">genome_</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" compoundref="d2/dfd/_embryo_8cpp" startline="86" endline="118">step</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1a52facc5b78c2783b27284f1cea4906db" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::updateNeighborhoods</definition>
+        <argsstring>()</argsstring>
+        <name>updateNeighborhoods</name>
+        <qualifiedname>phenolab::Embryo::updateNeighborhoods</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="79" column="10" bodyfile="src/core/evo/Embryo.cpp" bodystart="278" bodyend="297"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a6812396a558a8209f61b58e4ba1ea8c3" compoundref="d4/d0b/_embryo_8h" startline="57">cells_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1ad99ef353ad50d4e63f126caf5046adcf" compoundref="d2/dfd/_embryo_8cpp" startline="390" endline="395">distance</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a89bde9ad3678059b5a44e36e1dd44236" compoundref="d4/d0b/_embryo_8h" startline="63">genome_</references>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" compoundref="d2/dfd/_embryo_8cpp" startline="29" endline="80">initialize</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" compoundref="d2/dfd/_embryo_8cpp" startline="86" endline="118">step</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1afae72a501de10bcf48bf95a686b078fd" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::checkStopConditions</definition>
+        <argsstring>()</argsstring>
+        <name>checkStopConditions</name>
+        <qualifiedname>phenolab::Embryo::checkStopConditions</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="80" column="10" bodyfile="src/core/evo/Embryo.cpp" bodystart="299" bodyend="329"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a6812396a558a8209f61b58e4ba1ea8c3" compoundref="d4/d0b/_embryo_8h" startline="57">cells_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1ab5dea8858081a4c2b7779ed6e144e5af" compoundref="d4/d0b/_embryo_8h" startline="69">currentStage_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a2e75529a0112262348997c47f419de8b" compoundref="d4/d0b/_embryo_8h" startline="66">currentStep_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1ae05d311dcf1b513fc00b8a099d113740" compoundref="d4/d0b/_embryo_8h" startline="68">developmentComplete_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a89bde9ad3678059b5a44e36e1dd44236" compoundref="d4/d0b/_embryo_8h" startline="63">genome_</references>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" compoundref="d2/dfd/_embryo_8cpp" startline="86" endline="118">step</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1ad99ef353ad50d4e63f126caf5046adcf" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float phenolab::Embryo::distance</definition>
+        <argsstring>(const Vec3 &amp;a, const Vec3 &amp;b) const</argsstring>
+        <name>distance</name>
+        <qualifiedname>phenolab::Embryo::distance</qualifiedname>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>a</declname>
+        </param>
+        <param>
+          <type>const <ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref> &amp;</type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="83" column="11" bodyfile="src/core/evo/Embryo.cpp" bodystart="390" bodyend="395"/>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1ac9788577541c028222db48a768b95228" compoundref="d2/dfd/_embryo_8cpp" startline="397" endline="407">connectNeighbors</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" compoundref="d2/dfd/_embryo_8cpp" startline="351" endline="362">getCellsInRadius</referencedby>
+        <referencedby refid="d5/dda/classphenolab_1_1_embryo_1a52facc5b78c2783b27284f1cea4906db" compoundref="d2/dfd/_embryo_8cpp" startline="278" endline="297">updateNeighborhoods</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d5/dda/classphenolab_1_1_embryo_1ac9788577541c028222db48a768b95228" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::Embryo::connectNeighbors</definition>
+        <argsstring>(std::shared_ptr&lt; Cell &gt; cell, float connectionRadius)</argsstring>
+        <name>connectNeighbors</name>
+        <qualifiedname>phenolab::Embryo::connectNeighbors</qualifiedname>
+        <param>
+          <type>std::shared_ptr&lt; <ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref> &gt;</type>
+          <declname>cell</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>connectionRadius</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/Embryo.h" line="84" column="10" bodyfile="src/core/evo/Embryo.cpp" bodystart="397" bodyend="407"/>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1a6812396a558a8209f61b58e4ba1ea8c3" compoundref="d4/d0b/_embryo_8h" startline="57">cells_</references>
+        <references refid="d5/dda/classphenolab_1_1_embryo_1ad99ef353ad50d4e63f126caf5046adcf" compoundref="d2/dfd/_embryo_8cpp" startline="390" endline="395">distance</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="4">
+        <label>phenolab::Axes</label>
+        <link refid="d5/db1/structphenolab_1_1_axes"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>AP</edgelabel>
+          <edgelabel>DV</edgelabel>
+          <edgelabel>LR</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>phenolab::Axis</label>
+        <link refid="d3/d66/structphenolab_1_1_axis"/>
+        <childnode refid="6" relation="usage">
+          <edgelabel>direction</edgelabel>
+          <edgelabel>source</edgelabel>
+        </childnode>
+      </node>
+      <node id="7">
+        <label>phenolab::CellRules</label>
+        <link refid="d9/d32/structphenolab_1_1_cell_rules"/>
+        <childnode refid="8" relation="usage">
+          <edgelabel>proliferation</edgelabel>
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>polarity</edgelabel>
+        </childnode>
+      </node>
+      <node id="1">
+        <label>phenolab::Embryo</label>
+        <link refid="d5/dda/classphenolab_1_1_embryo"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>genome_</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>phenolab::GenomeEvo</label>
+        <link refid="db/d31/classphenolab_1_1_genome_evo"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>meta</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>axes</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>cellRules</edgelabel>
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>mechanics</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>render</edgelabel>
+        </childnode>
+      </node>
+      <node id="10">
+        <label>phenolab::Mechanics</label>
+        <link refid="d4/dd8/structphenolab_1_1_mechanics"/>
+        <childnode refid="6" relation="usage">
+          <edgelabel>gravity</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>phenolab::MetaData</label>
+        <link refid="d7/db7/structphenolab_1_1_meta_data"/>
+      </node>
+      <node id="9">
+        <label>phenolab::PolarityRule</label>
+        <link refid="d7/d05/structphenolab_1_1_polarity_rule"/>
+      </node>
+      <node id="8">
+        <label>phenolab::ProliferationRule</label>
+        <link refid="d1/d0e/structphenolab_1_1_proliferation_rule"/>
+      </node>
+      <node id="11">
+        <label>phenolab::RenderParams</label>
+        <link refid="d3/dc0/structphenolab_1_1_render_params"/>
+      </node>
+      <node id="6">
+        <label>phenolab::Vec3</label>
+        <link refid="d1/d74/structphenolab_1_1_vec3"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/core/evo/Embryo.h" line="17" column="1" bodyfile="src/core/evo/Embryo.h" bodystart="17" bodyend="85"/>
+    <listofallmembers>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a2c0642450277c335d17780cdeb66687c" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>addCell</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1aa36d56781fbecda274c0b512716e5654" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>applyCellRules</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a607132e34efb1960a88ed946c03a78ca" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>applyMechanics</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a5cfc1bdd1e03f7f5cb14b914acb434cc" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>applyOrganizers</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a6812396a558a8209f61b58e4ba1ea8c3" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>cells_</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1afae72a501de10bcf48bf95a686b078fd" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>checkStopConditions</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1ac9788577541c028222db48a768b95228" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>connectNeighbors</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1ab5dea8858081a4c2b7779ed6e144e5af" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>currentStage_</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a2e75529a0112262348997c47f419de8b" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>currentStep_</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a437a23fec7dd9044b3ceabd61d322b70" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>currentTime_</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a1af61cd5b5ad651e141559d96775596b" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>decayMorphogens</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1ae05d311dcf1b513fc00b8a099d113740" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>developmentComplete_</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a26180fda30bfcb1680bdce3807caf907" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>diffuseMorphogens</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1ad99ef353ad50d4e63f126caf5046adcf" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>distance</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1aef951f27c11953cb095562e5fed47e09" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>Embryo</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a54240821ef4fb5ea53c36a84beef7108" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>Embryo</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a89bde9ad3678059b5a44e36e1dd44236" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>genome_</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1adec5b5dd64cd69549a5a32fbc731e63e" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>getCellCount</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a1b28745c0bcffb1825857ff8645d03d0" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>getCells</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a0da259a4b934cc2284367720ff4cb392" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>getCellsInRadius</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a7b684050242102c1ef27718ab112f417" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>getCurrentStage</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1ace63ddc45a604b22cd03d10cab53270a" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>getCurrentStep</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a0b257ab451f849a0722d3637952d7202" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>getCurrentTime</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a5dfebbb8ef8e2183b36e822306e87125" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>getMorphogen</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1aba9a1dd8264c37c6109c7a06b0a9a2da" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>getMorphogens</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1abf179fb6d939663c5e56bd6263fa3228" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>getNeighbors</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1af5b65c6385e349312c64164480034df0" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>initialize</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1ab030e59b98d3da7b75b984a0e2f843f8" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>isComplete</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1aebbd89b2a5adad8136a6b97fa415e3bf" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>isPaused</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a5335b023fc82a2f83707e4ac1affc768" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>morphogens_</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1ad0e7d58742c341d4bbafe878b9986d61" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>pause</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a2db04cf3270114deb3d0f1208fa93489" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>paused_</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a73f741b6d27fbf4761c7b6ce4cbc1ab3" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>removeCell</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a1f549ab08ca68e372fb772afad0b9435" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>reset</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1aaec8738bb416ab5bb59f3123f6bc16a6" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>resume</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1af4d57391445584a1db1ec73c708f88c6" prot="public" virt="non-virtual"><scope>phenolab::Embryo</scope><name>step</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a4ce561a1caefbcabde5ebcb319aef16d" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>updateCellReceptors</name></member>
+      <member refid="d5/dda/classphenolab_1_1_embryo_1a52facc5b78c2783b27284f1cea4906db" prot="private" virt="non-virtual"><scope>phenolab::Embryo</scope><name>updateNeighborhoods</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

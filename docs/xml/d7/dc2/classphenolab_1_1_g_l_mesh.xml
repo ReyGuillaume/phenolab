@@ -1,0 +1,542 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d7/dc2/classphenolab_1_1_g_l_mesh" kind="class" language="C++" prot="public">
+    <compoundname>phenolab::GLMesh</compoundname>
+    <includes refid="dc/d5e/_g_l_mesh_8h" local="no">GLMesh.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="d7/dc2/classphenolab_1_1_g_l_mesh_1abad795e0f68a05d81526044961bb1c04" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t phenolab::GLMesh::vao_</definition>
+        <argsstring></argsstring>
+        <name>vao_</name>
+        <qualifiedname>phenolab::GLMesh::vao_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="124" column="14" bodyfile="src/renderer/GLMesh.h" bodystart="124" bodyend="-1"/>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a65c4608b6474f0ca2e54a3c64901ffef" compoundref="d4/db4/_g_l_mesh_8cpp" startline="151" endline="157">bind</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a204cb8d0f43dff8b04a2260fd6fa6f06" compoundref="d4/db4/_g_l_mesh_8cpp" startline="180" endline="195">cleanup</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a1597a02a3d14f0d495dea77aa17792d8" compoundref="d4/db4/_g_l_mesh_8cpp" startline="163" endline="178">draw</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" compoundref="d4/db4/_g_l_mesh_8cpp" startline="16" endline="23">GLMesh</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a24858dc8ecad000f32a4ba52052e9d74" compoundref="d4/db4/_g_l_mesh_8cpp" startline="35" endline="48">GLMesh</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b0c093e95fe2bd55978252fbc5a0605" compoundref="dc/d5e/_g_l_mesh_8h" startline="95" endline="95">isUploaded</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a290883a68030cafbda0869297991d7bf" compoundref="d4/db4/_g_l_mesh_8cpp" startline="50" endline="70">operator=</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a6e97e7f78725be9b9ee3fd54d7dacf90" compoundref="d4/db4/_g_l_mesh_8cpp" startline="72" endline="124">upload</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b5947c55ad9cf0fc7c72df0003c86fb" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t phenolab::GLMesh::vbo_</definition>
+        <argsstring></argsstring>
+        <name>vbo_</name>
+        <qualifiedname>phenolab::GLMesh::vbo_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="125" column="14" bodyfile="src/renderer/GLMesh.h" bodystart="125" bodyend="-1"/>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a204cb8d0f43dff8b04a2260fd6fa6f06" compoundref="d4/db4/_g_l_mesh_8cpp" startline="180" endline="195">cleanup</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" compoundref="d4/db4/_g_l_mesh_8cpp" startline="16" endline="23">GLMesh</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a24858dc8ecad000f32a4ba52052e9d74" compoundref="d4/db4/_g_l_mesh_8cpp" startline="35" endline="48">GLMesh</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a290883a68030cafbda0869297991d7bf" compoundref="d4/db4/_g_l_mesh_8cpp" startline="50" endline="70">operator=</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a6e97e7f78725be9b9ee3fd54d7dacf90" compoundref="d4/db4/_g_l_mesh_8cpp" startline="72" endline="124">upload</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a148adda44b0b6634066df737a7f9fcb9" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t phenolab::GLMesh::ebo_</definition>
+        <argsstring></argsstring>
+        <name>ebo_</name>
+        <qualifiedname>phenolab::GLMesh::ebo_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="126" column="14" bodyfile="src/renderer/GLMesh.h" bodystart="126" bodyend="-1"/>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a204cb8d0f43dff8b04a2260fd6fa6f06" compoundref="d4/db4/_g_l_mesh_8cpp" startline="180" endline="195">cleanup</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" compoundref="d4/db4/_g_l_mesh_8cpp" startline="16" endline="23">GLMesh</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a24858dc8ecad000f32a4ba52052e9d74" compoundref="d4/db4/_g_l_mesh_8cpp" startline="35" endline="48">GLMesh</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a290883a68030cafbda0869297991d7bf" compoundref="d4/db4/_g_l_mesh_8cpp" startline="50" endline="70">operator=</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a6e97e7f78725be9b9ee3fd54d7dacf90" compoundref="d4/db4/_g_l_mesh_8cpp" startline="72" endline="124">upload</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d7/dc2/classphenolab_1_1_g_l_mesh_1af433196c1ff7aa8cf886a1b0c92f0d37" prot="private" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t phenolab::GLMesh::vertexCount_</definition>
+        <argsstring></argsstring>
+        <name>vertexCount_</name>
+        <qualifiedname>phenolab::GLMesh::vertexCount_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="127" column="12" bodyfile="src/renderer/GLMesh.h" bodystart="127" bodyend="-1"/>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a204cb8d0f43dff8b04a2260fd6fa6f06" compoundref="d4/db4/_g_l_mesh_8cpp" startline="180" endline="195">cleanup</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4511be66094ab666443404140826bcfb" compoundref="dc/d5e/_g_l_mesh_8h" startline="100" endline="100">getVertexCount</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" compoundref="d4/db4/_g_l_mesh_8cpp" startline="16" endline="23">GLMesh</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a24858dc8ecad000f32a4ba52052e9d74" compoundref="d4/db4/_g_l_mesh_8cpp" startline="35" endline="48">GLMesh</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a290883a68030cafbda0869297991d7bf" compoundref="d4/db4/_g_l_mesh_8cpp" startline="50" endline="70">operator=</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a6e97e7f78725be9b9ee3fd54d7dacf90" compoundref="d4/db4/_g_l_mesh_8cpp" startline="72" endline="124">upload</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d7/dc2/classphenolab_1_1_g_l_mesh_1ad1ce593594e19b105e8901bc03d76977" prot="private" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t phenolab::GLMesh::indexCount_</definition>
+        <argsstring></argsstring>
+        <name>indexCount_</name>
+        <qualifiedname>phenolab::GLMesh::indexCount_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="128" column="12" bodyfile="src/renderer/GLMesh.h" bodystart="128" bodyend="-1"/>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a204cb8d0f43dff8b04a2260fd6fa6f06" compoundref="d4/db4/_g_l_mesh_8cpp" startline="180" endline="195">cleanup</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a1597a02a3d14f0d495dea77aa17792d8" compoundref="d4/db4/_g_l_mesh_8cpp" startline="163" endline="178">draw</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ac558a698d7a406b015cb7081b4a4cabb" compoundref="dc/d5e/_g_l_mesh_8h" startline="105" endline="105">getIndexCount</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" compoundref="d4/db4/_g_l_mesh_8cpp" startline="16" endline="23">GLMesh</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a24858dc8ecad000f32a4ba52052e9d74" compoundref="d4/db4/_g_l_mesh_8cpp" startline="35" endline="48">GLMesh</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a290883a68030cafbda0869297991d7bf" compoundref="d4/db4/_g_l_mesh_8cpp" startline="50" endline="70">operator=</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a6e97e7f78725be9b9ee3fd54d7dacf90" compoundref="d4/db4/_g_l_mesh_8cpp" startline="72" endline="124">upload</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::GLMesh::GLMesh</definition>
+        <argsstring>()</argsstring>
+        <name>GLMesh</name>
+        <qualifiedname>phenolab::GLMesh::GLMesh</qualifiedname>
+        <briefdescription>
+<para>Constructeur par défaut (buffers non initialisés). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="36" column="5" bodyfile="src/renderer/GLMesh.cpp" bodystart="16" bodyend="23"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a148adda44b0b6634066df737a7f9fcb9" compoundref="dc/d5e/_g_l_mesh_8h" startline="126">ebo_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ad1ce593594e19b105e8901bc03d76977" compoundref="dc/d5e/_g_l_mesh_8h" startline="128">indexCount_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1abad795e0f68a05d81526044961bb1c04" compoundref="dc/d5e/_g_l_mesh_8h" startline="124">vao_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b5947c55ad9cf0fc7c72df0003c86fb" compoundref="dc/d5e/_g_l_mesh_8h" startline="125">vbo_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1af433196c1ff7aa8cf886a1b0c92f0d37" compoundref="dc/d5e/_g_l_mesh_8h" startline="127">vertexCount_</references>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a9a20f7127fe8fbf7117c3e549881f8fe">GLMesh</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1aed9477eb46c4ebb433135f27a5bf1d44" compoundref="d4/db4/_g_l_mesh_8cpp" startline="25" endline="29">GLMesh</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a24858dc8ecad000f32a4ba52052e9d74" compoundref="d4/db4/_g_l_mesh_8cpp" startline="35" endline="48">GLMesh</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4a0971e240ead6f0bb9bd5da8a22bbb7">operator=</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a290883a68030cafbda0869297991d7bf" compoundref="d4/db4/_g_l_mesh_8cpp" startline="50" endline="70">operator=</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1aed9477eb46c4ebb433135f27a5bf1d44" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::GLMesh::GLMesh</definition>
+        <argsstring>(const std::vector&lt; Vertex &gt; &amp;vertices, const std::vector&lt; uint32_t &gt; &amp;indices)</argsstring>
+        <name>GLMesh</name>
+        <qualifiedname>phenolab::GLMesh::GLMesh</qualifiedname>
+        <param>
+          <type>const std::vector&lt; <ref refid="db/d56/structphenolab_1_1_vertex" kindref="compound">Vertex</ref> &gt; &amp;</type>
+          <declname>vertices</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; uint32_t &gt; &amp;</type>
+          <declname>indices</declname>
+        </param>
+        <briefdescription>
+<para>Constructeur avec données de géométrie. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>vertices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Vertices interleaved (position, normal, color, material) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>indices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Indices de triangles </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="44" column="5" bodyfile="src/renderer/GLMesh.cpp" bodystart="25" bodyend="29"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" compoundref="d4/db4/_g_l_mesh_8cpp" startline="16" endline="23">GLMesh</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a6e97e7f78725be9b9ee3fd54d7dacf90" compoundref="d4/db4/_g_l_mesh_8cpp" startline="72" endline="124">upload</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a071bde45def8fd4836240dc83cfbd864" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::GLMesh::~GLMesh</definition>
+        <argsstring>()</argsstring>
+        <name>~GLMesh</name>
+        <qualifiedname>phenolab::GLMesh::~GLMesh</qualifiedname>
+        <briefdescription>
+<para>Destructeur - libère automatiquement les buffers OpenGL. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="49" column="5" bodyfile="src/renderer/GLMesh.cpp" bodystart="31" bodyend="33"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a204cb8d0f43dff8b04a2260fd6fa6f06" compoundref="d4/db4/_g_l_mesh_8cpp" startline="180" endline="195">cleanup</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a9a20f7127fe8fbf7117c3e549881f8fe" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::GLMesh::GLMesh</definition>
+        <argsstring>(const GLMesh &amp;)=delete</argsstring>
+        <name>GLMesh</name>
+        <qualifiedname>phenolab::GLMesh::GLMesh</qualifiedname>
+        <param>
+          <type>const GLMesh &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="52" column="5"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" compoundref="d4/db4/_g_l_mesh_8cpp" startline="16" endline="23">GLMesh</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a4a0971e240ead6f0bb9bd5da8a22bbb7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" kindref="member">GLMesh</ref> &amp;</type>
+        <definition>GLMesh &amp; phenolab::GLMesh::operator=</definition>
+        <argsstring>(const GLMesh &amp;)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>phenolab::GLMesh::operator=</qualifiedname>
+        <param>
+          <type>const <ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" kindref="member">GLMesh</ref> &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="53" column="12"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" compoundref="d4/db4/_g_l_mesh_8cpp" startline="16" endline="23">GLMesh</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a24858dc8ecad000f32a4ba52052e9d74" prot="public" static="no" const="no" explicit="no" inline="no" noexcept="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::GLMesh::GLMesh</definition>
+        <argsstring>(GLMesh &amp;&amp;other) noexcept</argsstring>
+        <name>GLMesh</name>
+        <qualifiedname>phenolab::GLMesh::GLMesh</qualifiedname>
+        <param>
+          <type>GLMesh &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="56" column="5" bodyfile="src/renderer/GLMesh.cpp" bodystart="35" bodyend="48"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a148adda44b0b6634066df737a7f9fcb9" compoundref="dc/d5e/_g_l_mesh_8h" startline="126">ebo_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" compoundref="d4/db4/_g_l_mesh_8cpp" startline="16" endline="23">GLMesh</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ad1ce593594e19b105e8901bc03d76977" compoundref="dc/d5e/_g_l_mesh_8h" startline="128">indexCount_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1abad795e0f68a05d81526044961bb1c04" compoundref="dc/d5e/_g_l_mesh_8h" startline="124">vao_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b5947c55ad9cf0fc7c72df0003c86fb" compoundref="dc/d5e/_g_l_mesh_8h" startline="125">vbo_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1af433196c1ff7aa8cf886a1b0c92f0d37" compoundref="dc/d5e/_g_l_mesh_8h" startline="127">vertexCount_</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a290883a68030cafbda0869297991d7bf" prot="public" static="no" const="no" explicit="no" inline="no" noexcept="yes" virt="non-virtual">
+        <type><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" kindref="member">GLMesh</ref> &amp;</type>
+        <definition>GLMesh &amp; phenolab::GLMesh::operator=</definition>
+        <argsstring>(GLMesh &amp;&amp;other) noexcept</argsstring>
+        <name>operator=</name>
+        <qualifiedname>phenolab::GLMesh::operator=</qualifiedname>
+        <param>
+          <type><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" kindref="member">GLMesh</ref> &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="57" column="12" bodyfile="src/renderer/GLMesh.cpp" bodystart="50" bodyend="70"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a204cb8d0f43dff8b04a2260fd6fa6f06" compoundref="d4/db4/_g_l_mesh_8cpp" startline="180" endline="195">cleanup</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a148adda44b0b6634066df737a7f9fcb9" compoundref="dc/d5e/_g_l_mesh_8h" startline="126">ebo_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" compoundref="d4/db4/_g_l_mesh_8cpp" startline="16" endline="23">GLMesh</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ad1ce593594e19b105e8901bc03d76977" compoundref="dc/d5e/_g_l_mesh_8h" startline="128">indexCount_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1abad795e0f68a05d81526044961bb1c04" compoundref="dc/d5e/_g_l_mesh_8h" startline="124">vao_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b5947c55ad9cf0fc7c72df0003c86fb" compoundref="dc/d5e/_g_l_mesh_8h" startline="125">vbo_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1af433196c1ff7aa8cf886a1b0c92f0d37" compoundref="dc/d5e/_g_l_mesh_8h" startline="127">vertexCount_</references>
+      </memberdef>
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a6e97e7f78725be9b9ee3fd54d7dacf90" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::GLMesh::upload</definition>
+        <argsstring>(const std::vector&lt; Vertex &gt; &amp;vertices, const std::vector&lt; uint32_t &gt; &amp;indices)</argsstring>
+        <name>upload</name>
+        <qualifiedname>phenolab::GLMesh::upload</qualifiedname>
+        <param>
+          <type>const std::vector&lt; <ref refid="db/d56/structphenolab_1_1_vertex" kindref="compound">Vertex</ref> &gt; &amp;</type>
+          <declname>vertices</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; uint32_t &gt; &amp;</type>
+          <declname>indices</declname>
+        </param>
+        <briefdescription>
+<para>Upload les données vers le GPU. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Crée les buffers OpenGL (VAO, VBO, EBO) et configure les vertex attributes. Peut être appelé plusieurs fois pour mettre à jour la géométrie.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>vertices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Vertices interleaved </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>indices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Indices de triangles </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="68" column="10" bodyfile="src/renderer/GLMesh.cpp" bodystart="72" bodyend="124"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a148adda44b0b6634066df737a7f9fcb9" compoundref="dc/d5e/_g_l_mesh_8h" startline="126">ebo_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ad1ce593594e19b105e8901bc03d76977" compoundref="dc/d5e/_g_l_mesh_8h" startline="128">indexCount_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4e575bf81afaccdb34a442cf44f00d0c" compoundref="d4/db4/_g_l_mesh_8cpp" startline="126" endline="149">setupVertexAttributes</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1abad795e0f68a05d81526044961bb1c04" compoundref="dc/d5e/_g_l_mesh_8h" startline="124">vao_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b5947c55ad9cf0fc7c72df0003c86fb" compoundref="dc/d5e/_g_l_mesh_8h" startline="125">vbo_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1af433196c1ff7aa8cf886a1b0c92f0d37" compoundref="dc/d5e/_g_l_mesh_8h" startline="127">vertexCount_</references>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1aed9477eb46c4ebb433135f27a5bf1d44" compoundref="d4/db4/_g_l_mesh_8cpp" startline="25" endline="29">GLMesh</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1aada4fb16d0b342d697c8f74b87ff6ef4" compoundref="d3/d78/test__glmesh_8cpp" startline="179" endline="190">TEST_F</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1a9fea1216a9079525ee4e98a58222feb4" compoundref="d3/d78/test__glmesh_8cpp" startline="193" endline="216">TEST_F</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1aec677495772a1fc09b8c56a141bdd8d5" compoundref="d3/d78/test__glmesh_8cpp" startline="63" endline="89">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a65c4608b6474f0ca2e54a3c64901ffef" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::GLMesh::bind</definition>
+        <argsstring>() const</argsstring>
+        <name>bind</name>
+        <qualifiedname>phenolab::GLMesh::bind</qualifiedname>
+        <briefdescription>
+<para>Bind le VAO pour le rendu. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>À appeler avant <ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a1597a02a3d14f0d495dea77aa17792d8" kindref="member">draw()</ref> pour activer ce mesh. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="75" column="10" bodyfile="src/renderer/GLMesh.cpp" bodystart="151" bodyend="157"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1abad795e0f68a05d81526044961bb1c04" compoundref="dc/d5e/_g_l_mesh_8h" startline="124">vao_</references>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a1b2496dd2dc01c2e4d68f85d85634229" compoundref="d0/db8/_viewport3_d_8cpp" startline="320" endline="380">PhenoLab::Viewport3D::drawTestCube</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1ae0bf95597e463f377e15d8ff0384918b" compoundref="d3/d78/test__glmesh_8cpp" startline="116" endline="148">TEST_F</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1a14ed1af2a679df0fce7af425ee51b541" compoundref="d3/d78/test__glmesh_8cpp" startline="92" endline="113">TEST_F</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1a7b6a2d47a5335289fb9995a73f90737d" compoundref="d3/d78/test__glmesh_8cpp" startline="219" endline="251">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a0d66519089ef39a1ee49242a76f2cdb9" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::GLMesh::unbind</definition>
+        <argsstring>() const</argsstring>
+        <name>unbind</name>
+        <qualifiedname>phenolab::GLMesh::unbind</qualifiedname>
+        <briefdescription>
+<para>Unbind le VAO. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Optionnel, mais recommandé pour éviter les modifications accidentelles. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="82" column="10" bodyfile="src/renderer/GLMesh.cpp" bodystart="159" bodyend="161"/>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1ae0bf95597e463f377e15d8ff0384918b" compoundref="d3/d78/test__glmesh_8cpp" startline="116" endline="148">TEST_F</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1a14ed1af2a679df0fce7af425ee51b541" compoundref="d3/d78/test__glmesh_8cpp" startline="92" endline="113">TEST_F</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1a7b6a2d47a5335289fb9995a73f90737d" compoundref="d3/d78/test__glmesh_8cpp" startline="219" endline="251">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a1597a02a3d14f0d495dea77aa17792d8" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::GLMesh::draw</definition>
+        <argsstring>() const</argsstring>
+        <name>draw</name>
+        <qualifiedname>phenolab::GLMesh::draw</qualifiedname>
+        <briefdescription>
+<para>Dessine le mesh. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Utilise glDrawElements avec les indices. Le VAO doit être bindé avant l&apos;appel (via <ref refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a65c4608b6474f0ca2e54a3c64901ffef" kindref="member">bind()</ref>). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="90" column="10" bodyfile="src/renderer/GLMesh.cpp" bodystart="163" bodyend="178"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ad1ce593594e19b105e8901bc03d76977" compoundref="dc/d5e/_g_l_mesh_8h" startline="128">indexCount_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1abad795e0f68a05d81526044961bb1c04" compoundref="dc/d5e/_g_l_mesh_8h" startline="124">vao_</references>
+        <referencedby refid="d6/daf/class_pheno_lab_1_1_viewport3_d_1a1b2496dd2dc01c2e4d68f85d85634229" compoundref="d0/db8/_viewport3_d_8cpp" startline="320" endline="380">PhenoLab::Viewport3D::drawTestCube</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1a14ed1af2a679df0fce7af425ee51b541" compoundref="d3/d78/test__glmesh_8cpp" startline="92" endline="113">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b0c093e95fe2bd55978252fbc5a0605" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool phenolab::GLMesh::isUploaded</definition>
+        <argsstring>() const</argsstring>
+        <name>isUploaded</name>
+        <qualifiedname>phenolab::GLMesh::isUploaded</qualifiedname>
+        <briefdescription>
+<para>Vérifie si le mesh a des données uploadées. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="95" column="10" bodyfile="src/renderer/GLMesh.h" bodystart="95" bodyend="95"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1abad795e0f68a05d81526044961bb1c04" compoundref="dc/d5e/_g_l_mesh_8h" startline="124">vao_</references>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1aada4fb16d0b342d697c8f74b87ff6ef4" compoundref="d3/d78/test__glmesh_8cpp" startline="179" endline="190">TEST_F</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1ae8bf71dcd453adf4fd3fe2a2b5da792b" compoundref="d3/d78/test__glmesh_8cpp" startline="151" endline="176">TEST_F</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1aec677495772a1fc09b8c56a141bdd8d5" compoundref="d3/d78/test__glmesh_8cpp" startline="63" endline="89">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a4d7ed696e1a2e235fb4dc08ea841d641" compoundref="d2/df3/test__meshbuilder_8cpp" startline="61" endline="103">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1aa01dbddc1e8a7c0fd670a0ce4c4aed47" compoundref="d2/df3/test__meshbuilder_8cpp" startline="106" endline="151">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a0abb39c7ad7d098f346bb10b62a7938f" compoundref="d2/df3/test__meshbuilder_8cpp" startline="249" endline="258">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1aab56d1ebfd5c0bc2eba68b064cbedba9" compoundref="d2/df3/test__meshbuilder_8cpp" startline="261" endline="284">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a57873815d5a657de2bc33cf64108f0fe" compoundref="d2/df3/test__meshbuilder_8cpp" startline="306" endline="346">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a4511be66094ab666443404140826bcfb" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t phenolab::GLMesh::getVertexCount</definition>
+        <argsstring>() const</argsstring>
+        <name>getVertexCount</name>
+        <qualifiedname>phenolab::GLMesh::getVertexCount</qualifiedname>
+        <briefdescription>
+<para>Récupère le nombre de vertices. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="100" column="12" bodyfile="src/renderer/GLMesh.h" bodystart="100" bodyend="100"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1af433196c1ff7aa8cf886a1b0c92f0d37" compoundref="dc/d5e/_g_l_mesh_8h" startline="127">vertexCount_</references>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1aada4fb16d0b342d697c8f74b87ff6ef4" compoundref="d3/d78/test__glmesh_8cpp" startline="179" endline="190">TEST_F</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1ae8bf71dcd453adf4fd3fe2a2b5da792b" compoundref="d3/d78/test__glmesh_8cpp" startline="151" endline="176">TEST_F</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1a9fea1216a9079525ee4e98a58222feb4" compoundref="d3/d78/test__glmesh_8cpp" startline="193" endline="216">TEST_F</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1aec677495772a1fc09b8c56a141bdd8d5" compoundref="d3/d78/test__glmesh_8cpp" startline="63" endline="89">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a4d7ed696e1a2e235fb4dc08ea841d641" compoundref="d2/df3/test__meshbuilder_8cpp" startline="61" endline="103">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1aa01dbddc1e8a7c0fd670a0ce4c4aed47" compoundref="d2/df3/test__meshbuilder_8cpp" startline="106" endline="151">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a0abb39c7ad7d098f346bb10b62a7938f" compoundref="d2/df3/test__meshbuilder_8cpp" startline="249" endline="258">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1aab56d1ebfd5c0bc2eba68b064cbedba9" compoundref="d2/df3/test__meshbuilder_8cpp" startline="261" endline="284">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a57873815d5a657de2bc33cf64108f0fe" compoundref="d2/df3/test__meshbuilder_8cpp" startline="306" endline="346">TEST_F</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1ac558a698d7a406b015cb7081b4a4cabb" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t phenolab::GLMesh::getIndexCount</definition>
+        <argsstring>() const</argsstring>
+        <name>getIndexCount</name>
+        <qualifiedname>phenolab::GLMesh::getIndexCount</qualifiedname>
+        <briefdescription>
+<para>Récupère le nombre d&apos;indices (= nb triangles × 3). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="105" column="12" bodyfile="src/renderer/GLMesh.h" bodystart="105" bodyend="105"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ad1ce593594e19b105e8901bc03d76977" compoundref="dc/d5e/_g_l_mesh_8h" startline="128">indexCount_</references>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1aada4fb16d0b342d697c8f74b87ff6ef4" compoundref="d3/d78/test__glmesh_8cpp" startline="179" endline="190">TEST_F</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1a9fea1216a9079525ee4e98a58222feb4" compoundref="d3/d78/test__glmesh_8cpp" startline="193" endline="216">TEST_F</referencedby>
+        <referencedby refid="d3/d78/test__glmesh_8cpp_1aec677495772a1fc09b8c56a141bdd8d5" compoundref="d3/d78/test__glmesh_8cpp" startline="63" endline="89">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a4d7ed696e1a2e235fb4dc08ea841d641" compoundref="d2/df3/test__meshbuilder_8cpp" startline="61" endline="103">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1aa01dbddc1e8a7c0fd670a0ce4c4aed47" compoundref="d2/df3/test__meshbuilder_8cpp" startline="106" endline="151">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1a0abb39c7ad7d098f346bb10b62a7938f" compoundref="d2/df3/test__meshbuilder_8cpp" startline="249" endline="258">TEST_F</referencedby>
+        <referencedby refid="d2/df3/test__meshbuilder_8cpp_1aab56d1ebfd5c0bc2eba68b064cbedba9" compoundref="d2/df3/test__meshbuilder_8cpp" startline="261" endline="284">TEST_F</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a204cb8d0f43dff8b04a2260fd6fa6f06" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::GLMesh::cleanup</definition>
+        <argsstring>()</argsstring>
+        <name>cleanup</name>
+        <qualifiedname>phenolab::GLMesh::cleanup</qualifiedname>
+        <briefdescription>
+<para>Libère les buffers OpenGL. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="111" column="10" bodyfile="src/renderer/GLMesh.cpp" bodystart="180" bodyend="195"/>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a148adda44b0b6634066df737a7f9fcb9" compoundref="dc/d5e/_g_l_mesh_8h" startline="126">ebo_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ad1ce593594e19b105e8901bc03d76977" compoundref="dc/d5e/_g_l_mesh_8h" startline="128">indexCount_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1abad795e0f68a05d81526044961bb1c04" compoundref="dc/d5e/_g_l_mesh_8h" startline="124">vao_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b5947c55ad9cf0fc7c72df0003c86fb" compoundref="dc/d5e/_g_l_mesh_8h" startline="125">vbo_</references>
+        <references refid="d7/dc2/classphenolab_1_1_g_l_mesh_1af433196c1ff7aa8cf886a1b0c92f0d37" compoundref="dc/d5e/_g_l_mesh_8h" startline="127">vertexCount_</references>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a290883a68030cafbda0869297991d7bf" compoundref="d4/db4/_g_l_mesh_8cpp" startline="50" endline="70">operator=</referencedby>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a071bde45def8fd4836240dc83cfbd864" compoundref="d4/db4/_g_l_mesh_8cpp" startline="31" endline="33">~GLMesh</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="d7/dc2/classphenolab_1_1_g_l_mesh_1a4e575bf81afaccdb34a442cf44f00d0c" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void phenolab::GLMesh::setupVertexAttributes</definition>
+        <argsstring>()</argsstring>
+        <name>setupVertexAttributes</name>
+        <qualifiedname>phenolab::GLMesh::setupVertexAttributes</qualifiedname>
+        <briefdescription>
+<para>Configure les vertex attributes (layout). </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Définit comment OpenGL doit interpréter le VBO :<itemizedlist>
+<listitem><para>Attribute 0 : position (3 floats)</para>
+</listitem><listitem><para>Attribute 1 : normal (3 floats)</para>
+</listitem><listitem><para>Attribute 2 : color (3 floats)</para>
+</listitem><listitem><para>Attribute 3 : material (2 floats) </para>
+</listitem></itemizedlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/renderer/GLMesh.h" line="122" column="10" bodyfile="src/renderer/GLMesh.cpp" bodystart="126" bodyend="149"/>
+        <referencedby refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a6e97e7f78725be9b9ee3fd54d7dacf90" compoundref="d4/db4/_g_l_mesh_8cpp" startline="72" endline="124">upload</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Classe encapsulant les buffers OpenGL (VAO/VBO/EBO). </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Gère l&apos;upload, le binding et le rendu de géométrie 3D. Utilise un layout interleaved pour optimiser les performances GPU. </para>
+    </detaileddescription>
+    <location file="src/renderer/GLMesh.h" line="31" column="1" bodyfile="src/renderer/GLMesh.h" bodystart="31" bodyend="129"/>
+    <listofallmembers>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a65c4608b6474f0ca2e54a3c64901ffef" prot="public" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>bind</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a204cb8d0f43dff8b04a2260fd6fa6f06" prot="private" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>cleanup</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a1597a02a3d14f0d495dea77aa17792d8" prot="public" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>draw</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a148adda44b0b6634066df737a7f9fcb9" prot="private" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>ebo_</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ac558a698d7a406b015cb7081b4a4cabb" prot="public" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>getIndexCount</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4511be66094ab666443404140826bcfb" prot="public" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>getVertexCount</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a8c25821d1e4e1e87d359a565fc2e1ea6" prot="public" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>GLMesh</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1aed9477eb46c4ebb433135f27a5bf1d44" prot="public" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>GLMesh</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a9a20f7127fe8fbf7117c3e549881f8fe" prot="public" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>GLMesh</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a24858dc8ecad000f32a4ba52052e9d74" prot="public" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>GLMesh</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1ad1ce593594e19b105e8901bc03d76977" prot="private" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>indexCount_</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b0c093e95fe2bd55978252fbc5a0605" prot="public" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>isUploaded</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4a0971e240ead6f0bb9bd5da8a22bbb7" prot="public" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>operator=</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a290883a68030cafbda0869297991d7bf" prot="public" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>operator=</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a4e575bf81afaccdb34a442cf44f00d0c" prot="private" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>setupVertexAttributes</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a0d66519089ef39a1ee49242a76f2cdb9" prot="public" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>unbind</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a6e97e7f78725be9b9ee3fd54d7dacf90" prot="public" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>upload</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1abad795e0f68a05d81526044961bb1c04" prot="private" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>vao_</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a3b5947c55ad9cf0fc7c72df0003c86fb" prot="private" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>vbo_</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1af433196c1ff7aa8cf886a1b0c92f0d37" prot="private" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>vertexCount_</name></member>
+      <member refid="d7/dc2/classphenolab_1_1_g_l_mesh_1a071bde45def8fd4836240dc83cfbd864" prot="public" virt="non-virtual"><scope>phenolab::GLMesh</scope><name>~GLMesh</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

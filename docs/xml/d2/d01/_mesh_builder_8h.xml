@@ -1,0 +1,245 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d2/d01/_mesh_builder_8h" kind="file" language="C++">
+    <compoundname>MeshBuilder.h</compoundname>
+    <includes refid="dc/d5e/_g_l_mesh_8h" local="yes">renderer/GLMesh.h</includes>
+    <includes refid="db/df6/_phenotype_8h" local="yes">core/Phenotype.h</includes>
+    <includes local="no">iostream</includes>
+    <includes local="no">cmath</includes>
+    <includes local="no">limits</includes>
+    <includedby refid="d7/d17/_mesh_builder_8cpp" local="yes">src/renderer/MeshBuilder.cpp</includedby>
+    <includedby refid="de/d1d/_simulation_controller_8cpp" local="yes">src/ui/SimulationController.cpp</includedby>
+    <includedby refid="d0/db8/_viewport3_d_8cpp" local="yes">src/ui/Viewport3D.cpp</includedby>
+    <includedby refid="db/da7/_viewport3_d_8h" local="yes">src/ui/Viewport3D.h</includedby>
+    <includedby refid="d3/d6e/test__phenotype__integration_8cpp" local="yes">tests/biology/test_phenotype_integration.cpp</includedby>
+    <includedby refid="d2/df3/test__meshbuilder_8cpp" local="yes">tests/renderer/test_meshbuilder.cpp</includedby>
+    <includedby refid="d4/d28/test__viewport3d_8cpp" local="yes">tests/ui/test_viewport3d.cpp</includedby>
+    <incdepgraph>
+      <node id="6">
+        <label>core/BasicTypes.h</label>
+        <link refid="d5/ddc/_basic_types_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>core/Phenotype.h</label>
+        <link refid="db/df6/_phenotype_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>renderer/GLMesh.h</label>
+        <link refid="dc/d5e/_g_l_mesh_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/renderer/MeshBuilder.h</label>
+        <link refid="d2/d01/_mesh_builder_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>array</label>
+      </node>
+      <node id="8">
+        <label>cmath</label>
+      </node>
+      <node id="4">
+        <label>cstdint</label>
+      </node>
+      <node id="9">
+        <label>iostream</label>
+      </node>
+      <node id="10">
+        <label>limits</label>
+      </node>
+      <node id="3">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="6">
+        <label>src/main.cpp</label>
+        <link refid="df/d0a/main_8cpp"/>
+      </node>
+      <node id="2">
+        <label>src/renderer/MeshBuilder.cpp</label>
+        <link refid="d7/d17/_mesh_builder_8cpp"/>
+      </node>
+      <node id="1">
+        <label>src/renderer/MeshBuilder.h</label>
+        <link refid="d2/d01/_mesh_builder_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>src/ui/SimulationController.cpp</label>
+        <link refid="de/d1d/_simulation_controller_8cpp"/>
+      </node>
+      <node id="4">
+        <label>src/ui/Viewport3D.cpp</label>
+        <link refid="d0/db8/_viewport3_d_8cpp"/>
+      </node>
+      <node id="5">
+        <label>src/ui/Viewport3D.h</label>
+        <link refid="db/da7/_viewport3_d_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>tests/biology/test_phenotype_integration.cpp</label>
+        <link refid="d3/d6e/test__phenotype__integration_8cpp"/>
+      </node>
+      <node id="7">
+        <label>tests/renderer/test_camera_imgui_integration.cpp</label>
+        <link refid="d0/d10/test__camera__imgui__integration_8cpp"/>
+      </node>
+      <node id="12">
+        <label>tests/renderer/test_meshbuilder.cpp</label>
+        <link refid="d2/df3/test__meshbuilder_8cpp"/>
+      </node>
+      <node id="8">
+        <label>tests/renderer/test_mvp_matrices.cpp</label>
+        <link refid="da/d79/test__mvp__matrices_8cpp"/>
+      </node>
+      <node id="9">
+        <label>tests/renderer/test_picking.cpp</label>
+        <link refid="df/d04/test__picking_8cpp"/>
+      </node>
+      <node id="10">
+        <label>tests/ui/test_viewport3d.cpp</label>
+        <link refid="d4/d28/test__viewport3d_8cpp"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="dc/d50/structphenolab_1_1_bounding_box" prot="public">phenolab::BoundingBox</innerclass>
+    <innerclass refid="d9/d26/classphenolab_1_1_mesh_builder" prot="public">phenolab::MeshBuilder</innerclass>
+    <innernamespace refid="d3/df1/namespace_pheno_lab">PhenoLab</innernamespace>
+    <innernamespace refid="df/d73/namespacephenolab">phenolab</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="dc/d5e/_g_l_mesh_8h" kindref="compound">renderer/GLMesh.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="db/df6/_phenotype_8h" kindref="compound">core/Phenotype.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;iostream&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;cmath&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;limits&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Forward<sp/>declaration<sp/>du<sp/>namespace<sp/>PhenoLab</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref><sp/>{</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">Phenotype</ref>;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref><sp/>{</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19" refid="dc/d50/structphenolab_1_1_bounding_box" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a83408c1bcb010aa983bc2b978e4c35af" kindref="member">BoundingBox</ref><sp/>{</highlight></codeline>
+<codeline lineno="20" refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" kindref="member">minX</ref>,<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" kindref="member">minY</ref>,<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" kindref="member">minZ</ref>;</highlight></codeline>
+<codeline lineno="21" refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" kindref="member">maxX</ref>,<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" kindref="member">maxY</ref>,<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" kindref="member">maxZ</ref>;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="dc/d50/structphenolab_1_1_bounding_box_1a83408c1bcb010aa983bc2b978e4c35af" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a83408c1bcb010aa983bc2b978e4c35af" kindref="member">BoundingBox</ref>()</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" kindref="member">minX</ref>(std::numeric_limits&lt;float&gt;::max())</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" kindref="member">minY</ref>(std::numeric_limits&lt;float&gt;::max())</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" kindref="member">minZ</ref>(std::numeric_limits&lt;float&gt;::max())</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" kindref="member">maxX</ref>(std::numeric_limits&lt;float&gt;::lowest())</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" kindref="member">maxY</ref>(std::numeric_limits&lt;float&gt;::lowest())</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" kindref="member">maxZ</ref>(std::numeric_limits&lt;float&gt;::lowest())</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/>{}</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="dc/d50/structphenolab_1_1_bounding_box_1a30d64c438be1a11c83f77a3eeedddcdb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a30d64c438be1a11c83f77a3eeedddcdb" kindref="member">extend</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>x,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>y,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>z)<sp/>{</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" kindref="member">minX</ref><sp/>=<sp/>std::min(<ref refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" kindref="member">minX</ref>,<sp/>x);</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" kindref="member">minY</ref><sp/>=<sp/>std::min(<ref refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" kindref="member">minY</ref>,<sp/>y);</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" kindref="member">minZ</ref><sp/>=<sp/>std::min(<ref refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" kindref="member">minZ</ref>,<sp/>z);</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" kindref="member">maxX</ref><sp/>=<sp/>std::max(<ref refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" kindref="member">maxX</ref>,<sp/>x);</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" kindref="member">maxY</ref><sp/>=<sp/>std::max(<ref refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" kindref="member">maxY</ref>,<sp/>y);</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" kindref="member">maxZ</ref><sp/>=<sp/>std::max(<ref refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" kindref="member">maxZ</ref>,<sp/>z);</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="dc/d50/structphenolab_1_1_bounding_box_1aed798942d8c247edad11a18e821d7653" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1aed798942d8c247edad11a18e821d7653" kindref="member">getCenter</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal">&amp;<sp/>x,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">&amp;<sp/>y,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">&amp;<sp/>z)</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>x<sp/>=<sp/>(<ref refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" kindref="member">minX</ref><sp/>+<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" kindref="member">maxX</ref>)<sp/>*<sp/>0.5f;</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>y<sp/>=<sp/>(<ref refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" kindref="member">minY</ref><sp/>+<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" kindref="member">maxY</ref>)<sp/>*<sp/>0.5f;</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>z<sp/>=<sp/>(<ref refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" kindref="member">minZ</ref><sp/>+<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" kindref="member">maxZ</ref>)<sp/>*<sp/>0.5f;</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="dc/d50/structphenolab_1_1_bounding_box_1a348063d700b4de632241a7cd3295e519" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a348063d700b4de632241a7cd3295e519" kindref="member">getRadius</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>cx,<sp/>cy,<sp/>cz;</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1aed798942d8c247edad11a18e821d7653" kindref="member">getCenter</ref>(cx,<sp/>cy,<sp/>cz);</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>dx<sp/>=<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" kindref="member">maxX</ref><sp/>-<sp/>cx;</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>dy<sp/>=<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" kindref="member">maxY</ref><sp/>-<sp/>cy;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>dz<sp/>=<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" kindref="member">maxZ</ref><sp/>-<sp/>cz;</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>std::sqrt(dx*dx<sp/>+<sp/>dy*dy<sp/>+<sp/>dz*dz);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="dc/d50/structphenolab_1_1_bounding_box_1ae9ca02569b5a845e49498f27945e268d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1ae9ca02569b5a845e49498f27945e268d" kindref="member">isValid</ref>()</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1aafc20b25464722602ea384e6371f607e" kindref="member">minX</ref><sp/>&lt;=<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1abe9e577c32f46dc70cdc91abef2073bc" kindref="member">maxX</ref><sp/>&amp;&amp;<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1aa8da11d9bd3f61a7c0ee2ed2435c7756" kindref="member">minY</ref><sp/>&lt;=<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a54299903be61787adf5c659530ce2d27" kindref="member">maxY</ref><sp/>&amp;&amp;<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1ab3d682a7a4479627621ff880a2b8c204" kindref="member">minZ</ref><sp/>&lt;=<sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box_1a81991737da1b4c4033f91410acd0e4a8" kindref="member">maxZ</ref>;</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="71"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="d9/d26/classphenolab_1_1_mesh_builder" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="d9/d26/classphenolab_1_1_mesh_builder" kindref="compound">MeshBuilder</ref><sp/>{</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="d7/dc2/classphenolab_1_1_g_l_mesh" kindref="compound">GLMesh</ref><sp/><ref refid="d9/d26/classphenolab_1_1_mesh_builder_1a17c50d521c6485e19962872eecc60a23" kindref="member">buildFromPhenotype</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref>&amp;<sp/>phenotype);</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d9/d26/classphenolab_1_1_mesh_builder_1a6e5da7f8db798c09bced46c1865464e7" kindref="member">convertPhenotypeToVertices</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref>&amp;<sp/>phenotype,</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::vector&lt;Vertex&gt;&amp;<sp/>outVertices,</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::vector&lt;uint32_t&gt;&amp;<sp/>outIndices);</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box" kindref="compound">BoundingBox</ref><sp/><ref refid="d9/d26/classphenolab_1_1_mesh_builder_1a8887055ad31702596b809f65e8ce9ee1" kindref="member">calculateBoundingBox</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref>&amp;<sp/>phenotype);</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d9/d26/classphenolab_1_1_mesh_builder_1a5c9435e66af29dc5708d0dd417c62094" kindref="member">validate</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="d1/d3b/class_pheno_lab_1_1_phenotype" kindref="compound">PhenoLab::Phenotype</ref>&amp;<sp/>phenotype);</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d9/d26/classphenolab_1_1_mesh_builder_1a28560bb2d19c4dca0ad4168330653b95" kindref="member">isNormalValid</ref>(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>nx,<sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>ny,<sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>nz,<sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>tolerance<sp/>=<sp/>0.01);</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="d9/d26/classphenolab_1_1_mesh_builder_1a140d2ca6526e3cc83d4331825925be93" kindref="member">isFinite</ref>(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>value);</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="d9/d26/classphenolab_1_1_mesh_builder_1a33794cbe4d0597658693ab8cc0582bf6" kindref="member">logStatistics</ref>(</highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>vertexCount,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>indexCount,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="dc/d50/structphenolab_1_1_bounding_box" kindref="compound">BoundingBox</ref>&amp;<sp/>bbox);</highlight></codeline>
+<codeline lineno="152"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>phenolab</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/renderer/MeshBuilder.h"/>
+  </compounddef>
+</doxygen>

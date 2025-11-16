@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d3/d86/test__genome_8cpp" kind="file" language="C++">
+    <compoundname>test_genome.cpp</compoundname>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">//<sp/>test_genome.cpp<sp/>-<sp/>DEPRECATED<sp/>-<sp/>Ancien<sp/>système<sp/>de<sp/>génome<sp/>supprimé</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Ce<sp/>fichier<sp/>est<sp/>désactivé<sp/>dans<sp/>le<sp/>cadre<sp/>de<sp/>la<sp/>migration<sp/>vers<sp/>le<sp/>système<sp/>Evo-Devo</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Phase<sp/>1.1<sp/>-<sp/>TODO.md</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>0<sp/><sp/></highlight><highlight class="comment">//<sp/>Désactivé<sp/>-<sp/>ancien<sp/>système</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="comment">//<sp/>#include<sp/>&quot;../../src/core/Genome.h&quot;<sp/><sp/>//<sp/>Fichier<sp/>supprimé</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref>;</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>de<sp/>construction<sp/>basique</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(GenomeTest,<sp/>Construction)<sp/>{</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Genome<sp/>genome;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>//<sp/>Genome<sp/>is<sp/>now<sp/>a<sp/>struct,<sp/>constructor<sp/>is<sp/>implicit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>EXPECT_TRUE(genome.meta.id.empty());</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/>SUCCEED();</highlight></codeline>
+<codeline lineno="18"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Test<sp/>placeholder<sp/>pour<sp/>la<sp/>Phase<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(GenomeTest,<sp/>PlaceholderForPhase1)<sp/>{</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Ce<sp/>test<sp/>sera<sp/>étendu<sp/>en<sp/>Phase<sp/>1<sp/>avec<sp/>la<sp/>vraie<sp/>implémentation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/>SUCCEED();</highlight></codeline>
+<codeline lineno="24"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/><sp/></highlight><highlight class="comment">//<sp/>Fin<sp/>désactivation</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="tests/core/test_genome.cpp"/>
+  </compounddef>
+</doxygen>

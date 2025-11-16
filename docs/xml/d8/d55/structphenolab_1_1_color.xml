@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d8/d55/structphenolab_1_1_color" kind="struct" language="C++" prot="public">
+    <compoundname>phenolab::Color</compoundname>
+    <includes refid="d7/d35/_genome_evo_8h" local="no">GenomeEvo.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="d8/d55/structphenolab_1_1_color_1ab6d4809d2ebc18a96260e7d893e0624a" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Color::r</definition>
+        <argsstring></argsstring>
+        <name>r</name>
+        <qualifiedname>phenolab::Color::r</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="165" column="11" bodyfile="src/core/evo/GenomeEvo.h" bodystart="165" bodyend="-1"/>
+        <referencedby refid="d8/d55/structphenolab_1_1_color_1a58fef980b74f224f23fb455259abb285" compoundref="d7/d35/_genome_evo_8h" startline="167" endline="167">Color</referencedby>
+        <referencedby refid="d8/d55/structphenolab_1_1_color_1a3f881a5460a8a2bd170a9d875ff0f65e" compoundref="d7/d35/_genome_evo_8h" startline="168" endline="168">Color</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a291277a1be45986efcfbb0e4a66f14f4" compoundref="d4/d71/_mesh_generator_8cpp" startline="335" endline="347">phenolab::MeshGenerator::getCellColor</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a49821863466968f9c35be1cd21181b5c" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="196" endline="201">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/d55/structphenolab_1_1_color_1aae54ff32ccff4532102660b52b9721a7" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Color::g</definition>
+        <argsstring></argsstring>
+        <name>g</name>
+        <qualifiedname>phenolab::Color::g</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="165" column="13" bodyfile="src/core/evo/GenomeEvo.h" bodystart="165" bodyend="-1"/>
+        <referencedby refid="d8/d55/structphenolab_1_1_color_1a58fef980b74f224f23fb455259abb285" compoundref="d7/d35/_genome_evo_8h" startline="167" endline="167">Color</referencedby>
+        <referencedby refid="d8/d55/structphenolab_1_1_color_1a3f881a5460a8a2bd170a9d875ff0f65e" compoundref="d7/d35/_genome_evo_8h" startline="168" endline="168">Color</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a291277a1be45986efcfbb0e4a66f14f4" compoundref="d4/d71/_mesh_generator_8cpp" startline="335" endline="347">phenolab::MeshGenerator::getCellColor</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a49821863466968f9c35be1cd21181b5c" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="196" endline="201">TEST</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="d8/d55/structphenolab_1_1_color_1a6ca50a3c028552a3443b052a154f59fb" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float phenolab::Color::b</definition>
+        <argsstring></argsstring>
+        <name>b</name>
+        <qualifiedname>phenolab::Color::b</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="165" column="15" bodyfile="src/core/evo/GenomeEvo.h" bodystart="165" bodyend="-1"/>
+        <referencedby refid="d8/d55/structphenolab_1_1_color_1a58fef980b74f224f23fb455259abb285" compoundref="d7/d35/_genome_evo_8h" startline="167" endline="167">Color</referencedby>
+        <referencedby refid="d8/d55/structphenolab_1_1_color_1a3f881a5460a8a2bd170a9d875ff0f65e" compoundref="d7/d35/_genome_evo_8h" startline="168" endline="168">Color</referencedby>
+        <referencedby refid="dd/d51/classphenolab_1_1_mesh_generator_1a291277a1be45986efcfbb0e4a66f14f4" compoundref="d4/d71/_mesh_generator_8cpp" startline="335" endline="347">phenolab::MeshGenerator::getCellColor</referencedby>
+        <referencedby refid="d8/df7/test__genomeevo__structures_8cpp_1a49821863466968f9c35be1cd21181b5c" compoundref="d8/df7/test__genomeevo__structures_8cpp" startline="196" endline="201">TEST</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d8/d55/structphenolab_1_1_color_1a58fef980b74f224f23fb455259abb285" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::Color::Color</definition>
+        <argsstring>()</argsstring>
+        <name>Color</name>
+        <qualifiedname>phenolab::Color::Color</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="167" column="5" bodyfile="src/core/evo/GenomeEvo.h" bodystart="167" bodyend="167"/>
+        <references refid="d8/d55/structphenolab_1_1_color_1a6ca50a3c028552a3443b052a154f59fb" compoundref="d7/d35/_genome_evo_8h" startline="165">b</references>
+        <references refid="d8/d55/structphenolab_1_1_color_1aae54ff32ccff4532102660b52b9721a7" compoundref="d7/d35/_genome_evo_8h" startline="165">g</references>
+        <references refid="d8/d55/structphenolab_1_1_color_1ab6d4809d2ebc18a96260e7d893e0624a" compoundref="d7/d35/_genome_evo_8h" startline="165">r</references>
+      </memberdef>
+      <memberdef kind="function" id="d8/d55/structphenolab_1_1_color_1a3f881a5460a8a2bd170a9d875ff0f65e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::Color::Color</definition>
+        <argsstring>(float r_, float g_, float b_)</argsstring>
+        <name>Color</name>
+        <qualifiedname>phenolab::Color::Color</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>r_</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>g_</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>b_</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvo.h" line="168" column="5" bodyfile="src/core/evo/GenomeEvo.h" bodystart="168" bodyend="168"/>
+        <references refid="d8/d55/structphenolab_1_1_color_1a6ca50a3c028552a3443b052a154f59fb" compoundref="d7/d35/_genome_evo_8h" startline="165">b</references>
+        <references refid="d8/d55/structphenolab_1_1_color_1aae54ff32ccff4532102660b52b9721a7" compoundref="d7/d35/_genome_evo_8h" startline="165">g</references>
+        <references refid="d8/d55/structphenolab_1_1_color_1ab6d4809d2ebc18a96260e7d893e0624a" compoundref="d7/d35/_genome_evo_8h" startline="165">r</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/core/evo/GenomeEvo.h" line="164" column="1" bodyfile="src/core/evo/GenomeEvo.h" bodystart="164" bodyend="169"/>
+    <listofallmembers>
+      <member refid="d8/d55/structphenolab_1_1_color_1a6ca50a3c028552a3443b052a154f59fb" prot="public" virt="non-virtual"><scope>phenolab::Color</scope><name>b</name></member>
+      <member refid="d8/d55/structphenolab_1_1_color_1a58fef980b74f224f23fb455259abb285" prot="public" virt="non-virtual"><scope>phenolab::Color</scope><name>Color</name></member>
+      <member refid="d8/d55/structphenolab_1_1_color_1a3f881a5460a8a2bd170a9d875ff0f65e" prot="public" virt="non-virtual"><scope>phenolab::Color</scope><name>Color</name></member>
+      <member refid="d8/d55/structphenolab_1_1_color_1aae54ff32ccff4532102660b52b9721a7" prot="public" virt="non-virtual"><scope>phenolab::Color</scope><name>g</name></member>
+      <member refid="d8/d55/structphenolab_1_1_color_1ab6d4809d2ebc18a96260e7d893e0624a" prot="public" virt="non-virtual"><scope>phenolab::Color</scope><name>r</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

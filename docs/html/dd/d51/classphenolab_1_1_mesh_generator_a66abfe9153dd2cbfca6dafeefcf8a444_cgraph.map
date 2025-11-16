@@ -1,0 +1,5 @@
+<map id="phenolab::MeshGenerator::computeNormals" name="phenolab::MeshGenerator::computeNormals">
+<area shape="rect" id="Node000001" title="Calcule les normales des vertices par interpolation." alt="" coords="5,5,176,46"/>
+<area shape="rect" id="Node000002" href="$dd/d51/classphenolab_1_1_mesh_generator.html#aaa9c223703b32d9eebc490c1f2c192f9" title="Calcule la normale d&#39;un triangle." alt="" coords="224,5,394,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,23,211,25,205,26,176,28"/>
+</map>

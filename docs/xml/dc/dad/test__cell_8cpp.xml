@@ -1,0 +1,942 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dc/dad/test__cell_8cpp" kind="file" language="C++">
+    <compoundname>test_cell.cpp</compoundname>
+    <includes local="no">gtest/gtest.h</includes>
+    <includes refid="dd/dcf/_cell_8h" local="yes">../../src/biology/Cell.h</includes>
+    <includes refid="d7/d35/_genome_evo_8h" local="yes">../../src/core/evo/GenomeEvo.h</includes>
+    <incdepgraph>
+      <node id="3">
+        <label>../../src/biology/Cell.h</label>
+        <link refid="dd/dcf/_cell_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>../core/evo/GenomeEvo.h</label>
+        <link refid="d7/d35/_genome_evo_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>tests/biology/test_cell.cpp</label>
+        <link refid="dc/dad/test__cell_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>gtest/gtest.h</label>
+      </node>
+      <node id="5">
+        <label>map</label>
+      </node>
+      <node id="7">
+        <label>memory</label>
+      </node>
+      <node id="10">
+        <label>nlohmann/json.hpp</label>
+      </node>
+      <node id="9">
+        <label>optional</label>
+      </node>
+      <node id="4">
+        <label>string</label>
+      </node>
+      <node id="6">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, DefaultConstructor)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>DefaultConstructor</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="11" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="11" bodyend="20"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1aadda4b7401e1e8d9805ae5668adc58d2" compoundref="dd/dcf/_cell_8h" startline="37" endline="37">phenolab::Cell::getAge</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a9b2bdabadefcc8a2e85d544199693af6" compoundref="dd/dcf/_cell_8h" startline="31" endline="31">phenolab::Cell::getPosition</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a4cf0274e23531b6bb05c4ac729a37cc0" compoundref="dd/dcf/_cell_8h" startline="32" endline="32">phenolab::Cell::getType</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab3cb51b4a59fa7491bbcd7c98c59fc57" compoundref="dd/dcf/_cell_8h" startline="33" endline="33">phenolab::Cell::getTypeString</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71a2295e0750a84297532f2a8197bb76b5e" compoundref="dd/dcf/_cell_8h" startline="22">phenolab::Cell::STEM</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a216e0deb5bf4f08a75edd8d831f1cbc9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, ConstructorWithPosition)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>ConstructorWithPosition</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="22" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="22" bodyend="30"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a9b2bdabadefcc8a2e85d544199693af6" compoundref="dd/dcf/_cell_8h" startline="31" endline="31">phenolab::Cell::getPosition</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab3cb51b4a59fa7491bbcd7c98c59fc57" compoundref="dd/dcf/_cell_8h" startline="33" endline="33">phenolab::Cell::getTypeString</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::z</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a2b3d22d64e2ea5cf5538872339042b64" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, ConstructorWithDifferentiatedType)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>ConstructorWithDifferentiatedType</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="32" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="32" bodyend="38"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71a33218b23cede607509b55804c1a8348b" compoundref="dd/dcf/_cell_8h" startline="23">phenolab::Cell::DIFFERENTIATED</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a4cf0274e23531b6bb05c4ac729a37cc0" compoundref="dd/dcf/_cell_8h" startline="32" endline="32">phenolab::Cell::getType</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab3cb51b4a59fa7491bbcd7c98c59fc57" compoundref="dd/dcf/_cell_8h" startline="33" endline="33">phenolab::Cell::getTypeString</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a4779fbe1e8870404a0234eb0edf7f8ae" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, UniqueIds)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>UniqueIds</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="40" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="40" bodyend="48"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a93310b45ccd9eb662c06f47eeb6f4bbf" compoundref="dd/dcf/_cell_8h" startline="38" endline="38">phenolab::Cell::getId</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1ae51585da14f809afb573d7658646c1c5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, SetMorphogenConcentration)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>SetMorphogenConcentration</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="54" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="54" bodyend="63"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab0cbe8c13f925aa9823658a8faa1c35c" compoundref="dd/dcf/_cell_8h" startline="35" endline="35">phenolab::Cell::getMorphogenReceptors</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" compoundref="dd/ddd/_cell_8cpp" startline="38" endline="40">phenolab::Cell::setMorphogenConcentration</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a509225669d44c124a31150592cb6d573" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, GeneticState)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>GeneticState</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="65" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="65" bodyend="74"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a1778892a297de7003b3ba8af4a2d0f72" compoundref="dd/dcf/_cell_8h" startline="34" endline="34">phenolab::Cell::getGeneticState</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab2fe13554cf23c7a7742f916cde45ee9" compoundref="dd/ddd/_cell_8cpp" startline="42" endline="44">phenolab::Cell::setGeneActive</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a4cfa2802ea8ce29f2bcde36bee6e3d64" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, CanDivide)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>CanDivide</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="80" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="80" bodyend="90"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab4ff372af32765d1b06634b29427ce62" compoundref="dd/ddd/_cell_8cpp" startline="50" endline="67">phenolab::Cell::canDivide</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" compoundref="d7/d35/_genome_evo_8h" startline="86">phenolab::ProliferationRule::morphogen</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" compoundref="d7/d35/_genome_evo_8h" startline="88">phenolab::ProliferationRule::rate</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" compoundref="dd/ddd/_cell_8cpp" startline="38" endline="40">phenolab::Cell::setMorphogenConcentration</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" compoundref="d7/d35/_genome_evo_8h" startline="87">phenolab::ProliferationRule::threshold</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a4ae794efb03069c04a0a6341c7d92d4a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, CannotDivideBelowThreshold)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>CannotDivideBelowThreshold</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="92" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="92" bodyend="103"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab4ff372af32765d1b06634b29427ce62" compoundref="dd/ddd/_cell_8cpp" startline="50" endline="67">phenolab::Cell::canDivide</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" compoundref="d7/d35/_genome_evo_8h" startline="86">phenolab::ProliferationRule::morphogen</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" compoundref="d7/d35/_genome_evo_8h" startline="88">phenolab::ProliferationRule::rate</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" compoundref="dd/ddd/_cell_8cpp" startline="38" endline="40">phenolab::Cell::setMorphogenConcentration</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" compoundref="d7/d35/_genome_evo_8h" startline="87">phenolab::ProliferationRule::threshold</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a9a3d3aa2c5116a75bf66647f050b860b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, CannotDivideAboveThreshold)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>CannotDivideAboveThreshold</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="105" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="105" bodyend="116"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab4ff372af32765d1b06634b29427ce62" compoundref="dd/ddd/_cell_8cpp" startline="50" endline="67">phenolab::Cell::canDivide</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" compoundref="d7/d35/_genome_evo_8h" startline="86">phenolab::ProliferationRule::morphogen</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" compoundref="d7/d35/_genome_evo_8h" startline="88">phenolab::ProliferationRule::rate</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" compoundref="dd/ddd/_cell_8cpp" startline="38" endline="40">phenolab::Cell::setMorphogenConcentration</references>
+        <references refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" compoundref="d7/d35/_genome_evo_8h" startline="87">phenolab::ProliferationRule::threshold</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a791b5ea5b0043d5a9752bcce4f7e2464" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, DivideCreatesNewCell)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>DivideCreatesNewCell</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="118" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="118" bodyend="136"/>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1aa84b189902146d5da88cf6761b42b52d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, ShouldDifferentiateSimpleRule)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>ShouldDifferentiateSimpleRule</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="142" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="142" bodyend="153"/>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" compoundref="d7/d35/_genome_evo_8h" startline="108">phenolab::DifferentiationRule::max</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" compoundref="d7/d35/_genome_evo_8h" startline="107">phenolab::DifferentiationRule::min</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" compoundref="d7/d35/_genome_evo_8h" startline="106">phenolab::DifferentiationRule::morphogen</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" compoundref="dd/ddd/_cell_8cpp" startline="38" endline="40">phenolab::Cell::setMorphogenConcentration</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" compoundref="dd/ddd/_cell_8cpp" startline="69" endline="101">phenolab::Cell::shouldDifferentiate</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" compoundref="d7/d35/_genome_evo_8h" startline="103">phenolab::DifferentiationRule::target</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a023a9acaa99e13770cab6e11af5ba889" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, ShouldNotDifferentiateBelowThreshold)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>ShouldNotDifferentiateBelowThreshold</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="155" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="155" bodyend="166"/>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" compoundref="d7/d35/_genome_evo_8h" startline="108">phenolab::DifferentiationRule::max</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" compoundref="d7/d35/_genome_evo_8h" startline="107">phenolab::DifferentiationRule::min</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" compoundref="d7/d35/_genome_evo_8h" startline="106">phenolab::DifferentiationRule::morphogen</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" compoundref="dd/ddd/_cell_8cpp" startline="38" endline="40">phenolab::Cell::setMorphogenConcentration</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" compoundref="dd/ddd/_cell_8cpp" startline="69" endline="101">phenolab::Cell::shouldDifferentiate</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" compoundref="d7/d35/_genome_evo_8h" startline="103">phenolab::DifferentiationRule::target</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a3c9e5edd81aa04e2b04f9a0c91fe3d07" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, ShouldNotDifferentiateIfAlreadyTargetType)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>ShouldNotDifferentiateIfAlreadyTargetType</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="168" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="168" bodyend="179"/>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" compoundref="d7/d35/_genome_evo_8h" startline="108">phenolab::DifferentiationRule::max</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" compoundref="d7/d35/_genome_evo_8h" startline="107">phenolab::DifferentiationRule::min</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" compoundref="d7/d35/_genome_evo_8h" startline="106">phenolab::DifferentiationRule::morphogen</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" compoundref="dd/ddd/_cell_8cpp" startline="38" endline="40">phenolab::Cell::setMorphogenConcentration</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" compoundref="dd/ddd/_cell_8cpp" startline="69" endline="101">phenolab::Cell::shouldDifferentiate</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" compoundref="d7/d35/_genome_evo_8h" startline="103">phenolab::DifferentiationRule::target</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1aef95bb6c375548caf91625b1c7f518ed" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, ShouldDifferentiateComplexRule)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>ShouldDifferentiateComplexRule</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="181" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="181" bodyend="202"/>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a5ab65167d73b8c8b839a9978f8876a67" compoundref="d7/d35/_genome_evo_8h" startline="111">phenolab::DifferentiationRule::conditions</references>
+        <references refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a0468164d291785986e65f54de8eac4c0" compoundref="d7/d35/_genome_evo_8h" startline="97">phenolab::MorphogenCondition::max</references>
+        <references refid="d3/dbb/structphenolab_1_1_morphogen_condition_1aa0181be5fe9a0909d62167b25a7f508e" compoundref="d7/d35/_genome_evo_8h" startline="96">phenolab::MorphogenCondition::min</references>
+        <references refid="d3/dbb/structphenolab_1_1_morphogen_condition_1ac50a0c7beb2a6504a64b8f44e05d9a9c" compoundref="d7/d35/_genome_evo_8h" startline="95">phenolab::MorphogenCondition::morphogen</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" compoundref="dd/ddd/_cell_8cpp" startline="38" endline="40">phenolab::Cell::setMorphogenConcentration</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" compoundref="dd/ddd/_cell_8cpp" startline="69" endline="101">phenolab::Cell::shouldDifferentiate</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" compoundref="d7/d35/_genome_evo_8h" startline="103">phenolab::DifferentiationRule::target</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a0e2010987f89510ff89d9281f3bb9b10" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, ShouldNotDifferentiateComplexRuleOneFails)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>ShouldNotDifferentiateComplexRuleOneFails</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="204" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="204" bodyend="225"/>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a5ab65167d73b8c8b839a9978f8876a67" compoundref="d7/d35/_genome_evo_8h" startline="111">phenolab::DifferentiationRule::conditions</references>
+        <references refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a0468164d291785986e65f54de8eac4c0" compoundref="d7/d35/_genome_evo_8h" startline="97">phenolab::MorphogenCondition::max</references>
+        <references refid="d3/dbb/structphenolab_1_1_morphogen_condition_1aa0181be5fe9a0909d62167b25a7f508e" compoundref="d7/d35/_genome_evo_8h" startline="96">phenolab::MorphogenCondition::min</references>
+        <references refid="d3/dbb/structphenolab_1_1_morphogen_condition_1ac50a0c7beb2a6504a64b8f44e05d9a9c" compoundref="d7/d35/_genome_evo_8h" startline="95">phenolab::MorphogenCondition::morphogen</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" compoundref="dd/ddd/_cell_8cpp" startline="38" endline="40">phenolab::Cell::setMorphogenConcentration</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" compoundref="dd/ddd/_cell_8cpp" startline="69" endline="101">phenolab::Cell::shouldDifferentiate</references>
+        <references refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" compoundref="d7/d35/_genome_evo_8h" startline="103">phenolab::DifferentiationRule::target</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a946331c3bc64eacc422292903b7d09cd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, Differentiate)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>Differentiate</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="227" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="227" bodyend="236"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a2363c921bfe25695f9c74a2c34a7c9e4" compoundref="dd/ddd/_cell_8cpp" startline="103" endline="109">phenolab::Cell::differentiate</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71a33218b23cede607509b55804c1a8348b" compoundref="dd/dcf/_cell_8h" startline="23">phenolab::Cell::DIFFERENTIATED</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a1778892a297de7003b3ba8af4a2d0f72" compoundref="dd/dcf/_cell_8h" startline="34" endline="34">phenolab::Cell::getGeneticState</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a4cf0274e23531b6bb05c4ac729a37cc0" compoundref="dd/dcf/_cell_8h" startline="32" endline="32">phenolab::Cell::getType</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ab3cb51b4a59fa7491bbcd7c98c59fc57" compoundref="dd/dcf/_cell_8h" startline="33" endline="33">phenolab::Cell::getTypeString</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71a2295e0750a84297532f2a8197bb76b5e" compoundref="dd/dcf/_cell_8h" startline="22">phenolab::Cell::STEM</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a70fc4a1fd371f29ab771c58044ed16bc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, ApplyForce)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>ApplyForce</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="242" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="242" bodyend="257"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ae2a361d123f30d957120cd61692e81b9" compoundref="dd/ddd/_cell_8cpp" startline="139" endline="143">phenolab::Cell::applyForce</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1aaf633e107ab73084dea314778bb46480" compoundref="dd/dcf/_cell_8h" startline="36" endline="36">phenolab::Cell::getVelocity</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ac4988d9071a05e98e8c0d5642cd3402b" compoundref="dd/ddd/_cell_8cpp" startline="145" endline="159">phenolab::Cell::updatePosition</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1afd9656edb9867f6ed20fd511f1b8cc00" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, UpdatePosition)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>UpdatePosition</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="259" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="259" bodyend="269"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a9b2bdabadefcc8a2e85d544199693af6" compoundref="dd/dcf/_cell_8h" startline="31" endline="31">phenolab::Cell::getPosition</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a322a9989c927d55fd4300f306b730354" compoundref="dd/dcf/_cell_8h" startline="42" endline="42">phenolab::Cell::setVelocity</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1ac4988d9071a05e98e8c0d5642cd3402b" compoundref="dd/ddd/_cell_8cpp" startline="145" endline="159">phenolab::Cell::updatePosition</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::x</references>
+        <references refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" compoundref="d7/d35/_genome_evo_8h" startline="31">phenolab::Vec3::y</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a57e2e0065380db5b4895bf0b36fb958f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, IncrementAge)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>IncrementAge</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="271" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="271" bodyend="280"/>
+        <references refid="d5/d66/classphenolab_1_1_cell_1aadda4b7401e1e8d9805ae5668adc58d2" compoundref="dd/dcf/_cell_8h" startline="37" endline="37">phenolab::Cell::getAge</references>
+        <references refid="d5/d66/classphenolab_1_1_cell_1a6f62a7923ed059b9408f4eb8d05adaf6" compoundref="dd/ddd/_cell_8cpp" startline="161" endline="163">phenolab::Cell::incrementAge</references>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a44bed8b35c74cd25c3646ce09edda448" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, AddNeighbor)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>AddNeighbor</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="286" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="286" bodyend="298"/>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1aed173e76fcb54a0cc69a9b15d030191e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, AddNeighborNoDuplicate)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>AddNeighborNoDuplicate</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="300" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="300" bodyend="309"/>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a32d5310f0f00f0c9896f0ae966cab5cf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, RemoveNeighbor)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>RemoveNeighbor</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="311" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="311" bodyend="326"/>
+      </memberdef>
+      <memberdef kind="function" id="dc/dad/test__cell_8cpp_1a00ad881f3d325165985d801ff136faec" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TEST</definition>
+        <argsstring>(CellTest, ClearDeadNeighbors)</argsstring>
+        <name>TEST</name>
+        <param>
+          <type>CellTest</type>
+        </param>
+        <param>
+          <type>ClearDeadNeighbors</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="tests/biology/test_cell.cpp" line="328" column="1" bodyfile="tests/biology/test_cell.cpp" bodystart="328" bodyend="340"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&lt;gtest/gtest.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="dd/dcf/_cell_8h" kindref="compound">../../src/biology/Cell.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="d7/d35/_genome_evo_8h" kindref="compound">../../src/core/evo/GenomeEvo.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">using<sp/>namespace<sp/></highlight><highlight class="normal"><ref refid="df/d73/namespacephenolab" kindref="compound">phenolab</ref>;</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Cell<sp/>Creation<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11" refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>DefaultConstructor)<sp/>{</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a4cf0274e23531b6bb05c4ac729a37cc0" kindref="member">getType</ref>(),<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71a2295e0750a84297532f2a8197bb76b5e" kindref="member">Cell::Type::STEM</ref>);</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab3cb51b4a59fa7491bbcd7c98c59fc57" kindref="member">getTypeString</ref>(),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a9b2bdabadefcc8a2e85d544199693af6" kindref="member">getPosition</ref>().<ref refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" kindref="member">x</ref>,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a9b2bdabadefcc8a2e85d544199693af6" kindref="member">getPosition</ref>().<ref refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" kindref="member">y</ref>,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a9b2bdabadefcc8a2e85d544199693af6" kindref="member">getPosition</ref>().<ref refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" kindref="member">z</ref>,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1aadda4b7401e1e8d9805ae5668adc58d2" kindref="member">getAge</ref>(),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="20"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="dc/dad/test__cell_8cpp_1a216e0deb5bf4f08a75edd8d831f1cbc9" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>ConstructorWithPosition)<sp/>{</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>pos(1.0f,<sp/>2.0f,<sp/>3.0f);</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell(pos,<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a9b2bdabadefcc8a2e85d544199693af6" kindref="member">getPosition</ref>().<ref refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" kindref="member">x</ref>,<sp/>1.0f);</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a9b2bdabadefcc8a2e85d544199693af6" kindref="member">getPosition</ref>().<ref refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" kindref="member">y</ref>,<sp/>2.0f);</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a9b2bdabadefcc8a2e85d544199693af6" kindref="member">getPosition</ref>().<ref refid="d1/d74/structphenolab_1_1_vec3_1a98fbd9b38bed29bdd686e7fbdd183e74" kindref="member">z</ref>,<sp/>3.0f);</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab3cb51b4a59fa7491bbcd7c98c59fc57" kindref="member">getTypeString</ref>(),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="30"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="dc/dad/test__cell_8cpp_1a2b3d22d64e2ea5cf5538872339042b64" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>ConstructorWithDifferentiatedType)<sp/>{</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>pos(0,<sp/>0,<sp/>0);</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell(pos,<sp/></highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a4cf0274e23531b6bb05c4ac729a37cc0" kindref="member">getType</ref>(),<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71a33218b23cede607509b55804c1a8348b" kindref="member">Cell::Type::DIFFERENTIATED</ref>);</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab3cb51b4a59fa7491bbcd7c98c59fc57" kindref="member">getTypeString</ref>(),<sp/></highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="38"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="dc/dad/test__cell_8cpp_1a4779fbe1e8870404a0234eb0edf7f8ae" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>UniqueIds)<sp/>{</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell1;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell2;</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell3;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(cell1.<ref refid="d5/d66/classphenolab_1_1_cell_1a93310b45ccd9eb662c06f47eeb6f4bbf" kindref="member">getId</ref>(),<sp/>cell2.<ref refid="d5/d66/classphenolab_1_1_cell_1a93310b45ccd9eb662c06f47eeb6f4bbf" kindref="member">getId</ref>());</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(cell2.<ref refid="d5/d66/classphenolab_1_1_cell_1a93310b45ccd9eb662c06f47eeb6f4bbf" kindref="member">getId</ref>(),<sp/>cell3.<ref refid="d5/d66/classphenolab_1_1_cell_1a93310b45ccd9eb662c06f47eeb6f4bbf" kindref="member">getId</ref>());</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(cell1.<ref refid="d5/d66/classphenolab_1_1_cell_1a93310b45ccd9eb662c06f47eeb6f4bbf" kindref="member">getId</ref>(),<sp/>cell3.<ref refid="d5/d66/classphenolab_1_1_cell_1a93310b45ccd9eb662c06f47eeb6f4bbf" kindref="member">getId</ref>());</highlight></codeline>
+<codeline lineno="48"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Morphogen<sp/>Receptor<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="dc/dad/test__cell_8cpp_1ae51585da14f809afb573d7658646c1c5" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>SetMorphogenConcentration)<sp/>{</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell;</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" kindref="member">setMorphogenConcentration</ref>(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.5f);</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" kindref="member">setMorphogenConcentration</ref>(</highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">,<sp/>1.2f);</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>receptors<sp/>=<sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab0cbe8c13f925aa9823658a8faa1c35c" kindref="member">getMorphogenReceptors</ref>();</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(receptors.at(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">),<sp/>0.5f);</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(receptors.at(</highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">),<sp/>1.2f);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="65" refid="dc/dad/test__cell_8cpp_1a509225669d44c124a31150592cb6d573" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>GeneticState)<sp/>{</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell;</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab2fe13554cf23c7a7742f916cde45ee9" kindref="member">setGeneActive</ref>(</highlight><highlight class="stringliteral">&quot;gene1&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab2fe13554cf23c7a7742f916cde45ee9" kindref="member">setGeneActive</ref>(</highlight><highlight class="stringliteral">&quot;gene2&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>state<sp/>=<sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a1778892a297de7003b3ba8af4a2d0f72" kindref="member">getGeneticState</ref>();</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(state.at(</highlight><highlight class="stringliteral">&quot;gene1&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(state.at(</highlight><highlight class="stringliteral">&quot;gene2&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="74"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Division<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="dc/dad/test__cell_8cpp_1a4cfa2802ea8ce29f2bcde36bee6e3d64" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>CanDivide)<sp/>{</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell;</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" kindref="member">setMorphogenConcentration</ref>(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.8f);</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d0e/structphenolab_1_1_proliferation_rule" kindref="compound">ProliferationRule</ref><sp/>rule;</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" kindref="member">threshold</ref><sp/>=<sp/>0.5f;</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" kindref="member">rate</ref><sp/>=<sp/>0.1f;</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab4ff372af32765d1b06634b29427ce62" kindref="member">canDivide</ref>(&amp;rule));</highlight></codeline>
+<codeline lineno="90"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="dc/dad/test__cell_8cpp_1a4ae794efb03069c04a0a6341c7d92d4a" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>CannotDivideBelowThreshold)<sp/>{</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell;</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" kindref="member">setMorphogenConcentration</ref>(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.3f);</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d0e/structphenolab_1_1_proliferation_rule" kindref="compound">ProliferationRule</ref><sp/>rule;</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" kindref="member">threshold</ref><sp/>=<sp/>0.5f;</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" kindref="member">rate</ref><sp/>=<sp/>0.1f;</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab4ff372af32765d1b06634b29427ce62" kindref="member">canDivide</ref>(&amp;rule));</highlight></codeline>
+<codeline lineno="103"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight></codeline>
+<codeline lineno="105" refid="dc/dad/test__cell_8cpp_1a9a3d3aa2c5116a75bf66647f050b860b" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>CannotDivideAboveThreshold)<sp/>{</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell;</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" kindref="member">setMorphogenConcentration</ref>(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>1.2f);</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d0e/structphenolab_1_1_proliferation_rule" kindref="compound">ProliferationRule</ref><sp/>rule;</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a6a65c66ad42240a01957ee45fdb6848a" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a2dfcd9ab2d49a8650e41f9665d7135cd" kindref="member">threshold</ref><sp/>=<sp/>0.5f;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="d1/d0e/structphenolab_1_1_proliferation_rule_1a1e3fbc6289a43c97fd6550f40c69019a" kindref="member">rate</ref><sp/>=<sp/>0.1f;</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab4ff372af32765d1b06634b29427ce62" kindref="member">canDivide</ref>(&amp;rule));</highlight></codeline>
+<codeline lineno="116"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118" refid="dc/dad/test__cell_8cpp_1a791b5ea5b0043d5a9752bcce4f7e2464" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>DivideCreatesNewCell)<sp/>{</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>parent<sp/>=<sp/>std::make_shared&lt;Cell&gt;(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/>parent-&gt;setMorphogenConcentration(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>0.5f);</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/>parent-&gt;setGeneActive(</highlight><highlight class="stringliteral">&quot;gene1&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>direction(0,<sp/>1,<sp/>0);</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>daughter<sp/>=<sp/>parent-&gt;divide(direction);</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/>ASSERT_NE(daughter,<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(daughter-&gt;getId(),<sp/>parent-&gt;getId());</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(daughter-&gt;getTypeString(),<sp/></highlight><highlight class="stringliteral">&quot;stem&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Check<sp/>position<sp/>is<sp/>offset</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_NE(daughter-&gt;getPosition().y,<sp/>parent-&gt;getPosition().y);</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Check<sp/>inheritance</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(daughter-&gt;getMorphogenReceptors().at(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">),<sp/>0.5f);</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(daughter-&gt;getGeneticState().at(</highlight><highlight class="stringliteral">&quot;gene1&quot;</highlight><highlight class="normal">),<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="136"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Differentiation<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142" refid="dc/dad/test__cell_8cpp_1aa84b189902146d5da88cf6761b42b52d" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>ShouldDifferentiateSimpleRule)<sp/>{</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell;</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" kindref="member">setMorphogenConcentration</ref>(</highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">,<sp/>1.5f);</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="df/de0/structphenolab_1_1_differentiation_rule" kindref="compound">DifferentiationRule</ref><sp/>rule;</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" kindref="member">min</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" kindref="member">max</ref><sp/>=<sp/>10.0f;</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" kindref="member">target</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" kindref="member">shouldDifferentiate</ref>(rule));</highlight></codeline>
+<codeline lineno="153"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"></highlight></codeline>
+<codeline lineno="155" refid="dc/dad/test__cell_8cpp_1a023a9acaa99e13770cab6e11af5ba889" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>ShouldNotDifferentiateBelowThreshold)<sp/>{</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell;</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" kindref="member">setMorphogenConcentration</ref>(</highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">,<sp/>0.5f);</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="df/de0/structphenolab_1_1_differentiation_rule" kindref="compound">DifferentiationRule</ref><sp/>rule;</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" kindref="member">min</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" kindref="member">max</ref><sp/>=<sp/>10.0f;</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" kindref="member">target</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" kindref="member">shouldDifferentiate</ref>(rule));</highlight></codeline>
+<codeline lineno="166"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight></codeline>
+<codeline lineno="168" refid="dc/dad/test__cell_8cpp_1a3c9e5edd81aa04e2b04f9a0c91fe3d07" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>ShouldNotDifferentiateIfAlreadyTargetType)<sp/>{</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(0,<sp/>0,<sp/>0),<sp/></highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" kindref="member">setMorphogenConcentration</ref>(</highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">,<sp/>1.5f);</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="df/de0/structphenolab_1_1_differentiation_rule" kindref="compound">DifferentiationRule</ref><sp/>rule;</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a3baaf197eca3c183d56e2952e08061c8" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a72441a7d4e94a163bb077e2b8f444298" kindref="member">min</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a4b8d209f6056df13fd60ebf855fc005e" kindref="member">max</ref><sp/>=<sp/>10.0f;</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" kindref="member">target</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" kindref="member">shouldDifferentiate</ref>(rule));</highlight></codeline>
+<codeline lineno="179"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"></highlight></codeline>
+<codeline lineno="181" refid="dc/dad/test__cell_8cpp_1aef95bb6c375548caf91625b1c7f518ed" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>ShouldDifferentiateComplexRule)<sp/>{</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell;</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" kindref="member">setMorphogenConcentration</ref>(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>1.2f);</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" kindref="member">setMorphogenConcentration</ref>(</highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">,<sp/>0.3f);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="df/de0/structphenolab_1_1_differentiation_rule" kindref="compound">DifferentiationRule</ref><sp/>rule;</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" kindref="member">target</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;head_cell&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/dbb/structphenolab_1_1_morphogen_condition" kindref="compound">MorphogenCondition</ref><sp/>condA;</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/>condA.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1ac50a0c7beb2a6504a64b8f44e05d9a9c" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/>condA.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1aa0181be5fe9a0909d62167b25a7f508e" kindref="member">min</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/>condA.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a0468164d291785986e65f54de8eac4c0" kindref="member">max</ref><sp/>=<sp/>10.0f;</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/dbb/structphenolab_1_1_morphogen_condition" kindref="compound">MorphogenCondition</ref><sp/>condB;</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/><sp/><sp/>condB.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1ac50a0c7beb2a6504a64b8f44e05d9a9c" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/>condB.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1aa0181be5fe9a0909d62167b25a7f508e" kindref="member">min</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/>condB.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a0468164d291785986e65f54de8eac4c0" kindref="member">max</ref><sp/>=<sp/>0.5f;</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a5ab65167d73b8c8b839a9978f8876a67" kindref="member">conditions</ref><sp/>=<sp/>{condA,<sp/>condB};</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" kindref="member">shouldDifferentiate</ref>(rule));</highlight></codeline>
+<codeline lineno="202"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"></highlight></codeline>
+<codeline lineno="204" refid="dc/dad/test__cell_8cpp_1a0e2010987f89510ff89d9281f3bb9b10" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>ShouldNotDifferentiateComplexRuleOneFails)<sp/>{</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell;</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" kindref="member">setMorphogenConcentration</ref>(</highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">,<sp/>1.2f);</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab487db1298c563cd6e06f6dc7ce1b47f" kindref="member">setMorphogenConcentration</ref>(</highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">,<sp/>0.8f);<sp/><sp/></highlight><highlight class="comment">//<sp/>Fails<sp/>second<sp/>condition</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="209"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="df/de0/structphenolab_1_1_differentiation_rule" kindref="compound">DifferentiationRule</ref><sp/>rule;</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a0117e66f5343953289d753acc1f3e6bb" kindref="member">target</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;head_cell&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/dbb/structphenolab_1_1_morphogen_condition" kindref="compound">MorphogenCondition</ref><sp/>condA;</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/>condA.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1ac50a0c7beb2a6504a64b8f44e05d9a9c" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;A&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/>condA.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1aa0181be5fe9a0909d62167b25a7f508e" kindref="member">min</ref><sp/>=<sp/>1.0f;</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/><sp/><sp/>condA.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a0468164d291785986e65f54de8eac4c0" kindref="member">max</ref><sp/>=<sp/>10.0f;</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d3/dbb/structphenolab_1_1_morphogen_condition" kindref="compound">MorphogenCondition</ref><sp/>condB;</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/><sp/><sp/>condB.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1ac50a0c7beb2a6504a64b8f44e05d9a9c" kindref="member">morphogen</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;B&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/>condB.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1aa0181be5fe9a0909d62167b25a7f508e" kindref="member">min</ref><sp/>=<sp/>0.0f;</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/><sp/><sp/>condB.<ref refid="d3/dbb/structphenolab_1_1_morphogen_condition_1a0468164d291785986e65f54de8eac4c0" kindref="member">max</ref><sp/>=<sp/>0.5f;</highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/>rule.<ref refid="df/de0/structphenolab_1_1_differentiation_rule_1a5ab65167d73b8c8b839a9978f8876a67" kindref="member">conditions</ref><sp/>=<sp/>{condA,<sp/>condB};</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_FALSE(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1abe2690296e2ed1f29855f2ddfe873271" kindref="member">shouldDifferentiate</ref>(rule));</highlight></codeline>
+<codeline lineno="225"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"></highlight></codeline>
+<codeline lineno="227" refid="dc/dad/test__cell_8cpp_1a946331c3bc64eacc422292903b7d09cd" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>Differentiate)<sp/>{</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell;</highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a4cf0274e23531b6bb05c4ac729a37cc0" kindref="member">getType</ref>(),<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71a2295e0750a84297532f2a8197bb76b5e" kindref="member">Cell::Type::STEM</ref>);</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="231"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a2363c921bfe25695f9c74a2c34a7c9e4" kindref="member">differentiate</ref>(</highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a4cf0274e23531b6bb05c4ac729a37cc0" kindref="member">getType</ref>(),<sp/><ref refid="d5/d66/classphenolab_1_1_cell_1a125b61a437c4408093fd0c9453c92b71a33218b23cede607509b55804c1a8348b" kindref="member">Cell::Type::DIFFERENTIATED</ref>);</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ab3cb51b4a59fa7491bbcd7c98c59fc57" kindref="member">getTypeString</ref>(),<sp/></highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_TRUE(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a1778892a297de7003b3ba8af4a2d0f72" kindref="member">getGeneticState</ref>().at(</highlight><highlight class="stringliteral">&quot;fin_cell&quot;</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="236"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="237"><highlight class="normal"></highlight></codeline>
+<codeline lineno="238"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="239"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Mechanical<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="240"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="241"><highlight class="normal"></highlight></codeline>
+<codeline lineno="242" refid="dc/dad/test__cell_8cpp_1a70fc4a1fd371f29ab771c58044ed16bc" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>ApplyForce)<sp/>{</highlight></codeline>
+<codeline lineno="243"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell;</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="245"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>force1(1.0f,<sp/>0.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="246"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>force2(0.0f,<sp/>1.0f,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="247"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ae2a361d123f30d957120cd61692e81b9" kindref="member">applyForce</ref>(force1);</highlight></codeline>
+<codeline lineno="249"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ae2a361d123f30d957120cd61692e81b9" kindref="member">applyForce</ref>(force2);</highlight></codeline>
+<codeline lineno="250"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Forces<sp/>accumulate</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ac4988d9071a05e98e8c0d5642cd3402b" kindref="member">updatePosition</ref>(1.0f);</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="254"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>vel<sp/>=<sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1aaf633e107ab73084dea314778bb46480" kindref="member">getVelocity</ref>();</highlight></codeline>
+<codeline lineno="255"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(vel.<ref refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" kindref="member">x</ref>,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(vel.<ref refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" kindref="member">y</ref>,<sp/>0.0f);</highlight></codeline>
+<codeline lineno="257"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="258"><highlight class="normal"></highlight></codeline>
+<codeline lineno="259" refid="dc/dad/test__cell_8cpp_1afd9656edb9867f6ed20fd511f1b8cc00" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>UpdatePosition)<sp/>{</highlight></codeline>
+<codeline lineno="260"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell;</highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a322a9989c927d55fd4300f306b730354" kindref="member">setVelocity</ref>(<ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref>(1.0f,<sp/>2.0f,<sp/>0.0f));</highlight></codeline>
+<codeline lineno="262"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="263"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>initialPos<sp/>=<sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a9b2bdabadefcc8a2e85d544199693af6" kindref="member">getPosition</ref>();</highlight></codeline>
+<codeline lineno="264"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1ac4988d9071a05e98e8c0d5642cd3402b" kindref="member">updatePosition</ref>(0.5f);</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d1/d74/structphenolab_1_1_vec3" kindref="compound">Vec3</ref><sp/>newPos<sp/>=<sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a9b2bdabadefcc8a2e85d544199693af6" kindref="member">getPosition</ref>();</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(newPos.<ref refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" kindref="member">x</ref>,<sp/>initialPos.<ref refid="d1/d74/structphenolab_1_1_vec3_1adaae128401395f283f5b7457e4b186aa" kindref="member">x</ref>);</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_GT(newPos.<ref refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" kindref="member">y</ref>,<sp/>initialPos.<ref refid="d1/d74/structphenolab_1_1_vec3_1a973fb028edf96a9f12f27b11322754f0" kindref="member">y</ref>);</highlight></codeline>
+<codeline lineno="269"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="270"><highlight class="normal"></highlight></codeline>
+<codeline lineno="271" refid="dc/dad/test__cell_8cpp_1a57e2e0065380db5b4895bf0b36fb958f" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>IncrementAge)<sp/>{</highlight></codeline>
+<codeline lineno="272"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="d5/d66/classphenolab_1_1_cell" kindref="compound">Cell</ref><sp/>cell;</highlight></codeline>
+<codeline lineno="273"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1aadda4b7401e1e8d9805ae5668adc58d2" kindref="member">getAge</ref>(),<sp/>0.0f);</highlight></codeline>
+<codeline lineno="274"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="275"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a6f62a7923ed059b9408f4eb8d05adaf6" kindref="member">incrementAge</ref>(1.0f);</highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1aadda4b7401e1e8d9805ae5668adc58d2" kindref="member">getAge</ref>(),<sp/>1.0f);</highlight></codeline>
+<codeline lineno="277"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="278"><highlight class="normal"><sp/><sp/><sp/><sp/>cell.<ref refid="d5/d66/classphenolab_1_1_cell_1a6f62a7923ed059b9408f4eb8d05adaf6" kindref="member">incrementAge</ref>(0.5f);</highlight></codeline>
+<codeline lineno="279"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell.<ref refid="d5/d66/classphenolab_1_1_cell_1aadda4b7401e1e8d9805ae5668adc58d2" kindref="member">getAge</ref>(),<sp/>1.5f);</highlight></codeline>
+<codeline lineno="280"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="281"><highlight class="normal"></highlight></codeline>
+<codeline lineno="282"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="283"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Neighbor<sp/>Tests</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="284"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="285"><highlight class="normal"></highlight></codeline>
+<codeline lineno="286" refid="dc/dad/test__cell_8cpp_1a44bed8b35c74cd25c3646ce09edda448" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>AddNeighbor)<sp/>{</highlight></codeline>
+<codeline lineno="287"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell1<sp/>=<sp/>std::make_shared&lt;Cell&gt;();</highlight></codeline>
+<codeline lineno="288"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell2<sp/>=<sp/>std::make_shared&lt;Cell&gt;();</highlight></codeline>
+<codeline lineno="289"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="290"><highlight class="normal"><sp/><sp/><sp/><sp/>cell1-&gt;addNeighbor(cell2);</highlight></codeline>
+<codeline lineno="291"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="292"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>neighbors<sp/>=<sp/>cell1-&gt;getNeighbors();</highlight></codeline>
+<codeline lineno="293"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(neighbors.size(),<sp/>1);</highlight></codeline>
+<codeline lineno="294"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="295"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>locked<sp/>=<sp/>neighbors[0].lock();</highlight></codeline>
+<codeline lineno="296"><highlight class="normal"><sp/><sp/><sp/><sp/>ASSERT_NE(locked,<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="297"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(locked-&gt;getId(),<sp/>cell2-&gt;getId());</highlight></codeline>
+<codeline lineno="298"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="299"><highlight class="normal"></highlight></codeline>
+<codeline lineno="300" refid="dc/dad/test__cell_8cpp_1aed173e76fcb54a0cc69a9b15d030191e" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>AddNeighborNoDuplicate)<sp/>{</highlight></codeline>
+<codeline lineno="301"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell1<sp/>=<sp/>std::make_shared&lt;Cell&gt;();</highlight></codeline>
+<codeline lineno="302"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell2<sp/>=<sp/>std::make_shared&lt;Cell&gt;();</highlight></codeline>
+<codeline lineno="303"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="304"><highlight class="normal"><sp/><sp/><sp/><sp/>cell1-&gt;addNeighbor(cell2);</highlight></codeline>
+<codeline lineno="305"><highlight class="normal"><sp/><sp/><sp/><sp/>cell1-&gt;addNeighbor(cell2);<sp/><sp/></highlight><highlight class="comment">//<sp/>Try<sp/>to<sp/>add<sp/>again</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="306"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="307"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>neighbors<sp/>=<sp/>cell1-&gt;getNeighbors();</highlight></codeline>
+<codeline lineno="308"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(neighbors.size(),<sp/>1);</highlight></codeline>
+<codeline lineno="309"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="310"><highlight class="normal"></highlight></codeline>
+<codeline lineno="311" refid="dc/dad/test__cell_8cpp_1a32d5310f0f00f0c9896f0ae966cab5cf" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>RemoveNeighbor)<sp/>{</highlight></codeline>
+<codeline lineno="312"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell1<sp/>=<sp/>std::make_shared&lt;Cell&gt;();</highlight></codeline>
+<codeline lineno="313"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell2<sp/>=<sp/>std::make_shared&lt;Cell&gt;();</highlight></codeline>
+<codeline lineno="314"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell3<sp/>=<sp/>std::make_shared&lt;Cell&gt;();</highlight></codeline>
+<codeline lineno="315"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="316"><highlight class="normal"><sp/><sp/><sp/><sp/>cell1-&gt;addNeighbor(cell2);</highlight></codeline>
+<codeline lineno="317"><highlight class="normal"><sp/><sp/><sp/><sp/>cell1-&gt;addNeighbor(cell3);</highlight></codeline>
+<codeline lineno="318"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell1-&gt;getNeighbors().size(),<sp/>2);</highlight></codeline>
+<codeline lineno="319"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="320"><highlight class="normal"><sp/><sp/><sp/><sp/>cell1-&gt;removeNeighbor(cell2-&gt;getId());</highlight></codeline>
+<codeline lineno="321"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell1-&gt;getNeighbors().size(),<sp/>1);</highlight></codeline>
+<codeline lineno="322"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="323"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>locked<sp/>=<sp/>cell1-&gt;getNeighbors()[0].lock();</highlight></codeline>
+<codeline lineno="324"><highlight class="normal"><sp/><sp/><sp/><sp/>ASSERT_NE(locked,<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="325"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(locked-&gt;getId(),<sp/>cell3-&gt;getId());</highlight></codeline>
+<codeline lineno="326"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="327"><highlight class="normal"></highlight></codeline>
+<codeline lineno="328" refid="dc/dad/test__cell_8cpp_1a00ad881f3d325165985d801ff136faec" refkind="member"><highlight class="normal"><ref refid="dc/dad/test__cell_8cpp_1a93dc4e4cabc8be8b3b8ad1e463f82aa8" kindref="member">TEST</ref>(CellTest,<sp/>ClearDeadNeighbors)<sp/>{</highlight></codeline>
+<codeline lineno="329"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell1<sp/>=<sp/>std::make_shared&lt;Cell&gt;();</highlight></codeline>
+<codeline lineno="330"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>cell2<sp/>=<sp/>std::make_shared&lt;Cell&gt;();</highlight></codeline>
+<codeline lineno="331"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="332"><highlight class="normal"><sp/><sp/><sp/><sp/>cell1-&gt;addNeighbor(cell2);</highlight></codeline>
+<codeline lineno="333"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell1-&gt;getNeighbors().size(),<sp/>1);</highlight></codeline>
+<codeline lineno="334"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="335"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Reset<sp/>cell2<sp/>(simulate<sp/>deletion)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="336"><highlight class="normal"><sp/><sp/><sp/><sp/>cell2.reset();</highlight></codeline>
+<codeline lineno="337"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="338"><highlight class="normal"><sp/><sp/><sp/><sp/>cell1-&gt;clearDeadNeighbors();</highlight></codeline>
+<codeline lineno="339"><highlight class="normal"><sp/><sp/><sp/><sp/>EXPECT_EQ(cell1-&gt;getNeighbors().size(),<sp/>0);</highlight></codeline>
+<codeline lineno="340"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="tests/biology/test_cell.cpp"/>
+  </compounddef>
+</doxygen>

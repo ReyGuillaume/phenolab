@@ -1,0 +1,1053 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c" kind="page">
+    <compoundname>md__g_e_n_o_m_e___e_v_o___s_p_e_c</compoundname>
+    <title>GenomeEvo JSON Specification</title>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><anchor id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md64"/></para>
+<para><bold>Version:</bold> 1.0 <linebreak/>
+ <bold>Last Updated:</bold> 2025-11-16 <linebreak/>
+ <bold>Status:</bold> Draft</para>
+<para><hruler/>
+</para>
+<sect1 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md66">
+<title>Overview</title><para>This document specifies the JSON format for <bold>GenomeEvo</bold>, the genetic representation used in <ref refid="d3/df1/namespace_pheno_lab" kindref="compound">PhenoLab</ref>&apos;s Evo-Devo system. A GenomeEvo file defines a complete developmental program that transforms a single cell into a complex 3D organism through morphogen-guided embryogenesis.</para>
+<sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md67">
+<title>Key Concepts</title><para><itemizedlist>
+<listitem><para><bold>Morphogens</bold>: Diffusible signaling molecules that create concentration gradients</para>
+</listitem><listitem><para><bold>Organizers</bold>: Localized sources/sinks that produce/consume morphogens</para>
+</listitem><listitem><para><bold>Cell Rules</bold>: Behavioral rules governing proliferation, differentiation, and polarity</para>
+</listitem><listitem><para><bold>Mechanics</bold>: Physical simulation parameters for spatial organization</para>
+</listitem><listitem><para><bold>Development</bold>: Simulation control and stopping conditions</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+</sect1>
+<sect1 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md69">
+<title>JSON Schema</title><sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md70">
+<title>Root Object</title><para><table rows="9" cols="4"><row>
+<entry thead="yes"><para>Field  </para>
+</entry><entry thead="yes"><para>Type  </para>
+</entry><entry thead="yes"><para>Required  </para>
+</entry><entry thead="yes"><para>Description  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>meta</computeroutput>  </para>
+</entry><entry thead="no"><para>Object  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>Metadata about the genome  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>axes</computeroutput>  </para>
+</entry><entry thead="no"><para>Object  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>Body axis definitions (AP, DV, LR)  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>morphogens</computeroutput>  </para>
+</entry><entry thead="no"><para>Object  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>Dictionary of morphogen definitions  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>organizers</computeroutput>  </para>
+</entry><entry thead="no"><para>Array  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>List of morphogen sources/sinks  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>cellRules</computeroutput>  </para>
+</entry><entry thead="no"><para>Object  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>Rules for cell behavior  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>mechanics</computeroutput>  </para>
+</entry><entry thead="no"><para>Object  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>Physical simulation parameters  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>render</computeroutput>  </para>
+</entry><entry thead="no"><para>Object  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>Visualization parameters  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>development</computeroutput>  </para>
+</entry><entry thead="no"><para>Object  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>Simulation control (optional)  </para>
+</entry></row>
+</table>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+</sect1>
+<sect1 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md72">
+<title>Field Specifications</title><sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md73">
+<title>1. <computeroutput>meta</computeroutput> - Metadata</title><para>Identifies and describes the genome for tracking and lineage management.</para>
+<para><programlisting filename=".json"><codeline><highlight class="normal">{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;meta&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;id&quot;:<sp/>&quot;string&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;generation&quot;:<sp/>0,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;parents&quot;:<sp/>[&quot;parent1_id&quot;,<sp/>&quot;parent2_id&quot;],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;description&quot;:<sp/>&quot;Human-readable<sp/>description&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;author&quot;:<sp/>&quot;Creator<sp/>name&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;date&quot;:<sp/>&quot;YYYY-MM-DD&quot;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+</programlisting></para>
+<para><table rows="7" cols="6"><row>
+<entry thead="yes"><para>Field  </para>
+</entry><entry thead="yes"><para>Type  </para>
+</entry><entry thead="yes"><para>Required  </para>
+</entry><entry thead="yes"><para>Default  </para>
+</entry><entry thead="yes"><para>Validation  </para>
+</entry><entry thead="yes"><para>Description  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>id</computeroutput>  </para>
+</entry><entry thead="no"><para>String  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>Unique, alphanumeric  </para>
+</entry><entry thead="no"><para>Unique identifier for this genome  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>generation</computeroutput>  </para>
+</entry><entry thead="no"><para>Integer  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>0  </para>
+</entry><entry thead="no"><para>≥ 0  </para>
+</entry><entry thead="no"><para>Generation number (0 = hand-designed, &gt;0 = evolved)  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>parents</computeroutput>  </para>
+</entry><entry thead="no"><para>Array[String]  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para><computeroutput>[]</computeroutput>  </para>
+</entry><entry thead="no"><para>Valid IDs  </para>
+</entry><entry thead="no"><para>List of parent genome IDs  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>description</computeroutput>  </para>
+</entry><entry thead="no"><para>String  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para><computeroutput>""</computeroutput>  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>Human-readable description  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>author</computeroutput>  </para>
+</entry><entry thead="no"><para>String  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para><computeroutput>""</computeroutput>  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>Creator/designer name  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>date</computeroutput>  </para>
+</entry><entry thead="no"><para>String  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>Current date  </para>
+</entry><entry thead="no"><para>ISO 8601  </para>
+</entry><entry thead="no"><para>Creation date  </para>
+</entry></row>
+</table>
+</para>
+<para><bold>Example:</bold> <programlisting filename=".json"><codeline><highlight class="normal">{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;meta&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;id&quot;:<sp/>&quot;luca_v1&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;generation&quot;:<sp/>0,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;description&quot;:<sp/>&quot;LUCA<sp/>-<sp/>simple<sp/>bilateral<sp/>organism&quot;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+</programlisting></para>
+<para><hruler/>
+</para>
+</sect2>
+<sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md75">
+<title>2. <computeroutput>axes</computeroutput> - Body Axes</title><para>Defines the three principal body axes that organize spatial development.</para>
+<para><programlisting filename=".json"><codeline><highlight class="normal">{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;axes&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;AP&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;source&quot;:<sp/>[0.0,<sp/>0.0,<sp/>0.0],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;direction&quot;:<sp/>[0.0,<sp/>1.0,<sp/>0.0]</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;DV&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;direction&quot;:<sp/>[0.0,<sp/>0.0,<sp/>1.0]</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;LR&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;direction&quot;:<sp/>[1.0,<sp/>0.0,<sp/>0.0]</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+</programlisting></para>
+<sect3 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md76">
+<title>AP (Anterior-Posterior) Axis</title><para><table rows="3" cols="6"><row>
+<entry thead="yes"><para>Field  </para>
+</entry><entry thead="yes"><para>Type  </para>
+</entry><entry thead="yes"><para>Required  </para>
+</entry><entry thead="yes"><para>Default  </para>
+</entry><entry thead="yes"><para>Validation  </para>
+</entry><entry thead="yes"><para>Description  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>source</computeroutput>  </para>
+</entry><entry thead="no"><para>Array[3]  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para><computeroutput>[0,0,0]</computeroutput>  </para>
+</entry><entry thead="no"><para>3D point  </para>
+</entry><entry thead="no"><para>Origin point of the axis  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>direction</computeroutput>  </para>
+</entry><entry thead="no"><para>Array[3]  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>Non-zero 3D vector  </para>
+</entry><entry thead="no"><para>Direction vector (will be normalized)  </para>
+</entry></row>
+</table>
+</para>
+</sect3>
+<sect3 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md77">
+<title>DV (Dorsal-Ventral) Axis</title><para><table rows="2" cols="6"><row>
+<entry thead="yes"><para>Field  </para>
+</entry><entry thead="yes"><para>Type  </para>
+</entry><entry thead="yes"><para>Required  </para>
+</entry><entry thead="yes"><para>Default  </para>
+</entry><entry thead="yes"><para>Validation  </para>
+</entry><entry thead="yes"><para>Description  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>direction</computeroutput>  </para>
+</entry><entry thead="no"><para>Array[3]  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>Non-zero, orthogonal to AP  </para>
+</entry><entry thead="no"><para>Direction vector  </para>
+</entry></row>
+</table>
+</para>
+</sect3>
+<sect3 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md78">
+<title>LR (Left-Right) Axis</title><para><table rows="2" cols="6"><row>
+<entry thead="yes"><para>Field  </para>
+</entry><entry thead="yes"><para>Type  </para>
+</entry><entry thead="yes"><para>Required  </para>
+</entry><entry thead="yes"><para>Default  </para>
+</entry><entry thead="yes"><para>Validation  </para>
+</entry><entry thead="yes"><para>Description  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>direction</computeroutput>  </para>
+</entry><entry thead="no"><para>Array[3]  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>Non-zero, orthogonal to AP &amp; DV  </para>
+</entry><entry thead="no"><para>Direction vector  </para>
+</entry></row>
+</table>
+</para>
+<para><bold>Validation Rules:</bold><itemizedlist>
+<listitem><para>All direction vectors must be non-zero</para>
+</listitem><listitem><para>DV and LR should be orthogonal to AP (warning if not)</para>
+</listitem><listitem><para>Vectors will be automatically normalized to unit length</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Convention:</bold><itemizedlist>
+<listitem><para>Y-up: <computeroutput>AP = [0,1,0]</computeroutput> (anterior = up)</para>
+</listitem><listitem><para>Z-forward: <computeroutput>DV = [0,0,1]</computeroutput> (dorsal = forward)</para>
+</listitem><listitem><para>X-right: <computeroutput>LR = [1,0,0]</computeroutput> (right side)</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect3>
+</sect2>
+<sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md80">
+<title>3. <computeroutput>morphogens</computeroutput> - Morphogen Definitions</title><para>Dictionary mapping morphogen names to their diffusion/decay properties.</para>
+<para><programlisting filename=".json"><codeline><highlight class="normal">{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;morphogens&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;A&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;diffusion&quot;:<sp/>0.8,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;decay&quot;:<sp/>0.01,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;production&quot;:<sp/>0.0</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+</programlisting></para>
+<para><table rows="4" cols="6"><row>
+<entry thead="yes"><para>Field  </para>
+</entry><entry thead="yes"><para>Type  </para>
+</entry><entry thead="yes"><para>Required  </para>
+</entry><entry thead="yes"><para>Default  </para>
+</entry><entry thead="yes"><para>Validation  </para>
+</entry><entry thead="yes"><para>Description  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>diffusion</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>0.0 - 1.0  </para>
+</entry><entry thead="no"><para>Diffusion rate (higher = spreads faster)  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>decay</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>0.0 - 1.0  </para>
+</entry><entry thead="no"><para>Decay rate (higher = shorter lifetime)  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>production</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>0.0  </para>
+</entry><entry thead="no"><para>≥ 0.0  </para>
+</entry><entry thead="no"><para>Base production rate per cell  </para>
+</entry></row>
+</table>
+</para>
+<para><bold>Key:</bold> Morphogen name (string, alphanumeric + underscore)</para>
+<para><bold>Validation Rules:</bold><itemizedlist>
+<listitem><para>At least one morphogen must be defined</para>
+</listitem><listitem><para>Names must be unique</para>
+</listitem><listitem><para>Morphogen names used in organizers and cell rules must exist</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Design Guidelines:</bold><itemizedlist>
+<listitem><para><bold>Fast diffusion + slow decay</bold> = long-range gradient</para>
+</listitem><listitem><para><bold>Slow diffusion + fast decay</bold> = localized signal</para>
+</listitem><listitem><para>Typical values: diffusion [0.1 - 0.9], decay [0.01 - 0.1]</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+<sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md82">
+<title>4. <computeroutput>organizers</computeroutput> - Morphogen Sources and Sinks</title><para>Array of localized morphogen producers or consumers.</para>
+<para><programlisting filename=".json"><codeline><highlight class="normal">{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;organizers&quot;:<sp/>[</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;type&quot;:<sp/>&quot;source&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;morphogen&quot;:<sp/>&quot;A&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;pos&quot;:<sp/>[0.0,<sp/>0.5,<sp/>0.0],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;rate&quot;:<sp/>1.0,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;radius&quot;:<sp/>0.3</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>]</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+</programlisting></para>
+<para><table rows="6" cols="6"><row>
+<entry thead="yes"><para>Field  </para>
+</entry><entry thead="yes"><para>Type  </para>
+</entry><entry thead="yes"><para>Required  </para>
+</entry><entry thead="yes"><para>Default  </para>
+</entry><entry thead="yes"><para>Validation  </para>
+</entry><entry thead="yes"><para>Description  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>type</computeroutput>  </para>
+</entry><entry thead="no"><para>String  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>&quot;source&quot; or &quot;sink&quot;  </para>
+</entry><entry thead="no"><para>Source produces, sink consumes  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>morphogen</computeroutput>  </para>
+</entry><entry thead="no"><para>String  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>Must exist in morphogens  </para>
+</entry><entry thead="no"><para>Which morphogen to affect  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>pos</computeroutput>  </para>
+</entry><entry thead="no"><para>Array[3]  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>3D point  </para>
+</entry><entry thead="no"><para>Position in embryo space  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>rate</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>&gt; 0.0  </para>
+</entry><entry thead="no"><para>Production/consumption rate  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>radius</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>&gt; 0.0  </para>
+</entry><entry thead="no"><para>Spatial extent of influence  </para>
+</entry></row>
+</table>
+</para>
+<para><bold>Validation Rules:</bold><itemizedlist>
+<listitem><para>At least one organizer recommended (warning if none)</para>
+</listitem><listitem><para>Morphogen reference must exist</para>
+</listitem><listitem><para>Positions should be within reasonable bounds (e.g., [-10, 10])</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Typical Values:</bold><itemizedlist>
+<listitem><para><computeroutput>rate</computeroutput>: 0.5 - 2.0 (1.0 = standard)</para>
+</listitem><listitem><para><computeroutput>radius</computeroutput>: 0.1 - 0.5 (affects spatial resolution)</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+<sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md84">
+<title>5. <computeroutput>cellRules</computeroutput> - Cell Behavior Rules</title><para>Defines how cells behave during development.</para>
+<para><programlisting filename=".json"><codeline><highlight class="normal">{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;cellRules&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;proliferation&quot;:<sp/>{...},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;differentiation&quot;:<sp/>[...],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;polarity&quot;:<sp/>{...}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+</programlisting></para>
+<sect3 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md85">
+<title>5.1 <computeroutput>proliferation</computeroutput> - Cell Division Rules</title><para><programlisting filename=".json"><codeline><highlight class="normal">{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;proliferation&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;morphogen&quot;:<sp/>&quot;A&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;threshold&quot;:<sp/>0.3,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;rate&quot;:<sp/>0.05,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;maxDivisions&quot;:<sp/>8</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+</programlisting></para>
+<para><table rows="5" cols="6"><row>
+<entry thead="yes"><para>Field  </para>
+</entry><entry thead="yes"><para>Type  </para>
+</entry><entry thead="yes"><para>Required  </para>
+</entry><entry thead="yes"><para>Default  </para>
+</entry><entry thead="yes"><para>Validation  </para>
+</entry><entry thead="yes"><para>Description  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>morphogen</computeroutput>  </para>
+</entry><entry thead="no"><para>String  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>Must exist  </para>
+</entry><entry thead="no"><para>Morphogen controlling division  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>threshold</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>0.0 - 1.0  </para>
+</entry><entry thead="no"><para>Minimum concentration to divide  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>rate</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>0.0 - 1.0  </para>
+</entry><entry thead="no"><para>Division probability per step  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>maxDivisions</computeroutput>  </para>
+</entry><entry thead="no"><para>Integer  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>∞  </para>
+</entry><entry thead="no"><para>&gt; 0  </para>
+</entry><entry thead="no"><para>Maximum divisions per cell  </para>
+</entry></row>
+</table>
+</para>
+<para><bold>Typical Values:</bold><itemizedlist>
+<listitem><para><computeroutput>threshold</computeroutput>: 0.2 - 0.5 (higher = less proliferation)</para>
+</listitem><listitem><para><computeroutput>rate</computeroutput>: 0.01 - 0.1 (higher = faster growth)</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect3>
+<sect3 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md87">
+<title>5.2 <computeroutput>differentiation</computeroutput> - Cell Type Change Rules</title><para>Array of differentiation rules evaluated in order.</para>
+<para><programlisting filename=".json"><codeline><highlight class="normal">{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;differentiation&quot;:<sp/>[</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;target&quot;:<sp/>&quot;fin_cell&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;morphogen&quot;:<sp/>&quot;B&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;min&quot;:<sp/>0.5,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;max&quot;:<sp/>1.0,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;probability&quot;:<sp/>0.8</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;target&quot;:<sp/>&quot;head_cell&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;conditions&quot;:<sp/>[</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;morphogen&quot;:<sp/>&quot;A&quot;,<sp/>&quot;min&quot;:<sp/>0.6,<sp/>&quot;max&quot;:<sp/>1.0},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{&quot;morphogen&quot;:<sp/>&quot;B&quot;,<sp/>&quot;min&quot;:<sp/>0.0,<sp/>&quot;max&quot;:<sp/>0.2}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;probability&quot;:<sp/>0.9</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>]</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+</programlisting></para>
+<para><bold>Simple Rule (single morphogen):</bold></para>
+<para><table rows="6" cols="6"><row>
+<entry thead="yes"><para>Field  </para>
+</entry><entry thead="yes"><para>Type  </para>
+</entry><entry thead="yes"><para>Required  </para>
+</entry><entry thead="yes"><para>Default  </para>
+</entry><entry thead="yes"><para>Validation  </para>
+</entry><entry thead="yes"><para>Description  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>target</computeroutput>  </para>
+</entry><entry thead="no"><para>String  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>Valid cell type  </para>
+</entry><entry thead="no"><para>Target cell type name  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>morphogen</computeroutput>  </para>
+</entry><entry thead="no"><para>String  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>Must exist  </para>
+</entry><entry thead="no"><para>Morphogen signal  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>min</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>0.0 - 1.0  </para>
+</entry><entry thead="no"><para>Minimum concentration  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>max</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>0.0 - 1.0, &gt; min  </para>
+</entry><entry thead="no"><para>Maximum concentration  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>probability</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>1.0  </para>
+</entry><entry thead="no"><para>0.0 - 1.0  </para>
+</entry><entry thead="no"><para>Chance of differentiation  </para>
+</entry></row>
+</table>
+</para>
+<para><bold>Complex Rule (multiple morphogens):</bold></para>
+<para><table rows="4" cols="6"><row>
+<entry thead="yes"><para>Field  </para>
+</entry><entry thead="yes"><para>Type  </para>
+</entry><entry thead="yes"><para>Required  </para>
+</entry><entry thead="yes"><para>Default  </para>
+</entry><entry thead="yes"><para>Validation  </para>
+</entry><entry thead="yes"><para>Description  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>target</computeroutput>  </para>
+</entry><entry thead="no"><para>String  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>Valid cell type  </para>
+</entry><entry thead="no"><para>Target cell type name  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>conditions</computeroutput>  </para>
+</entry><entry thead="no"><para>Array  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>At least one  </para>
+</entry><entry thead="no"><para>List of morphogen conditions (all must be true)  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>probability</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>1.0  </para>
+</entry><entry thead="no"><para>0.0 - 1.0  </para>
+</entry><entry thead="no"><para>Chance of differentiation  </para>
+</entry></row>
+</table>
+</para>
+<para><bold>Validation Rules:</bold><itemizedlist>
+<listitem><para>Rules evaluated in order (first match wins)</para>
+</listitem><listitem><para>Morphogen references must exist</para>
+</listitem><listitem><para>min &lt; max for all conditions</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Common Cell Types:</bold><itemizedlist>
+<listitem><para><computeroutput>stem</computeroutput>: Undifferentiated (default)</para>
+</listitem><listitem><para><computeroutput>fin_cell</computeroutput>: Appendage cells</para>
+</listitem><listitem><para><computeroutput>dorsal_cell</computeroutput>: Back/dorsal structures</para>
+</listitem><listitem><para><computeroutput>head_cell</computeroutput>: Anterior structures</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect3>
+<sect3 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md89">
+<title>5.3 <computeroutput>polarity</computeroutput> - Oriented Growth Rules</title><para><programlisting filename=".json"><codeline><highlight class="normal">{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;polarity&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;axis&quot;:<sp/>&quot;AP&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;sensitivity&quot;:<sp/>0.8,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;morphogenGradient&quot;:<sp/>&quot;A&quot;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+</programlisting></para>
+<para><table rows="4" cols="6"><row>
+<entry thead="yes"><para>Field  </para>
+</entry><entry thead="yes"><para>Type  </para>
+</entry><entry thead="yes"><para>Required  </para>
+</entry><entry thead="yes"><para>Default  </para>
+</entry><entry thead="yes"><para>Validation  </para>
+</entry><entry thead="yes"><para>Description  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>axis</computeroutput>  </para>
+</entry><entry thead="no"><para>String  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>&quot;AP&quot;, &quot;DV&quot;, or &quot;LR&quot;  </para>
+</entry><entry thead="no"><para>Primary growth axis  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>sensitivity</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>0.0 - 1.0  </para>
+</entry><entry thead="no"><para>Alignment strength (1.0 = fully aligned)  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>morphogenGradient</computeroutput>  </para>
+</entry><entry thead="no"><para>String  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>null  </para>
+</entry><entry thead="no"><para>Must exist if provided  </para>
+</entry><entry thead="no"><para>Follow morphogen gradient  </para>
+</entry></row>
+</table>
+</para>
+<para><bold>Behavior:</bold><itemizedlist>
+<listitem><para>Controls direction of cell divisions</para>
+</listitem><listitem><para>Higher sensitivity = more aligned growth</para>
+</listitem><listitem><para>Morphogen gradient overrides axis if provided</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect3>
+</sect2>
+<sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md91">
+<title>6. <computeroutput>mechanics</computeroutput> - Physical Simulation</title><para>Parameters for spatial organization and tissue mechanics.</para>
+<para><programlisting filename=".json"><codeline><highlight class="normal">{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;mechanics&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;restLength&quot;:<sp/>0.02,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;stiffness&quot;:<sp/>50.0,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;damping&quot;:<sp/>0.9,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;repulsionRadius&quot;:<sp/>0.015,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;repulsionStrength&quot;:<sp/>100.0,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;gravity&quot;:<sp/>[0.0,<sp/>-0.01,<sp/>0.0],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;maxVelocity&quot;:<sp/>0.1,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;timeStep&quot;:<sp/>0.1</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+</programlisting></para>
+<para><table rows="9" cols="6"><row>
+<entry thead="yes"><para>Field  </para>
+</entry><entry thead="yes"><para>Type  </para>
+</entry><entry thead="yes"><para>Required  </para>
+</entry><entry thead="yes"><para>Default  </para>
+</entry><entry thead="yes"><para>Validation  </para>
+</entry><entry thead="yes"><para>Description  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>restLength</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>&gt; 0.0  </para>
+</entry><entry thead="no"><para>Preferred distance between cells  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>stiffness</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>&gt; 0.0  </para>
+</entry><entry thead="no"><para>Spring stiffness (higher = more rigid)  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>damping</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>0.0 - 1.0  </para>
+</entry><entry thead="no"><para>Velocity damping (higher = more damped)  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>repulsionRadius</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>restLength * 0.75  </para>
+</entry><entry thead="no"><para>&gt; 0.0  </para>
+</entry><entry thead="no"><para>Minimum distance before repulsion  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>repulsionStrength</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>100.0  </para>
+</entry><entry thead="no"><para>&gt; 0.0  </para>
+</entry><entry thead="no"><para>Strength of repulsion force  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>gravity</computeroutput>  </para>
+</entry><entry thead="no"><para>Array[3]  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para><computeroutput>[0,0,0]</computeroutput>  </para>
+</entry><entry thead="no"><para>3D vector  </para>
+</entry><entry thead="no"><para>Gravity vector  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>maxVelocity</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>1.0  </para>
+</entry><entry thead="no"><para>&gt; 0.0  </para>
+</entry><entry thead="no"><para>Clamp to prevent instability  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>timeStep</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>0.1  </para>
+</entry><entry thead="no"><para>0.0 - 1.0  </para>
+</entry><entry thead="no"><para>Integration time step  </para>
+</entry></row>
+</table>
+</para>
+<para><bold>Typical Values:</bold><itemizedlist>
+<listitem><para><computeroutput>restLength</computeroutput>: 0.01 - 0.05 (cell size)</para>
+</listitem><listitem><para><computeroutput>stiffness</computeroutput>: 10.0 - 100.0 (tissue rigidity)</para>
+</listitem><listitem><para><computeroutput>damping</computeroutput>: 0.8 - 0.95 (stability)</para>
+</listitem><listitem><para><computeroutput>timeStep</computeroutput>: 0.05 - 0.2 (smaller = more stable)</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Stability Notes:</bold><itemizedlist>
+<listitem><para>Higher stiffness requires smaller timeStep</para>
+</listitem><listitem><para>Higher damping increases stability</para>
+</listitem><listitem><para>maxVelocity prevents explosive behavior</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+<sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md93">
+<title>7. <computeroutput>render</computeroutput> - Visualization Parameters</title><para>Controls how the organism is rendered as a 3D mesh.</para>
+<para><programlisting filename=".json"><codeline><highlight class="normal">{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;render&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;skinThickness&quot;:<sp/>0.02,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;subdivisions&quot;:<sp/>12,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;algorithm&quot;:<sp/>&quot;metaballs&quot;,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;colors&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;stem&quot;:<sp/>[0.8,<sp/>0.8,<sp/>0.8],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;fin_cell&quot;:<sp/>[0.3,<sp/>0.6,<sp/>0.9]</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;materials&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;stem&quot;:<sp/>{&quot;roughness&quot;:<sp/>0.8,<sp/>&quot;metallic&quot;:<sp/>0.0}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+</programlisting></para>
+<para><table rows="6" cols="6"><row>
+<entry thead="yes"><para>Field  </para>
+</entry><entry thead="yes"><para>Type  </para>
+</entry><entry thead="yes"><para>Required  </para>
+</entry><entry thead="yes"><para>Default  </para>
+</entry><entry thead="yes"><para>Validation  </para>
+</entry><entry thead="yes"><para>Description  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>skinThickness</computeroutput>  </para>
+</entry><entry thead="no"><para>Float  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>&gt; 0.0  </para>
+</entry><entry thead="no"><para>Surface mesh thickness  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>subdivisions</computeroutput>  </para>
+</entry><entry thead="no"><para>Integer  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>4 - 32  </para>
+</entry><entry thead="no"><para>Mesh smoothness (higher = smoother)  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>algorithm</computeroutput>  </para>
+</entry><entry thead="no"><para>String  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>&quot;metaballs&quot;  </para>
+</entry><entry thead="no"><para>&quot;metaballs&quot; or &quot;convex_hull&quot;  </para>
+</entry><entry thead="no"><para>Mesh generation algorithm  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>colors</computeroutput>  </para>
+</entry><entry thead="no"><para>Object  </para>
+</entry><entry thead="no"><para>Yes  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>RGB 0.0-1.0  </para>
+</entry><entry thead="no"><para>Cell type → color mapping  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>materials</computeroutput>  </para>
+</entry><entry thead="no"><para>Object  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>{}  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>Cell type → material properties  </para>
+</entry></row>
+</table>
+</para>
+<para><bold>Colors:</bold><itemizedlist>
+<listitem><para>Key: Cell type name (must match differentiation targets)</para>
+</listitem><listitem><para>Value: <computeroutput>[R, G, B]</computeroutput> array, values 0.0 - 1.0</para>
+</listitem><listitem><para>At least <computeroutput>stem</computeroutput> color must be defined</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Materials (optional):</bold><itemizedlist>
+<listitem><para><computeroutput>roughness</computeroutput>: 0.0 (smooth) - 1.0 (rough)</para>
+</listitem><listitem><para><computeroutput>metallic</computeroutput>: 0.0 (non-metallic) - 1.0 (metallic)</para>
+</listitem></itemizedlist>
+</para>
+<para><bold>Algorithms:</bold><itemizedlist>
+<listitem><para><computeroutput>metaballs</computeroutput>: Smooth organic surfaces (slower, prettier)</para>
+</listitem><listitem><para><computeroutput>convex_hull</computeroutput>: Fast convex envelope (faster, simpler)</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+<sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md95">
+<title>8. <computeroutput>development</computeroutput> - Simulation Control (Optional)</title><para>Controls when and how the simulation runs.</para>
+<para><programlisting filename=".json"><codeline><highlight class="normal">{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;development&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;maxSteps&quot;:<sp/>100,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;stopConditions&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;minCells&quot;:<sp/>10,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;maxCells&quot;:<sp/>1000,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;stabilization&quot;:<sp/>true,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>&quot;stabilizationThreshold&quot;:<sp/>0.01</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;initialCells&quot;:<sp/>1,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;initialPosition&quot;:<sp/>[0.0,<sp/>0.0,<sp/>0.0],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;initialType&quot;:<sp/>&quot;stem&quot;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+</programlisting></para>
+<para><table rows="6" cols="6"><row>
+<entry thead="yes"><para>Field  </para>
+</entry><entry thead="yes"><para>Type  </para>
+</entry><entry thead="yes"><para>Required  </para>
+</entry><entry thead="yes"><para>Default  </para>
+</entry><entry thead="yes"><para>Validation  </para>
+</entry><entry thead="yes"><para>Description  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>maxSteps</computeroutput>  </para>
+</entry><entry thead="no"><para>Integer  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>100  </para>
+</entry><entry thead="no"><para>&gt; 0  </para>
+</entry><entry thead="no"><para>Maximum simulation steps  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>stopConditions</computeroutput>  </para>
+</entry><entry thead="no"><para>Object  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>{}  </para>
+</entry><entry thead="no"><para>-  </para>
+</entry><entry thead="no"><para>Conditions for early termination  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>initialCells</computeroutput>  </para>
+</entry><entry thead="no"><para>Integer  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>1  </para>
+</entry><entry thead="no"><para>&gt; 0  </para>
+</entry><entry thead="no"><para>Number of starting cells  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>initialPosition</computeroutput>  </para>
+</entry><entry thead="no"><para>Array[3]  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para><computeroutput>[0,0,0]</computeroutput>  </para>
+</entry><entry thead="no"><para>3D point  </para>
+</entry><entry thead="no"><para>Starting position  </para>
+</entry></row>
+<row>
+<entry thead="no"><para><computeroutput>initialType</computeroutput>  </para>
+</entry><entry thead="no"><para>String  </para>
+</entry><entry thead="no"><para>No  </para>
+</entry><entry thead="no"><para>&quot;stem&quot;  </para>
+</entry><entry thead="no"><para>Valid cell type  </para>
+</entry><entry thead="no"><para>Starting cell type  </para>
+</entry></row>
+</table>
+</para>
+<para><bold>Stop Conditions:</bold><itemizedlist>
+<listitem><para><computeroutput>minCells</computeroutput>: Don&apos;t stop before reaching this count</para>
+</listitem><listitem><para><computeroutput>maxCells</computeroutput>: Stop if exceeding this count</para>
+</listitem><listitem><para><computeroutput>stabilization</computeroutput>: Stop when changes become minimal</para>
+</listitem><listitem><para><computeroutput>stabilizationThreshold</computeroutput>: Threshold for considering stable (0.0-1.0)</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+</sect1>
+<sect1 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md97">
+<title>Validation Rules Summary</title><sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md98">
+<title>Critical Errors (prevent loading)</title><para><orderedlist>
+<listitem><para>Missing required fields (<computeroutput>meta.id</computeroutput>, <computeroutput>axes</computeroutput>, <computeroutput>morphogens</computeroutput>, etc.)</para>
+</listitem><listitem><para>Invalid value ranges (negative diffusion, stiffness, etc.)</para>
+</listitem><listitem><para>Invalid morphogen/axis references</para>
+</listitem><listitem><para>Malformed arrays or objects</para>
+</listitem></orderedlist>
+</para>
+</sect2>
+<sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md99">
+<title>Warnings (allow loading with defaults)</title><para><orderedlist>
+<listitem><para>No organizers defined</para>
+</listitem><listitem><para>No differentiation rules</para>
+</listitem><listitem><para>Axes not orthogonal</para>
+</listitem><listitem><para>Very high/low parameter values</para>
+</listitem><listitem><para>Missing optional fields</para>
+</listitem></orderedlist>
+</para>
+</sect2>
+<sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md100">
+<title>Information</title><para><orderedlist>
+<listitem><para>Using default values for optional fields</para>
+</listitem><listitem><para>Normalizing direction vectors</para>
+</listitem><listitem><para>Clamping values to valid ranges</para>
+</listitem></orderedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+</sect1>
+<sect1 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md102">
+<title>Complete Example</title><para>See <computeroutput>examples/luca_evo.json</computeroutput> for a complete, working example demonstrating all features.</para>
+<para><bold>Minimal Valid Genome:</bold></para>
+<para><programlisting filename=".json"><codeline><highlight class="normal">{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;meta&quot;:<sp/>{&quot;id&quot;:<sp/>&quot;minimal&quot;,<sp/>&quot;generation&quot;:<sp/>0},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;axes&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;AP&quot;:<sp/>{&quot;direction&quot;:<sp/>[0,1,0]},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;DV&quot;:<sp/>{&quot;direction&quot;:<sp/>[0,0,1]},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;LR&quot;:<sp/>{&quot;direction&quot;:<sp/>[1,0,0]}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;morphogens&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;A&quot;:<sp/>{&quot;diffusion&quot;:<sp/>0.5,<sp/>&quot;decay&quot;:<sp/>0.02}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;organizers&quot;:<sp/>[</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>{&quot;type&quot;:<sp/>&quot;source&quot;,<sp/>&quot;morphogen&quot;:<sp/>&quot;A&quot;,<sp/>&quot;pos&quot;:<sp/>[0,0,0],<sp/>&quot;rate&quot;:<sp/>1.0,<sp/>&quot;radius&quot;:<sp/>0.2}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>],</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;cellRules&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;proliferation&quot;:<sp/>{&quot;morphogen&quot;:<sp/>&quot;A&quot;,<sp/>&quot;threshold&quot;:<sp/>0.3,<sp/>&quot;rate&quot;:<sp/>0.05}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;mechanics&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;restLength&quot;:<sp/>0.02,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;stiffness&quot;:<sp/>50.0,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;damping&quot;:<sp/>0.9</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>},</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>&quot;render&quot;:<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;skinThickness&quot;:<sp/>0.02,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;subdivisions&quot;:<sp/>12,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;colors&quot;:<sp/>{&quot;stem&quot;:<sp/>[0.8,<sp/>0.8,<sp/>0.8]}</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+</programlisting></para>
+<para><hruler/>
+</para>
+</sect1>
+<sect1 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md104">
+<title>Implementation Notes</title><sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md105">
+<title>Parsing Order</title><para><orderedlist>
+<listitem><para>Parse <computeroutput>meta</computeroutput> and validate ID</para>
+</listitem><listitem><para>Parse <computeroutput>morphogens</computeroutput> (needed for validation)</para>
+</listitem><listitem><para>Parse <computeroutput>axes</computeroutput> (needed for polarity)</para>
+</listitem><listitem><para>Parse <computeroutput>organizers</computeroutput> (validate morphogen refs)</para>
+</listitem><listitem><para>Parse <computeroutput>cellRules</computeroutput> (validate morphogen/axis refs)</para>
+</listitem><listitem><para>Parse <computeroutput>mechanics</computeroutput> and <computeroutput>render</computeroutput></para>
+</listitem><listitem><para>Parse optional <computeroutput>development</computeroutput></para>
+</listitem></orderedlist>
+</para>
+</sect2>
+<sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md106">
+<title>Error Handling</title><para><itemizedlist>
+<listitem><para>Use descriptive error messages with JSON path</para>
+</listitem><listitem><para>Example: <computeroutput>"Error at cellRules.differentiation[0].morphogen: &apos;X&apos; not found in morphogens"</computeroutput></para>
+</listitem><listitem><para>Provide suggestions for common mistakes</para>
+</listitem></itemizedlist>
+</para>
+</sect2>
+<sect2 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md107">
+<title>Performance Considerations</title><para><itemizedlist>
+<listitem><para>Cache morphogen name → index mappings</para>
+</listitem><listitem><para>Pre-compute normalized direction vectors</para>
+</listitem><listitem><para>Validate once during parsing, not during simulation</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect2>
+</sect1>
+<sect1 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md109">
+<title>Version History</title><para><itemizedlist>
+<listitem><para><bold>1.0</bold> (2025-11-16): Initial specification<itemizedlist>
+<listitem><para>Complete field definitions</para>
+</listitem><listitem><para>Validation rules</para>
+</listitem><listitem><para>Examples and guidelines</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><hruler/>
+</para>
+</sect1>
+<sect1 id="de/d3c/md__g_e_n_o_m_e___e_v_o___s_p_e_c_1autotoc_md111">
+<title>References</title><para><itemizedlist>
+<listitem><para><bold>Tutorial:</bold> <computeroutput>docs/USER_GUIDE.md</computeroutput> (Phase 5.3)</para>
+</listitem><listitem><para><bold>Implementation:</bold> <computeroutput><ref refid="d7/d35/_genome_evo_8h" kindref="compound">src/core/evo/GenomeEvo.h</ref></computeroutput> (Phase 2.1)</para>
+</listitem><listitem><para><bold>Parser:</bold> <computeroutput><ref refid="d4/de0/_genome_evo_parser_8h" kindref="compound">src/core/evo/GenomeEvoParser.h</ref></computeroutput> (Phase 2.1)</para>
+</listitem><listitem><para><bold>Example:</bold> <computeroutput>examples/luca_evo.json</computeroutput> </para>
+</listitem></itemizedlist>
+</para>
+</sect1>
+    </detaileddescription>
+    <location file="GENOME_EVO_SPEC.md"/>
+  </compounddef>
+</doxygen>

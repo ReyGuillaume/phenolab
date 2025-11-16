@@ -1,0 +1,13 @@
+<map id="PhenoLab::Viewport3D::destroyFramebuffer" name="PhenoLab::Viewport3D::destroyFramebuffer">
+<area shape="rect" id="Node000001" title="Détruire le framebuffer." alt="" coords="509,71,665,111"/>
+<area shape="rect" id="Node000002" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#aca126f51fa40f40cfabca9f9afc29ba1" title="Créer ou recréer le framebuffer." alt="" coords="306,37,461,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="491,76,462,73,462,68,497,76"/>
+<area shape="rect" id="Node000006" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a2f7c3f927d962522d78516a378a66720" title=" " alt="" coords="306,103,461,143"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="497,105,462,113,462,108,491,106"/>
+<area shape="rect" id="Node000003" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a95a16102164f013ca5bf54dd5617a15d" title="Afficher le viewport dans ImGui." alt="" coords="103,5,258,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="288,43,259,41,258,35,293,43"/>
+<area shape="rect" id="Node000005" href="$d6/daf/class_pheno_lab_1_1_viewport3_d.html#a623cf4e71a1fda059829516308c20e53" title=" " alt="" coords="103,71,258,111"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="288,73,259,81,258,76,293,72"/>
+<area shape="rect" id="Node000004" href="$df/d0a/main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,13,55,38"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="85,27,56,28,54,23,89,24"/>
+</map>

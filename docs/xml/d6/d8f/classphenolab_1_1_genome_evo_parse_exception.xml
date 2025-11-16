@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="d6/d8f/classphenolab_1_1_genome_evo_parse_exception" kind="class" language="C++" prot="public">
+    <compoundname>phenolab::GenomeEvoParseException</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">std::runtime_error</basecompoundref>
+    <includes refid="d4/de0/_genome_evo_parser_8h" local="no">GenomeEvoParser.h</includes>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="d6/d8f/classphenolab_1_1_genome_evo_parse_exception_1a5ee654b17f15ddc4e743eea20d8c8917" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>phenolab::GenomeEvoParseException::GenomeEvoParseException</definition>
+        <argsstring>(const std::string &amp;message)</argsstring>
+        <name>GenomeEvoParseException</name>
+        <qualifiedname>phenolab::GenomeEvoParseException::GenomeEvoParseException</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>message</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/core/evo/GenomeEvoParser.h" line="11" column="14" bodyfile="src/core/evo/GenomeEvoParser.h" bodystart="11" bodyend="12"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>phenolab::GenomeEvoParseException</label>
+        <link refid="d6/d8f/classphenolab_1_1_genome_evo_parse_exception"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>std::runtime_error</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>phenolab::GenomeEvoParseException</label>
+        <link refid="d6/d8f/classphenolab_1_1_genome_evo_parse_exception"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>std::runtime_error</label>
+      </node>
+    </collaborationgraph>
+    <location file="src/core/evo/GenomeEvoParser.h" line="9" column="1" bodyfile="src/core/evo/GenomeEvoParser.h" bodystart="9" bodyend="13"/>
+    <listofallmembers>
+      <member refid="d6/d8f/classphenolab_1_1_genome_evo_parse_exception_1a5ee654b17f15ddc4e743eea20d8c8917" prot="public" virt="non-virtual"><scope>phenolab::GenomeEvoParseException</scope><name>GenomeEvoParseException</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>
