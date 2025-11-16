@@ -88,6 +88,8 @@ target_link_libraries(imgui PUBLIC glfw)
 # Library: phenolab-core
 add_library(phenolab-core STATIC
     src/core/Phenotype.cpp
+    src/core/evo/GenomeEvo.cpp
+    src/core/evo/GenomeEvoParser.cpp
     src/renderer/GLMesh.cpp
     src/renderer/MeshBuilder.cpp
     src/renderer/Shader.cpp

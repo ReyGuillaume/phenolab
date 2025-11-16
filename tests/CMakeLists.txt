@@ -8,6 +8,10 @@ add_executable(phenolab-tests
     core/test_genome_parser.cpp
     core/test_genome_validator.cpp
     core/test_genome_export.cpp
+    evo/test_genomeevo_structures.cpp
+    evo/test_genomeevo_validation.cpp
+    evo/test_genomeevo_serialization.cpp
+    evo/test_genomeevo_parser.cpp
     renderer/test_glmesh.cpp
     renderer/test_meshbuilder.cpp
     renderer/test_shader.cpp

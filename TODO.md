@@ -49,24 +49,24 @@ Cette roadmap décrit les étapes nécessaires pour migrer PhenoLab vers un syst
 ## Phase 2 : Refondation du core Evo-Devo
 
 ### 2.1 Nouveau modèle génomique Evo-Devo
-- [ ] Créer `src/core/evo/GenomeEvo.h` et `GenomeEvo.cpp`
-  - [ ] Structures pour morphogènes (nom, diffusion, decay, production)
-  - [ ] Structures pour organisateurs (type, position, morphogène, taux, rayon)
-  - [ ] Structures pour règles cellulaires (prolifération, différenciation, polarité)
-  - [ ] Structures pour paramètres mécaniques et de rendu
-  - [ ] Métadonnées (id, génération, parents)
-- [ ] Implémenter les méthodes de validation
-  - [ ] Vérifier cohérence des références morphogène/organisateur
-  - [ ] Valider les valeurs numériques (bornes, cohérence)
-  - [ ] Détecter les dépendances circulaires
-- [ ] Ajouter support sérialisation JSON (nlohmann/json)
-  - [ ] `toJson()` : GenomeEvo → JSON
-  - [ ] `fromJson()` : JSON → GenomeEvo
-  - [ ] Gestion des erreurs de parsing
-- [ ] Créer `src/core/evo/GenomeEvoParser.h` et `.cpp`
-  - [ ] Parser robuste avec messages d'erreur détaillés
-  - [ ] Validation complète du JSON avant création de GenomeEvo
-  - [ ] Support de valeurs par défaut pour champs optionnels
+- [x] Créer `src/core/evo/GenomeEvo.h` et `GenomeEvo.cpp`
+  - [x] Structures pour morphogènes (nom, diffusion, decay, production)
+  - [x] Structures pour organisateurs (type, position, morphogène, taux, rayon)
+  - [x] Structures pour règles cellulaires (prolifération, différenciation, polarité)
+  - [x] Structures pour paramètres mécaniques et de rendu
+  - [x] Métadonnées (id, génération, parents)
+- [x] Implémenter les méthodes de validation
+  - [x] Vérifier cohérence des références morphogène/organisateur
+  - [x] Valider les valeurs numériques (bornes, cohérence)
+  - [x] Détecter les dépendances circulaires
+- [x] Ajouter support sérialisation JSON (nlohmann/json)
+  - [x] `toJson()` : GenomeEvo → JSON
+  - [x] `fromJson()` : JSON → GenomeEvo
+  - [x] Gestion des erreurs de parsing
+- [x] Créer `src/core/evo/GenomeEvoParser.h` et `.cpp`
+  - [x] Parser robuste avec messages d'erreur détaillés
+  - [x] Validation complète du JSON avant création de GenomeEvo
+  - [x] Support de valeurs par défaut pour champs optionnels
 
 **Tests Phase 2.1 :**
 - ✅ `test_genomeevo_structures.cpp` : vérifier création et accès aux structures
