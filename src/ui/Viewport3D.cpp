@@ -5,6 +5,8 @@
 #include "renderer/GLMesh.h"
 #include "renderer/RayCaster.h"
 #include "renderer/MeshBuilder.h"
+#include "core/evo/Embryo.h"
+#include "biology/Cell.h"
 #include <imgui.h>
 #include <iostream>
 #include <cmath>
@@ -36,11 +38,22 @@ Viewport3D::Viewport3D()
     , m_hoveredObject(false)
     , m_selectedObject(false)
     , m_currentMousePos(0.0f, 0.0f)
+    , m_viewportMode(ViewportMode::Organism)
+    , m_showWireframe(false)
+    , m_showNormals(false)
+    , m_showBoundingBox(false)
+    , m_showAxes(false)
+    , m_showEmbryoGrid(false)
+    , m_embryo(nullptr)
+    , m_lightIntensity(1.0f)
+    , m_ambientLight(0.3f)
+    , m_selectedMorphogen("")
+    , m_morphogenOpacity(0.5f)
 {
     createFramebuffer(m_width, m_height);
     setupInputCallbacks();
     initializeRenderResources();
-    std::cout << "Viewport3D créé (" << m_width << "x" << m_height << ")" << std::endl;
+    std::cout << "Viewport3D créé (" << m_width << "x" << m_height << ") - Mode Evo-Devo activé" << std::endl;
 }
 
 Viewport3D::~Viewport3D() {
@@ -117,14 +130,52 @@ void Viewport3D::render() {
         //     drawGrid();
         // }
 
-        // Dessiner le mesh généré ou le cube de test (Phase 7.5)
+        // ===== RENDU BASÉ SUR LE MODE DE VISUALISATION =====
         if (m_shader && m_shader->isValid()) {
-            if (m_generatedMesh) {
-                // Afficher le mesh généré
-                drawTestCube();  // Utilise la même logique mais avec m_generatedMesh
-            } else if (m_showTestCube && m_testCubeMesh) {
-                // Fallback: afficher le cube de test
-                drawTestCube();
+            // Mode Organism: afficher le mesh final
+            if (m_viewportMode == ViewportMode::Organism) {
+                if (m_generatedMesh) {
+                    drawTestCube();  // Utilise la même logique mais avec m_generatedMesh
+                } else if (m_showTestCube && m_testCubeMesh) {
+                    drawTestCube();  // Fallback: cube de test
+                }
+            }
+            // Mode Cells: afficher les cellules de l'embryon
+            else if (m_viewportMode == ViewportMode::Cells) {
+                drawCells();
+            }
+            // Mode Morphogens: heatmap des morphogènes
+            else if (m_viewportMode == ViewportMode::Morphogens) {
+                drawCells();  // Draw cells first
+                drawMorphogenHeatmap();  // Overlay morphogen colors
+            }
+            // Mode Axes: afficher les axes de développement
+            else if (m_viewportMode == ViewportMode::Axes) {
+                drawDevelopmentAxes();
+                if (m_embryo) {
+                    drawCells();  // Show cells faintly with axes
+                }
+            }
+            // Mode Wireframe: afficher le wireframe du mesh
+            else if (m_viewportMode == ViewportMode::Wireframe) {
+                drawWireframe();
+            }
+
+            // Options de rendu supplémentaires (indépendantes du mode)
+            if (m_showWireframe && m_viewportMode != ViewportMode::Wireframe) {
+                drawWireframe();
+            }
+            if (m_showNormals) {
+                drawNormals();
+            }
+            if (m_showBoundingBox) {
+                drawBoundingBox();
+            }
+            if (m_showAxes) {
+                drawDevelopmentAxes();
+            }
+            if (m_showEmbryoGrid) {
+                drawEmbryoGrid();
             }
         } else {
             static bool loggedShaderError = false;
@@ -737,6 +788,251 @@ void Viewport3D::updateHoverState() {
     // Perform picking at current mouse position
     phenolab::RayHit hit = performPicking(m_currentMousePos.x, m_currentMousePos.y);
     m_hoveredObject = hit.isValid();
+}
+
+// ============================================================================
+// Evo-Devo Visualization Methods
+// ============================================================================
+
+void Viewport3D::setViewportMode(ViewportMode mode) {
+    m_viewportMode = mode;
+}
+
+void Viewport3D::setEmbryo(const phenolab::Embryo* embryo) {
+    m_embryo = embryo;
+    m_pickedCellInfo = std::nullopt;
+}
+
+std::optional<Viewport3D::CellPickInfo> Viewport3D::pickCell(float screenX, float screenY) {
+    if (!m_embryo || !m_camera) {
+        return std::nullopt;
+    }
+
+    // Calculate aspect ratio
+    float aspectRatio = (m_height > 0) ? (static_cast<float>(m_width) / static_cast<float>(m_height)) : 1.0f;
+
+    // Create ray from screen coordinates
+    phenolab::Ray ray = phenolab::RayCaster::createRayFromScreen(
+        screenX, screenY,
+        m_width, m_height,
+        m_camera->getViewMatrix(),
+        m_camera->getProjectionMatrix(aspectRatio)
+    );
+
+    // Find closest cell
+    float closestDist = std::numeric_limits<float>::max();
+    int closestCell = -1;
+    const float defaultCellRadius = 0.1f;  // Default visual radius for cells
+
+    const auto& cells = m_embryo->getCells();
+    for (size_t i = 0; i < cells.size(); ++i) {
+        const auto& cell = cells[i];
+        if (!cell) continue;  // Skip null pointers
+        
+        // Convert Vec3 to glm::vec3
+        const phenolab::Vec3& cellPosVec3 = cell->getPosition();
+        glm::vec3 cellPos(cellPosVec3.x, cellPosVec3.y, cellPosVec3.z);
+        float cellRadius = defaultCellRadius;  // Cell doesn't have radius, use default
+
+        // Simple sphere intersection
+        glm::vec3 oc = ray.origin - cellPos;
+        float b = glm::dot(oc, ray.direction);
+        float c = glm::dot(oc, oc) - cellRadius * cellRadius;
+        float discriminant = b * b - c;
+
+        if (discriminant >= 0) {
+            float t = -b - std::sqrt(discriminant);
+            if (t > 0 && t < closestDist) {
+                closestDist = t;
+                closestCell = static_cast<int>(i);
+            }
+        }
+    }
+
+    if (closestCell < 0) {
+        return std::nullopt;
+    }
+
+    // Build CellPickInfo
+    const auto& cell = cells[closestCell];
+    CellPickInfo info;
+    info.cellIndex = closestCell;
+    info.cellType = cell->getTypeString();  // Use string representation
+    
+    // Convert position
+    const phenolab::Vec3& pos = cell->getPosition();
+    info.position = glm::vec3(pos.x, pos.y, pos.z);
+    
+    // Get morphogen concentrations from receptors
+    const auto& receptors = cell->getMorphogenReceptors();
+    for (const auto& [morphoName, concentration] : receptors) {
+        info.morphogenConcentrations[morphoName] = concentration;
+    }
+    
+    // Get neighbor indices from neighbor list
+    const auto& neighbors = cell->getNeighbors();
+    info.neighborIndices.clear();
+    for (const auto& weakNeighbor : neighbors) {
+        if (auto neighbor = weakNeighbor.lock()) {
+            info.neighborIndices.push_back(neighbor->getId());
+        }
+    }
+
+    m_pickedCellInfo = info;
+    return info;
+}
+
+void Viewport3D::setShowWireframe(bool show) { m_showWireframe = show; }
+void Viewport3D::setShowNormals(bool show) { m_showNormals = show; }
+void Viewport3D::setShowBoundingBox(bool show) { m_showBoundingBox = show; }
+void Viewport3D::setShowAxes(bool show) { m_showAxes = show; }
+void Viewport3D::setShowEmbryoGrid(bool show) { m_showEmbryoGrid = show; }
+
+void Viewport3D::setLightIntensity(float intensity) {
+    m_lightIntensity = glm::clamp(intensity, 0.0f, 2.0f);
+}
+
+void Viewport3D::setAmbientLight(float ambient) {
+    m_ambientLight = glm::clamp(ambient, 0.0f, 1.0f);
+}
+
+void Viewport3D::setMorphogenOpacity(float opacity) {
+    m_morphogenOpacity = glm::clamp(opacity, 0.0f, 1.0f);
+}
+
+void Viewport3D::drawCells() {
+    if (!m_embryo) return;
+
+    // TODO: Implement cell rendering as spheres
+    // For each cell in embryo:
+    //   - Draw sphere at cell position with cell radius
+    //   - Color by cell type
+    //   - Highlight picked cell if any
+}
+
+void Viewport3D::drawDevelopmentAxes() {
+    if (!m_embryo) return;
+
+    // TODO: Implement axes rendering
+    // Draw three colored lines for AP (red), DV (green), LR (blue)
+    // Use embryo bounding box to determine size
+}
+
+void Viewport3D::drawEmbryoGrid() {
+    if (!m_embryo) return;
+
+    // TODO: Implement spatial grid visualization
+    // Show the cells' spatial organization structure
+}
+
+void Viewport3D::drawBoundingBox() {
+    if (!m_embryo) return;
+
+    // TODO: Implement bounding box rendering
+    // Calculate min/max from all cell positions
+    // Draw wireframe box
+}
+
+void Viewport3D::drawNormals() {
+    if (!m_generatedMesh) return;
+
+    // TODO: Implement normal visualization
+    // For each vertex, draw line in normal direction
+}
+
+void Viewport3D::drawWireframe() {
+    if (!m_generatedMesh) return;
+
+    // TODO: Implement wireframe overlay
+    // Draw mesh edges in contrasting color
+}
+
+void Viewport3D::drawMorphogenHeatmap() {
+    if (!m_embryo || m_selectedMorphogen.empty()) return;
+
+    // TODO: Implement morphogen concentration heatmap
+    // Color cells based on selected morphogen concentration
+    // Use color gradient (blue = low, red = high)
+}
+
+void Viewport3D::renderVisualizationControls() {
+    ImGui::Text("Visualization Mode");
+    if (ImGui::RadioButton("Organism", m_viewportMode == ViewportMode::Organism)) {
+        setViewportMode(ViewportMode::Organism);
+    }
+    if (ImGui::RadioButton("Cells", m_viewportMode == ViewportMode::Cells)) {
+        setViewportMode(ViewportMode::Cells);
+    }
+    if (ImGui::RadioButton("Morphogens", m_viewportMode == ViewportMode::Morphogens)) {
+        setViewportMode(ViewportMode::Morphogens);
+    }
+    if (ImGui::RadioButton("Axes", m_viewportMode == ViewportMode::Axes)) {
+        setViewportMode(ViewportMode::Axes);
+    }
+    if (ImGui::RadioButton("Wireframe", m_viewportMode == ViewportMode::Wireframe)) {
+        setViewportMode(ViewportMode::Wireframe);
+    }
+
+    ImGui::Separator();
+    ImGui::Text("Rendering Options");
+    ImGui::Checkbox("Show Wireframe", &m_showWireframe);
+    ImGui::Checkbox("Show Normals", &m_showNormals);
+    ImGui::Checkbox("Show Bounding Box", &m_showBoundingBox);
+    ImGui::Checkbox("Show Axes", &m_showAxes);
+    ImGui::Checkbox("Show Embryo Grid", &m_showEmbryoGrid);
+
+    ImGui::Separator();
+    ImGui::Text("Lighting");
+    ImGui::SliderFloat("Light Intensity", &m_lightIntensity, 0.0f, 2.0f);
+    ImGui::SliderFloat("Ambient Light", &m_ambientLight, 0.0f, 1.0f);
+
+    if (m_viewportMode == ViewportMode::Morphogens && m_embryo) {
+        ImGui::Separator();
+        ImGui::Text("Morphogen Visualization");
+        
+        // Get available morphogens from first cell
+        const auto& cells = m_embryo->getCells();
+        if (!cells.empty() && cells[0]) {
+            const auto& morphogens = cells[0]->getMorphogenReceptors();
+            for (const auto& [name, _] : morphogens) {
+                if (ImGui::Selectable(name.c_str(), m_selectedMorphogen == name)) {
+                    setMorphogenToVisualize(name);
+                }
+            }
+        }
+        
+        ImGui::SliderFloat("Opacity", &m_morphogenOpacity, 0.0f, 1.0f);
+    }
+}
+
+void Viewport3D::renderCellInfoPanel() {
+    if (!m_pickedCellInfo.has_value()) {
+        ImGui::Text("No cell selected");
+        ImGui::TextDisabled("Click on a cell to see details");
+        return;
+    }
+
+    const auto& info = m_pickedCellInfo.value();
+    
+    ImGui::Text("Cell Index: %d", info.cellIndex);
+    ImGui::Text("Cell Type: %s", info.cellType.c_str());
+    ImGui::Text("Position: (%.2f, %.2f, %.2f)", 
+                info.position.x, info.position.y, info.position.z);
+
+    ImGui::Separator();
+    ImGui::Text("Morphogen Concentrations:");
+    for (const auto& [name, concentration] : info.morphogenConcentrations) {
+        ImGui::Text("  %s: %.4f", name.c_str(), concentration);
+    }
+
+    ImGui::Separator();
+    ImGui::Text("Neighbors: %zu", info.neighborIndices.size());
+    if (ImGui::TreeNode("Neighbor Indices")) {
+        for (int neighborIdx : info.neighborIndices) {
+            ImGui::Text("  Cell %d", neighborIdx);
+        }
+        ImGui::TreePop();
+    }
 }
 
 } // namespace PhenoLab

@@ -14,6 +14,9 @@
 #include <glm/glm.hpp>
 #include <memory>
 #include <vector>
+#include <map>
+#include <string>
+#include <optional>
 #include <cstdint>
 #include "renderer/MeshBuilder.h"
 
@@ -24,19 +27,49 @@ namespace phenolab {
     class Shader;
     class GLMesh;
     struct RayHit;
+    class Embryo;
+    class Cell;
 }
 
 namespace PhenoLab {
 
 /**
- * @brief Viewport 3D OpenGL pour afficher les créatures
+ * @brief Modes de visualisation du viewport
+ */
+enum class ViewportMode {
+    Organism,      // Rendu final avec skin
+    Cells,         // Afficher cellules individuelles comme sphères
+    Morphogens,    // Overlay de concentration de morphogènes
+    Axes,          // Afficher axes AP/DV/LR
+    Wireframe      // Mode wireframe (peut se combiner avec autres modes)
+};
+
+/**
+ * @brief Viewport 3D OpenGL pour afficher les créatures Evo-Devo
  * 
- * Utilise un framebuffer OpenGL pour le rendu hors écran,
- * puis affiche la texture résultante dans un widget ImGui.
- * Intègre InputManager et OrbitCamera pour les contrôles interactifs.
+ * Supporte plusieurs modes de visualisation:
+ * - Organism: Rendu final avec skin (marching cubes)
+ * - Cells: Visualisation des cellules individuelles
+ * - Morphogens: Heatmap des concentrations
+ * - Axes: Affichage des axes de développement
+ * 
+ * Intègre picking de cellules avec informations détaillées Evo-Devo.
  */
 class Viewport3D {
 public:
+    /**
+     * @brief Informations de picking pour cellules Evo-Devo
+     */
+    struct CellPickInfo {
+        int cellIndex;
+        std::string cellType;
+        glm::vec3 position;
+        std::map<std::string, float> morphogenConcentrations;
+        std::vector<int> neighborIndices;
+        
+        CellPickInfo() : cellIndex(-1) {}
+    };
+
     Viewport3D();
     ~Viewport3D();
 
@@ -143,6 +176,57 @@ public:
      * @brief Effacer le mesh généré et revenir au cube de test
      */
     void clearGeneratedMesh();
+    
+    // ===== FONCTIONNALITÉS EVO-DEVO (Phase 3.2) =====
+    
+    /**
+     * @brief Définir le mode de visualisation
+     */
+    void setViewportMode(ViewportMode mode);
+    ViewportMode getViewportMode() const { return m_viewportMode; }
+    
+    /**
+     * @brief Activer/désactiver les options de rendu
+     */
+    void setShowWireframe(bool show);
+    void setShowNormals(bool show);
+    void setShowBoundingBox(bool show);
+    void setShowAxes(bool show);
+    void setShowEmbryoGrid(bool show);
+    
+    bool isShowingWireframe() const { return m_showWireframe; }
+    bool isShowingNormals() const { return m_showNormals; }
+    bool isShowingBoundingBox() const { return m_showBoundingBox; }
+    bool isShowingAxes() const { return m_showAxes; }
+    bool isShowingEmbryoGrid() const { return m_showEmbryoGrid; }
+    
+    /**
+     * @brief Définir l'embryon pour visualisation cellulaire
+     */
+    void setEmbryo(const phenolab::Embryo* embryo);
+    const phenolab::Embryo* getEmbryo() const { return m_embryo; }
+    
+    /**
+     * @brief Picking de cellule avec informations Evo-Devo
+     */
+    std::optional<CellPickInfo> pickCell(float mouseX, float mouseY);
+    const std::optional<CellPickInfo>& getPickedCellInfo() const { return m_pickedCellInfo; }
+    
+    /**
+     * @brief Réglages d'éclairage
+     */
+    void setLightIntensity(float intensity);
+    void setAmbientLight(float ambient);
+    float getLightIntensity() const { return m_lightIntensity; }
+    float getAmbientLight() const { return m_ambientLight; }
+    
+    /**
+     * @brief Paramètres de visualisation morphogènes
+     */
+    void setMorphogenToVisualize(const std::string& name) { m_selectedMorphogen = name; }
+    const std::string& getSelectedMorphogen() const { return m_selectedMorphogen; }
+    void setMorphogenOpacity(float opacity);
+    float getMorphogenOpacity() const { return m_morphogenOpacity; }
 
 private:
     /**
@@ -164,11 +248,56 @@ private:
      * @brief Dessiner un cube de test avec shaders modernes
      */
     void drawTestCube();
+    
+    /**
+     * @brief Dessiner les cellules individuelles (mode Cells)
+     */
+    void drawCells();
+    
+    /**
+     * @brief Dessiner les axes de développement (mode Axes)
+     */
+    void drawDevelopmentAxes();
+    
+    /**
+     * @brief Dessiner la grille embryonnaire
+     */
+    void drawEmbryoGrid();
+    
+    /**
+     * @brief Dessiner la bounding box
+     */
+    void drawBoundingBox();
+    
+    /**
+     * @brief Dessiner les normales (debug)
+     */
+    void drawNormals();
+    
+    /**
+     * @brief Dessiner le mesh en wireframe
+     */
+    void drawWireframe();
+    
+    /**
+     * @brief Dessiner heatmap de morphogènes
+     */
+    void drawMorphogenHeatmap();
 
     /**
      * @brief Afficher le panneau de debug de la caméra
      */
     void renderCameraDebugPanel();
+    
+    /**
+     * @brief Afficher le panneau de contrôles de visualisation
+     */
+    void renderVisualizationControls();
+    
+    /**
+     * @brief Afficher les informations de la cellule pickée
+     */
+    void renderCellInfoPanel();
 
     /**
      * @brief Configurer les callbacks InputManager → OrbitCamera
@@ -238,6 +367,36 @@ private:
     bool m_hoveredObject;   // Object under mouse cursor
     bool m_selectedObject;  // Object selected by click
     glm::vec2 m_currentMousePos;
+    
+    // ===== EVO-DEVO STATE (Phase 3.2) =====
+    
+    // Mode de visualisation
+    ViewportMode m_viewportMode;
+    
+    // Options de rendu
+    bool m_showWireframe;
+    bool m_showNormals;
+    bool m_showBoundingBox;
+    bool m_showAxes;
+    bool m_showEmbryoGrid;
+    
+    // Embryon pour visualisation cellulaire
+    const phenolab::Embryo* m_embryo;
+    
+    // Informations de picking
+    std::optional<CellPickInfo> m_pickedCellInfo;
+    
+    // Paramètres d'éclairage
+    float m_lightIntensity;
+    float m_ambientLight;
+    
+    // Visualisation morphogènes
+    std::string m_selectedMorphogen;
+    float m_morphogenOpacity;
+    
+    // Meshes pour visualisation cellulaire
+    std::unique_ptr<phenolab::GLMesh> m_sphereMesh;  // Sphère pour représenter les cellules
+    std::unique_ptr<phenolab::GLMesh> m_axisMesh;    // Mesh pour les axes de développement
 };
 
 } // namespace PhenoLab
