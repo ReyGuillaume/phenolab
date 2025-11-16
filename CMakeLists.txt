@@ -82,10 +82,6 @@ target_link_libraries(imgui PUBLIC glfw)
 # Library: phenolab-core
 add_library(phenolab-core STATIC
     src/core/Phenotype.cpp
-    src/core/Genome.cpp
-    src/core/GenomeParser.cpp
-    src/core/GenomeValidator.cpp
-    src/developer/SimpleDeveloper.cpp
     src/renderer/GLMesh.cpp
     src/renderer/MeshBuilder.cpp
     src/renderer/Shader.cpp
@@ -96,10 +92,7 @@ add_library(phenolab-core STATIC
     src/ui/Viewport3D.cpp
 )
 
-target_include_directories(phenolab-core PUBLIC
-    ${CMAKE_SOURCE_DIR}/src
-    ${CMAKE_SOURCE_DIR}/include
-)
+target_include_directories(phenolab-core PUBLIC ${CMAKE_SOURCE_DIR}/src)
 
 target_link_libraries(phenolab-core PUBLIC nlohmann_json::nlohmann_json glm::glm imgui OpenGL::GL)
 

@@ -9,7 +9,6 @@ Chaque phase indique les tâches attendues et une spécification de tests unitai
 - [x] Créer l'arborescence complète du projet
   - [x] Dossiers `src/` (core, biology, developer, renderer, utils)
   - [x] Dossiers `examples/`, `assets/`, `tests/` (structure miroir)
-  - [x] Dossiers `include/` si nécessaire
 - [x] Ajouter un système de build minimal (CMakeLists)
   - [x] Cible `phenolab-core` (bibliothèque)
   - [x] Cible `phenolab-app` (exécutable minimal CLI/GUI)

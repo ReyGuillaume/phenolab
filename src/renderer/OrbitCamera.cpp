@@ -1,4 +1,4 @@
-#include "renderer/OrbitCamera.h"
+#include "OrbitCamera.h"
 #include <glm/gtc/matrix_transform.hpp>
 #include <glm/gtc/constants.hpp>
 #include <cmath>

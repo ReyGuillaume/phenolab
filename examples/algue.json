@@ -1,0 +1,178 @@
+{
+    "meta": {
+        "id": "algae_001",
+        "generation": 0,
+        "lineage": ["root"]
+    },
+    "evolution": {
+        "heritability": {
+            "parameterWeight": 0.9,
+            "structuralMutationProb": 0.08,
+            "crossoverProb": 0.4,
+            "asexualProb": 0.15,
+            "elitismRate": 0.05
+        },
+        "mutationOperators": {
+            "numericPerturb": {
+                "type": "gaussian",
+                "sigmaFactor": 0.7
+            },
+            "vectorPerturb": {
+                "type": "gaussian",
+                "sigmaFactor": 0.6
+            },
+            "swapProb": 0.02,
+            "duplicateProb": 0.03,
+            "deleteProb": 0.02,
+            "typeMutateProb": 0.02
+        },
+        "recombination": {
+            "method": "twoPoint",
+            "mixingRate": 0.5
+        }
+    },
+    "globalGradients": {
+        "AP": {
+            "value": 0.1,
+            "mutationRate": 0.02,
+            "mutationMagnitude": 0.04
+        },
+        "DV": {
+            "value": 0.8,
+            "mutationRate": 0.03,
+            "mutationMagnitude": 0.05
+        },
+        "LR": {
+            "value": 0.5,
+            "mutationRate": 0.02,
+            "mutationMagnitude": 0.05
+        }
+    },
+    "organizers": [
+        {
+            "id": "org_base",
+            "position": [0.0, 0.0, 0.0],
+            "radius": 0.4,
+            "intensity": 1.0,
+            "falloff": 0.9,
+            "persistence": 0.95
+        },
+        {
+            "id": "org_apex",
+            "position": [0.0, 1.5, 0.0],
+            "radius": 0.3,
+            "intensity": 0.7,
+            "falloff": 0.6,
+            "persistence": 0.8
+        }
+    ],
+    "spines": [
+        {
+            "id": "main_filament",
+            "nodes": [
+                { "pos": [0.0, 0.0, 0.0], "radius": 0.05 },
+                { "pos": [0.0, 0.6, 0.0], "radius": 0.04 },
+                { "pos": [0.0, 1.2, 0.0], "radius": 0.03 },
+                { "pos": [0.0, 1.6, 0.0], "radius": 0.02 }
+            ],
+            "growthRules": {
+                "elongationRate": 1.2,
+                "radiusShrinkRate": 0.8,
+                "curvatureSensitivity": 0.7,
+                "neighborInfluence": 0.2,
+                "branchingProbability": 0.6,
+                "branchingAngleRange": [20, 70],
+                "radialRepetition": true
+            },
+            "physicalConstraints": {
+                "rigidity": 0.2,
+                "elasticity": 0.8,
+                "maxBendAngle": 80,
+                "maxCompression": 0.6,
+                "breakThreshold": 0.95
+            },
+            "appearance": {
+                "color": [0.1, 0.8, 0.4],
+                "roughness": 0.6,
+                "metallic": 0.0,
+                "colorVariation": 0.1
+            },
+            "evoMeta": {
+                "mutationRate": 0.05,
+                "mutationMagnitude": 0.06,
+                "structuralMutable": true,
+                "persistence": 0.9
+            }
+        }
+    ],
+    "attachments": [
+        {
+            "id": "frond_left",
+            "type": "planar",
+            "parentNode": 2,
+            "orientation": [-1.0, 0.3, 0.0],
+            "size": [0.4, 0.8],
+            "physicalConstraints": {
+                "rigidity": 0.1,
+                "elasticity": 0.9,
+                "maxBendAngle": 90,
+                "breakThreshold": 0.9
+            },
+            "appearance": {
+                "color": [0.15, 0.85, 0.45],
+                "roughness": 0.5,
+                "metallic": 0.0,
+                "colorVariation": 0.1
+            },
+            "evoMeta": {
+                "mutationRate": 0.04,
+                "mutationMagnitude": 0.05,
+                "structuralMutable": true,
+                "persistence": 0.8
+            }
+        },
+        {
+            "id": "frond_right",
+            "type": "planar",
+            "parentNode": 2,
+            "orientation": [1.0, 0.3, 0.0],
+            "size": [0.4, 0.8],
+            "physicalConstraints": {
+                "rigidity": 0.1,
+                "elasticity": 0.9,
+                "maxBendAngle": 90,
+                "breakThreshold": 0.9
+            },
+            "appearance": {
+                "color": [0.15, 0.85, 0.45],
+                "roughness": 0.5,
+                "metallic": 0.0,
+                "colorVariation": 0.1
+            },
+            "evoMeta": {
+                "mutationRate": 0.04,
+                "mutationMagnitude": 0.05,
+                "structuralMutable": true,
+                "persistence": 0.8
+            }
+        }
+    ],
+    "correlatedBlocks": [
+        {
+            "id": 0,
+            "members": [
+                "main_filament",
+                "attachments[0]",
+                "attachments[1]",
+                "organizers[1]"
+            ],
+            "mutationCoupling": 0.4,
+            "persistence": 0.85
+        }
+    ],
+    "multiScale": {
+        "macro": ["main_filament"],
+        "meso": ["attachments[0]", "attachments[1]"],
+        "micro": []
+    }
+}

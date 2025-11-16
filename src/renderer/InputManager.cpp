@@ -1,4 +1,4 @@
-#include "renderer/InputManager.h"
+#include "InputManager.h"
 #include <cmath>
 
 namespace phenolab {

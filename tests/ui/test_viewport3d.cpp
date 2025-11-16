@@ -11,8 +11,8 @@
 
 #include <gtest/gtest.h>
 #include "../../src/ui/Viewport3D.h"
-#include "../../include/renderer/GLMesh.h"
-#include "../../include/renderer/MeshBuilder.h"
+#include "../../src/renderer/GLMesh.h"
+#include "../../src/renderer/MeshBuilder.h"
 
 #define GL_SILENCE_DEPRECATION
 #include <GLFW/glfw3.h>

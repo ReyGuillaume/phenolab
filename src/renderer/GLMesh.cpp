@@ -1,4 +1,4 @@
-#include "renderer/GLMesh.h"
+#include "GLMesh.h"
 
 // Utiliser OpenGL directement (headers système)
 #ifdef __APPLE__

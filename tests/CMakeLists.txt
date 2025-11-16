@@ -35,10 +35,7 @@ target_link_libraries(phenolab-tests PRIVATE
     ${OPENGL_LIBRARIES}
 )
 
-target_include_directories(phenolab-tests PRIVATE
-    ${CMAKE_SOURCE_DIR}/src
-    ${CMAKE_SOURCE_DIR}/include
-)
+target_include_directories(phenolab-tests PRIVATE ${CMAKE_SOURCE_DIR}/src)
 
 # Discover tests
 include(GoogleTest)

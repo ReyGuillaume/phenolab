@@ -1,4 +1,4 @@
-#include "renderer/RayCaster.h"
+#include "RayCaster.h"
 #include <glm/gtc/matrix_inverse.hpp>
 
 namespace phenolab {
