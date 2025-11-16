@@ -12,6 +12,9 @@ add_executable(phenolab-tests
     evo/test_genomeevo_validation.cpp
     evo/test_genomeevo_serialization.cpp
     evo/test_genomeevo_parser.cpp
+    evo/test_developerevo_init.cpp
+    evo/test_developerevo_simulation.cpp
+    evo/test_developerevo_errors.cpp
     biology/test_cell.cpp
     biology/test_morphogen.cpp
     biology/test_embryo_init.cpp

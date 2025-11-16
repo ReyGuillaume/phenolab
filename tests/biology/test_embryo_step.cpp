@@ -82,8 +82,13 @@ TEST(EmbryoStepTest, OrganizerProducesMorphogen) {
     genome.organizers.push_back(org);
     
     // Initial cell at origin
-    Development dev; if (genome.development) dev = *genome.development; dev.initialCells = 1; genome.development = dev;
-    Development dev; if (genome.development) dev = *genome.development; dev.initialPosition = Vec3(0, 0, 0); genome.development = dev;
+    Development dev;
+    if (!genome.development) genome.development = Development();
+    dev = *genome.development;
+    dev.initialCells = 1;
+    dev.initialPosition = Vec3(0, 0, 0);
+    genome.development = dev;
+    genome.development = dev;
     
     Embryo embryo(genome);
     
@@ -121,8 +126,13 @@ TEST(EmbryoStepTest, OrganizerSinkRemovesMorphogen) {
     org.radius = 1.0f;
     genome.organizers.push_back(org);
     
-    Development dev; if (genome.development) dev = *genome.development; dev.initialCells = 1; genome.development = dev;
-    Development dev; if (genome.development) dev = *genome.development; dev.initialPosition = Vec3(0, 0, 0); genome.development = dev;
+    Development dev;
+    if (!genome.development) genome.development = Development();
+    dev = *genome.development;
+    dev.initialCells = 1;
+    genome.development = dev;
+    dev.initialPosition = Vec3(0, 0, 0);
+    genome.development = dev;
     
     Embryo embryo(genome);
     
@@ -154,7 +164,11 @@ TEST(EmbryoStepTest, MorphogensDiffuse) {
     morphA.production = 1.0f;
     genome.morphogens["A"] = morphA;
     
-    Development dev; if (genome.development) dev = *genome.development; dev.initialCells = 2; genome.development = dev;
+    Development dev;
+    if (!genome.development) genome.development = Development();
+    dev = *genome.development;
+    dev.initialCells = 2;
+    genome.development = dev;
     
     Embryo embryo(genome);
     
@@ -184,7 +198,11 @@ TEST(EmbryoStepTest, MorphogensDecay) {
     morphA.production = 1.0f;
     genome.morphogens["A"] = morphA;
     
-    Development dev; if (genome.development) dev = *genome.development; dev.initialCells = 1; genome.development = dev;
+    Development dev;
+    if (!genome.development) genome.development = Development();
+    dev = *genome.development;
+    dev.initialCells = 1;
+    genome.development = dev;
     
     Embryo embryo(genome);
     
@@ -225,8 +243,13 @@ TEST(EmbryoStepTest, CellReceptorsUpdated) {
     org.radius = 1.0f;
     genome.organizers.push_back(org);
     
-    Development dev; if (genome.development) dev = *genome.development; dev.initialCells = 1; genome.development = dev;
-    Development dev; if (genome.development) dev = *genome.development; dev.initialPosition = Vec3(0, 0, 0); genome.development = dev;
+    Development dev;
+    if (!genome.development) genome.development = Development();
+    dev = *genome.development;
+    dev.initialCells = 1;
+    genome.development = dev;
+    dev.initialPosition = Vec3(0, 0, 0);
+    genome.development = dev;
     
     Embryo embryo(genome);
     
@@ -260,8 +283,7 @@ TEST(EmbryoStepTest, CellDivision) {
     // Add proliferation rule
     ProliferationRule prolif;
     prolif.morphogen = "A";
-    prolif.thresholdMin = 0.5f;
-    prolif.thresholdMax = 10.0f;
+    prolif.threshold = 0.5f;
     prolif.rate = 1.0f;
     genome.cellRules.proliferation = prolif;
     
@@ -274,8 +296,13 @@ TEST(EmbryoStepTest, CellDivision) {
     org.radius = 1.0f;
     genome.organizers.push_back(org);
     
-    Development dev; if (genome.development) dev = *genome.development; dev.initialCells = 1; genome.development = dev;
-    Development dev; if (genome.development) dev = *genome.development; dev.initialPosition = Vec3(0, 0, 0); genome.development = dev;
+    Development dev;
+    if (!genome.development) genome.development = Development();
+    dev = *genome.development;
+    dev.initialCells = 1;
+    genome.development = dev;
+    dev.initialPosition = Vec3(0, 0, 0);
+    genome.development = dev;
     
     Embryo embryo(genome);
     
@@ -322,8 +349,13 @@ TEST(EmbryoStepTest, CellDifferentiation) {
     org.radius = 1.0f;
     genome.organizers.push_back(org);
     
-    Development dev; if (genome.development) dev = *genome.development; dev.initialCells = 1; genome.development = dev;
-    Development dev; if (genome.development) dev = *genome.development; dev.initialPosition = Vec3(0, 0, 0); genome.development = dev;
+    Development dev;
+    if (!genome.development) genome.development = Development();
+    dev = *genome.development;
+    dev.initialCells = 1;
+    genome.development = dev;
+    dev.initialPosition = Vec3(0, 0, 0);
+    genome.development = dev;
     
     Embryo embryo(genome);
     

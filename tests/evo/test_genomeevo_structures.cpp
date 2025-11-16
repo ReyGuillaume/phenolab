@@ -258,7 +258,7 @@ TEST(GenomeEvoStructures, GenomeEvo) {
     genome.meta.id = "test";
     genome.meta.generation = 0;
     
-    genome.morphogens["A"] = Morphogen();
+    genome.morphogens["A"] = MorphogenDef();
     genome.morphogens["A"].diffusion = 0.8f;
     
     Organizer org;

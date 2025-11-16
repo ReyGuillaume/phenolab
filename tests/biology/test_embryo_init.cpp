@@ -52,8 +52,12 @@ TEST(EmbryoInitTest, InitializeWithMultipleCells) {
 TEST(EmbryoInitTest, InitializeWithDifferentiatedType) {
     GenomeEvo genome;
     genome.meta.id = "test";
-    Development dev; if (genome.development) dev = *genome.development; dev.initialCells = 1; genome.development = dev;
-    Development dev; if (genome.development) dev = *genome.development; dev.initialType = "fin_cell"; genome.development = dev;
+    Development dev;
+    if (!genome.development) genome.development = Development();
+    dev = *genome.development;
+    dev.initialCells = 1;
+    dev.initialType = "fin_cell";
+    genome.development = dev;
     
     Embryo embryo(genome);
     
@@ -65,8 +69,12 @@ TEST(EmbryoInitTest, InitializeWithDifferentiatedType) {
 TEST(EmbryoInitTest, InitializeWithPosition) {
     GenomeEvo genome;
     genome.meta.id = "test";
-    Development dev; if (genome.development) dev = *genome.development; dev.initialCells = 1; genome.development = dev;
-    Development dev; if (genome.development) dev = *genome.development; dev.initialPosition = Vec3(1.0f, 2.0f, 3.0f); genome.development = dev;
+    Development dev;
+    if (!genome.development) genome.development = Development();
+    dev = *genome.development;
+    dev.initialCells = 1;
+    dev.initialPosition = Vec3(1.0f, 2.0f, 3.0f);
+    genome.development = dev;
     
     Embryo embryo(genome);
     
@@ -146,7 +154,7 @@ TEST(EmbryoInitTest, LucaHasCellRules) {
     GenomeEvo genome = GenomeEvoParser::parseFile("../examples/luca_evo.json");
     
     // Check proliferation rule exists
-    EXPECT_TRUE(genome.cellRules.proliferation.has_value());
+    EXPECT_FALSE(genome.cellRules.proliferation.morphogen.empty());
     
     // Check differentiation rules
     EXPECT_GT(genome.cellRules.differentiation.size(), 0);

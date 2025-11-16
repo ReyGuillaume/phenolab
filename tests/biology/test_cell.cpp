@@ -145,7 +145,8 @@ TEST(CellTest, ShouldDifferentiateSimpleRule) {
     
     DifferentiationRule rule;
     rule.morphogen = "B";
-    rule.threshold = 1.0f;
+    rule.min = 1.0f;
+    rule.max = 10.0f;
     rule.target = "fin_cell";
     
     EXPECT_TRUE(cell.shouldDifferentiate(rule));
@@ -157,7 +158,8 @@ TEST(CellTest, ShouldNotDifferentiateBelowThreshold) {
     
     DifferentiationRule rule;
     rule.morphogen = "B";
-    rule.threshold = 1.0f;
+    rule.min = 1.0f;
+    rule.max = 10.0f;
     rule.target = "fin_cell";
     
     EXPECT_FALSE(cell.shouldDifferentiate(rule));
@@ -169,7 +171,8 @@ TEST(CellTest, ShouldNotDifferentiateIfAlreadyTargetType) {
     
     DifferentiationRule rule;
     rule.morphogen = "B";
-    rule.threshold = 1.0f;
+    rule.min = 1.0f;
+    rule.max = 10.0f;
     rule.target = "fin_cell";
     
     EXPECT_FALSE(cell.shouldDifferentiate(rule));
