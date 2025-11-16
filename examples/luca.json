@@ -1,0 +1,80 @@
+{
+    "meta": {
+        "id": "luca",
+        "generation": 0
+    },
+    "axes": {
+        "AP": {
+            "source": [
+                0,
+                0,
+                0
+            ],
+            "direction": [
+                0,
+                1,
+                0
+            ]
+        },
+        "DV": {
+            "direction": [
+                0,
+                0,
+                1
+            ]
+        }
+    },
+    "morphogens": {
+        "A": {
+            "diffusion": 0.8,
+            "decay": 0.01,
+            "production": 0.0
+        },
+        "B": {
+            "diffusion": 0.2,
+            "decay": 0.02,
+            "production": 0.0
+        }
+    },
+    "organizers": [
+        {
+            "type": "source",
+            "morphogen": "A",
+            "pos": [
+                0,
+                0.1,
+                0
+            ],
+            "rate": 1.0,
+            "radius": 0.3
+        }
+    ],
+    "cellRules": {
+        "proliferation": {
+            "morphogen": "A",
+            "threshold": 0.3,
+            "rate": 0.02
+        },
+        "differentiation": [
+            {
+                "target": "fin_cell",
+                "morphogen": "B",
+                "min": 0.5,
+                "max": 1.0
+            }
+        ],
+        "polarity": {
+            "axis": "AP",
+            "sensitivity": 0.8
+        }
+    },
+    "mechanics": {
+        "restLength": 0.02,
+        "stiffness": 50.0,
+        "damping": 0.9
+    },
+    "render": {
+        "skinThickness": 0.02,
+        "subdivisions": 12
+    }
+}
