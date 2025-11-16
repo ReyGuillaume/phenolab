@@ -1,8 +1,8 @@
 #include <gtest/gtest.h>
 #include "renderer/MeshBuilder.h"
 #include "core/Phenotype.h"
-#include "core/GenomeTypes.h"
-#include "developer/SimpleDeveloper.h"
+#include "core/BasicTypes.h"
+// #include "developer/SimpleDeveloper.h"  // Ancien système supprimé
 #include <GLFW/glfw3.h>
 
 // OpenGL headers
@@ -321,7 +321,7 @@ TEST_F(MeshBuilderTest, LargeMesh) {
         float t = static_cast<float>(i) / static_cast<float>(count);
         vertices.push_back({t, std::sin(t * 10.0f), std::cos(t * 10.0f)});
         normals.push_back({0.0, 1.0, 0.0});
-        colors.push_back({t, 1.0 - t, 0.5});
+        colors.push_back({t, 1.0f - t, 0.5f});
     }
 
     // Triangles (count-2 triangles pour une strip)
@@ -345,7 +345,8 @@ TEST_F(MeshBuilderTest, LargeMesh) {
     EXPECT_TRUE(mesh.isUploaded());
 }
 
-// Test 10: Integration avec SimpleDeveloper
+// Test 10: Integration avec SimpleDeveloper - DÉSACTIVÉ (ancien système)
+#if 0
 TEST_F(MeshBuilderTest, IntegrationWithSimpleDeveloper) {
     // Créer genome simple
     Genome genome;
@@ -377,3 +378,4 @@ TEST_F(MeshBuilderTest, IntegrationWithSimpleDeveloper) {
     EXPECT_GT(mesh.getVertexCount(), 0);
     EXPECT_GT(mesh.getIndexCount(), 0);
 }
+#endif  // Fin désactivation test SimpleDeveloper

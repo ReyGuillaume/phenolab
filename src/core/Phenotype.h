@@ -1,11 +1,12 @@
 /**
  * @file Phenotype.h
- * @brief Classe contenant la géométrie procédurale générée (Phase 4.1)
+ * @brief Classe contenant la géométrie procédurale générée
+ * Phase 1.1 - Migration Evo-Devo
  */
 
 #pragma once
 
-#include "core/GenomeTypes.h"
+#include "core/BasicTypes.h"
 #include <vector>
 #include <cstdint>
 

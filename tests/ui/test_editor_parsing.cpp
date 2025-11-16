@@ -1,15 +1,18 @@
 /**
  * @file test_editor_parsing.cpp
- * @brief Tests pour l'intégration parsing/validation JSON dans le callback de génération (Phase 7.2)
+ * @brief DEPRECATED - Tests pour l'intégration parsing/validation JSON (ancien système)
+ * Phase 1.1 - Migration Evo-Devo
  * 
  * Ces tests vérifient que le pipeline parse → validate → develop fonctionne correctement.
  */
 
+#if 0  // Désactivé - ancien système
+
 #include <gtest/gtest.h>
 #include "ui/EditorPanel.h"
-#include "core/GenomeParser.h"
-#include "core/GenomeValidator.h"
-#include "developer/SimpleDeveloper.h"
+// #include "core/GenomeParser.h"  // Ancien système supprimé
+// #include "core/GenomeValidator.h"  // Ancien système supprimé
+// #include "developer/SimpleDeveloper.h"  // Ancien système supprimé
 
 using namespace PhenoLab;
 
@@ -157,4 +160,6 @@ TEST_F(EditorParsingTest, ParseErrorDetection) {
     EXPECT_FALSE(result.isValid());
     EXPECT_GT(result.errors.size(), 0);
 }
+
+#endif  // Fin désactivation - ancien système
 

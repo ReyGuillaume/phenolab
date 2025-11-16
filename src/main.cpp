@@ -1,4 +1,4 @@
-// main.cpp - Phase 7.1: Bouton Générer et callback
+// main.cpp - Phase 1.1: Nettoyage de l'ancien système
 #include <iostream>
 #include <exception>
 #include <chrono>
@@ -14,10 +14,10 @@
 #include "ui/EditorPanel.h"
 #include "ui/Viewport3D.h"
 
-// Pipeline includes
-#include "core/GenomeParser.h"
-#include "core/GenomeValidator.h"
-#include "developer/SimpleDeveloper.h"
+// Pipeline includes - DÉSACTIVÉ pour migration Evo-Devo
+// #include "core/GenomeParser.h"  // Ancien système supprimé
+// #include "core/GenomeValidator.h"  // Ancien système supprimé
+// #include "developer/SimpleDeveloper.h"  // Ancien système supprimé
 #include "renderer/MeshBuilder.h"
 
 // Callback pour gérer les erreurs GLFW
@@ -93,8 +93,17 @@ int main(int argc, char* argv[]) {
     std::string parsingStatus = "Prêt";
     std::string lastGenerationError;
     
-    // Définir le callback de génération
+    // Définir le callback de génération (DÉSACTIVÉ pour migration Evo-Devo)
     editorPanel.setGenerateCallback([&editorPanel, &viewport3D, &vertexCount, &triangleCount, &parsingStatus, &lastGenerationError](const std::string& jsonContent) {
+        std::cout << "=== Génération de créature désactivée (migration Evo-Devo) ===" << std::endl;
+        
+        lastGenerationError = "Système de génération temporairement désactivé.\nMigration vers système Evo-Devo en cours (Phase 1.1).\n\nL'ancien système (Genome/Spine/Attachment) a été retiré.\nLe nouveau système sera implémenté dans les prochaines phases.";
+        parsingStatus = "Migration en cours";
+        editorPanel.setError(lastGenerationError);
+        
+        return false;
+        
+        /* ANCIEN CODE DÉSACTIVÉ - À REMPLACER PAR SYSTÈME EVO-DEVO
         std::cout << "=== Génération de créature demandée ===" << std::endl;
         std::cout << "JSON reçu (" << jsonContent.size() << " caractères)" << std::endl;
         
@@ -246,6 +255,7 @@ int main(int argc, char* argv[]) {
             std::cerr << "Erreur lors de la génération: " << e.what() << std::endl;
             return false;
         }
+        FIN ANCIEN CODE DÉSACTIVÉ */
     });
 
     // Variables pour le layout

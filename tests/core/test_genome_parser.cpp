@@ -1,11 +1,14 @@
 /**
  * @file test_genome_parser.cpp
- * @brief Tests pour GenomeParser (Phase 3.2)
+ * @brief DEPRECATED - Tests pour GenomeParser (ancien système)
+ * Phase 1.1 - Migration vers système Evo-Devo
  */
 
+#if 0  // Désactivé - ancien système
+
 #include <gtest/gtest.h>
-#include "../../src/core/GenomeParser.h"
-#include "../../src/core/Genome.h"
+// #include "../../src/core/GenomeParser.h"  // Fichier supprimé
+// #include "../../src/core/Genome.h"  // Fichier supprimé
 
 using namespace PhenoLab;
 
@@ -644,3 +647,5 @@ TEST(GenomeParserTest, WarningMessagesForMissingOptionalFields) {
     }
     EXPECT_GE(warningCount, 2);  // Au moins evolution et globalGradients
 }
+
+#endif  // Fin désactivation - ancien système

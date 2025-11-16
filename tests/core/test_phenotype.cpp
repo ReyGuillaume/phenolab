@@ -1,12 +1,15 @@
 /**
  * @file test_phenotype.cpp
- * @brief Tests unitaires pour Phenotype et Developer (Phase 4.1)
+ * @brief DEPRECATED (partiel) - Tests unitaires pour Phenotype (Phase 1.1)
+ * 
+ * Tests de base pour Phenotype conservés.
+ * Tests dépendant de l'ancien système Genome/SimpleDeveloper désactivés.
  */
 
 #include <gtest/gtest.h>
 #include "core/Phenotype.h"
-#include "core/Genome.h"
-#include "developer/SimpleDeveloper.h"
+// #include "core/Genome.h"  // Ancien système supprimé
+// #include "developer/SimpleDeveloper.h"  // Ancien système supprimé
 
 using namespace PhenoLab;
 
@@ -129,8 +132,10 @@ TEST(PhenotypeTest, AccessorsReadOnly) {
 }
 
 // ========================================
-// Tests SimpleDeveloper
+// Tests SimpleDeveloper - DÉSACTIVÉS (ancien système)
 // ========================================
+
+#if 0  // Désactivé - ancien système SimpleDeveloper supprimé
 
 TEST(SimpleDeveloperTest, DevelopMinimalGenome) {
     SimpleDeveloper dev;
@@ -1309,3 +1314,5 @@ TEST(AppearanceTest, AllAttributesPresent) {
             << "Metallic out of range at vertex " << i;
     }
 }
+
+#endif  // Fin désactivation - ancien système SimpleDeveloper

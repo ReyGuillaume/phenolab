@@ -263,29 +263,63 @@ void EditorPanel::loadDefaultExample() {
     }
     
     // Si le fichier n'existe pas, charger un template minimal en dur
+    // Template Evo-Devo (Phase 1.1 - Migration)
     const std::string defaultJSON = R"({
     "meta": {
-        "id": "default_creature",
-        "generation": 0,
-        "lineage": ["root"]
+        "id": "luca",
+        "generation": 0
     },
-    "spines": [
+    "axes": {
+        "AP": {
+            "source": [0, 0, 0],
+            "direction": [0, 1, 0]
+        },
+        "DV": {
+            "direction": [0, 0, 1]
+        }
+    },
+    "morphogens": {
+        "A": {
+            "diffusion": 0.8,
+            "decay": 0.01,
+            "production": 0.0
+        }
+    },
+    "organizers": [
         {
-            "id": "spine_main",
-            "nodes": [
-                {"pos": [0.0, 0.0, 0.0], "radius": 0.1},
-                {"pos": [0.0, 0.5, 0.0], "radius": 0.08},
-                {"pos": [0.0, 1.0, 0.0], "radius": 0.05}
-            ]
+            "type": "source",
+            "morphogen": "A",
+            "pos": [0, 0.1, 0],
+            "rate": 1.0,
+            "radius": 0.3
         }
     ],
-    "attachments": [],
-    "organizers": []
+    "cellRules": {
+        "proliferation": {
+            "morphogen": "A",
+            "threshold": 0.3,
+            "rate": 0.02
+        },
+        "differentiation": [],
+        "polarity": {
+            "axis": "AP",
+            "sensitivity": 0.8
+        }
+    },
+    "mechanics": {
+        "restLength": 0.02,
+        "stiffness": 50.0,
+        "damping": 0.9
+    },
+    "render": {
+        "skinThickness": 0.02,
+        "subdivisions": 12
+    }
 })";
     
     setContent(defaultJSON);
     clearError();
-    std::cout << "Template par défaut chargé" << std::endl;
+    std::cout << "Template Evo-Devo par défaut chargé" << std::endl;
 }
 
 } // namespace PhenoLab

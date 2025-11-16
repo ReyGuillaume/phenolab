@@ -48,9 +48,9 @@ void MeshBuilder::convertPhenotypeToVertices(const PhenoLab::Phenotype& phenotyp
 
         // Color (avec fallback si absent)
         if (i < colors.size()) {
-            v.color[0] = static_cast<float>(colors[i].x);
-            v.color[1] = static_cast<float>(colors[i].y);
-            v.color[2] = static_cast<float>(colors[i].z);
+            v.color[0] = colors[i].r;
+            v.color[1] = colors[i].g;
+            v.color[2] = colors[i].b;
         } else {
             // Couleur par défaut (gris moyen)
             v.color[0] = 0.5f;
@@ -186,17 +186,17 @@ bool MeshBuilder::validate(const PhenoLab::Phenotype& phenotype) {
     // Vérifier colors (dans range [0,1])
     for (size_t i = 0; i < colors.size(); ++i) {
         const auto& c = colors[i];
-        if (!isFinite(c.x) || !isFinite(c.y) || !isFinite(c.z)) {
+        if (!isFinite(c.r) || !isFinite(c.g) || !isFinite(c.b)) {
             std::ostringstream oss;
             oss << "MeshBuilder::validate() - Invalid color at index " << i
-                << ": (" << c.x << ", " << c.y << ", " << c.z << ")";
+                << ": (" << c.r << ", " << c.g << ", " << c.b << ")";
             throw std::runtime_error(oss.str());
         }
         
         // Warning si hors range (mais pas erreur fatale, on clampera au rendu)
-        if (c.x < 0.0 || c.x > 1.0 || c.y < 0.0 || c.y > 1.0 || c.z < 0.0 || c.z > 1.0) {
+        if (c.r < 0.0f || c.r > 1.0f || c.g < 0.0f || c.g > 1.0f || c.b < 0.0f || c.b > 1.0f) {
             std::cerr << "MeshBuilder::validate() - Warning: color at index " << i
-                      << " out of range [0,1]: (" << c.x << ", " << c.y << ", " << c.z << ")" << std::endl;
+                      << " out of range [0,1]: (" << c.r << ", " << c.g << ", " << c.b << ")" << std::endl;
         }
     }
 

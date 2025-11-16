@@ -1,11 +1,14 @@
 /**
  * @file test_genome_validator.cpp
- * @brief Tests unitaires pour GenomeValidator (Phase 3.3)
+ * @brief DEPRECATED - Tests unitaires pour GenomeValidator (ancien système)
+ * Phase 1.1 - Migration vers système Evo-Devo
  */
 
+#if 0  // Désactivé - ancien système
+
 #include <gtest/gtest.h>
-#include "core/GenomeValidator.h"
-#include "core/Genome.h"
+// #include "core/GenomeValidator.h"  // Fichier supprimé
+// #include "core/Genome.h"  // Fichier supprimé
 
 using namespace PhenoLab;
 
@@ -580,3 +583,5 @@ TEST(GenomeValidatorTest, ValidationReportHelpers) {
     EXPECT_GT(report.errorCount(), 0);
     EXPECT_GT(report.warningCount(), 0);
 }
+
+#endif  // Fin désactivation - ancien système

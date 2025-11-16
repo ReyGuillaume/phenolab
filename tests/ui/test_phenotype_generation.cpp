@@ -1,12 +1,15 @@
 /**
  * @file test_phenotype_generation.cpp
- * @brief Tests pour la génération complète du phénotype (Phase 7.3)
+ * @brief DEPRECATED - Tests pour la génération complète du phénotype (ancien système)
+ * Phase 1.1 - Migration Evo-Devo
  */
 
+#if 0  // Désactivé - ancien système
+
 #include <gtest/gtest.h>
-#include "core/GenomeParser.h"
-#include "core/GenomeValidator.h"
-#include "developer/SimpleDeveloper.h"
+// #include "core/GenomeParser.h"  // Ancien système supprimé
+// #include "core/GenomeValidator.h"  // Ancien système supprimé
+// #include "developer/SimpleDeveloper.h"  // Ancien système supprimé
 #include <chrono>
 
 using namespace PhenoLab;
@@ -281,4 +284,6 @@ TEST_F(PhenotypeGenerationTest, StatsUpdating) {
     // For a mesh, triangles use 3 vertices each
     EXPECT_LE(triangleCount * 3, vertexCount * 4); // Some shared vertices expected
 }
+
+#endif  // Fin désactivation - ancien système
 

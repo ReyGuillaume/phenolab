@@ -7,15 +7,15 @@ Cette roadmap décrit les étapes nécessaires pour migrer PhenoLab vers un syst
 ## Phase 1 : Nettoyage et préparation de l'infrastructure
 
 ### 1.1 Audit et suppression de l'ancien système
-- [ ] Identifier et lister tous les fichiers liés à l'ancien système (Genome, Spine, Attachment)
-- [ ] Supprimer ou commenter les anciens tests liés à l'ancien génome
-  - [ ] `test_genome.cpp`
-  - [ ] `test_genome_structures.cpp`
-  - [ ] `test_genome_parser.cpp`
-  - [ ] `test_genome_validator.cpp`
-  - [ ] `test_genome_export.cpp`
-- [ ] Vérifier que la compilation fonctionne après suppression
-- [ ] Nettoyer les références dans `main.cpp` et `EditorPanel`
+- [x] Identifier et lister tous les fichiers liés à l'ancien système (Genome, Spine, Attachment)
+- [x] Supprimer ou commenter les anciens tests liés à l'ancien génome
+  - [x] `test_genome.cpp`
+  - [x] `test_genome_structures.cpp`
+  - [x] `test_genome_parser.cpp`
+  - [x] `test_genome_validator.cpp`
+  - [x] `test_genome_export.cpp`
+- [x] Vérifier que la compilation fonctionne après suppression
+- [x] Nettoyer les références dans `main.cpp` et `EditorPanel`
 
 **Tests Phase 1.1 :**
 - ✅ Test compilation : projet compile sans erreurs après nettoyage

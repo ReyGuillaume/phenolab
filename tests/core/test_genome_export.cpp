@@ -1,11 +1,14 @@
 /**
  * @file test_genome_export.cpp
- * @brief Tests unitaires pour génération et export de Genome (Phase 3.4)
+ * @brief DEPRECATED - Tests unitaires pour génération et export de Genome (ancien système)
+ * Phase 1.1 - Migration vers système Evo-Devo
  */
 
+#if 0  // Désactivé - ancien système
+
 #include <gtest/gtest.h>
-#include "core/Genome.h"
-#include "core/GenomeParser.h"
+// #include "core/Genome.h"  // Fichier supprimé
+// #include "core/GenomeParser.h"  // Fichier supprimé
 #include <fstream>
 #include <cstdio>
 
@@ -309,3 +312,5 @@ TEST(GenomeExportTest, LoadRealExampleFile) {
     ParseResult result = GenomeParser::parseFromJSON(jsonStr);
     EXPECT_TRUE(result.isValid());
 }
+
+#endif  // Fin désactivation - ancien système

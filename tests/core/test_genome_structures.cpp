@@ -1,11 +1,14 @@
 /**
  * @file test_genome_structures.cpp
- * @brief Tests pour les structures Genome V7 (Phase 3.1)
+ * @brief DEPRECATED - Tests pour les structures Genome V7 (ancien système)
+ * Phase 1.1 - Migration vers système Evo-Devo
  */
 
+#if 0  // Désactivé - ancien système
+
 #include <gtest/gtest.h>
-#include "../../src/core/Genome.h"
-#include "../../src/core/GenomeTypes.h"
+// #include "../../src/core/Genome.h"  // Fichier supprimé
+// #include "../../src/core/GenomeTypes.h"  // Fichier supprimé
 #include <nlohmann/json.hpp>
 
 using namespace PhenoLab;
@@ -450,3 +453,5 @@ TEST(GenomeTest, MultipleAttachments) {
     EXPECT_EQ(restored.attachments[1].type, "cylindrical");
     EXPECT_EQ(restored.attachments[5].parentNode, 2);
 }
+
+#endif  // Fin désactivation - ancien système

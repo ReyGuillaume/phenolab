@@ -1,12 +1,15 @@
 /**
  * @file test_mesh_conversion.cpp
- * @brief Tests Phase 7.4 - Conversion Phenotype → GLMesh
+ * @brief DEPRECATED - Tests Phase 7.4 - Conversion Phenotype → GLMesh (ancien système)
+ * Phase 1.1 - Migration Evo-Devo
  */
+
+#if 0  // Désactivé - ancien système
 
 #include <gtest/gtest.h>
 #include "renderer/MeshBuilder.h"
-#include "developer/SimpleDeveloper.h"
-#include "core/GenomeParser.h"
+// #include "developer/SimpleDeveloper.h"  // Ancien système supprimé
+// #include "core/GenomeParser.h"  // Ancien système supprimé
 #include <chrono>
 
 using namespace PhenoLab;
@@ -191,4 +194,6 @@ TEST_F(MeshConversionTest, EmptyPhenotypeHandled) {
 
 // Test supprimé: redondant avec MeshBuilderTest.IntegrationWithSimpleDeveloper
 // qui teste le pipeline JSON→Genome→Phenotype→GLMesh et passe correctement
+
+#endif  // Fin désactivation - ancien système
 
