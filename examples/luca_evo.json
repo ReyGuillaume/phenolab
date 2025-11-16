@@ -1,0 +1,145 @@
+{
+    "meta": {
+        "id": "luca_v1",
+        "generation": 0,
+        "parents": [],
+        "description": "LUCA - simple bilateral organism with AP/DV/LR axes",
+        "author": "PhenoLab Team",
+        "date": "2025-11-16"
+    },
+    "axes": {
+        "AP": {
+            "source": [0.0, 0.0, 0.0],
+            "direction": [0.0, 1.0, 0.0]
+        },
+        "DV": {
+            "direction": [0.0, 0.0, 1.0]
+        },
+        "LR": {
+            "direction": [1.0, 0.0, 0.0]
+        }
+    },
+    "morphogens": {
+        "A": {
+            "diffusion": 0.8,
+            "decay": 0.01,
+            "production": 0.0
+        },
+        "B": {
+            "diffusion": 0.2,
+            "decay": 0.05,
+            "production": 0.0
+        },
+        "C": {
+            "diffusion": 0.5,
+            "decay": 0.02,
+            "production": 0.0
+        }
+    },
+    "organizers": [
+        {
+            "type": "source",
+            "morphogen": "A",
+            "pos": [0.0, 0.5, 0.0],
+            "rate": 1.0,
+            "radius": 0.3
+        },
+        {
+            "type": "source",
+            "morphogen": "B",
+            "pos": [0.0, -0.5, 0.0],
+            "rate": 0.8,
+            "radius": 0.25
+        },
+        {
+            "type": "source",
+            "morphogen": "C",
+            "pos": [0.0, 0.0, 0.5],
+            "rate": 0.6,
+            "radius": 0.2
+        },
+        {
+            "type": "sink",
+            "morphogen": "B",
+            "pos": [0.0, 0.0, 0.0],
+            "rate": 0.3,
+            "radius": 0.15
+        }
+    ],
+    "cellRules": {
+        "proliferation": {
+            "morphogen": "A",
+            "threshold": 0.3,
+            "rate": 0.05,
+            "maxDivisions": 8
+        },
+        "differentiation": [
+            {
+                "target": "fin_cell",
+                "morphogen": "B",
+                "min": 0.5,
+                "max": 1.0,
+                "probability": 0.8
+            },
+            {
+                "target": "dorsal_cell",
+                "morphogen": "C",
+                "min": 0.4,
+                "max": 1.0,
+                "probability": 0.7
+            },
+            {
+                "target": "head_cell",
+                "conditions": [
+                    {"morphogen": "A", "min": 0.6, "max": 1.0},
+                    {"morphogen": "B", "min": 0.0, "max": 0.2}
+                ],
+                "probability": 0.9
+            }
+        ],
+        "polarity": {
+            "axis": "AP",
+            "sensitivity": 0.8,
+            "morphogenGradient": "A"
+        }
+    },
+    "mechanics": {
+        "restLength": 0.02,
+        "stiffness": 50.0,
+        "damping": 0.9,
+        "repulsionRadius": 0.015,
+        "repulsionStrength": 100.0,
+        "gravity": [0.0, -0.01, 0.0],
+        "maxVelocity": 0.1,
+        "timeStep": 0.1
+    },
+    "render": {
+        "skinThickness": 0.02,
+        "subdivisions": 12,
+        "algorithm": "metaballs",
+        "colors": {
+            "stem": [0.8, 0.8, 0.8],
+            "fin_cell": [0.3, 0.6, 0.9],
+            "dorsal_cell": [0.2, 0.7, 0.3],
+            "head_cell": [0.9, 0.5, 0.2]
+        },
+        "materials": {
+            "stem": {"roughness": 0.8, "metallic": 0.0},
+            "fin_cell": {"roughness": 0.3, "metallic": 0.1},
+            "dorsal_cell": {"roughness": 0.5, "metallic": 0.0},
+            "head_cell": {"roughness": 0.4, "metallic": 0.2}
+        }
+    },
+    "development": {
+        "maxSteps": 100,
+        "stopConditions": {
+            "minCells": 10,
+            "maxCells": 1000,
+            "stabilization": true,
+            "stabilizationThreshold": 0.01
+        },
+        "initialCells": 1,
+        "initialPosition": [0.0, 0.0, 0.0],
+        "initialType": "stem"
+    }
+}

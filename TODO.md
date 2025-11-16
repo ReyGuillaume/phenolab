@@ -34,12 +34,12 @@ Cette roadmap décrit les étapes nécessaires pour migrer PhenoLab vers un syst
 - ✅ Test compilation : projet compile avec la nouvelle structure
 
 ### 1.3 Documentation et exemples
-- [ ] Créer un fichier `examples/luca_evo.json` comme premier exemple Evo-Devo complet
-- [ ] Documenter la structure JSON Evo-Devo dans un fichier `GENOME_EVO_SPEC.md`
-  - [ ] Spécification complète des champs
-  - [ ] Exemples annotés
-  - [ ] Règles de validation
-- [ ] Ajouter des diagrammes de classes dans `docs/architecture/`
+- [x] Créer un fichier `examples/luca_evo.json` comme premier exemple Evo-Devo complet
+- [x] Documenter la structure JSON Evo-Devo dans un fichier `GENOME_EVO_SPEC.md`
+  - [x] Spécification complète des champs
+  - [x] Exemples annotés
+  - [x] Règles de validation
+- [x] Ajouter des diagrammes de classes dans `docs/architecture/`
 
 **Tests Phase 1.3 :**
 - ✅ Vérification manuelle : documentation claire et exemples lisibles
