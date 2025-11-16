@@ -76,11 +76,15 @@ TEST(DeveloperEvoInitTest, ResetResetsState) {
 
 TEST(DeveloperEvoInitTest, LoadFromLucaGenome) {
     GenomeEvoParser parser;
-    auto result = parser.parseFile("../examples/luca.json");
+    GenomeEvo genome;
     
-    ASSERT_TRUE(result.success) << result.errorMessage;
+    try {
+        genome = parser.parseFile("../examples/luca.json");
+    } catch (const GenomeEvoParseException& e) {
+        FAIL() << "Failed to parse luca.json: " << e.what();
+    }
     
-    DeveloperEvo developer(result.genome);
+    DeveloperEvo developer(genome);
     
     const Embryo& embryo = developer.getEmbryo();
     EXPECT_GT(embryo.getCellCount(), 0);

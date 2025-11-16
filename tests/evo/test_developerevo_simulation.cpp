@@ -42,8 +42,8 @@ TEST(DeveloperEvoSimulationTest, DevelopReturnsValidPhenotype) {
     ASSERT_TRUE(result.success);
     
     // Phenotype should have vertices
-    EXPECT_GT(result.phenotype.vertices.size(), 0);
-    EXPECT_EQ(result.phenotype.vertices.size(), result.phenotype.colors.size());
+    EXPECT_GT(result.phenotype.vertices().size(), 0);
+    EXPECT_EQ(result.phenotype.vertices().size(), result.phenotype.colors().size());
 }
 
 TEST(DeveloperEvoSimulationTest, DevelopWithProliferation) {
@@ -133,17 +133,21 @@ TEST(DeveloperEvoSimulationTest, DevelopWithDifferentiation) {
 
 TEST(DeveloperEvoSimulationTest, DevelopLucaGenome) {
     GenomeEvoParser parser;
-    auto parseResult = parser.parseFile("../examples/luca.json");
+    GenomeEvo genome;
     
-    ASSERT_TRUE(parseResult.success) << parseResult.errorMessage;
+    try {
+        genome = parser.parseFile("../examples/luca.json");
+    } catch (const GenomeEvoParseException& e) {
+        FAIL() << "Failed to parse luca.json: " << e.what();
+    }
     
-    DeveloperEvo developer(parseResult.genome);
+    DeveloperEvo developer(genome);
     
     DevelopmentResult result = developer.develop(100);
     
     EXPECT_TRUE(result.success) << result.errorMessage;
     EXPECT_GT(result.finalCellCount, 0);
-    EXPECT_GT(result.phenotype.vertices.size(), 0);
+    EXPECT_GT(result.phenotype.vertices().size(), 0);
 }
 
 TEST(DeveloperEvoSimulationTest, ResultContainsHistory) {
@@ -206,16 +210,16 @@ TEST(DeveloperEvoSimulationTest, PhenotypeColorsBasedOnCellType) {
     ASSERT_TRUE(result.success);
     
     // Each vertex should have a corresponding color
-    EXPECT_EQ(result.phenotype.vertices.size(), result.phenotype.colors.size());
+    EXPECT_EQ(result.phenotype.vertices().size(), result.phenotype.colors().size());
     
     // Colors should be valid (0-1 range)
-    for (const auto& color : result.phenotype.colors) {
-        EXPECT_GE(color.x, 0.0f);
-        EXPECT_LE(color.x, 1.0f);
-        EXPECT_GE(color.y, 0.0f);
-        EXPECT_LE(color.y, 1.0f);
-        EXPECT_GE(color.z, 0.0f);
-        EXPECT_LE(color.z, 1.0f);
+    for (const auto& color : result.phenotype.colors()) {
+        EXPECT_GE(color.r, 0.0f);
+        EXPECT_LE(color.r, 1.0f);
+        EXPECT_GE(color.g, 0.0f);
+        EXPECT_LE(color.g, 1.0f);
+        EXPECT_GE(color.b, 0.0f);
+        EXPECT_LE(color.b, 1.0f);
     }
 }
 

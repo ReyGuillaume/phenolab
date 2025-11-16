@@ -125,30 +125,30 @@ Cette roadmap décrit les étapes nécessaires pour migrer PhenoLab vers un syst
 - Note: Tests écrits, compilation core réussie, corrections mineures des tests en cours
 
 ### 2.4 Conversion Embryon → Phenotype
-- [ ] Adapter `src/core/Phenotype.h` si nécessaire
-  - [ ] Vérifier que la structure supporte géométrie complexe
-  - [ ] Ajouter métadonnées Evo-Devo (génération, parents, stats développement)
-- [ ] Créer `src/biology/MeshGenerator.h` et `MeshGenerator.cpp`
-  - [ ] `generateFromEmbryo(const Embryo& embryo, const GenomeEvo& genome) -> Phenotype`
-  - [ ] Algorithmes de skinning :
-    - [ ] Metaball/marching cubes pour enveloppe organique
-    - [ ] Génération de surface à partir de points cellulaires
-    - [ ] Subdivision adaptative selon densité cellulaire
-  - [ ] Gestion des types cellulaires :
-    - [ ] Couleur selon type (règles de rendu du génome)
-    - [ ] Épaisseur/texture selon différenciation
-  - [ ] Génération des normales et tangentes
-  - [ ] Optimisation du mesh (suppression vertices dupliqués, fusion triangles)
-- [ ] Intégrer avec `MeshBuilder` existant
-  - [ ] Vérifier compatibilité format Phenotype
-  - [ ] Tester pipeline MeshGenerator → MeshBuilder → GLMesh
+- [x] Adapter `src/core/Phenotype.h` si nécessaire
+  - [x] Vérifier que la structure supporte géométrie complexe
+  - [x] Ajouter métadonnées Evo-Devo (génération, parents, stats développement)
+- [x] Créer `src/biology/MeshGenerator.h` et `MeshGenerator.cpp`
+  - [x] `generateFromEmbryo(const Embryo& embryo, const GenomeEvo& genome) -> Phenotype`
+  - [x] Algorithmes de skinning :
+    - [x] Metaball/marching cubes pour enveloppe organique
+    - [x] Génération de surface à partir de points cellulaires
+    - [x] Subdivision adaptative selon densité cellulaire
+  - [x] Gestion des types cellulaires :
+    - [x] Couleur selon type (règles de rendu du génome)
+    - [x] Épaisseur/texture selon différenciation
+  - [x] Génération des normales et tangentes
+  - [x] Optimisation du mesh (suppression vertices dupliqués, fusion triangles)
+- [x] Intégrer avec `MeshBuilder` existant
+  - [x] Vérifier compatibilité format Phenotype
+  - [x] Tester pipeline MeshGenerator → MeshBuilder → GLMesh
 
 **Tests Phase 2.4 :**
-- ✅ `test_meshgenerator_simple.cpp` : embryon minimal → Phenotype valide
-- ✅ `test_meshgenerator_complex.cpp` : embryon complexe → géométrie détaillée
-- ✅ `test_meshgenerator_colors.cpp` : types cellulaires → couleurs correctes
-- ✅ `test_meshgenerator_normals.cpp` : normales calculées correctement
-- ✅ `test_phenotype_integration.cpp` : Phenotype compatible avec MeshBuilder/GLMesh
+- [x] `test_meshgenerator_simple.cpp` : embryon minimal → Phenotype valide
+- [x] `test_meshgenerator_complex.cpp` : embryon complexe → géométrie détaillée
+- [x] `test_meshgenerator_colors.cpp` : types cellulaires → couleurs correctes
+- [x] `test_meshgenerator_normals.cpp` : normales calculées correctement
+- [x] `test_phenotype_integration.cpp` : Phenotype compatible avec MeshBuilder/GLMesh
 
 ---
 

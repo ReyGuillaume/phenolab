@@ -71,6 +71,34 @@ public:
     const std::vector<double>& metallic() const { return metallic_; }
     std::vector<double>& roughness() { return roughness_; }
     std::vector<double>& metallic() { return metallic_; }
+    
+    // === Evo-Devo metadata (Phase 2.4) ===
+    
+    /**
+     * @brief Structure contenant les métadonnées de développement Evo-Devo
+     */
+    struct EvoDevoMetadata {
+        std::string genomeId;           ///< ID du génome source
+        int generation;                  ///< Génération du génome
+        std::vector<std::string> parents; ///< IDs des parents
+        int finalCellCount;             ///< Nombre final de cellules
+        int developmentSteps;            ///< Nombre d'étapes de développement
+        float developmentTime;           ///< Temps de développement en secondes
+        bool completedSuccessfully;      ///< Développement terminé sans erreur
+        std::string errorMessage;        ///< Message d'erreur si échec
+        
+        EvoDevoMetadata() 
+            : generation(0)
+            , finalCellCount(0)
+            , developmentSteps(0)
+            , developmentTime(0.0f)
+            , completedSuccessfully(true) {}
+    };
+    
+    // Métadonnées Evo-Devo
+    void setEvoDevoMetadata(const EvoDevoMetadata& metadata) { evoDevoMetadata_ = metadata; }
+    const EvoDevoMetadata& getEvoDevoMetadata() const { return evoDevoMetadata_; }
+    bool hasEvoDevoMetadata() const { return !evoDevoMetadata_.genomeId.empty(); }
 
 private:
     std::vector<Vec3> vertices_;      ///< Positions des vertices
@@ -81,6 +109,9 @@ private:
     // Propriétés matériau par vertex (Phase 4.6)
     std::vector<double> roughness_;   ///< Rugosité par vertex [0,1]
     std::vector<double> metallic_;    ///< Métallicité par vertex [0,1]
+    
+    // Métadonnées Evo-Devo (Phase 2.4)
+    EvoDevoMetadata evoDevoMetadata_;
 };
 
 } // namespace PhenoLab

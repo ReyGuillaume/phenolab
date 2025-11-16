@@ -20,6 +20,11 @@ add_executable(phenolab-tests
     biology/test_embryo_init.cpp
     biology/test_embryo_step.cpp
     biology/test_spatial_queries.cpp
+    biology/test_meshgenerator_simple.cpp
+    biology/test_meshgenerator_complex.cpp
+    biology/test_meshgenerator_colors.cpp
+    biology/test_meshgenerator_normals.cpp
+    biology/test_phenotype_integration.cpp
     renderer/test_glmesh.cpp
     renderer/test_meshbuilder.cpp
     renderer/test_shader.cpp
