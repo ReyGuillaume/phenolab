@@ -94,6 +94,19 @@ public:
     static GLMesh buildFromPhenotype(const PhenoLab::Phenotype& phenotype);
 
     /**
+     * @brief Convertit Phenotype en données Vertex brutes (sans upload OpenGL)
+     * 
+     * Utile pour éviter upload OpenGL dans mauvais contexte.
+     * 
+     * @param phenotype Le phénotype source
+     * @param outVertices Vector de vertices interleaved (output)
+     * @param outIndices Vector d'indices (output)
+     */
+    static void convertPhenotypeToVertices(const PhenoLab::Phenotype& phenotype,
+                                            std::vector<Vertex>& outVertices,
+                                            std::vector<uint32_t>& outIndices);
+
+    /**
      * @brief Calcule la bounding box d'un phenotype
      * 
      * @param phenotype Le phénotype à analyser

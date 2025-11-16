@@ -13,6 +13,9 @@
 
 #include <glm/glm.hpp>
 #include <memory>
+#include <vector>
+#include <cstdint>
+#include "renderer/MeshBuilder.h"
 
 // Forward declarations
 namespace phenolab {
@@ -21,7 +24,6 @@ namespace phenolab {
     class Shader;
     class GLMesh;
     struct RayHit;
-    struct BoundingBox;
 }
 
 namespace PhenoLab {
@@ -121,6 +123,18 @@ public:
     void setGeneratedMesh(phenolab::GLMesh&& mesh, const phenolab::BoundingBox& bbox, bool autoFrame = true);
 
     /**
+     * @brief Définir les données du mesh à uploader (appel différé)
+     * @param vertices Vertices du mesh
+     * @param indices Indices du mesh
+     * @param bbox Bounding box pour auto-frame
+     * @param autoFrame Si true, cadre automatiquement la caméra
+     */
+    void setGeneratedMeshData(const std::vector<phenolab::Vertex>& vertices,
+                               const std::vector<uint32_t>& indices,
+                               const phenolab::BoundingBox& bbox,
+                               bool autoFrame = true);
+
+    /**
      * @brief Vérifier si un mesh généré est actuellement affiché
      */
     bool hasGeneratedMesh() const { return m_generatedMesh != nullptr; }
@@ -205,6 +219,15 @@ private:
     std::unique_ptr<phenolab::Shader> m_shader;
     std::unique_ptr<phenolab::GLMesh> m_testCubeMesh;
     std::unique_ptr<phenolab::GLMesh> m_generatedMesh;  // Phase 7.5: Generated creature mesh
+
+    // Pending mesh upload (deferred to render context)
+    struct PendingMeshUpload {
+        std::vector<phenolab::Vertex> vertices;
+        std::vector<uint32_t> indices;
+        phenolab::BoundingBox bbox;
+        bool autoFrame;
+    };
+    std::unique_ptr<PendingMeshUpload> m_pendingMeshUpload;
 
     // Matrices
     glm::mat4 m_modelMatrix;

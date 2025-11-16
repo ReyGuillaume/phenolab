@@ -75,13 +75,47 @@ void Viewport3D::render() {
         // Activer le test de profondeur
         glEnable(GL_DEPTH_TEST);
 
+        // Process pending mesh upload (deferred from callback to render context)
+        if (m_pendingMeshUpload) {
+            std::cout << "Viewport3D: Uploading mesh in render context..." << std::endl;
+            
+            // Create GLMesh without uploading (default constructor)
+            m_generatedMesh = std::make_unique<phenolab::GLMesh>();
+            
+            // Upload in the correct OpenGL context
+            m_generatedMesh->upload(m_pendingMeshUpload->vertices, m_pendingMeshUpload->indices);
+            
+            // Auto-frame if requested
+            if (m_pendingMeshUpload->autoFrame && m_camera) {
+                const auto& bbox = m_pendingMeshUpload->bbox;
+                glm::vec3 center(
+                    (bbox.minX + bbox.maxX) * 0.5f,
+                    (bbox.minY + bbox.maxY) * 0.5f,
+                    (bbox.minZ + bbox.maxZ) * 0.5f
+                );
+                glm::vec3 extents(
+                    bbox.maxX - bbox.minX,
+                    bbox.maxY - bbox.minY,
+                    bbox.maxZ - bbox.minZ
+                );
+                float radius = glm::length(extents) * 0.5f;
+                m_camera->frameObject(center, radius);
+            }
+            
+            // Clear pending upload
+            m_pendingMeshUpload.reset();
+            std::cout << "Viewport3D: Mesh uploaded successfully!" << std::endl;
+        }
+
         // Update shader matrices
         updateShaderMatrices();
 
         // Dessiner la grille si activée (still using immediate mode for simplicity)
-        if (m_showGrid) {
-            drawGrid();
-        }
+        // TODO: Convert drawGrid() to use shaders for OpenGL Core Profile compatibility
+        // Temporarily disabled because glBegin/glEnd not available in Core Profile
+        // if (m_showGrid) {
+        //     drawGrid();
+        // }
 
         // Dessiner le mesh généré ou le cube de test (Phase 7.5)
         if (m_shader && m_shader->isValid()) {
@@ -91,6 +125,13 @@ void Viewport3D::render() {
             } else if (m_showTestCube && m_testCubeMesh) {
                 // Fallback: afficher le cube de test
                 drawTestCube();
+            }
+        } else {
+            static bool loggedShaderError = false;
+            if (!loggedShaderError) {
+                std::cout << "Cannot draw mesh: shader=" << (m_shader ? "exists" : "nullptr") 
+                          << ", valid=" << (m_shader ? (m_shader->isValid() ? "yes" : "NO") : "N/A") << std::endl;
+                loggedShaderError = true;
             }
         }
 
@@ -232,6 +273,12 @@ void Viewport3D::drawTestCube() {
     phenolab::GLMesh* meshToDraw = nullptr;
     if (m_generatedMesh) {
         meshToDraw = m_generatedMesh.get();
+        static bool loggedOnce = false;
+        if (!loggedOnce) {
+            std::cout << "Drawing generated mesh (vertices: " << m_generatedMesh->getVertexCount() 
+                      << ", indices: " << m_generatedMesh->getIndexCount() << ")" << std::endl;
+            loggedOnce = true;
+        }
     } else if (m_testCubeMesh) {
         meshToDraw = m_testCubeMesh.get();
     }
@@ -272,6 +319,8 @@ void Viewport3D::drawTestCube() {
         m_shader->setFloat("uHighlightStrength", 0.0f);
     }
     
+    // Bind VAO before drawing
+    meshToDraw->bind();
     meshToDraw->draw();
     m_shader->unuse();
 }
@@ -303,8 +352,24 @@ void Viewport3D::setGeneratedMesh(phenolab::GLMesh&& mesh, const phenolab::Bound
     }
 }
 
+void Viewport3D::setGeneratedMeshData(const std::vector<phenolab::Vertex>& vertices,
+                                       const std::vector<uint32_t>& indices,
+                                       const phenolab::BoundingBox& bbox,
+                                       bool autoFrame) {
+    // Store data for deferred upload during render (in proper OpenGL context)
+    m_pendingMeshUpload = std::make_unique<PendingMeshUpload>();
+    m_pendingMeshUpload->vertices = vertices;
+    m_pendingMeshUpload->indices = indices;
+    m_pendingMeshUpload->bbox = bbox;
+    m_pendingMeshUpload->autoFrame = autoFrame;
+    
+    std::cout << "Viewport3D: Mesh data stored, will upload in render context (" 
+              << vertices.size() << " vertices, " << indices.size() << " indices)" << std::endl;
+}
+
 void Viewport3D::clearGeneratedMesh() {
     m_generatedMesh.reset();
+    m_pendingMeshUpload.reset();
 }
 
 void Viewport3D::setupInputCallbacks() {
@@ -482,8 +547,33 @@ void Viewport3D::initializeRenderResources() {
     // Create shader
     m_shader = std::make_unique<phenolab::Shader>();
     try {
-        m_shader->loadFromFile("../assets/shaders/basic.vert", "../assets/shaders/basic.frag");
-        std::cout << "Shaders loaded successfully" << std::endl;
+        // Try multiple paths (working directory might be build/ or project root)
+        std::vector<std::string> possiblePaths = {
+            "assets/shaders/basic.vert",
+            "../assets/shaders/basic.vert"
+        };
+        
+        bool loaded = false;
+        for (const auto& vertPath : possiblePaths) {
+            std::string fragPath = vertPath;
+            fragPath.replace(fragPath.find(".vert"), 5, ".frag");
+            try {
+                m_shader->loadFromFile(vertPath, fragPath);
+                if (m_shader->isValid()) {
+                    std::cout << "Shaders loaded successfully from " << vertPath << " (programID=" << m_shader->getProgramID() << ")" << std::endl;
+                    loaded = true;
+                    break;
+                }
+            } catch (const std::exception&) {
+                // Try next path
+                continue;
+            }
+        }
+        
+        if (!loaded) {
+            std::cerr << "Failed to load shaders from any path" << std::endl;
+            std::cerr << "Error log: " << m_shader->getErrorLog() << std::endl;
+        }
     } catch (const std::exception& e) {
         std::cerr << "Failed to load shaders: " << e.what() << std::endl;
         std::cerr << "Error log: " << m_shader->getErrorLog() << std::endl;

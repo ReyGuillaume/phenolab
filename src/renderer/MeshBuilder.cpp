@@ -4,10 +4,9 @@
 
 namespace phenolab {
 
-GLMesh MeshBuilder::buildFromPhenotype(const PhenoLab::Phenotype& phenotype) {
-    // Validation préalable
-    validate(phenotype);
-
+void MeshBuilder::convertPhenotypeToVertices(const PhenoLab::Phenotype& phenotype,
+                                              std::vector<Vertex>& outVertices,
+                                              std::vector<uint32_t>& outIndices) {
     const auto& vertices = phenotype.vertices();
     const auto& normals = phenotype.normals();
     const auto& colors = phenotype.colors();
@@ -17,14 +16,15 @@ GLMesh MeshBuilder::buildFromPhenotype(const PhenoLab::Phenotype& phenotype) {
 
     size_t vertexCount = vertices.size();
     
+    outVertices.clear();
+    outIndices.clear();
+    
     if (vertexCount == 0 || indices.empty()) {
-        std::cerr << "MeshBuilder: Warning - empty phenotype, creating empty GLMesh" << std::endl;
-        return GLMesh();
+        return;
     }
 
     // Convertir en format interleaved Vertex
-    std::vector<Vertex> glVertices;
-    glVertices.reserve(vertexCount);
+    outVertices.reserve(vertexCount);
 
     for (size_t i = 0; i < vertexCount; ++i) {
         Vertex v;
@@ -68,17 +68,34 @@ GLMesh MeshBuilder::buildFromPhenotype(const PhenoLab::Phenotype& phenotype) {
             v.material[1] = 0.0f; // metallic
         }
 
-        glVertices.push_back(v);
+        outVertices.push_back(v);
+    }
+    
+    outIndices = indices;
+}
+
+GLMesh MeshBuilder::buildFromPhenotype(const PhenoLab::Phenotype& phenotype) {
+    // Validation préalable
+    validate(phenotype);
+
+    std::vector<Vertex> glVertices;
+    std::vector<uint32_t> glIndices;
+    
+    convertPhenotypeToVertices(phenotype, glVertices, glIndices);
+    
+    if (glVertices.empty() || glIndices.empty()) {
+        std::cerr << "MeshBuilder: Warning - empty phenotype, creating empty GLMesh" << std::endl;
+        return GLMesh();
     }
 
     // Calculer bounding box
     BoundingBox bbox = calculateBoundingBox(phenotype);
 
     // Logger statistiques
-    logStatistics(vertexCount, indices.size(), bbox);
+    logStatistics(glVertices.size(), glIndices.size(), bbox);
 
     // Créer GLMesh avec move semantics
-    return GLMesh(glVertices, indices);
+    return GLMesh(glVertices, glIndices);
 }
 
 BoundingBox MeshBuilder::calculateBoundingBox(const PhenoLab::Phenotype& phenotype) {

@@ -83,6 +83,7 @@ void GLMesh::upload(const std::vector<Vertex>& vertices, const std::vector<uint3
         glGenVertexArrays(1, &vao_);
         glGenBuffers(1, &vbo_);
         glGenBuffers(1, &ebo_);
+        std::cout << "GLMesh: Created VAO=" << vao_ << ", VBO=" << vbo_ << ", EBO=" << ebo_ << std::endl;
     }
 
     // Bind VAO (capture tout le state suivant)
@@ -114,6 +115,11 @@ void GLMesh::upload(const std::vector<Vertex>& vertices, const std::vector<uint3
     GLenum error = glGetError();
     if (error != GL_NO_ERROR) {
         std::cerr << "GLMesh::upload() - OpenGL error: 0x" << std::hex << error << std::dec << std::endl;
+        std::cerr << "  VAO=" << vao_ << ", VBO=" << vbo_ << ", EBO=" << ebo_ 
+                  << ", vertices=" << vertexCount_ << ", indices=" << indexCount_ << std::endl;
+    } else {
+        std::cout << "GLMesh::upload() - Success! VAO=" << vao_ << ", vertices=" << vertexCount_ 
+                  << ", indices=" << indexCount_ << std::endl;
     }
 }
 

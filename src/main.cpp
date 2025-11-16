@@ -37,11 +37,15 @@ int main(int argc, char* argv[]) {
         return -1;
     }
 
-    // Configuration du contexte OpenGL 2.1 (mode Compatibility pour glBegin/glEnd)
-    // Note: OpenGL Core Profile 3.3+ ne supporte pas le mode immédiat utilisé dans Viewport3D
-    glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 2);
-    glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 1);
-    // Ne pas spécifier de profil pour avoir le Compatibility Profile par défaut
+    // Configuration du contexte OpenGL 3.3 Core Profile
+    // Required for VAOs, modern shaders, and proper rendering pipeline
+    glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 3);
+    glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 3);
+    glfwWindowHint(GLFW_OPENGL_PROFILE, GLFW_OPENGL_CORE_PROFILE);
+    
+    #ifdef __APPLE__
+        glfwWindowHint(GLFW_OPENGL_FORWARD_COMPAT, GL_TRUE); // Required on macOS
+    #endif
 
     // Créer la fenêtre GLFW
     const int window_width = 1280;
@@ -69,8 +73,8 @@ int main(int argc, char* argv[]) {
     ImGui::StyleColorsDark();
 
     // Initialiser les backends ImGui
-    // GLSL 120 pour OpenGL 2.1 (Compatibility Profile)
-    const char* glsl_version = "#version 120";
+    // GLSL 330 for OpenGL 3.3 Core Profile
+    const char* glsl_version = "#version 330";
     ImGui_ImplGlfw_InitForOpenGL(window, true);
     ImGui_ImplOpenGL3_Init(glsl_version);
 
@@ -190,23 +194,31 @@ int main(int argc, char* argv[]) {
                       << " vertices, " << phenotype.triangleCount() << " triangles" 
                       << " (" << duration.count() << " ms)" << std::endl;
             
-            // Phase 4: Build GLMesh
+            // Phase 4: Prepare mesh data (without OpenGL upload)
             parsingStatus = "Building mesh...";
-            std::cout << "Phase 4: Building OpenGL mesh..." << std::endl;
+            std::cout << "Phase 4: Converting phenotype to mesh data..." << std::endl;
             
             auto meshStartTime = std::chrono::high_resolution_clock::now();
-            phenolab::GLMesh glMesh = phenolab::MeshBuilder::buildFromPhenotype(phenotype);
+            std::vector<phenolab::Vertex> vertices;
+            std::vector<uint32_t> indices;
+            phenolab::MeshBuilder::convertPhenotypeToVertices(phenotype, vertices, indices);
             phenolab::BoundingBox bbox = phenolab::MeshBuilder::calculateBoundingBox(phenotype);
             auto meshEndTime = std::chrono::high_resolution_clock::now();
             auto meshDuration = std::chrono::duration_cast<std::chrono::milliseconds>(meshEndTime - meshStartTime);
             
-            std::cout << "  ✓ Mesh built (" << meshDuration.count() << " ms)" << std::endl;
+            // Log statistics manually since we're not calling buildFromPhenotype
+            std::cout << "MeshBuilder: Mesh statistics:" << std::endl;
+            std::cout << "  - Vertices: " << vertices.size() << std::endl;
+            std::cout << "  - Triangles: " << indices.size() / 3 << std::endl;
+            std::cout << "  - Indices: " << indices.size() << std::endl;
             
-            // Phase 5: Update viewport with mesh (Phase 7.5)
+            std::cout << "  ✓ Mesh data prepared (" << meshDuration.count() << " ms)" << std::endl;
+            
+            // Phase 5: Update viewport with mesh data (will upload in render context)
             parsingStatus = "Updating viewport...";
-            std::cout << "Phase 5: Updating viewport..." << std::endl;
-            viewport3D.setGeneratedMesh(std::move(glMesh), bbox, true);
-            std::cout << "  ✓ Viewport updated with auto-frame" << std::endl;
+            std::cout << "Phase 5: Sending mesh data to viewport..." << std::endl;
+            viewport3D.setGeneratedMeshData(vertices, indices, bbox, true);
+            std::cout << "  ✓ Viewport will upload mesh on next render" << std::endl;
             
             // Update stats
             vertexCount = phenotype.vertexCount();
