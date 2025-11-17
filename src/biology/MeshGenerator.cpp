@@ -43,6 +43,7 @@ PhenoLab::Phenotype MeshGenerator::generateWithMetaballs(
     PhenoLab::Phenotype phenotype;
     
     const auto& cells = embryo.getCells();
+    
     if (cells.empty()) {
         return phenotype;  // Embryon vide
     }
@@ -50,7 +51,7 @@ PhenoLab::Phenotype MeshGenerator::generateWithMetaballs(
     // Paramètres de génération
     const float skinThickness = genome.render.skinThickness;
     const int subdivisions = genome.render.subdivisions;
-    const float threshold = 0.5f;  // Seuil d'isosurface
+    const float threshold = 0.05f;  // Seuil d'isosurface
     
     // Calculer la bounding box
     Vec3 minBounds, maxBounds;

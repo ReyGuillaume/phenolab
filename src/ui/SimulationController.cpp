@@ -205,11 +205,8 @@ bool SimulationController::stepDevelopment() {
             );
         }
         
-        // Générer le mesh à chaque étape pour visualiser la progression
-        // (seulement toutes les 5 étapes pour ne pas ralentir)
-        if (m_currentStep % 5 == 0 || m_currentStep == 1) {
-            generateMesh();
-        }
+        // 🔥 En mode step-by-step, générer le mesh À CHAQUE étape pour voir la progression
+        generateMesh();
         
         // Vérifier si on a atteint le nombre max d'étapes
         if (m_currentStep >= m_maxSteps) {

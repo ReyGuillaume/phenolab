@@ -122,21 +122,29 @@ void Embryo::step(float deltaTime) {
 // ============================================================================
 
 void Embryo::applyOrganizers(float deltaTime) {
-    for (const auto& organizer : genome_.organizers) {
-        Morphogen* morphogen = getMorphogen(organizer.morphogen);
-        if (!morphogen) {
+    for (const auto& org : genome_.organizers) {
+        // Find morphogen
+        auto it = morphogens_.find(org.morphogen);
+        if (it == morphogens_.end()) {
             continue;
         }
         
-        // Find cells within radius of organizer
-        auto affectedCells = getCellsInRadius(organizer.pos, organizer.radius);
+        Morphogen* morphogen = it->second.get();
         
-        for (auto& cell : affectedCells) {
-            if (organizer.type == Organizer::Type::SOURCE) {
-                morphogen->produceAt(cell->getId(), organizer.rate, deltaTime);
-            } else if (organizer.type == Organizer::Type::SINK) {
-                // Sink removes morphogen (negative production)
-                morphogen->produceAt(cell->getId(), -organizer.rate, deltaTime);
+        // Apply to all cells within radius
+        for (auto& cell : cells_) {
+            Vec3 cellPos = cell->getPosition();
+            float dx = cellPos.x - org.pos.x;
+            float dy = cellPos.y - org.pos.y;
+            float dz = cellPos.z - org.pos.z;
+            float dist = std::sqrt(dx*dx + dy*dy + dz*dz);
+            
+            if (dist < org.radius) {
+                if (org.type == Organizer::Type::SOURCE) {
+                    morphogen->produceAt(cell->getId(), org.rate, deltaTime);
+                } else if (org.type == Organizer::Type::SINK) {
+                    morphogen->produceAt(cell->getId(), -org.rate, deltaTime);
+                }
             }
         }
     }

@@ -92,6 +92,12 @@ void Morphogen::decay(float deltaTime) {
 void Morphogen::produceAt(int cellId, float rate, float deltaTime) {
     float currentConc = getConcentration(cellId);
     float newConc = currentConc + rate * deltaTime;
+    
+    // 🔥 CRITICAL: Clamp to prevent numerical explosion
+    // Morphogen concentrations should stay in reasonable range [0, 1000]
+    const float MAX_CONCENTRATION = 1000.0f;
+    newConc = std::min(newConc, MAX_CONCENTRATION);
+    
     setConcentration(cellId, newConc);
 }
 
